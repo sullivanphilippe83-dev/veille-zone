@@ -36,6 +36,16 @@ nav svg{width:24px;height:24px}
 .chip{border:1px solid var(--line);background:#24282e;border-radius:20px;padding:7px 12px;font-size:13px;display:flex;align-items:center;gap:6px;min-height:36px}
 .chip i{width:10px;height:10px;border-radius:50%}
 .chip.off{opacity:.45}
+.sbadge{display:inline-block;margin-left:5px;background:#fff;color:#111;border-radius:9px;font-size:11px;line-height:17px;min-width:17px;padding:0 5px}
+.sbadge:empty{display:none}
+.seg button.on .sbadge{color:var(--red)}
+.jour{max-height:min(45vh,380px);overflow:auto;margin-top:4px}
+.jl{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;background:#24282e;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:6px}
+.jl i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;border:2px solid #fff}
+.jl b{display:block;font-size:14px;color:var(--ink)}
+.jl span{font-size:12px;color:var(--mute)}
+.jlbl{background:#111;color:#fff;border:1px solid #444;font-weight:700;font-size:12px;padding:3px 7px;border-radius:7px;box-shadow:none;white-space:nowrap}
+.jlbl::before{display:none}
 .pbtn{flex:none;width:44px;border:1px solid var(--line);background:#24282e;border-radius:9px;display:grid;place-items:center;padding:0}
 .pbtn svg{width:20px;height:20px}
 .mopen{position:absolute;z-index:1000;top:calc(10px + var(--top));left:10px;display:flex;align-items:center;gap:8px;background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
@@ -111,6 +121,8 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
   .chip{min-height:32px;padding:5px 10px}
   #legend{min-height:0;display:flex;flex-direction:column}
   #legend details[open]{max-height:none;flex:1;min-height:0}
+  .jour{max-height:none}
+  .seg button{font-size:12px}
   .mtools{right:calc(10px + var(--r));bottom:10px}
   .mopen{top:8px;left:8px}
   .pbtn{width:38px}
@@ -129,7 +141,7 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
   <div id="map"></div>
   <div class="mpanel">
     <div class="row">
-      <div class="seg"><button id="mCom" class="on">Commerces</button><button id="mRes">Résidentiel</button></div>
+      <div class="seg"><button id="mCom" class="on">Commerces</button><button id="mRes">Résidentiel</button><button id="mAle">Alertes<span id="nJour" class="sbadge"></span></button></div>
       <button id="bCache" class="pbtn" aria-label="Masquer le panneau" title="Masquer le panneau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 15 6-6 6 6"/></svg></button>
     </div>
     <div class="chips">
@@ -189,6 +201,11 @@ const TYPES={
 // Libellés français des types de commerces (données OpenStreetMap)
 const TFR={bakery:'Boulangerie',convenience:'Supérette',supermarket:'Supermarché',butcher:'Boucherie',greengrocer:'Primeur',alcohol:'Cave, alcools',wine:'Caviste',marketplace:'Marché',pastry:'Pâtisserie',deli:'Traiteur, épicerie fine',seafood:'Poissonnerie',farm:'Vente à la ferme',frozen_food:'Surgelés',chocolate:'Chocolatier',confectionery:'Confiserie',cheese:'Fromagerie',coffee:'Café (torréfacteur)',beverages:'Boissons',health_food:'Produits bio, diététique',tea:'Thé',spices:'Épices',restaurant:'Restaurant',fast_food:'Restauration rapide',bar:'Bar',cafe:'Café',ice_cream:'Glacier',pub:'Pub',tobacco:'Tabac',newsagent:'Presse',lottery:'Loterie',pharmacy:'Pharmacie',optician:'Opticien',medical_supply:'Matériel médical',hearing_aids:'Audioprothésiste',chemist:'Droguerie, parapharmacie',florist:'Fleuriste',clothes:'Vêtements',hairdresser:'Coiffeur',beauty:'Institut de beauté',shoes:'Chaussures',jewelry:'Bijouterie',cosmetics:'Cosmétiques',fashion_accessories:'Accessoires de mode',tattoo:'Tatoueur',perfumery:'Parfumerie',bag:'Maroquinerie',massage:'Massage',boutique:'Boutique',leather:'Cuir',watches:'Horlogerie',car_repair:'Garage, réparation auto',bank:'Banque',car:'Concession auto',laundry:'Laverie',bicycle:'Vélos',funeral_directors:'Pompes funèbres',travel_agency:'Agence de voyages',car_parts:'Pièces auto',electronics:'Électronique',motorcycle:'Motos',mobile_phone:'Téléphonie',computer:'Informatique',pet_grooming:'Toilettage',dry_cleaning:'Pressing',rental:'Location',copyshop:'Reprographie',tyres:'Pneus',storage_rental:'Garde-meubles',estate_agent:'Agence immobilière',insurance:'Assurance',pawnbroker:'Prêteur sur gages',gift:'Cadeaux',doityourself:'Bricolage',gas:'Station-service',furniture:'Meubles',yes:'Commerce (non précisé)',no:'Commerce (non précisé)',general:'Commerce général',retail:'Commerce',books:'Librairie',kitchen:'Cuisines',interior_decoration:'Décoration',garden_centre:'Jardinerie',boat:'Bateaux',sports:'Sport',swimming_pool:'Piscines',variety_store:'Bazar',"e-cigarette":'Cigarette électronique',trade:'Négoce pro',mall:'Centre commercial',toys:'Jouets',hardware:'Quincaillerie',pet:'Animalerie',stationery:'Papeterie',tiles:'Carrelage',second_hand:'Dépôt-vente, occasion',electrical:'Matériel électrique',wholesale:'Grossiste',paint:'Peinture',kiosk:'Kiosque',bed:'Literie',baby_goods:'Puériculture',scuba_diving:'Plongée',ticket:'Billetterie',tool_hire:'Location d\'outils',cannabis:'CBD',antiques:'Antiquités',grocery:'Épicerie',telecommunication:'Télécoms',locksmith:'Serrurier',fabric:'Tissus',motorcycle_repair:'Réparation motos',window_blind:'Stores',pottery:'Poterie',art:'Galerie d\'art',craft:'Loisirs créatifs',pasta:'Pâtes fraîches',shoe_repair:'Cordonnerie',appliance:'Électroménager',photo:'Photographe',gold_buyer:'Rachat d\'or',games:'Jeux',musical_instrument:'Instruments de musique',erotic:'Érotique',agrarian:'Fournitures agricoles',frame:'Encadrement',department_store:'Grand magasin',tailor:'Retouches, tailleur',fireplace:'Cheminées',hairdresser_supply:'Fournitures coiffure',glaziery:'Vitrerie',charity:'Boutique solidaire',houseware:'Arts de la table',party:'Fêtes',honey:'Miel',hifi:'Hi-fi',bathroom_furnishing:'Salles de bain',nutrition_supplements:'Compléments alimentaires',music:'Disques',water_sports:'Sports nautiques',caravan:'Caravanes',video_games:'Jeux vidéo',ship_chandler:'Accastillage',soap:'Savonnerie',outdoor:'Plein air',fishing:'Pêche',surf:'Surf',sewing:'Mercerie',household_linen:'Linge de maison',repair:'Réparation',camera:'Photo',haberdashery:'Mercerie',doors:'Portes',security:'Sécurité',building_materials:'Matériaux',fruit:'Fruits',dairy:'Crémerie',wool:'Laine',weapons:'Armurerie',fitness:'Fitness',lighting:'Luminaires',herbalist:'Herboristerie',delicatessen:'Épicerie fine',vacant:'Local vacant'};
 const typeFR=t=>{const p=String(t).split(';').map(x=>TFR[x]||x.replace(/_/g,' '));const s=[...new Set(p)].join(' / ');return s.charAt(0).toUpperCase()+s.slice(1)};
+// Cible d'une alerte : commerce ou résidence, avec son nom si l'article le donne
+const CIBLES={commerce:['🏪','Commerce'],residence:['🏠','Résidence']};
+const cibleTxt=e=>{const c=CIBLES[e.cible];if(!c)return e.lieu||e.commune;return e.cible_nom||c[1]+(e.lieu?' · '+e.lieu:'')};
+const aujourdhui=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const duJour=e=>{const j=aujourdhui(),dd=String(e.date_detection||''),de=String(e.date_evenement||'');const loc=x=>x.length>10?(()=>{const t=new Date(x);return isNaN(t)?x.slice(0,10):t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')})():x;return loc(dd)===j||loc(de)===j};
 const tInfo=t=>TYPES[t]||[t,'#ccc','securite'];
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
 
@@ -283,15 +300,20 @@ let fond='sat';
   };
   const setMode=m=>{
     store.set('mode',m);tailleCom(m);
-    $('#mLbl').textContent=m==='com'?'Commerces':'Résidentiel';
-    $('#mCom').classList.toggle('on',m==='com');$('#mRes').classList.toggle('on',m==='res');
+    mode=m;
+    $('#mLbl').textContent={com:'Commerces',res:'Résidentiel',ale:'Alertes du jour'}[m];
+    $('#mCom').classList.toggle('on',m==='com');$('#mRes').classList.toggle('on',m==='res');$('#mAle').classList.toggle('on',m==='ale');
     if(m==='com'){comL.addTo(map);appliquer();dessinerLegende()}
-    else{map.removeLayer(comL);legend.textContent=COM.length+' communes, point sur la mairie'}
+    else map.removeLayer(comL);
+    if(m==='res')legend.textContent=COM.length+' communes, point sur la mairie';
+    if(window._evMode)window._evMode();
   };
+  let mode='com';
   // Panneau du haut (Commerces / Résidentiel, filtres) : masquable, choix mémorisé
   const panneau=v=>{$('.mpanel').hidden=!v;$('#bMontre').hidden=v;store.set('panneau',v);majMin()};
   $('#bCache').onclick=()=>panneau(false);$('#bMontre').onclick=()=>panneau(true);
   panneau(store.get('panneau',true));
+  $('#mAle').onclick=()=>setMode('ale');
   $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');
   setMode(store.get('mode','com'));
 
@@ -309,9 +331,38 @@ let fond='sat';
   });
   const nS=EV.filter(e=>tInfo(e.type)[2]==='securite').length,nI=EV.length-nS;
   $('#nSec').textContent=nS;$('#nImmo').textContent=nI;
-  const tog=(btn,layer,key)=>{const on=store.get(key,true);btn.classList.toggle('off',!on);if(on)layer.addTo(map);btn.onclick=()=>{const v=!map.hasLayer(layer);v?layer.addTo(map):map.removeLayer(layer);btn.classList.toggle('off',!v);store.set(key,v)}};
-  tog($('#tSec'),secL,'showSec');tog($('#tImmo'),immoL,'showImmo');
-  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');const L2=tInfo(e.type)[2]==='securite'?secL:immoL;if(!map.hasLayer(L2)){L2.addTo(map);($('#'+(L2===secL?'tSec':'tImmo'))).classList.remove('off')}setTimeout(()=>{map.setView([e.lat,e.lng],15);m.openPopup()},80)};
+  // Alertes du jour : marqueurs avec le nom du commerce ou de la résidence affiché en permanence
+  const JOUR=EV.filter(duJour);
+  const jSec=L.layerGroup(),jImmo=L.layerGroup(),jmk={};
+  JOUR.forEach(e=>{
+    if(e.lat==null||e.lng==null)return;
+    const [nom,col,ag]=tInfo(e.type);
+    const icon=L.divIcon({className:'',html:'<div class="evmk" style="background:'+col+';width:28px;height:28px;font-size:15px">'+(CIBLES[e.cible]||['!'])[0]+'</div>',iconSize:[28,28],iconAnchor:[14,14]});
+    const m=L.marker([e.lat,e.lng],{icon,pane:'events'}).bindPopup(popupHTML(e)).bindTooltip(esc(cibleTxt(e))+' <span style="font-weight:400;color:#bbb">· '+esc(nom)+'</span>',{permanent:true,direction:'right',offset:[16,0],className:'jlbl',pane:'events'});
+    (ag==='securite'?jSec:jImmo).addLayer(m);jmk[e.id]=m;
+  });
+  $('#nJour').textContent=JOUR.length||'';
+  const vis={sec:store.get('showSec',true),immo:store.get('showImmo',true)};
+  const majEv=()=>{const a=mode==='ale';
+    [[secL,!a&&vis.sec],[immoL,!a&&vis.immo],[jSec,a&&vis.sec],[jImmo,a&&vis.immo]].forEach(([l,on])=>on?l.addTo(map):map.removeLayer(l));
+    $('#tSec').classList.toggle('off',!vis.sec);$('#tImmo').classList.toggle('off',!vis.immo);
+    $('#nSec').textContent=a?JOUR.filter(e=>tInfo(e.type)[2]==='securite').length:nS;$('#nImmo').textContent=a?JOUR.filter(e=>tInfo(e.type)[2]!=='securite').length:nI;
+    if(a)listeJour();
+  };
+  let jOuvert=true;
+  const listeJour=()=>{
+    const L3=JOUR.filter(e=>tInfo(e.type)[2]==='securite'?vis.sec:vis.immo);
+    if(!JOUR.length){legend.textContent='Aucune alerte aujourd\'hui pour le moment.';return}
+    legend.innerHTML='<details'+(jOuvert?' open':'')+'><summary>'+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+' aujourd\'hui · liste</summary>'
+      +'<div class="jour">'+L3.map(e=>{const [nom,col]=tInfo(e.type);return '<button class="jl" data-j="'+esc(e.id)+'"><i style="background:'+col+'">'+(CIBLES[e.cible]||['!'])[0]+'</i><div><b>'+esc(cibleTxt(e))+'</b><span>'+esc(nom)+' · '+esc(e.commune)+'</span></div></button>'}).join('')+'</div></details>';
+    const det=legend.querySelector('details');det.ontoggle=()=>jOuvert=det.open;
+    legend.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const m=jmk[b.dataset.j];if(!m)return;if(!paysage()){det.open=false}setTimeout(()=>{map.setView(m.getLatLng(),15);m.openPopup()},60)});
+  };
+  window._evMode=majEv;
+  $('#tSec').onclick=()=>{vis.sec=!vis.sec;store.set('showSec',vis.sec);majEv()};
+  $('#tImmo').onclick=()=>{vis.immo=!vis.immo;store.set('showImmo',vis.immo);majEv()};
+  majEv();
+  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');if(mode==='ale'&&!jmk[id])setMode('res');const k=tInfo(e.type)[2]==='securite'?'sec':'immo';if(!vis[k]){vis[k]=true;store.set(k==='sec'?'showSec':'showImmo',true);majEv()}setTimeout(()=>{map.setView([e.lat,e.lng],15);m.openPopup()},80)};
 
   renderList();renderBilan(BIL);majBadge();
   const last=EV[0];$('#maj').textContent=EV.length?EV.length+' alertes · dernière détection '+fmtD(last.date_detection||last.date_evenement):'Aucune alerte pour le moment';
@@ -319,7 +370,7 @@ let fond='sat';
 
 function popupHTML(e){
   const [nom,col]=tInfo(e.type);
-  return '<span class="tag" style="background:'+col+'">'+esc(nom)+'</span> <b>'+esc(e.commune)+'</b><br><b>'+esc(e.titre)+'</b><br><span style="color:#a9adb4;font-size:12px">'+esc(fmtD(e.date_evenement))+(e.precision?' · position : '+esc(e.precision):'')+'</span><p style="margin:6px 0">'+esc(e.resume)+'</p>'+srcHTML(e);
+  return '<span class="tag" style="background:'+col+'">'+esc(nom)+'</span> <b>'+esc(e.commune)+'</b><br><b>'+esc(e.titre)+'</b><br>'+(e.cible?'<span style="font-size:13px">'+CIBLES[e.cible]?.[0]+' '+esc(cibleTxt(e))+'</span><br>':'')+'<span style="color:#a9adb4;font-size:12px">'+esc(fmtD(e.date_evenement))+(e.precision?' · position : '+esc(e.precision):'')+'</span><p style="margin:6px 0">'+esc(e.resume)+'</p>'+srcHTML(e);
 }
 function srcHTML(e){return '<div class="src">'+(e.fiabilite?'<b>'+esc(e.fiabilite)+'</b> · ':'')+'Sources : '+(e.sources||[]).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.nom||'lien')+'</a>').join(', ')+'</div>'}
 

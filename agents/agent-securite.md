@@ -1,15 +1,15 @@
 # Agent Sécurité – consignes
 
 ## Mission
-Repérer, dans la zone, les incidents touchant des habitations ou des personnes :
+Repérer, dans la zone, les incidents touchant des habitations, des commerces ou des personnes :
 
 | type (champ `type`) | ce que ça couvre |
 |---|---|
-| `cambriolage` | cambriolage de maison, appartement, cave, garage, commerce attenant à un logement |
+| `cambriolage` | cambriolage de maison, appartement, cave, garage, ou de commerce (boutique, restaurant, pharmacie, bureau de tabac…) |
 | `tentative` | tentative de cambriolage, effraction ratée, rôdeurs signalés par les autorités |
 | `home-jacking` | vol de véhicule ou de biens avec violence ou menace au domicile |
-| `agression` | agression au domicile ou dans un quartier résidentiel, vol avec violence |
-| `incendie` | incendie d'habitation, de résidence, de véhicule dans un lotissement, feu de forêt menaçant des habitations |
+| `agression` | agression au domicile, dans un commerce (braquage, vol à main armée) ou dans un quartier résidentiel, vol avec violence |
+| `incendie` | incendie d'habitation, de résidence, de commerce, de véhicule dans un lotissement, feu de forêt menaçant des habitations |
 | `squat` | occupation illégale d'un logement, expulsion de squatteurs |
 
 La zone = les 94 communes listées dans `appli/data/zone.json` (champ `communes`). Un incident hors de ces communes est ignoré.
@@ -36,6 +36,12 @@ Interdit : se connecter à un compte, contourner un paywall, collecter des sites
 ## Données personnelles
 Jamais de nom de victime, de suspect ni de témoin, jamais de numéro de rue précis d'un particulier. On garde : commune, quartier ou rue si l'article la donne, type, date, résumé factuel en 1–2 phrases, liens vers les sources.
 
+## Commerce ou résidence touché (champs `cible` et `cible_nom`)
+- `cible` : `"commerce"` si l'incident vise un commerce, `"residence"` s'il vise un logement (maison, appartement, immeuble, résidence).
+- `cible_nom` : le nom du commerce (enseigne, ex. « Boulangerie du Port ») ou de la résidence (ex. « Résidence Les Pins ») **seulement s'il est cité dans la source**. Sinon une description courte : « Bureau de tabac », « Villa », « Immeuble d'habitation ». Jamais le nom d'un particulier.
+- Pour un commerce : le chercher dans `appli/data/commerces.json` (format `[lat, lng, groupe, nom, type]`) par nom et proximité de la commune ; s'il y est, prendre ses coordonnées → `precision: "adresse"`.
+- L'onglet « Alertes » de la carte affiche les alertes du jour avec ce nom à côté du point.
+
 ## Position sur la carte
 - Rue ou quartier cité : géocoder avec l'API adresse de l'État en ajoutant le code postal et en filtrant sur le code INSEE de la commune (les deux sont dans `appli/data/codes-postaux.json`) :
   `https://api-adresse.data.gouv.fr/search/?q=<rue>+<code_postal>+<commune>&citycode=<insee>&limit=1` → `precision: "rue"` ou `"quartier"`.
@@ -49,6 +55,8 @@ Jamais de nom de victime, de suspect ni de témoin, jamais de numéro de rue pr�
   "id": "sec-2026-12-15-hyeres-cambriolage-1",
   "agent": "securite",
   "type": "cambriolage",
+  "cible": "residence",
+  "cible_nom": "Villa",
   "titre": "Villa cambriolée quartier de la Bayorre",
   "resume": "Une villa a été cambriolée dans la nuit ; bijoux et matériel informatique dérobés. Enquête de la gendarmerie.",
   "commune": "Hyères",
