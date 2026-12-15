@@ -1,0 +1,33 @@
+[
+  {
+    "date": "2026-12-15",
+    "periode": "Premier passage des agents : incidents des derniers jours, programmes immobiliers en cours",
+    "chiffres": [
+      { "valeur": "1", "label": "incendie d'habitation" },
+      { "valeur": "0", "label": "cambriolage confirmé trouvé" },
+      { "valeur": "6", "label": "programmes immobiliers repérés" }
+    ],
+    "sections": [
+      { "titre": "À retenir", "points": [
+        "La Crau : incendie d'immeuble samedi soir, avenue de la 1re DFL, 2 blessés graves et 42 résidents évacués (confirmé par 3 sources).",
+        "Plusieurs résidences neuves livrées en 2026 à La Crau, Hyères et Six-Fours : nouveaux habitants dans ces quartiers.",
+        "Aucun cambriolage précis daté de cette semaine n'a pu être vérifié : Var-Matin et La Provence bloquent la lecture automatique."
+      ]},
+      { "titre": "Incidents", "points": [
+        "La Crau – incendie d'un immeuble d'habitation, avenue de la 1re DFL (ICI Provence, France 3, Presse Agence)."
+      ]},
+      { "titre": "Immobilier", "points": [
+        "La Crau – Le Jardin des Pourpres, centre-ville, livraison annoncée T2 2026.",
+        "Hyères – Le Clos des Palmiers, livraison annoncée T2 2026.",
+        "Six-Fours – Les Terrasses du Fort, livraison annoncée T2 2026.",
+        "Solliès-Pont – Cœur Village, livraison annoncée fin 2026.",
+        "La Seyne-sur-Mer – Sanha, en vente, livraison T4 2027.",
+        "Brignoles – ensemble de 31 logements en vente."
+      ]},
+      { "titre": "Secteurs à surveiller", "points": [
+        "La Crau : incident grave + résidence neuve récente dans la même commune.",
+        "Rappel tendance : décembre est le 2e pic annuel des cambriolages dans le Var (après août)."
+      ]}
+    ]
+  }
+]

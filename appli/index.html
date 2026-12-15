@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veille Zone</title>
+<meta name="theme-color" content="#121417">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Veille Zone">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--bg:#121417;--card:#1d2025;--line:#2e3238;--ink:#e8e9eb;--mute:#a9adb4;--red:#e30613;--sec:#ff4d4d;--immo:#3ec1ff;--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+.view{position:absolute;inset:0 0 calc(62px + var(--bot)) 0;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+.view.on{display:block}
+#map{position:absolute;inset:0;background:var(--bg)}
+nav{position:fixed;left:0;right:0;bottom:0;height:calc(62px + var(--bot));padding-bottom:var(--bot);display:flex;background:#181b1f;border-top:1px solid var(--line);z-index:2000}
+nav button{flex:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;color:var(--mute);position:relative}
+nav button.on{color:#fff}
+nav svg{width:24px;height:24px}
+.badge{position:absolute;top:6px;left:calc(50% + 6px);background:var(--red);color:#fff;font-size:11px;font-weight:700;border-radius:10px;padding:0 6px;min-width:18px;line-height:18px;display:none}
+/* panneau carte */
+.mpanel{position:absolute;z-index:1000;top:calc(10px + var(--top));left:10px;right:10px;max-width:360px;background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:12px;padding:10px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.seg{display:flex;background:#24282e;border-radius:9px;padding:3px;gap:3px;flex:1}
+.seg button{flex:1;border:0;background:none;padding:9px 6px;border-radius:7px;font-weight:600;font-size:13px;min-height:40px}
+.seg button.on{background:var(--red);color:#fff}
+.chips{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#24282e;border-radius:20px;padding:7px 12px;font-size:13px;display:flex;align-items:center;gap:6px;min-height:36px}
+.chip i{width:10px;height:10px;border-radius:50%}
+.chip.off{opacity:.45}
+.mtools{position:absolute;z-index:1000;right:10px;bottom:14px;display:flex;flex-direction:column;gap:6px}
+.mtools button{background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;min-height:40px}
+#legend{font-size:12px;color:var(--mute);margin-top:6px}
+#legend details summary{cursor:pointer}
+#legend label{display:flex;align-items:center;gap:6px;padding:3px 0;color:#cfd2d6}
+#legend label i{width:10px;height:10px;border-radius:50%}
+#legend label b{margin-left:auto;color:var(--ink)}
+.lbl{background:#111;color:#fff;border:0;font-weight:700;font-size:12px;padding:2px 6px;box-shadow:none}
+.lbl::before{display:none}
+.clbl{font-weight:600;font-size:11px;padding:1px 5px;background:rgba(17,17,17,.85)}
+.loin .clbl,.mode-com.loin .lbl{display:none}
+.mode-com .lbl{font-size:11px;padding:1px 5px}
+.leaflet-bar a,.leaflet-bar a:hover{background:#1d2025;color:#e8e9eb;border-bottom-color:#2e3238}
+.leaflet-container .leaflet-control-attribution{background:rgba(29,32,37,.8);color:#a9adb4}
+.leaflet-control-attribution a{color:#cfd2d6}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#1d2025;color:#e8e9eb}
+.leaflet-popup-content{margin:12px 14px;font-size:14px}
+.leaflet-popup-content a{color:#7cc8ff}
+.evmk{width:22px;height:22px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;box-shadow:0 0 0 3px rgba(0,0,0,.35)}
+/* listes */
+.wrap{max-width:760px;margin:0 auto;padding:calc(14px + var(--top)) 14px 24px}
+h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
+.sub{color:var(--mute);font-size:13px;margin:0 0 12px}
+.filters{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px}
+.filters button{flex:none;border:1px solid var(--line);background:#1d2025;border-radius:20px;padding:8px 13px;font-size:13px;min-height:38px}
+.filters button.on{background:#fff;color:#111;border-color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.card.new{border-color:var(--red)}
+.card h3{margin:2px 0 4px;font-size:16px;line-height:1.25}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--mute);align-items:center}
+.tag{border-radius:6px;padding:2px 7px;font-weight:700;font-size:11px;color:#111}
+.card p{margin:6px 0;font-size:14px;color:#d4d6da}
+.src{font-size:12px;color:var(--mute)}
+.src a{color:#7cc8ff}
+.card .act{display:flex;gap:8px;margin-top:8px}
+.card .act button{border:1px solid var(--line);background:#24282e;border-radius:8px;padding:8px 12px;font-size:13px;min-height:38px}
+.empty{color:var(--mute);text-align:center;padding:40px 10px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:28px;line-height:1.1}
+.kpi span{font-size:12px;color:var(--mute)}
+.bilan h2{font-size:18px;margin:18px 0 6px}
+.bilan p,.bilan li{color:#d4d6da;font-size:15px}
+.notif{display:flex;gap:10px;align-items:center;background:#24282e;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:13px}
+.notif button{margin-left:auto;background:var(--red);border:0;border-radius:8px;padding:9px 12px;font-weight:600;min-height:40px;color:#fff;flex:none}
+#toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + var(--top));background:#fff;color:#111;padding:10px 14px;border-radius:10px;font-size:14px;z-index:3000;display:none;max-width:90%}
+</style>
+</head>
+<body>
+
+<section id="v-carte" class="view on">
+  <div id="map"></div>
+  <div class="mpanel">
+    <div class="row">
+      <div class="seg"><button id="mCom" class="on">Commerces</button><button id="mRes">Résidentiel</button></div>
+    </div>
+    <div class="chips">
+      <button class="chip" id="tSec"><i style="background:var(--sec)"></i>Incidents <b id="nSec"></b></button>
+      <button class="chip" id="tImmo"><i style="background:var(--immo)"></i>Immobilier <b id="nImmo"></b></button>
+    </div>
+    <div id="legend"></div>
+  </div>
+  <div class="mtools"><button id="bFond">Plan</button><button id="bFit">Recentrer</button></div>
+</section>
+
+<section id="v-alertes" class="view">
+  <div class="wrap">
+    <h1>Alertes</h1>
+    <p class="sub" id="maj"></p>
+    <div class="notif" id="notifBox"><span id="notifTxt">Active les notifications pour être prévenu dès qu'une alerte arrive.</span><button id="bNotif">Activer</button></div>
+    <div class="filters" id="filters"></div>
+    <div id="list"></div>
+  </div>
+</section>
+
+<section id="v-bilan" class="view">
+  <div class="wrap bilan" id="bilan"></div>
+</section>
+
+<nav>
+  <button data-v="carte" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Carte</button>
+  <button data-v="alertes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>Alertes<span class="badge" id="badge"></span></button>
+  <button data-v="bilan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Bilan du jour</button>
+</nav>
+<div id="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)};
+const getJSON=async(u,d)=>{try{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw 0;return await r.json()}catch(e){return d}};
+
+// Types d'événements
+const TYPES={
+  'cambriolage':['Cambriolage','#ff4d4d','securite'],
+  'tentative':['Tentative de cambriolage','#ff8a8a','securite'],
+  'home-jacking':['Home-jacking','#ff2d55','securite'],
+  'agression':['Agression','#ff9f0a','securite'],
+  'incendie':['Incendie','#ff6a00','securite'],
+  'squat':['Squat','#bf5af2','securite'],
+  'programme-neuf':['Programme neuf','#3ec1ff','immobilier'],
+  'lotissement':['Lotissement','#30d0c0','immobilier'],
+  'livraison':['Résidence livrée','#64d2ff','immobilier'],
+  'mise-en-vente':['Mise en vente','#5e9cff','immobilier'],
+  'permis':['Permis de construire','#8fb3ff','immobilier']
+};
+const tInfo=t=>TYPES[t]||[t,'#ccc','securite'];
+const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
+
+// Navigation par onglets
+const show=v=>{document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(v==='carte')setTimeout(()=>map.invalidateSize(),50);if(v==='alertes')markSeen()};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
+
+// ---------- Carte ----------
+const map=L.map('map',{zoomControl:false,minZoom:7,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:90,maxBoundsViscosity:1});
+window._map=map;
+let ZB,bounds,EV=[],seen=new Set(store.get('vu',[]));
+const sat=[],plan=[];
+let fond='sat';
+
+(async()=>{
+  const [Z,COM,SHOPS,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[])]);
+  const rings=Z.rings;
+  ZB=L.latLngBounds(rings.flat()).pad(0.02);
+  sat.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,attribution:'Imagerie © Esri'}),
+           L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19}));
+  plan.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,maxNativeZoom:16,attribution:'© Esri'}),
+            L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,maxNativeZoom:16}));
+  sat.forEach(l=>l.addTo(map));
+  L.control.zoom({position:'bottomleft'}).addTo(map);
+
+  // Masque hors zone + contour
+  L.polygon([[[-89,-179],[-89,179],[89,179],[89,-179]],...rings],{renderer:L.svg({padding:3}),stroke:false,fillColor:'#121417',fillOpacity:1,interactive:false}).addTo(map);
+  const zone=L.polygon(rings,{color:'#ff1a1a',weight:3,fill:false,interactive:false}).addTo(map);
+  bounds=zone.getBounds();
+  map.setMaxBounds(bounds.pad(0.08));
+  const fit=()=>map.fitBounds(bounds,{paddingTopLeft:[10,120],paddingBottomRight:[10,10]});
+  fit();
+  const majMin=()=>map.setMinZoom(map.getBoundsZoom(bounds,false,L.point(20,130)));
+  majMin();map.on('resize',majMin);
+  $('#bFit').onclick=fit;
+  $('#bFond').onclick=()=>{const a=fond==='sat'?sat:plan,b=fond==='sat'?plan:sat;a.forEach(l=>map.removeLayer(l));b.forEach(l=>l.addTo(map));fond=fond==='sat'?'plan':'sat';$('#bFond').textContent=fond==='sat'?'Plan':'Satellite'};
+
+  // Communes : un point sur chaque mairie
+  const grandes=new Set(['Aubagne','Saint-Maximin-la-Sainte-Baume','Cotignac','Lorgues','Saint-Tropez','Toulon','La Ciotat']);
+  const cp=map.createPane('communes');cp.style.zIndex=640;
+  const comMk=COM.map(([n,la,ln])=>{const big=grandes.has(n);return [big,L.circleMarker([la,ln],{pane:'communes',radius:big?7:4.5,color:'#fff',weight:2,fillColor:'#e30613',fillOpacity:1}).bindTooltip(esc(n),{permanent:true,direction:'right',offset:[big?8:6,0],className:big?'lbl':'lbl clbl',pane:'communes'}).addTo(map)]});
+  // En mode Commerces : points des communes plus discrets, noms seulement au zoom
+  const tailleCom=m=>{comMk.forEach(([big,mk])=>mk.setStyle(m==='com'?{radius:big?4.5:3,weight:1.5}:{radius:big?7:4.5,weight:2}));map.getContainer().classList.toggle('mode-com',m==='com')};
+  const majLbl=()=>map.getContainer().classList.toggle('loin',map.getZoom()<11);
+  majLbl();map.on('zoomend',majLbl);
+
+  // Commerces
+  const cats=[['Alimentation','#4cd27a'],['Restaurants, cafés, bars','#ffb020'],['Santé, pharmacies','#3ec1ff'],['Mode, beauté, coiffure','#ff5fa2'],['Services, auto, banques','#b58cff'],['Autres commerces','#d9dce0']];
+  const cv=L.canvas({padding:.5});
+  const catL=cats.map(()=>L.layerGroup());
+  SHOPS.forEach(([la,ln,g,n,t])=>L.circleMarker([la,ln],{renderer:cv,radius:4,weight:1,color:'#000',fillColor:cats[g][1],fillOpacity:.95}).bindPopup('<b>'+esc(n||'Sans nom')+'</b><br>'+esc(String(t).replace(/_/g,' '))).addTo(catL[g]));
+  const comL=L.layerGroup(catL);
+  const counts=cats.map((_,i)=>SHOPS.filter(s=>s[2]===i).length);
+  const legend=$('#legend');
+  const setMode=m=>{
+    store.set('mode',m);tailleCom(m);
+    $('#mCom').classList.toggle('on',m==='com');$('#mRes').classList.toggle('on',m==='res');
+    if(m==='com'){comL.addTo(map);catL.forEach(l=>comL.hasLayer(l)||comL.addLayer(l));
+      legend.innerHTML='<details><summary>'+SHOPS.length.toLocaleString('fr-FR')+' commerces · filtrer</summary>'+cats.map(([n,c],i)=>'<label><input type="checkbox" data-i="'+i+'" checked><i style="background:'+c+'"></i>'+n+'<b>'+counts[i].toLocaleString('fr-FR')+'</b></label>').join('')+'</details>';
+      legend.querySelectorAll('input').forEach(cb=>cb.onchange=()=>{const l=catL[cb.dataset.i];cb.checked?comL.addLayer(l):comL.removeLayer(l)});
+    }else{map.removeLayer(comL);legend.textContent=COM.length+' communes, point sur la mairie'}
+  };
+  $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');
+  setMode(store.get('mode','com'));
+
+  // Événements des agents
+  EV=EVS.filter(e=>e&&e.id).sort((a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement)));
+  const ep=map.createPane('events');ep.style.zIndex=660;
+  const secL=L.layerGroup(),immoL=L.layerGroup();
+  const mk={};
+  EV.forEach(e=>{
+    if(e.lat==null||e.lng==null)return;
+    const [nom,col,ag]=tInfo(e.type);
+    const icon=L.divIcon({className:'',html:'<div class="evmk" style="background:'+col+'">'+(ag==='securite'?'!':'⌂')+'</div>',iconSize:[22,22],iconAnchor:[11,11]});
+    const m=L.marker([e.lat,e.lng],{icon,pane:'events'}).bindPopup(popupHTML(e));
+    (ag==='securite'?secL:immoL).addLayer(m);mk[e.id]=m;
+  });
+  const nS=EV.filter(e=>tInfo(e.type)[2]==='securite').length,nI=EV.length-nS;
+  $('#nSec').textContent=nS;$('#nImmo').textContent=nI;
+  const tog=(btn,layer,key)=>{const on=store.get(key,true);btn.classList.toggle('off',!on);if(on)layer.addTo(map);btn.onclick=()=>{const v=!map.hasLayer(layer);v?layer.addTo(map):map.removeLayer(layer);btn.classList.toggle('off',!v);store.set(key,v)}};
+  tog($('#tSec'),secL,'showSec');tog($('#tImmo'),immoL,'showImmo');
+  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');const L2=tInfo(e.type)[2]==='securite'?secL:immoL;if(!map.hasLayer(L2)){L2.addTo(map);($('#'+(L2===secL?'tSec':'tImmo'))).classList.remove('off')}setTimeout(()=>{map.setView([e.lat,e.lng],15);m.openPopup()},80)};
+
+  renderList();renderBilan(BIL);majBadge();
+  const last=EV[0];$('#maj').textContent=EV.length?EV.length+' alertes · dernière détection '+fmtD(last.date_detection||last.date_evenement):'Aucune alerte pour le moment';
+})();
+
+function popupHTML(e){
+  const [nom,col]=tInfo(e.type);
+  return '<span class="tag" style="background:'+col+'">'+esc(nom)+'</span> <b>'+esc(e.commune)+'</b><br><b>'+esc(e.titre)+'</b><br><span style="color:#a9adb4;font-size:12px">'+esc(fmtD(e.date_evenement))+(e.precision?' · position : '+esc(e.precision):'')+'</span><p style="margin:6px 0">'+esc(e.resume)+'</p>'+srcHTML(e);
+}
+function srcHTML(e){return '<div class="src">'+(e.fiabilite?'<b>'+esc(e.fiabilite)+'</b> · ':'')+'Sources : '+(e.sources||[]).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.nom||'lien')+'</a>').join(', ')+'</div>'}
+
+// ---------- Alertes ----------
+let filtre='tout';
+const FILTRES=[['tout','Tout'],['securite','Incidents'],['immobilier','Immobilier'],...Object.entries(TYPES).map(([k,v])=>[k,v[0]])];
+function renderList(){
+  const present=new Set(EV.map(e=>e.type));
+  $('#filters').innerHTML=FILTRES.filter(([k])=>k==='tout'||k==='securite'||k==='immobilier'||present.has(k)).map(([k,n])=>'<button data-f="'+k+'"'+(k===filtre?' class="on"':'')+'>'+esc(n)+'</button>').join('');
+  $('#filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{filtre=b.dataset.f;renderList()});
+  const L2=EV.filter(e=>filtre==='tout'||e.type===filtre||tInfo(e.type)[2]===filtre);
+  $('#list').innerHTML=L2.length?L2.map(e=>{const [nom,col]=tInfo(e.type);return '<div class="card'+(seen.has(e.id)?'':' new')+'"><div class="meta"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span><b style="color:var(--ink)">'+esc(e.commune)+'</b><span>'+esc(fmtD(e.date_evenement))+'</span></div><h3>'+esc(e.titre)+'</h3><p>'+esc(e.resume)+'</p>'+srcHTML(e)+(e.lat!=null?'<div class="act"><button data-g="'+esc(e.id)+'">Voir sur la carte</button></div>':'')+'</div>'}).join(''):'<div class="empty">Aucune alerte dans cette catégorie.</div>';
+  $('#list').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>window._goto(b.dataset.g));
+}
+function majBadge(){const n=EV.filter(e=>!seen.has(e.id)).length;const b=$('#badge');b.textContent=n>99?'99+':n;b.style.display=n?'block':'none';if(navigator.setAppBadge)try{n?navigator.setAppBadge(n):navigator.clearAppBadge()}catch(e){}}
+function markSeen(){setTimeout(()=>{EV.forEach(e=>seen.add(e.id));store.set('vu',[...seen]);majBadge()},4000)}
+
+// ---------- Bilan ----------
+function renderBilan(B){
+  const el=$('#bilan');
+  if(!B.length){el.innerHTML='<h1>Bilan du jour</h1><div class="empty">Le premier bilan arrivera après le prochain passage des agents.</div>';return}
+  B.sort((a,b)=>b.date.localeCompare(a.date));
+  const draw=i=>{const b=B[i];
+    el.innerHTML='<h1>Bilan du '+esc(new Date(b.date+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}))+'</h1><p class="sub">'+esc(b.periode||'')+'</p>'
+      +'<div class="kpis">'+(b.chiffres||[]).map(k=>'<div class="kpi"><b>'+esc(k.valeur)+'</b><span>'+esc(k.label)+'</span></div>').join('')+'</div>'
+      +(b.sections||[]).map(s=>(s.points&&s.points.length)?'<h2>'+esc(s.titre)+'</h2><ul>'+s.points.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>':'').join('')
+      +(B.length>1?'<div class="filters" style="margin-top:18px">'+B.map((x,j)=>'<button data-b="'+j+'"'+(j===i?' class="on"':'')+'>'+esc(new Date(x.date+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+'</button>').join('')+'</div>':'');
+    el.querySelectorAll('[data-b]').forEach(x=>x.onclick=()=>draw(+x.dataset.b));
+  };
+  draw(0);
+}
+
+// ---------- Notifications ----------
+const notifBox=$('#notifBox');
+const isIOS=/iPhone|iPad/.test(navigator.userAgent),standalone=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+if(!('Notification' in window)||!('serviceWorker' in navigator)){
+  $('#notifTxt').textContent=isIOS&&!standalone?'Sur iPhone : touche Partager puis « Sur l\'écran d\'accueil », ouvre l\'appli depuis l\'icône, puis reviens ici pour activer les notifications.':'Les notifications ne sont pas disponibles dans ce navigateur.';
+  $('#bNotif').style.display='none';
+}else if(Notification.permission==='granted'){notifBox.style.display='none'}
+$('#bNotif').onclick=async()=>{
+  try{
+    const p=await Notification.requestPermission();
+    if(p!=='granted'){toast('Notifications refusées');return}
+    const cfg=await getJSON('data/config.json',{});
+    const reg=await navigator.serviceWorker.ready;
+    if(cfg.vapidPublicKey){
+      const k=cfg.vapidPublicKey.replace(/-/g,'+').replace(/_/g,'/');const raw=atob(k+'='.repeat((4-k.length%4)%4));
+      const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:Uint8Array.from(raw,c=>c.charCodeAt(0))});
+      if(cfg.subscribeUrl)await fetch(cfg.subscribeUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(sub)});
+      store.set('pushSub',sub.toJSON());
+    }
+    notifBox.style.display='none';toast('Notifications activées');
+  }catch(e){toast('Impossible d\'activer les notifications')}
+};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

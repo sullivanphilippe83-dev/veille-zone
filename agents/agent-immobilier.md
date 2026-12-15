@@ -1,0 +1,42 @@
+# Agent Immobilier – consignes
+
+## Mission
+Repérer, dans la zone, les **ensembles de logements** récents ou à venir : là où de nouveaux habitants s'installent.
+
+| type (champ `type`) | ce que ça couvre |
+|---|---|
+| `livraison` | résidence ou lotissement livré récemment (remise des clés, inauguration) |
+| `programme-neuf` | programme immobilier neuf en commercialisation (appartements, villas) |
+| `lotissement` | lotissement en création, terrains viabilisés, permis d'aménager |
+| `mise-en-vente` | lancement commercial, nouvelle tranche, vente en VEFA ouverte |
+| `permis` | permis de construire accordé pour un ensemble de logements (≥ 5 logements) |
+
+On vise des **ensembles** (résidences, lotissements, programmes), pas les ventes de maisons isolées entre particuliers.
+
+La zone = les 94 communes listées dans `appli/data/zone.json` (champ `communes`).
+
+## À chaque passage
+1. Chercher les nouveautés des **7 derniers jours** (au premier passage : 12 derniers mois pour les livraisons, programmes en cours de vente pour le reste).
+2. Dédoublonner avec `appli/data/evenements.json` : même programme (nom, promoteur, adresse) → mettre à jour l'existant (nouvelle étape, nouvelle source) au lieu d'en créer un.
+3. Ajouter les nouveaux éléments, envoyer une notification pour chacun.
+
+## Sources (légales, publiques)
+1. Permis de construire : base Sitadel / « Liste des autorisations d'urbanisme créant des logements » (SDES, data.gouv.fr, mise à jour mensuelle) ; registres et affichages publiés par les mairies ; délibérations de conseil municipal.
+2. Promoteurs et bailleurs : pages programmes publiques (Nexity, Bouygues Immobilier, Kaufman & Broad, Cogedim, Vinci Immobilier, Icade, Pitch Immo, Edelis, Marignan, Sagec, Les Nouveaux Constructeurs, Quartus, Var Habitat, Toulon Habitat Méditerranée, Erilia, Unicil…).
+3. Presse locale : Var-Matin, La Provence, actu.fr, bulletins municipaux, sites des métropoles (TPM, Aix-Marseille-Provence) et des communautés d'agglo.
+4. Ventes enregistrées : DVF (data.gouv.fr) – publiée avec plusieurs mois de retard, sert à confirmer qu'un programme est bien vendu/livré.
+
+Interdit : collecte automatique de sites d'annonces qui l'interdisent (Leboncoin, SeLoger…), connexion à un compte, contournement de paywall.
+
+## Fiabilité
+- `confirmé` : permis officiel, page du promoteur ou de la mairie, ou deux sources.
+- `probable` : un seul article de presse.
+
+## Position sur la carte
+Adresse du programme (souvent publique) géocodée via `https://api-adresse.data.gouv.fr/search/?q=<adresse>+<commune>&limit=1` → `precision: "adresse"` ; sinon quartier ou mairie.
+
+## Format d'un événement
+Même format que l'agent sécurité, avec `"agent": "immobilier"`, un `id` commençant par `immo-`, et dans `resume` : nombre de logements, type (appartements / villas), promoteur, étape (permis, commercialisation, chantier, livraison) et date de livraison prévue si connue.
+
+## Notification
+Titre : `<Type> – <Commune>` ; texte : nom du programme et nombre de logements.
