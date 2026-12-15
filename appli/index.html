@@ -43,6 +43,15 @@ nav svg{width:24px;height:24px}
 #legend label{display:flex;align-items:center;gap:6px;padding:3px 0;color:#cfd2d6}
 #legend label i{width:10px;height:10px;border-radius:50%}
 #legend label b{margin-left:auto;color:var(--ink)}
+#legend details[open]{max-height:min(55vh,460px);overflow:auto;-webkit-overflow-scrolling:touch;padding-right:2px}
+#legend .mini{border:1px solid var(--line);background:#24282e;border-radius:8px;padding:6px 10px;font-size:12px;min-height:32px}
+#legend .qtype{width:100%;margin:2px 0 6px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:#121417;color:var(--ink);font-size:14px}
+#legend .gh{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding-top:4px;margin-top:4px}
+#legend .gh label{flex:1;font-weight:600}
+#legend .gn{font-size:11px;color:var(--mute);white-space:nowrap}
+#legend .dep{min-height:30px;padding:2px 9px}
+#legend .tys{padding-left:22px}
+#legend label.ty{padding:2px 0}
 .lbl{background:#111;color:#fff;border:0;font-weight:700;font-size:12px;padding:2px 6px;box-shadow:none}
 .lbl::before{display:none}
 .clbl{font-weight:600;font-size:11px;padding:1px 5px;background:rgba(17,17,17,.85)}
@@ -145,6 +154,9 @@ const TYPES={
   'mise-en-vente':['Mise en vente','#5e9cff','immobilier'],
   'permis':['Permis de construire','#8fb3ff','immobilier']
 };
+// Libellés français des types de commerces (données OpenStreetMap)
+const TFR={bakery:'Boulangerie',convenience:'Supérette',supermarket:'Supermarché',butcher:'Boucherie',greengrocer:'Primeur',alcohol:'Cave, alcools',wine:'Caviste',marketplace:'Marché',pastry:'Pâtisserie',deli:'Traiteur, épicerie fine',seafood:'Poissonnerie',farm:'Vente à la ferme',frozen_food:'Surgelés',chocolate:'Chocolatier',confectionery:'Confiserie',cheese:'Fromagerie',coffee:'Café (torréfacteur)',beverages:'Boissons',health_food:'Produits bio, diététique',tea:'Thé',spices:'Épices',restaurant:'Restaurant',fast_food:'Restauration rapide',bar:'Bar',cafe:'Café',ice_cream:'Glacier',pub:'Pub',tobacco:'Tabac',newsagent:'Presse',lottery:'Loterie',pharmacy:'Pharmacie',optician:'Opticien',medical_supply:'Matériel médical',hearing_aids:'Audioprothésiste',chemist:'Droguerie, parapharmacie',florist:'Fleuriste',clothes:'Vêtements',hairdresser:'Coiffeur',beauty:'Institut de beauté',shoes:'Chaussures',jewelry:'Bijouterie',cosmetics:'Cosmétiques',fashion_accessories:'Accessoires de mode',tattoo:'Tatoueur',perfumery:'Parfumerie',bag:'Maroquinerie',massage:'Massage',boutique:'Boutique',leather:'Cuir',watches:'Horlogerie',car_repair:'Garage, réparation auto',bank:'Banque',car:'Concession auto',laundry:'Laverie',bicycle:'Vélos',funeral_directors:'Pompes funèbres',travel_agency:'Agence de voyages',car_parts:'Pièces auto',electronics:'Électronique',motorcycle:'Motos',mobile_phone:'Téléphonie',computer:'Informatique',pet_grooming:'Toilettage',dry_cleaning:'Pressing',rental:'Location',copyshop:'Reprographie',tyres:'Pneus',storage_rental:'Garde-meubles',estate_agent:'Agence immobilière',insurance:'Assurance',pawnbroker:'Prêteur sur gages',gift:'Cadeaux',doityourself:'Bricolage',gas:'Station-service',furniture:'Meubles',yes:'Commerce (non précisé)',no:'Commerce (non précisé)',general:'Commerce général',retail:'Commerce',books:'Librairie',kitchen:'Cuisines',interior_decoration:'Décoration',garden_centre:'Jardinerie',boat:'Bateaux',sports:'Sport',swimming_pool:'Piscines',variety_store:'Bazar',"e-cigarette":'Cigarette électronique',trade:'Négoce pro',mall:'Centre commercial',toys:'Jouets',hardware:'Quincaillerie',pet:'Animalerie',stationery:'Papeterie',tiles:'Carrelage',second_hand:'Dépôt-vente, occasion',electrical:'Matériel électrique',wholesale:'Grossiste',paint:'Peinture',kiosk:'Kiosque',bed:'Literie',baby_goods:'Puériculture',scuba_diving:'Plongée',ticket:'Billetterie',tool_hire:'Location d\'outils',cannabis:'CBD',antiques:'Antiquités',grocery:'Épicerie',telecommunication:'Télécoms',locksmith:'Serrurier',fabric:'Tissus',motorcycle_repair:'Réparation motos',window_blind:'Stores',pottery:'Poterie',art:'Galerie d\'art',craft:'Loisirs créatifs',pasta:'Pâtes fraîches',shoe_repair:'Cordonnerie',appliance:'Électroménager',photo:'Photographe',gold_buyer:'Rachat d\'or',games:'Jeux',musical_instrument:'Instruments de musique',erotic:'Érotique',agrarian:'Fournitures agricoles',frame:'Encadrement',department_store:'Grand magasin',tailor:'Retouches, tailleur',fireplace:'Cheminées',hairdresser_supply:'Fournitures coiffure',glaziery:'Vitrerie',charity:'Boutique solidaire',houseware:'Arts de la table',party:'Fêtes',honey:'Miel',hifi:'Hi-fi',bathroom_furnishing:'Salles de bain',nutrition_supplements:'Compléments alimentaires',music:'Disques',water_sports:'Sports nautiques',caravan:'Caravanes',video_games:'Jeux vidéo',ship_chandler:'Accastillage',soap:'Savonnerie',outdoor:'Plein air',fishing:'Pêche',surf:'Surf',sewing:'Mercerie',household_linen:'Linge de maison',repair:'Réparation',camera:'Photo',haberdashery:'Mercerie',doors:'Portes',security:'Sécurité',building_materials:'Matériaux',fruit:'Fruits',dairy:'Crémerie',wool:'Laine',weapons:'Armurerie',fitness:'Fitness',lighting:'Luminaires',herbalist:'Herboristerie',delicatessen:'Épicerie fine',vacant:'Local vacant'};
+const typeFR=t=>{const p=String(t).split(';').map(x=>TFR[x]||x.replace(/_/g,' '));const s=[...new Set(p)].join(' / ');return s.charAt(0).toUpperCase()+s.slice(1)};
 const tInfo=t=>TYPES[t]||[t,'#ccc','securite'];
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
 
@@ -191,21 +203,52 @@ let fond='sat';
   const majLbl=()=>map.getContainer().classList.toggle('loin',map.getZoom()<11);
   majLbl();map.on('zoomend',majLbl);
 
-  // Commerces
+  // Commerces : choix par groupe et par type, mémorisé sur l'appareil
   const cats=[['Alimentation','#4cd27a'],['Restaurants, cafés, bars','#ffb020'],['Santé, pharmacies','#3ec1ff'],['Mode, beauté, coiffure','#ff5fa2'],['Services, auto, banques','#b58cff'],['Autres commerces','#d9dce0']];
   const cv=L.canvas({padding:.5});
-  const catL=cats.map(()=>L.layerGroup());
-  SHOPS.forEach(([la,ln,g,n,t])=>L.circleMarker([la,ln],{renderer:cv,radius:4,weight:1,color:'#000',fillColor:cats[g][1],fillOpacity:.95}).bindPopup('<b>'+esc(n||'Sans nom')+'</b><br>'+esc(String(t).replace(/_/g,' '))).addTo(catL[g]));
-  const comL=L.layerGroup(catL);
-  const counts=cats.map((_,i)=>SHOPS.filter(s=>s[2]===i).length);
+  const comL=L.layerGroup();
+  const typL=new Map(),typN=new Map(),grpT=cats.map(()=>[]);
+  SHOPS.forEach(([la,ln,g,n,t])=>{
+    const k=g+'|'+t;
+    if(!typL.has(k)){typL.set(k,L.layerGroup());typN.set(k,0);grpT[g].push(k)}
+    typN.set(k,typN.get(k)+1);
+    L.circleMarker([la,ln],{renderer:cv,radius:4,weight:1,color:'#000',fillColor:cats[g][1],fillOpacity:.95}).bindPopup('<b>'+esc(n||'Sans nom')+'</b><br>'+esc(typeFR(t))).addTo(typL.get(k));
+  });
+  grpT.forEach(a=>a.sort((x,y)=>typN.get(y)-typN.get(x)||typeFR(x.split('|')[1]).localeCompare(typeFR(y.split('|')[1]),'fr')));
+  const counts=cats.map((_,i)=>grpT[i].reduce((s,k)=>s+typN.get(k),0));
+  const cache=new Set(store.get('comCaches',[]));
+  const visible=k=>!cache.has(k);
+  const appliquer=()=>{typL.forEach((l,k)=>visible(k)?comL.hasLayer(l)||comL.addLayer(l):comL.removeLayer(l));store.set('comCaches',[...cache])};
   const legend=$('#legend');
+  let ouvert=false,ouverts=new Set();
+  const majLegende=()=>{
+    const nVis=[...typN].reduce((s,[k,n])=>s+(visible(k)?n:0),0);
+    legend.querySelector('summary').textContent=nVis.toLocaleString('fr-FR')+' commerces affichés sur '+SHOPS.length.toLocaleString('fr-FR')+' · choisir';
+    legend.querySelectorAll('input[data-g]').forEach(cb=>{const ks=grpT[cb.dataset.g],v=ks.filter(visible).length;cb.checked=v>0;cb.indeterminate=v>0&&v<ks.length;cb.closest('.grp').querySelector('.gn').textContent=ks.reduce((s,k)=>s+(visible(k)?typN.get(k):0),0).toLocaleString('fr-FR')+' / '+counts[cb.dataset.g].toLocaleString('fr-FR')});
+    legend.querySelectorAll('input[data-k]').forEach(cb=>cb.checked=visible(cb.dataset.k));
+  };
+  const filtrerTypes=q=>{q=q.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    legend.querySelectorAll('.grp').forEach(gr=>{let n=0;gr.querySelectorAll('label.ty').forEach(l=>{const ok=!q||l.dataset.s.includes(q);l.style.display=ok?'':'none';n+=ok});gr.style.display=n?'':'none';if(q)gr.querySelector('.tys').hidden=false;else gr.querySelector('.tys').hidden=!ouverts.has(gr.dataset.g)})};
+  const dessinerLegende=()=>{
+    legend.innerHTML='<details'+(ouvert?' open':'')+'><summary></summary><div class="cpick">'
+      +'<div class="row" style="margin:6px 0"><button class="mini" data-a="tout">Tout afficher</button><button class="mini" data-a="rien">Tout masquer</button></div>'
+      +'<input type="search" class="qtype" placeholder="Chercher un type (boulangerie, banque…)">'
+      +cats.map(([n,c],i)=>'<div class="grp" data-g="'+i+'"><div class="gh"><label><input type="checkbox" data-g="'+i+'"><i style="background:'+c+'"></i>'+n+'</label><span class="gn"></span><button class="mini dep" aria-label="Voir les types">'+(ouverts.has(String(i))?'▾':'▸')+'</button></div><div class="tys"'+(ouverts.has(String(i))?'':' hidden')+'>'
+        +grpT[i].map(k=>{const t=typeFR(k.split('|')[1]);return '<label class="ty" data-s="'+esc(t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''))+'"><input type="checkbox" data-k="'+esc(k)+'">'+esc(t)+'<b>'+typN.get(k).toLocaleString('fr-FR')+'</b></label>'}).join('')+'</div></div>').join('')
+      +'</div></details>';
+    const det=legend.querySelector('details');det.ontoggle=()=>ouvert=det.open;
+    legend.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='tout')cache.clear();else typL.forEach((_,k)=>cache.add(k));appliquer();majLegende()});
+    legend.querySelectorAll('input[data-g]').forEach(cb=>cb.onchange=()=>{grpT[cb.dataset.g].forEach(k=>cb.checked?cache.delete(k):cache.add(k));appliquer();majLegende()});
+    legend.querySelectorAll('input[data-k]').forEach(cb=>cb.onchange=()=>{cb.checked?cache.delete(cb.dataset.k):cache.add(cb.dataset.k);appliquer();majLegende()});
+    legend.querySelectorAll('.dep').forEach(b=>b.onclick=()=>{const gr=b.closest('.grp'),tys=gr.querySelector('.tys');tys.hidden=!tys.hidden;tys.hidden?ouverts.delete(gr.dataset.g):ouverts.add(gr.dataset.g);b.textContent=tys.hidden?'▸':'▾'});
+    legend.querySelector('.qtype').oninput=e=>filtrerTypes(e.target.value);
+    majLegende();
+  };
   const setMode=m=>{
     store.set('mode',m);tailleCom(m);
     $('#mCom').classList.toggle('on',m==='com');$('#mRes').classList.toggle('on',m==='res');
-    if(m==='com'){comL.addTo(map);catL.forEach(l=>comL.hasLayer(l)||comL.addLayer(l));
-      legend.innerHTML='<details><summary>'+SHOPS.length.toLocaleString('fr-FR')+' commerces · filtrer</summary>'+cats.map(([n,c],i)=>'<label><input type="checkbox" data-i="'+i+'" checked><i style="background:'+c+'"></i>'+n+'<b>'+counts[i].toLocaleString('fr-FR')+'</b></label>').join('')+'</details>';
-      legend.querySelectorAll('input').forEach(cb=>cb.onchange=()=>{const l=catL[cb.dataset.i];cb.checked?comL.addLayer(l):comL.removeLayer(l)});
-    }else{map.removeLayer(comL);legend.textContent=COM.length+' communes, point sur la mairie'}
+    if(m==='com'){comL.addTo(map);appliquer();dessinerLegende()}
+    else{map.removeLayer(comL);legend.textContent=COM.length+' communes, point sur la mairie'}
   };
   $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');
   setMode(store.get('mode','com'));
