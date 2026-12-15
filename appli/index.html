@@ -36,6 +36,7 @@ nav svg{width:24px;height:24px}
 .chip{border:1px solid var(--line);background:#24282e;border-radius:20px;padding:7px 12px;font-size:13px;display:flex;align-items:center;gap:6px;min-height:36px}
 .chip i{width:10px;height:10px;border-radius:50%}
 .chip.off{opacity:.45}
+.chip[hidden]{display:none}
 .sbadge{display:inline-block;margin-left:5px;background:#fff;color:#111;border-radius:9px;font-size:11px;line-height:17px;min-width:17px;padding:0 5px}
 .sbadge:empty{display:none}
 .seg button.on .sbadge{color:var(--red)}
@@ -332,7 +333,8 @@ let fond='sat';
   const nS=EV.filter(e=>tInfo(e.type)[2]==='securite').length,nI=EV.length-nS;
   $('#nSec').textContent=nS;$('#nImmo').textContent=nI;
   // Alertes du jour : marqueurs avec le nom du commerce ou de la résidence affiché en permanence
-  const JOUR=EV.filter(duJour);
+  // L'immobilier n'est affiché que dans l'onglet Résidentiel : les alertes du jour ne gardent que les incidents
+  const JOUR=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');
   const jSec=L.layerGroup(),jImmo=L.layerGroup(),jmk={};
   JOUR.forEach(e=>{
     if(e.lat==null||e.lng==null)return;
@@ -344,8 +346,8 @@ let fond='sat';
   $('#nJour').textContent=JOUR.length||'';
   const vis={sec:store.get('showSec',true),immo:store.get('showImmo',true)};
   const majEv=()=>{const a=mode==='ale';
-    [[secL,!a&&vis.sec],[immoL,!a&&vis.immo],[jSec,a&&vis.sec],[jImmo,a&&vis.immo]].forEach(([l,on])=>on?l.addTo(map):map.removeLayer(l));
-    $('#tSec').classList.toggle('off',!vis.sec);$('#tImmo').classList.toggle('off',!vis.immo);
+    [[secL,!a&&vis.sec],[immoL,mode==='res'&&vis.immo],[jSec,a&&vis.sec],[jImmo,false]].forEach(([l,on])=>on?l.addTo(map):map.removeLayer(l));
+    $('#tImmo').hidden=mode!=='res';$('#tSec').classList.toggle('off',!vis.sec);$('#tImmo').classList.toggle('off',!vis.immo);
     $('#nSec').textContent=a?JOUR.filter(e=>tInfo(e.type)[2]==='securite').length:nS;$('#nImmo').textContent=a?JOUR.filter(e=>tInfo(e.type)[2]!=='securite').length:nI;
     if(a)listeJour();
   };
@@ -362,7 +364,7 @@ let fond='sat';
   $('#tSec').onclick=()=>{vis.sec=!vis.sec;store.set('showSec',vis.sec);majEv()};
   $('#tImmo').onclick=()=>{vis.immo=!vis.immo;store.set('showImmo',vis.immo);majEv()};
   majEv();
-  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');if(mode==='ale'&&!jmk[id])setMode('res');const k=tInfo(e.type)[2]==='securite'?'sec':'immo';if(!vis[k]){vis[k]=true;store.set(k==='sec'?'showSec':'showImmo',true);majEv()}setTimeout(()=>{map.setView([e.lat,e.lng],15);m.openPopup()},80)};
+  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');if((mode==='ale'&&!jmk[id])||(mode==='com'&&tInfo(e.type)[2]!=='securite'))setMode('res');const k=tInfo(e.type)[2]==='securite'?'sec':'immo';if(!vis[k]){vis[k]=true;store.set(k==='sec'?'showSec':'showImmo',true);majEv()}setTimeout(()=>{map.setView([e.lat,e.lng],15);m.openPopup()},80)};
 
   renderList();renderBilan(BIL);majBadge();
   const last=EV[0];$('#maj').textContent=EV.length?EV.length+' alertes · dernière détection '+fmtD(last.date_detection||last.date_evenement):'Aucune alerte pour le moment';
