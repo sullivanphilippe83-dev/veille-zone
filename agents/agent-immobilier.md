@@ -33,7 +33,7 @@ Interdit : collecte automatique de sites d'annonces qui l'interdisent (Leboncoin
 - `probable` : un seul article de presse.
 
 ## Position sur la carte
-Adresse du programme (souvent publique) géocodée via `https://api-adresse.data.gouv.fr/search/?q=<adresse>+<commune>&limit=1` → `precision: "adresse"` ; sinon quartier ou mairie.
+Adresse du programme (souvent publique) géocodée via `https://api-adresse.data.gouv.fr/search/?q=<adresse>+<code_postal>+<commune>&citycode=<insee>&limit=1` (code postal et code INSEE dans `appli/data/codes-postaux.json`) → `precision: "adresse"` ; sinon quartier ou mairie.
 
 ## Format d'un événement
 Même format que l'agent sécurité, avec `"agent": "immobilier"`, un `id` commençant par `immo-`, et dans `resume` : nombre de logements, type (appartements / villas), promoteur, étape (permis, commercialisation, chantier, livraison) et date de livraison prévue si connue.

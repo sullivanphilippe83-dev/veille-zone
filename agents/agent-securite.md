@@ -37,7 +37,10 @@ Interdit : se connecter à un compte, contourner un paywall, collecter des sites
 Jamais de nom de victime, de suspect ni de témoin, jamais de numéro de rue précis d'un particulier. On garde : commune, quartier ou rue si l'article la donne, type, date, résumé factuel en 1–2 phrases, liens vers les sources.
 
 ## Position sur la carte
-- Rue ou quartier cité : géocoder avec l'API adresse de l'État `https://api-adresse.data.gouv.fr/search/?q=<rue>+<commune>&limit=1` → `precision: "rue"` ou `"quartier"`.
+- Rue ou quartier cité : géocoder avec l'API adresse de l'État en ajoutant le code postal et en filtrant sur le code INSEE de la commune (les deux sont dans `appli/data/codes-postaux.json`) :
+  `https://api-adresse.data.gouv.fr/search/?q=<rue>+<code_postal>+<commune>&citycode=<insee>&limit=1` → `precision: "rue"` ou `"quartier"`.
+  Si la commune a plusieurs codes postaux (Toulon : 83000, 83100, 83200), mettre celui donné par l'article, sinon n'en mettre aucun dans `q` : le filtre `citycode` suffit.
+  Vérifier que le résultat a bien `properties.citycode` = code INSEE attendu et un `score` ≥ 0,5 ; sinon prendre la mairie.
 - Sinon : coordonnées de la mairie (dans `appli/data/communes.json`) → `precision: "commune"`.
 
 ## Format d'un événement (à ajouter au tableau JSON)
