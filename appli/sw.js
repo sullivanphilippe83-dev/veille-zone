@@ -1,5 +1,5 @@
 // Service worker : fonctionnement hors-ligne + réception des notifications
-const V = 'veille-v16';
+const V = 'veille-v17';
 const COQUILLE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png',
   'data/zone.json', 'data/communes.json', 'data/commerces.json',
   'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css', 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js'];

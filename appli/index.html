@@ -53,6 +53,19 @@ nav svg{width:25px;height:25px}
 .cgrp button+button{border-top:.5px solid var(--line)}
 .cgrp svg{width:22px;height:22px}
 .cgrp button.act{color:var(--acc)}
+.menu{position:absolute;z-index:7;top:calc(10px + var(--top));right:calc(62px + var(--r));width:250px;border-radius:14px;box-shadow:var(--shadow);padding:10px 12px 12px}
+.menu[hidden]{display:none}
+.mt{font-size:13px;font-weight:600;color:var(--mute);margin:2px 2px 7px}
+.mt+.mrow+.mt{margin-top:12px}
+.mrow{display:flex;gap:10px}
+.mrow button{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:13px;font-weight:600}
+.mi{width:100%;height:58px;border-radius:10px;border:2.5px solid transparent;background-size:cover}
+.mrow button.on .mi{border-color:var(--acc)}
+.mrow button.on{color:var(--acc)}
+.mplan{background:linear-gradient(135deg,#e9e4d8 0 40%,#f7d27a 40% 46%,#e9e4d8 46% 70%,#b9dca0 70%)}
+.msat{background:linear-gradient(135deg,#3c5a2e 0 35%,#6b7d4a 35% 55%,#2f4f6f 55%)}
+.mseg{margin-top:0}
+.mseg button.on{color:var(--ink)}
 #bNord svg{transition:transform .2s}
 .cgrp[hidden]{display:none}
 
@@ -184,6 +197,12 @@ h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacin
       <button id="bNord" aria-label="Remettre le nord en haut" title="Nord"><svg viewBox="0 0 24 24"><path d="M12 3 16 12H8z" fill="#ff3b30"/><path d="M12 21 8 12h8z" fill="currentColor" opacity=".5"/></svg></button>
     </div>
   </div>
+  <div id="menuCarte" class="menu blur" hidden>
+    <div class="mt">Type de carte</div>
+    <div class="mrow"><button data-f="plan"><span class="mi mplan"></span>Plan</button><button data-f="sat"><span class="mi msat"></span>Satellite</button></div>
+    <div class="mt">Apparence</div>
+    <div class="seg mseg"><button data-ap="auto">Auto</button><button data-ap="clair">Clair</button><button data-ap="sombre">Sombre</button></div>
+  </div>
   <div id="sheet" class="blur">
     <div id="sheetHead">
       <div class="grab"></div>
@@ -306,7 +325,9 @@ const icone=(col,glyph)=>new Promise(res=>{
 // ---------- Fond de carte vectoriel (OpenFreeMap), clair ou sombre selon le téléphone ----------
 const STY={clair:'https://tiles.openfreemap.org/styles/liberty',sombre:'https://tiles.openfreemap.org/styles/dark'};
 const sombre=matchMedia('(prefers-color-scheme: dark)');
-const theme=()=>sombre.matches?'sombre':'clair';
+// Apparence de la carte : automatique (comme le téléphone), clair ou sombre — vaut pour le plan et le satellite
+let apparence=store.get('apparence','auto');
+const theme=()=>apparence==='auto'?(sombre.matches?'sombre':'clair'):apparence;
 const styleCache={};
 const prepStyle=async th=>{
   if(!styleCache[th]){
@@ -398,7 +419,7 @@ const recentrer=(dur=700)=>map.fitBounds(B,{padding:marges(),duration:dur});
 const lienItin=(lat,lng)=>estIOS?'https://maps.apple.com/?daddr='+lat+','+lng:'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng;
 const prochCommune=(lat,lng)=>{let b=null,d=1e9;COM.forEach(([n,la,ln])=>{const x=(la-lat)**2+((ln-lng)*.73)**2;if(x<d){d=x;b=n}});return b};
 function renderSheet(){
-  document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
+  document.querySelectorAll('#sheetHead .seg button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
   if(fiche){body.innerHTML=ficheHTML();lierFiche();body.scrollTop=0;return}
   if(mode==='com'){body.innerHTML=comHTML();lierCom();majCom()}
   else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
@@ -543,7 +564,8 @@ async function couches(){
   map.__baseIds=baseIds;
   for(const [id,im] of Object.entries(IMG))if(im&&!map.hasImage(id))map.addImage(id,im,{pixelRatio:2});
   map.addSource('sat',{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19,attribution:'Imagerie © Esri'});
-  map.addLayer({id:'sat',type:'raster',source:'sat',layout:{visibility:'none'}},sym&&sym.id);
+  map.addLayer({id:'sat',type:'raster',source:'sat',layout:{visibility:'none'},
+    paint:sombreOn?{'raster-brightness-max':.6,'raster-saturation':-.25,'raster-contrast':.08}:{'raster-brightness-min':.04,'raster-saturation':.08}},sym&&sym.id);
   // Masque hors zone + contour rouge
   const rings=ZONE.rings.map(r=>r.map(([la,ln])=>[ln,la]));
   map.addSource('masque',{type:'geojson',data:{type:'Feature',geometry:{type:'Polygon',coordinates:[[[-179,-85],[179,-85],[179,85],[-179,85],[-179,-85]],...rings]}}});
@@ -633,7 +655,13 @@ let ZONE=null;
   $('#bNord').onclick=()=>map.easeTo({bearing:0,pitch:0});
   $('#bPlus').onclick=()=>map.zoomIn();$('#bMoins').onclick=()=>map.zoomOut();
   $('#bFit').onclick=()=>recentrer();
-  $('#bFond').onclick=()=>{fond=fond==='sat'?'plan':'sat';store.set('fond2',fond);appliquerFond();toast(fond==='sat'?'Satellite':'Plan')};
+  // Menu « carte » façon Plans : type de carte + apparence
+  const menu=$('#menuCarte');
+  const majMenu=()=>menu.querySelectorAll('[data-f],[data-ap]').forEach(b=>b.classList.toggle('on',b.dataset.f?b.dataset.f===fond:b.dataset.ap===apparence));
+  $('#bFond').onclick=e=>{e.stopPropagation();majMenu();menu.hidden=!menu.hidden};
+  addEventListener('pointerdown',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!e.target.closest('#bFond'))menu.hidden=true});
+  menu.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fond=b.dataset.f;store.set('fond2',fond);appliquerFond();majMenu()});
+  menu.querySelectorAll('[data-ap]').forEach(b=>b.onclick=async()=>{const avant=theme();apparence=b.dataset.ap;store.set('apparence',apparence);majMenu();if(theme()!==avant)map.setStyle(await prepStyle(theme()),{diff:false})});
   $('#bMoi').onclick=()=>{
     if(!navigator.geolocation){toast('Position indisponible');return}
     navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.longitude,p.coords.latitude];
@@ -643,7 +671,7 @@ let ZONE=null;
       voir(ll,15);$('#bMoi').classList.add('act')},()=>toast('Position indisponible'),{enableHighAccuracy:true,timeout:10000});
   };
   // Clair / sombre : on change le fond quand le téléphone change de thème
-  sombre.addEventListener('change',async()=>map.setStyle(await prepStyle(theme()),{diff:false}));
+  sombre.addEventListener('change',async()=>{if(apparence==='auto')map.setStyle(await prepStyle(theme()),{diff:false})});
   // Rotation de l'écran
   let orient=paysage();
   addEventListener('resize',()=>{const o=paysage();placer(det,false);if(o!==orient){orient=o;setTimeout(()=>{map.resize();majMin();recentrer(0)},150)}});
