@@ -1,5 +1,5 @@
 // Service worker : fonctionnement hors-ligne + réception des notifications
-const V = 'veille-v8';
+const V = 'veille-v9';
 const COQUILLE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png',
   'data/zone.json', 'data/communes.json', 'data/commerces.json',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];

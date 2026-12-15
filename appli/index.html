@@ -36,7 +36,7 @@ nav svg{width:24px;height:24px}
 .chip{border:1px solid var(--line);background:#24282e;border-radius:20px;padding:7px 12px;font-size:13px;display:flex;align-items:center;gap:6px;min-height:36px}
 .chip i{width:10px;height:10px;border-radius:50%}
 .chip.off{opacity:.45}
-.chip[hidden]{display:none}
+.chip[hidden],.chips[hidden]{display:none}
 .sbadge{display:inline-block;margin-left:5px;background:#fff;color:#111;border-radius:9px;font-size:11px;line-height:17px;min-width:17px;padding:0 5px}
 .sbadge:empty{display:none}
 .seg button.on .sbadge{color:var(--red)}
@@ -252,9 +252,9 @@ let fond='sat';
   // Communes : un point sur chaque mairie
   const grandes=new Set(['Aubagne','Saint-Maximin-la-Sainte-Baume','Cotignac','Lorgues','Saint-Tropez','Toulon','La Ciotat']);
   const cp=map.createPane('communes');cp.style.zIndex=640;
-  const comMk=COM.map(([n,la,ln])=>{const big=grandes.has(n);return [big,L.circleMarker([la,ln],{pane:'communes',radius:big?7:4.5,color:'#fff',weight:2,fillColor:'#e30613',fillOpacity:1}).bindTooltip(esc(n),{permanent:true,direction:'right',offset:[big?8:6,0],className:big?'lbl':'lbl clbl',pane:'communes'}).addTo(map)]});
+  const comMk=COM.map(([n,la,ln])=>{const big=grandes.has(n);return [big,n,L.circleMarker([la,ln],{pane:'communes',radius:big?7:4.5,color:'#fff',weight:2,fillColor:'#e30613',fillOpacity:1}).bindTooltip(esc(n),{permanent:true,direction:'right',offset:[big?8:6,0],className:big?'lbl':'lbl clbl',pane:'communes'}).addTo(map)]});
   // En mode Commerces : points des communes plus discrets, noms seulement au zoom
-  const tailleCom=m=>{comMk.forEach(([big,mk])=>mk.setStyle(m==='com'?{radius:big?4.5:3,weight:1.5}:{radius:big?7:4.5,weight:2}));map.getContainer().classList.toggle('mode-com',m==='com')};
+  const tailleCom=m=>{comMk.forEach(([big,n,mk])=>mk.setStyle(m==='com'?{radius:big?4.5:3,weight:1.5}:{radius:big?7:4.5,weight:2}));map.getContainer().classList.toggle('mode-com',m==='com')};
   const majLbl=()=>map.getContainer().classList.toggle('loin',map.getZoom()<11);
   majLbl();map.on('zoomend',majLbl);
 
@@ -345,15 +345,21 @@ let fond='sat';
   });
   $('#nJour').textContent=JOUR.length||'';
   const vis={sec:store.get('showSec',true),immo:store.get('showImmo',true)};
+  // Incidents : seulement dans l'onglet Alertes. Immobilier : seulement dans Résidentiel.
+  // En mode Alertes, seules les communes concernées par une alerte gardent leur point rouge.
+  const extraL=L.layerGroup();let extra=null;
   const majEv=()=>{const a=mode==='ale';
-    [[secL,!a&&vis.sec],[immoL,mode==='res'&&vis.immo],[jSec,a&&vis.sec],[jImmo,false]].forEach(([l,on])=>on?l.addTo(map):map.removeLayer(l));
-    $('#tImmo').hidden=mode!=='res';$('#tSec').classList.toggle('off',!vis.sec);$('#tImmo').classList.toggle('off',!vis.immo);
-    $('#nSec').textContent=a?JOUR.filter(e=>tInfo(e.type)[2]==='securite').length:nS;$('#nImmo').textContent=a?JOUR.filter(e=>tInfo(e.type)[2]!=='securite').length:nI;
+    if(!a){extraL.clearLayers();extra=null}
+    [[secL,false],[immoL,mode==='res'&&vis.immo],[jSec,a],[jImmo,false],[extraL,a]].forEach(([l,on])=>on?l.addTo(map):map.removeLayer(l));
+    const touchees=new Set(JOUR.map(e=>e.commune));if(extra)touchees.add(extra.commune);
+    comMk.forEach(([big,n,m])=>(!a||touchees.has(n))?m.addTo(map):map.removeLayer(m));
+    $('#tSec').hidden=true;$('#tImmo').hidden=mode!=='res';$('.chips').hidden=mode!=='res';
+    $('#tImmo').classList.toggle('off',!vis.immo);$('#nImmo').textContent=nI;
     if(a)listeJour();
   };
   let jOuvert=true;
   const listeJour=()=>{
-    const L3=JOUR.filter(e=>tInfo(e.type)[2]==='securite'?vis.sec:vis.immo);
+    const L3=JOUR;
     if(!JOUR.length){legend.textContent='Aucune alerte aujourd\'hui pour le moment.';return}
     legend.innerHTML='<details'+(jOuvert?' open':'')+'><summary>'+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+' aujourd\'hui · liste</summary>'
       +'<div class="jour">'+L3.map(e=>{const [nom,col]=tInfo(e.type);return '<button class="jl" data-j="'+esc(e.id)+'"><i style="background:'+col+'">'+(CIBLES[e.cible]||['!'])[0]+'</i><div><b>'+esc(cibleTxt(e))+'</b><span>'+esc(nom)+' · '+esc(e.commune)+'</span></div></button>'}).join('')+'</div></details>';
@@ -361,10 +367,16 @@ let fond='sat';
     legend.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const m=jmk[b.dataset.j];if(!m)return;if(!paysage()){det.open=false}setTimeout(()=>{map.setView(m.getLatLng(),15);m.openPopup()},60)});
   };
   window._evMode=majEv;
-  $('#tSec').onclick=()=>{vis.sec=!vis.sec;store.set('showSec',vis.sec);majEv()};
   $('#tImmo').onclick=()=>{vis.immo=!vis.immo;store.set('showImmo',vis.immo);majEv()};
   majEv();
-  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');if((mode==='ale'&&!jmk[id])||(mode==='com'&&tInfo(e.type)[2]!=='securite'))setMode('res');const k=tInfo(e.type)[2]==='securite'?'sec':'immo';if(!vis[k]){vis[k]=true;store.set(k==='sec'?'showSec':'showImmo',true);majEv()}setTimeout(()=>{map.setView([e.lat,e.lng],15);m.openPopup()},80)};
+  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');
+    let cible=m;
+    if(tInfo(e.type)[2]==='securite'){
+      // Incident : affiché dans l'onglet Alertes (ajouté temporairement s'il n'est pas du jour)
+      if(mode!=='ale')setMode('ale');
+      if(jmk[id])cible=jmk[id];else{extraL.clearLayers();extraL.addLayer(m);extra=e;majEv()}
+    }else{if(mode!=='res')setMode('res');if(!vis.immo){vis.immo=true;store.set('showImmo',true);majEv()}}
+    setTimeout(()=>{map.setView([e.lat,e.lng],15);cible.openPopup()},80)};
 
   renderList();renderBilan(BIL);majBadge();
   const last=EV[0];$('#maj').textContent=EV.length?EV.length+' alertes · dernière détection '+fmtD(last.date_detection||last.date_evenement):'Aucune alerte pour le moment';
