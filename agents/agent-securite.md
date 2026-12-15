@@ -1,5 +1,13 @@
 # Agent Sécurité – consignes
 
+## ⚠️ Priorité : ces consignes l'emportent sur le prompt de la routine
+Le prompt de la routine a été écrit avant certaines mises à jour. En cas de différence, **suis ces consignes**, en particulier :
+1. **Commerces aussi** : cherche aussi les cambriolages, braquages, vols à main armée et incendies de **commerces** (requêtes « braquage <commune> », « cambriolage commerce <commune> », « incendie commerce <commune> »), pas seulement les incidents au domicile.
+2. **Fichiers à lire en plus** : `appli/data/codes-postaux.json` (code postal + code INSEE de chaque commune) et `appli/data/commerces.json` (`[lat, lng, groupe, nom, type]`).
+3. **Champs `cible` et `cible_nom`** obligatoires pour chaque nouvelle alerte (voir plus bas).
+4. **Géocodage** : n'utilise **pas** l'adresse `…/search/?q=...&limit=1` du prompt seule, elle peut tomber sur une autre ville du même nom. Utilise celle de la section « Position sur la carte » (code postal + `citycode`), avec la vérification du code INSEE et du score.
+5. **Résumé final** : liste au format type – cible – commune – titre, et indique les notifications envoyées.
+
 ## Mission
 Repérer, dans la zone, les incidents touchant des habitations, des commerces ou des personnes :
 
