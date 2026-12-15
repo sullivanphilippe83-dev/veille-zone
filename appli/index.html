@@ -14,7 +14,7 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-:root{--bg:#121417;--card:#1d2025;--line:#2e3238;--ink:#e8e9eb;--mute:#a9adb4;--red:#e30613;--sec:#ff4d4d;--immo:#3ec1ff;--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom)}
+:root{--l:env(safe-area-inset-left);--r:env(safe-area-inset-right);--bg:#121417;--card:#1d2025;--line:#2e3238;--ink:#e8e9eb;--mute:#a9adb4;--red:#e30613;--sec:#ff4d4d;--immo:#3ec1ff;--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -91,6 +91,29 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
 .notif{display:flex;gap:10px;align-items:center;background:#24282e;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:13px}
 .notif button{margin-left:auto;background:var(--red);border:0;border-radius:8px;padding:9px 12px;font-weight:600;min-height:40px;color:#fff;flex:none}
 #toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + var(--top));background:#fff;color:#111;padding:10px 14px;border-radius:10px;font-size:14px;z-index:3000;display:none;max-width:90%}
+/* ---------- Paysage (téléphone couché) : barre d'onglets à gauche, panneau compact ---------- */
+@media (orientation:landscape) and (max-height:540px){
+  .view{inset:0 0 0 calc(76px + var(--l))}
+  nav{top:0;bottom:0;right:auto;width:calc(76px + var(--l));height:auto;padding:var(--top) 0 var(--bot) var(--l);flex-direction:column;border-top:0;border-right:1px solid var(--line)}
+  nav button{flex:none;height:72px;margin:auto 0}
+  nav button+button{margin-top:0}
+  nav button:first-child{margin-top:auto}
+  nav button:last-child{margin-bottom:auto}
+  .badge{top:8px}
+  .mpanel{top:8px;left:8px;right:auto;width:320px;max-width:calc(100% - 120px - var(--r));padding:8px;max-height:calc(100% - 16px);display:flex;flex-direction:column}
+  .seg button{padding:6px;min-height:34px}
+  .chips{margin-top:6px}
+  .chip{min-height:32px;padding:5px 10px}
+  #legend{min-height:0;display:flex;flex-direction:column}
+  #legend details[open]{max-height:none;flex:1;min-height:0}
+  .mtools{right:calc(10px + var(--r));bottom:10px}
+  .wrap{padding:14px calc(18px + var(--r)) 20px 18px;max-width:900px}
+  h1{font-size:22px}
+  #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+  #list .card{margin:0}
+  #list .empty{grid-column:1/-1}
+  #toast{top:12px}
+}
 </style>
 </head>
 <body>
@@ -187,10 +210,15 @@ let fond='sat';
   const zone=L.polygon(rings,{color:'#ff1a1a',weight:3,fill:false,interactive:false}).addTo(map);
   bounds=zone.getBounds();
   map.setMaxBounds(bounds.pad(0.08));
-  const fit=()=>map.fitBounds(bounds,{paddingTopLeft:[10,120],paddingBottomRight:[10,10]});
+  // Marge réservée au panneau : en haut en portrait, à gauche en paysage
+  const paysage=()=>matchMedia('(orientation:landscape) and (max-height:540px)').matches;
+  const marge=()=>paysage()?[$('.mpanel').offsetWidth+20,10]:[10,120];
+  const fit=()=>map.fitBounds(bounds,{paddingTopLeft:marge(),paddingBottomRight:[10,10]});
   fit();
-  const majMin=()=>map.setMinZoom(map.getBoundsZoom(bounds,false,L.point(20,130)));
+  const majMin=()=>{const m=marge();map.setMinZoom(map.getBoundsZoom(bounds,false,L.point(m[0]+10,m[1]+10)))};
   majMin();map.on('resize',majMin);
+  // Changement d'orientation : on recadre la zone
+  let orient=paysage();addEventListener('resize',()=>{const o=paysage();if(o!==orient){orient=o;setTimeout(()=>{map.invalidateSize();majMin();fit()},150)}});
   $('#bFit').onclick=fit;
   $('#bFond').onclick=()=>{const a=fond==='sat'?sat:plan,b=fond==='sat'?plan:sat;a.forEach(l=>map.removeLayer(l));b.forEach(l=>l.addTo(map));fond=fond==='sat'?'plan':'sat';$('#bFond').textContent=fond==='sat'?'Plan':'Satellite'};
 
