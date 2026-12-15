@@ -1,5 +1,5 @@
 // Service worker : fonctionnement hors-ligne + réception des notifications
-const V = 'veille-v5';
+const V = 'veille-v6';
 const COQUILLE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png',
   'data/zone.json', 'data/communes.json', 'data/commerces.json',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
@@ -20,7 +20,8 @@ self.addEventListener('fetch', e => {
   const tuile = /arcgisonline\.com/.test(u.host);
   if (tuile) return; // les fonds de carte passent directement
   if (frais) {
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request)));
+    // cache: 'no-cache' : on redemande toujours au serveur, sinon le navigateur peut resservir une vieille page pendant 10 min
+    e.respondWith(fetch(u.href, { cache: 'no-cache' }).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request)));
   } else {
     e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(n => { const c = n.clone(); caches.open(V).then(x => x.put(e.request, c)); return n; })));
   }
