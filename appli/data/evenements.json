@@ -13,7 +13,8 @@
     "sources": [
       { "nom": "ICI Provence", "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/la-crau/incendie-42-personnes-evacuees-et-deux-blesses-graves-a-la-crau-var-4485677" },
       { "nom": "France 3", "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/la-crau-un-incendie-dans-un-immeuble-fait-deux-blesses-graves-42-residents-evacues-3465467.html" },
-      { "nom": "Presse Agence", "url": "https://presseagence.fr/la-crau-violent-incendie-dans-un-immeuble-dhabitation-deux-blesses-graves-et-quarante-deux-residents-evacues/" }
+      { "nom": "Presse Agence", "url": "https://presseagence.fr/la-crau-violent-incendie-dans-un-immeuble-dhabitation-deux-blesses-graves-et-quarante-deux-residents-evacues/" },
+      { "nom": "Var Actu", "url": "https://www.varactu.fr/deux-blesses-graves-et-42-habitants-evacues-apres-un-incendie-dans-un-immeuble-a-la-crau/" }
     ],
     "fiabilite": "confirmé"
   },
