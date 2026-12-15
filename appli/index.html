@@ -225,9 +225,13 @@ let fond='sat';
   const [Z,COM,SHOPS,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[])]);
   const rings=Z.rings;
   ZB=L.latLngBounds(rings.flat()).pad(0.02);
-  // Fonds sans étiquettes : les noms des communes ne s'affichent que sur nos points rouges
-  sat.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,attribution:'Imagerie © Esri'}));
-  plan.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,maxNativeZoom:16,attribution:'© Esri'}));
+  // Fonds sans étiquettes (les noms des communes sont sur nos points rouges) ;
+  // les noms des rues n'apparaissent qu'en zoomant (à partir du niveau 14)
+  const RUES=14;
+  sat.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,attribution:'Imagerie © Esri'}),
+           L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,minZoom:RUES,maxZoom:19}));
+  plan.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,maxNativeZoom:16,attribution:'© Esri'}),
+            L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,minZoom:RUES,maxZoom:19,maxNativeZoom:16}));
   sat.forEach(l=>l.addTo(map));
   L.control.zoom({position:'bottomleft'}).addTo(map);
 
