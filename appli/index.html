@@ -36,6 +36,11 @@ nav svg{width:24px;height:24px}
 .chip{border:1px solid var(--line);background:#24282e;border-radius:20px;padding:7px 12px;font-size:13px;display:flex;align-items:center;gap:6px;min-height:36px}
 .chip i{width:10px;height:10px;border-radius:50%}
 .chip.off{opacity:.45}
+.pbtn{flex:none;width:44px;border:1px solid var(--line);background:#24282e;border-radius:9px;display:grid;place-items:center;padding:0}
+.pbtn svg{width:20px;height:20px}
+.mopen{position:absolute;z-index:1000;top:calc(10px + var(--top));left:10px;display:flex;align-items:center;gap:8px;background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+.mopen svg{width:20px;height:20px}
+.mopen[hidden],.mpanel[hidden]{display:none}
 .mtools{position:absolute;z-index:1000;right:10px;bottom:14px;display:flex;flex-direction:column;gap:6px}
 .mtools button{background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;min-height:40px}
 #legend{font-size:12px;color:var(--mute);margin-top:6px}
@@ -107,6 +112,8 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
   #legend{min-height:0;display:flex;flex-direction:column}
   #legend details[open]{max-height:none;flex:1;min-height:0}
   .mtools{right:calc(10px + var(--r));bottom:10px}
+  .mopen{top:8px;left:8px}
+  .pbtn{width:38px}
   .wrap{padding:14px calc(18px + var(--r)) 20px 18px;max-width:900px}
   h1{font-size:22px}
   #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
@@ -123,6 +130,7 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
   <div class="mpanel">
     <div class="row">
       <div class="seg"><button id="mCom" class="on">Commerces</button><button id="mRes">Résidentiel</button></div>
+      <button id="bCache" class="pbtn" aria-label="Masquer le panneau" title="Masquer le panneau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 15 6-6 6 6"/></svg></button>
     </div>
     <div class="chips">
       <button class="chip" id="tSec"><i style="background:var(--sec)"></i>Incidents <b id="nSec"></b></button>
@@ -130,6 +138,7 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
     </div>
     <div id="legend"></div>
   </div>
+  <button id="bMontre" class="mopen" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span id="mLbl">Commerces</span></button>
   <div class="mtools"><button id="bFond">Plan</button><button id="bFit">Recentrer</button></div>
 </section>
 
@@ -212,7 +221,7 @@ let fond='sat';
   map.setMaxBounds(bounds.pad(0.08));
   // Marge réservée au panneau : en haut en portrait, à gauche en paysage
   const paysage=()=>matchMedia('(orientation:landscape) and (max-height:540px)').matches;
-  const marge=()=>paysage()?[$('.mpanel').offsetWidth+20,10]:[10,120];
+  const marge=()=>$('.mpanel').hidden?[10,64]:paysage()?[$('.mpanel').offsetWidth+20,10]:[10,120];
   const fit=()=>map.fitBounds(bounds,{paddingTopLeft:marge(),paddingBottomRight:[10,10]});
   fit();
   const majMin=()=>{const m=marge();map.setMinZoom(map.getBoundsZoom(bounds,false,L.point(m[0]+10,m[1]+10)))};
@@ -274,10 +283,15 @@ let fond='sat';
   };
   const setMode=m=>{
     store.set('mode',m);tailleCom(m);
+    $('#mLbl').textContent=m==='com'?'Commerces':'Résidentiel';
     $('#mCom').classList.toggle('on',m==='com');$('#mRes').classList.toggle('on',m==='res');
     if(m==='com'){comL.addTo(map);appliquer();dessinerLegende()}
     else{map.removeLayer(comL);legend.textContent=COM.length+' communes, point sur la mairie'}
   };
+  // Panneau du haut (Commerces / Résidentiel, filtres) : masquable, choix mémorisé
+  const panneau=v=>{$('.mpanel').hidden=!v;$('#bMontre').hidden=v;store.set('panneau',v);majMin()};
+  $('#bCache').onclick=()=>panneau(false);$('#bMontre').onclick=()=>panneau(true);
+  panneau(store.get('panneau',true));
   $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');
   setMode(store.get('mode','com'));
 
