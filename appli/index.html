@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Veille Zone</title>
-<meta name="theme-color" content="#121417">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -12,123 +14,149 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css">
 <style>
-:root{--l:env(safe-area-inset-left);--r:env(safe-area-inset-right);--bg:#121417;--card:#1d2025;--line:#2e3238;--ink:#e8e9eb;--mute:#a9adb4;--red:#e30613;--sec:#ff4d4d;--immo:#3ec1ff;--top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom)}
+/* ---------- Thème : suit le réglage clair / sombre du téléphone ---------- */
+:root{
+  --top:env(safe-area-inset-top);--bot:env(safe-area-inset-bottom);--l:env(safe-area-inset-left);--r:env(safe-area-inset-right);
+  --red:#e30613;--sec:#ff3b30;--immo:#0a84ff;--acc:#0a84ff;
+  --bg:#f2f2f7;--card:#ffffff;--fill:rgba(118,118,128,.12);--fill2:rgba(118,118,128,.2);--line:rgba(60,60,67,.18);
+  --ink:#000;--ink2:#3c3c43;--mute:rgba(60,60,67,.6);
+  --mat:rgba(249,249,251,.86);--matb:rgba(255,255,255,.92);--shadow:0 6px 24px rgba(0,0,0,.16);--link:#0a6cd6;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#000;--card:#1c1c1e;--fill:rgba(118,118,128,.24);--fill2:rgba(118,118,128,.36);--line:rgba(84,84,88,.6);
+  --ink:#fff;--ink2:#ebebf5;--mute:rgba(235,235,245,.6);
+  --mat:rgba(30,30,32,.86);--matb:rgba(44,44,46,.92);--shadow:0 6px 24px rgba(0,0,0,.55);--link:#64b5ff;
+}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,system-ui,Segoe UI,Arial,sans-serif;overflow:hidden}
-button{font:inherit;color:inherit;cursor:pointer}
-.view{position:absolute;inset:0 0 calc(62px + var(--bot)) 0;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+a{color:var(--link)}
+.view{position:absolute;inset:0 0 calc(56px + var(--bot)) 0;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
 .view.on{display:block}
+#v-carte{overflow:hidden}
 #map{position:absolute;inset:0;background:var(--bg)}
-nav{position:fixed;left:0;right:0;bottom:0;height:calc(62px + var(--bot));padding-bottom:var(--bot);display:flex;background:#181b1f;border-top:1px solid var(--line);z-index:2000}
-nav button{flex:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;color:var(--mute);position:relative}
-nav button.on{color:#fff}
-nav svg{width:24px;height:24px}
-.badge{position:absolute;top:6px;left:calc(50% + 6px);background:var(--red);color:#fff;font-size:11px;font-weight:700;border-radius:10px;padding:0 6px;min-width:18px;line-height:18px;display:none}
-/* panneau carte */
-.mpanel{position:absolute;z-index:1000;top:calc(10px + var(--top));left:10px;right:10px;max-width:360px;background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:12px;padding:10px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
-.row{display:flex;gap:6px;flex-wrap:wrap}
-.seg{display:flex;background:#24282e;border-radius:9px;padding:3px;gap:3px;flex:1}
-.seg button{flex:1;border:0;background:none;padding:9px 6px;border-radius:7px;font-weight:600;font-size:13px;min-height:40px}
-.seg button.on{background:var(--red);color:#fff}
-.chips{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
-.chip{border:1px solid var(--line);background:#24282e;border-radius:20px;padding:7px 12px;font-size:13px;display:flex;align-items:center;gap:6px;min-height:36px}
-.chip i{width:10px;height:10px;border-radius:50%}
-.chip.off{opacity:.45}
-.chip[hidden],.chips[hidden]{display:none}
-.sbadge{display:inline-block;margin-left:5px;background:#fff;color:#111;border-radius:9px;font-size:11px;line-height:17px;min-width:17px;padding:0 5px}
+.blur{background:var(--mat);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+
+/* ---------- Barre d'onglets ---------- */
+nav{position:fixed;left:0;right:0;bottom:0;height:calc(56px + var(--bot));padding-bottom:var(--bot);display:flex;border-top:.5px solid var(--line);z-index:2000}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:500;color:var(--mute);position:relative}
+nav button.on{color:var(--acc)}
+nav svg{width:25px;height:25px}
+.badge{position:absolute;top:4px;left:calc(50% + 6px);background:var(--sec);color:#fff;font-size:11px;font-weight:600;border-radius:10px;padding:0 5px;min-width:18px;line-height:18px;display:none;text-align:center}
+
+/* ---------- Boutons de carte (en haut à droite) ---------- */
+.ctrls{position:absolute;z-index:5;top:calc(10px + var(--top));right:calc(10px + var(--r));display:flex;flex-direction:column;gap:10px}
+.cgrp{border-radius:10px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.cgrp button{width:44px;height:44px;display:grid;place-items:center;color:var(--acc)}
+.cgrp button+button{border-top:.5px solid var(--line)}
+.cgrp svg{width:22px;height:22px}
+.cgrp button.act{color:var(--acc)}
+#bNord svg{transition:transform .2s}
+.cgrp[hidden]{display:none}
+
+/* ---------- Feuille en bas (façon Plans) ---------- */
+#sheet{position:absolute;z-index:6;left:0;right:0;bottom:0;height:120px;border-radius:13px 13px 0 0;box-shadow:0 -2px 18px rgba(0,0,0,.14);display:flex;flex-direction:column;overflow:hidden;transition:height .32s cubic-bezier(.2,.9,.25,1);touch-action:none}
+#sheet.drag{transition:none}
+#sheetHead{padding:6px 14px 10px;flex:none;cursor:grab}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--fill2);margin:0 auto 9px}
+#sheetBody{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:0 14px calc(16px + var(--bot));touch-action:pan-y;overscroll-behavior:contain}
+.seg{display:flex;background:var(--fill);border-radius:9px;padding:2px;gap:2px}
+.seg button{flex:1;padding:6px 4px;border-radius:7px;font-weight:600;font-size:13px;min-height:32px;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:5px}
+.seg button.on{background:var(--matb);box-shadow:0 2px 6px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
+.sbadge{background:var(--sec);color:#fff;border-radius:9px;font-size:11px;line-height:17px;min-width:17px;padding:0 5px}
 .sbadge:empty{display:none}
-.seg button.on .sbadge{color:var(--red)}
-.jour{max-height:min(45vh,380px);overflow:auto;margin-top:4px}
-.jl{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;background:#24282e;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:6px}
-.jl i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;border:2px solid #fff}
-.jl b{display:block;font-size:14px;color:var(--ink)}
-.jl span{font-size:12px;color:var(--mute)}
-.jlbl{background:#111;color:#fff;border:1px solid #444;font-weight:700;font-size:12px;padding:3px 7px;border-radius:7px;box-shadow:none;white-space:nowrap}
-.jlbl::before{display:none}
-.pbtn{flex:none;width:44px;border:1px solid var(--line);background:#24282e;border-radius:9px;display:grid;place-items:center;padding:0}
-.pbtn svg{width:20px;height:20px}
-.mopen{position:absolute;z-index:1000;top:calc(10px + var(--top));left:10px;display:flex;align-items:center;gap:8px;background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
-.mopen svg{width:20px;height:20px}
-.mopen[hidden],.mpanel[hidden]{display:none}
-.mtools{position:absolute;z-index:1000;right:10px;bottom:14px;display:flex;flex-direction:column;gap:6px}
-.mtools button{background:rgba(29,32,37,.96);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;min-height:40px}
-#legend{font-size:12px;color:var(--mute);margin-top:6px}
-#legend details summary{cursor:pointer}
-#legend label{display:flex;align-items:center;gap:6px;padding:3px 0;color:#cfd2d6}
-#legend label i{width:10px;height:10px;border-radius:50%}
-#legend label b{margin-left:auto;color:var(--ink)}
-#legend details[open]{max-height:min(55vh,460px);overflow:auto;-webkit-overflow-scrolling:touch;padding-right:2px}
-#legend .mini{border:1px solid var(--line);background:#24282e;border-radius:8px;padding:6px 10px;font-size:12px;min-height:32px}
-#legend .qtype{width:100%;margin:2px 0 6px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:#121417;color:var(--ink);font-size:14px}
-#legend .gh{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding-top:4px;margin-top:4px}
-#legend .gh label{flex:1;font-weight:600}
-#legend .gn{font-size:11px;color:var(--mute);white-space:nowrap}
-#legend .dep{min-height:30px;padding:2px 9px}
-#legend .tys{padding-left:22px}
-#legend label.ty{padding:2px 0}
-.lbl{background:#111;color:#fff;border:0;font-weight:700;font-size:12px;padding:2px 6px;box-shadow:none}
-.lbl::before{display:none}
-.clbl{font-weight:600;font-size:11px;padding:1px 5px;background:rgba(17,17,17,.85)}
-.loin .clbl,.mode-com.loin .lbl,.mode-res.loin .lbl{display:none}
-.mode-com .lbl{font-size:11px;padding:1px 5px}
-.leaflet-bar a,.leaflet-bar a:hover{background:#1d2025;color:#e8e9eb;border-bottom-color:#2e3238}
-.leaflet-container .leaflet-control-attribution{background:rgba(29,32,37,.8);color:#a9adb4}
-.leaflet-control-attribution a{color:#cfd2d6}
-.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#1d2025;color:#e8e9eb}
-.leaflet-popup-content{margin:12px 14px;font-size:14px}
-.leaflet-popup-content a{color:#7cc8ff}
-.evmk{width:22px;height:22px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;box-shadow:0 0 0 3px rgba(0,0,0,.35)}
-/* listes */
-.wrap{max-width:760px;margin:0 auto;padding:calc(14px + var(--top)) 14px 24px}
-h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
-.sub{color:var(--mute);font-size:13px;margin:0 0 12px}
+.sec-t{font-size:13px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.02em;margin:14px 4px 6px}
+.group{background:var(--matb);border-radius:11px;overflow:hidden}
+.rowi{display:flex;align-items:center;gap:11px;padding:10px 12px;min-height:46px;width:100%;text-align:left;position:relative}
+.gwrap+.gwrap>.rowi::before,.rowi+.rowi::before{content:"";position:absolute;top:0;left:52px;right:0;border-top:.5px solid var(--line)}
+.ico{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.ico svg{width:17px;height:17px}
+.rowi .tx{flex:1;min-width:0}
+.rowi .tx b{display:block;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rowi .tx span{display:block;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rowi .nb{font-size:14px;color:var(--mute)}
+.chev{color:var(--mute);font-size:18px;transition:transform .2s}
+.open>.rowi .chev{transform:rotate(90deg)}
+.tys{position:relative;padding:2px 0 6px}
+.tys[hidden]{display:none}
+.ty{display:flex;align-items:center;gap:10px;padding:7px 12px 7px 52px;font-size:14px}
+.ty b{margin-left:auto;font-weight:400;color:var(--mute);font-size:13px}
+.sw{appearance:none;-webkit-appearance:none;flex:none;width:44px;height:26px;border-radius:13px;background:var(--fill2);position:relative;transition:background .2s;margin:0;cursor:pointer}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.25);transition:transform .2s}
+.sw:checked{background:#34c759}
+.sw:checked::after{transform:translateX(18px)}
+.sw.part{background:#34c75988}
+.ck{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--fill2);margin:0;position:relative;cursor:pointer}
+.ck:checked{background:var(--acc);border-color:var(--acc)}
+.ck:checked::after{content:"";position:absolute;left:7px;top:3px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.search{display:flex;align-items:center;gap:6px;background:var(--fill);border-radius:10px;padding:0 10px;height:38px;margin-top:2px}
+.search svg{width:17px;height:17px;color:var(--mute);flex:none}
+.search input{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:16px;outline:none;min-width:0}
+.pills{display:flex;gap:8px;margin-top:10px}
+.pill{flex:1;background:var(--fill);border-radius:10px;padding:9px 6px;font-size:14px;font-weight:600;color:var(--acc)}
+.note{font-size:13px;color:var(--mute);margin:10px 4px 0}
+.empty{color:var(--mute);text-align:center;padding:26px 10px;font-size:15px}
+/* fiche d'un lieu */
+.place{position:relative}
+.place h2{font-size:22px;line-height:1.2;margin:2px 40px 2px 0}
+.place .st{color:var(--mute);font-size:14px;margin-bottom:12px}
+.place .close{position:absolute;top:0;right:0;width:30px;height:30px;border-radius:50%;background:var(--fill);display:grid;place-items:center;color:var(--mute);font-size:17px;font-weight:700}
+.acts{display:flex;gap:8px;margin:4px 0 12px}
+.acts a,.acts button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;background:var(--matb);border-radius:11px;padding:9px 4px;font-size:12px;font-weight:600;color:var(--acc);text-decoration:none}
+.acts a:first-child{background:var(--acc);color:#fff}
+.acts svg{width:21px;height:21px}
+.place p{font-size:15px;color:var(--ink2);margin:8px 2px}
+.tag{border-radius:6px;padding:2px 7px;font-weight:700;font-size:11px;color:#111;display:inline-block}
+.src{font-size:13px;color:var(--mute)}
+
+/* ---------- Marqueurs des alertes ---------- */
+.pin{display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.pin .b{width:34px;height:34px;border-radius:50%;border:2.5px solid #fff;display:grid;place-items:center;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+.pin .b svg{width:18px;height:18px}
+.pin .l{margin-top:3px;font-size:12px;font-weight:700;color:var(--ink);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 3px var(--bg);white-space:nowrap;max-width:160px;overflow:hidden;text-overflow:ellipsis}
+.pin.sel .b{transform:scale(1.2)}
+.me{width:18px;height:18px;border-radius:50%;background:#0a84ff;border:3px solid #fff;box-shadow:0 0 0 7px rgba(10,132,255,.22),0 2px 6px rgba(0,0,0,.3)}
+.maplibregl-ctrl-attrib{font-size:10px}
+.maplibregl-ctrl-bottom-right{bottom:var(--attr,0px)}
+
+/* ---------- Pages Alertes et Bilan ---------- */
+.wrap{max-width:760px;margin:0 auto;padding:calc(14px + var(--top)) 16px 24px}
+h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:14px;margin:0 0 12px}
 .filters{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px}
-.filters button{flex:none;border:1px solid var(--line);background:#1d2025;border-radius:20px;padding:8px 13px;font-size:13px;min-height:38px}
-.filters button.on{background:#fff;color:#111;border-color:#fff}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
-.card.new{border-color:var(--red)}
-.card h3{margin:2px 0 4px;font-size:16px;line-height:1.25}
-.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--mute);align-items:center}
-.tag{border-radius:6px;padding:2px 7px;font-weight:700;font-size:11px;color:#111}
-.card p{margin:6px 0;font-size:14px;color:#d4d6da}
-.src{font-size:12px;color:var(--mute)}
-.src a{color:#7cc8ff}
+.filters button{flex:none;background:var(--card);border-radius:18px;padding:7px 13px;font-size:14px;font-weight:500;min-height:34px}
+.filters button.on{background:var(--acc);color:#fff}
+.card{background:var(--card);border-radius:13px;padding:12px 14px;margin-bottom:10px}
+.card.new{box-shadow:inset 3px 0 0 var(--sec)}
+.card h3{margin:4px 0 4px;font-size:17px;line-height:1.25}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mute);align-items:center}
+.card p{margin:6px 0;font-size:15px;color:var(--ink2)}
 .card .act{display:flex;gap:8px;margin-top:8px}
-.card .act button{border:1px solid var(--line);background:#24282e;border-radius:8px;padding:8px 12px;font-size:13px;min-height:38px}
-.empty{color:var(--mute);text-align:center;padding:40px 10px}
+.card .act button{background:var(--fill);border-radius:9px;padding:8px 12px;font-size:14px;font-weight:600;color:var(--acc);min-height:36px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi{background:var(--card);border-radius:13px;padding:12px}
 .kpi b{display:block;font-size:28px;line-height:1.1}
-.kpi span{font-size:12px;color:var(--mute)}
-.bilan h2{font-size:18px;margin:18px 0 6px}
-.bilan p,.bilan li{color:#d4d6da;font-size:15px}
-.notif{display:flex;gap:10px;align-items:center;background:#24282e;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:13px}
-.notif button{margin-left:auto;background:var(--red);border:0;border-radius:8px;padding:9px 12px;font-weight:600;min-height:40px;color:#fff;flex:none}
-#toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + var(--top));background:#fff;color:#111;padding:10px 14px;border-radius:10px;font-size:14px;z-index:3000;display:none;max-width:90%}
-/* ---------- Paysage (téléphone couché) : barre d'onglets à gauche, panneau compact ---------- */
+.kpi span{font-size:13px;color:var(--mute)}
+.bilan h2{font-size:20px;margin:18px 0 6px}
+.bilan p,.bilan li{color:var(--ink2);font-size:16px}
+.notif{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:13px;padding:10px 12px;margin:10px 0;font-size:14px}
+.notif button{margin-left:auto;background:var(--acc);border-radius:9px;padding:9px 12px;font-weight:600;min-height:38px;color:#fff;flex:none}
+#toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + var(--top));background:var(--matb);color:var(--ink);box-shadow:var(--shadow);padding:10px 16px;border-radius:12px;font-size:15px;z-index:3000;display:none;max-width:90%}
+
+/* ---------- Paysage (téléphone couché) : onglets à gauche, panneau flottant à gauche ---------- */
 @media (orientation:landscape) and (max-height:540px){
-  .view{inset:0 0 0 calc(76px + var(--l))}
-  nav{top:0;bottom:0;right:auto;width:calc(76px + var(--l));height:auto;padding:var(--top) 0 var(--bot) var(--l);flex-direction:column;border-top:0;border-right:1px solid var(--line)}
-  nav button{flex:none;height:72px;margin:auto 0}
-  nav button+button{margin-top:0}
-  nav button:first-child{margin-top:auto}
-  nav button:last-child{margin-bottom:auto}
-  .badge{top:8px}
-  .mpanel{top:8px;left:8px;right:auto;width:320px;max-width:calc(100% - 120px - var(--r));padding:8px;max-height:calc(100% - 16px);display:flex;flex-direction:column}
-  .seg button{padding:6px;min-height:34px}
-  .chips{margin-top:6px}
-  .chip{min-height:32px;padding:5px 10px}
-  #legend{min-height:0;display:flex;flex-direction:column}
-  #legend details[open]{max-height:none;flex:1;min-height:0}
-  .jour{max-height:none}
-  .seg button{font-size:12px}
-  .mtools{right:calc(10px + var(--r));bottom:10px}
-  .mopen{top:8px;left:8px}
-  .pbtn{width:38px}
+  .view{inset:0 0 0 calc(72px + var(--l))}
+  nav{top:0;bottom:0;right:auto;width:calc(72px + var(--l));height:auto;padding:var(--top) 0 var(--bot) var(--l);flex-direction:column;justify-content:center;border-top:0;border-right:.5px solid var(--line)}
+  nav button{flex:none;height:70px}
+  .ctrls{top:8px;right:calc(8px + var(--r))}
+  .cgrp button{width:40px;height:40px}
+  #sheet{left:8px;right:auto;top:8px;bottom:auto;width:340px;max-width:calc(100% - 70px);border-radius:13px;box-shadow:var(--shadow)}
+  #sheetHead{padding-top:4px}
+  #sheetBody{padding-bottom:12px}
   .wrap{padding:14px calc(18px + var(--r)) 20px 18px;max-width:900px}
-  h1{font-size:22px}
+  h1{font-size:26px}
   #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
   #list .card{margin:0}
   #list .empty{grid-column:1/-1}
@@ -140,19 +168,29 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
 
 <section id="v-carte" class="view on">
   <div id="map"></div>
-  <div class="mpanel">
-    <div class="row">
-      <div class="seg"><button id="mCom" class="on">Commerces</button><button id="mRes">Résidentiel</button><button id="mAle">Alertes<span id="nJour" class="sbadge"></span></button></div>
-      <button id="bCache" class="pbtn" aria-label="Masquer le panneau" title="Masquer le panneau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 15 6-6 6 6"/></svg></button>
+  <div class="ctrls">
+    <div class="cgrp blur">
+      <button id="bFond" aria-label="Plan ou satellite" title="Plan / satellite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></button>
+      <button id="bMoi" aria-label="Ma position" title="Ma position"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 3 3 10.5l7.5 3 3 7.5z"/></svg></button>
     </div>
-    <div class="chips">
-      <button class="chip" id="tSec"><i style="background:var(--sec)"></i>Incidents <b id="nSec"></b></button>
-      <button class="chip" id="tImmo"><i style="background:var(--immo)"></i>Immobilier <b id="nImmo"></b></button>
+    <div class="cgrp blur">
+      <button id="bPlus" aria-label="Zoomer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button id="bMoins" aria-label="Dézoomer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
     </div>
-    <div id="legend"></div>
+    <div class="cgrp blur">
+      <button id="bFit" aria-label="Recentrer sur la zone" title="Recentrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+    <div class="cgrp blur" id="bNordG" hidden>
+      <button id="bNord" aria-label="Remettre le nord en haut" title="Nord"><svg viewBox="0 0 24 24"><path d="M12 3 16 12H8z" fill="#ff3b30"/><path d="M12 21 8 12h8z" fill="currentColor" opacity=".5"/></svg></button>
+    </div>
   </div>
-  <button id="bMontre" class="mopen" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span id="mLbl">Commerces</span></button>
-  <div class="mtools"><button id="bFond">Plan</button><button id="bFit">Recentrer</button></div>
+  <div id="sheet" class="blur">
+    <div id="sheetHead">
+      <div class="grab"></div>
+      <div class="seg"><button id="mCom" data-m="com">Commerces</button><button id="mRes" data-m="res">Résidentiel</button><button id="mAle" data-m="ale">Alertes<span id="nJour" class="sbadge"></span></button></div>
+    </div>
+    <div id="sheetBody"></div>
+  </div>
 </section>
 
 <section id="v-alertes" class="view">
@@ -169,14 +207,14 @@ h1{font-size:26px;line-height:1.1;margin:6px 0 4px}
   <div class="wrap bilan" id="bilan"></div>
 </section>
 
-<nav>
-  <button data-v="carte" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Carte</button>
+<nav class="blur">
+  <button data-v="carte" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>Carte</button>
   <button data-v="alertes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>Alertes<span class="badge" id="badge"></span></button>
-  <button data-v="bilan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Bilan du jour</button>
+  <button data-v="bilan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Bilan du jour</button>
 </nav>
 <div id="toast"></div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -211,184 +249,395 @@ const tInfo=t=>TYPES[t]||[t,'#ccc','securite'];
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
 
 // Navigation par onglets
-const show=v=>{document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(v==='carte')setTimeout(()=>map.invalidateSize(),50);if(v==='alertes')markSeen()};
+let map=null;
+const show=v=>{document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(v==='carte'&&map)setTimeout(()=>{map.resize();placer(det,false)},30);if(v==='alertes')markSeen()};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 
-// ---------- Carte ----------
-const map=L.map('map',{zoomControl:false,minZoom:7,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:90,maxBoundsViscosity:1});
-window._map=map;
-let ZB,bounds,EV=[],seen=new Set(store.get('vu',[]));
-const sat=[],plan=[];
-let fond='sat';
+// ---------- Pictogrammes (dessinés pour l'appli, style trait, grille 24×24) ----------
+const G={
+  fourchette:'M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.5 4-3.5 7.5H17',
+  burger:'M4 11c0-4 3.6-6 8-6s8 2 8 6zM3 14.5h18M5 18h14v2H5z',
+  tasse:'M5 8h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 10h1.5a2 2 0 0 1 0 4H16M8 3.5v2M11.5 3.5v2',
+  verre:'M6 4h12l-6 8zM12 12v8M8 20h8',
+  glace:'M7 10a5 5 0 0 1 10 0zM7.5 10 12 21l4.5-11',
+  pain:'M4.5 12a7.5 4.5 0 0 1 15 0v6h-15zM9 9.5v3M12 8.8v3.7M15 9.5v3',
+  caddie:'M3 4h2.2l2.3 10.5h10.3L20 7.5H6.3M9 19.5h.01M17 19.5h.01',
+  panier:'M4 10h16l-2 10H6zM8.5 10 11 4.5M15.5 10 13 4.5M9.5 13.5v3.5M14.5 13.5v3.5',
+  croix:'M12 5v14M5 12h14',
+  lunettes:'M3 14a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0M14 14a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0M10 14h4M3.5 13 5 7.5M20.5 13 19 7.5',
+  tshirt:'M8.5 4 4 6.5l1.8 3.5 2.2-1V20h8V9l2.2 1L20 6.5 15.5 4c0 1.5-1.6 2.6-3.5 2.6S8.5 5.5 8.5 4z',
+  ciseaux:'M3.5 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M3.5 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M8.2 8.5 20 18M8.2 15.5 20 6',
+  diamant:'M7 4h10l4 5-9 11L3 9zM3 9h18M12 20 9 9l3-5 3 5z',
+  voiture:'M4 16.5v-4.5l2.2-5h11.6L20 12v4.5zM4 12h16M7 16.5V19M17 16.5V19',
+  banque:'M3 9.5 12 4l9 5.5zM5.5 10v7M10 10v7M14 10v7M18.5 10v7M3 20h18',
+  goutte:'M12 3.5c3.2 4.2 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.3-5.8 5.5-10z',
+  pompe:'M5 20V5.5A1.5 1.5 0 0 1 6.5 4h6A1.5 1.5 0 0 1 14 5.5V20M3.5 20h12M7.5 8h4M14 9.5h2a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 0 3 0V8.5l-3-3',
+  livre:'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 21H20',
+  fleur:'M12 13v8M7.5 4l2.3 3L12 4l2.2 3 2.3-3v5a4.5 4.5 0 0 1-9 0zM12 18c-2.2 0-4-1-5-3M12 18c2.2 0 4-1 5-3',
+  cle:'M14.7 6.3a4 4 0 0 0 5 5L11 20a2.1 2.1 0 0 1-3-3l8.7-8.7a4 4 0 0 1-2-2z',
+  velo:'M2.5 17a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0M14.5 17a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0M6 17l3-8h6.5L18 17M9 9l3.5 8L15.5 9M8 6h3',
+  sac:'M5 8h14l-1 12H6zM9 8V6.5a3 3 0 0 1 6 0V8',
+  maison:'M4 11.5 12 4.5l8 7M6.5 10v10h11V10M10 20v-5h4v5',
+  flamme:'M12 3c.8 3.6 5 5.4 5 10.2a5 5 0 0 1-10 0c0-2.6 1.4-4.2 2.6-5.3.4 2 1.4 3.1 2.5 3.1.1-3.1-.9-5.4-.1-8z',
+  alerte:'M12 6.5v7M12 17.5v.01',
+  cadenas:'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
+  personne:'M12 4a3.5 3.5 0 1 0 0 7 3.5 3.5 0 1 0 0-7M5 20.5c.8-3.8 3.6-6 7-6s6.2 2.2 7 6',
+  itin:'M12 3 20 21l-8-4-8 4z',
+  loupe:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13M15.5 15.5 20 20'
+};
+const svgG=(k,w=2)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[k]+'"/></svg>';
 
-(async()=>{
-  const [Z,COM,SHOPS,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[])]);
-  const rings=Z.rings;
-  ZB=L.latLngBounds(rings.flat()).pad(0.02);
-  // Fonds sans étiquettes (les noms des communes sont sur nos points rouges) ;
-  // les noms des rues n'apparaissent qu'en zoomant (à partir du niveau 14)
-  const RUES=14;
-  sat.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,attribution:'Imagerie © Esri'}),
-           L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,minZoom:RUES,maxZoom:19}));
-  plan.push(L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,maxZoom:19,maxNativeZoom:16,attribution:'© Esri'}),
-            L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{bounds:ZB,minZoom:RUES,maxZoom:19,maxNativeZoom:16}));
-  sat.forEach(l=>l.addTo(map));
-  L.control.zoom({position:'bottomleft'}).addTo(map);
+// Pictogramme de chaque type de commerce (sinon celui de son groupe)
+const TG={restaurant:'fourchette',fast_food:'burger',cafe:'tasse',coffee:'tasse',tea:'tasse',bar:'verre',pub:'verre',alcohol:'verre',wine:'verre',beverages:'verre',ice_cream:'glace',bakery:'pain',pastry:'pain',supermarket:'caddie',convenience:'caddie',grocery:'caddie',variety_store:'caddie',mall:'caddie',department_store:'caddie',pharmacy:'croix',chemist:'croix',medical_supply:'croix',hearing_aids:'croix',optician:'lunettes',clothes:'tshirt',shoes:'tshirt',boutique:'tshirt',fashion_accessories:'tshirt',second_hand:'tshirt',hairdresser:'ciseaux',beauty:'ciseaux',cosmetics:'ciseaux',perfumery:'ciseaux',tattoo:'ciseaux',massage:'ciseaux',jewelry:'diamant',watches:'diamant',gold_buyer:'diamant',car:'voiture',car_repair:'voiture',car_parts:'voiture',tyres:'voiture',motorcycle:'voiture',motorcycle_repair:'voiture',bank:'banque',insurance:'banque',pawnbroker:'banque',estate_agent:'maison',laundry:'goutte',dry_cleaning:'goutte',gas:'pompe',books:'livre',newsagent:'livre',stationery:'livre',tobacco:'livre',kiosk:'livre',florist:'fleur',garden_centre:'fleur',doityourself:'cle',hardware:'cle',paint:'cle',tiles:'cle',locksmith:'cle',repair:'cle',electrical:'cle',building_materials:'cle',bicycle:'velo'};
+const CATS=[['Alimentation','#2fb350','panier'],['Restaurants, cafés, bars','#ff8a00','fourchette'],['Santé, pharmacies','#0a84ff','croix'],['Mode, beauté, coiffure','#d14fd6','tshirt'],['Services, auto, banques','#5e5ce6','cle'],['Autres commerces','#8a8f98','sac']];
+const PRIO=[1,2,0,3,4,5]; // ordre d'affichage quand les pastilles se chevauchent (santé d'abord)
+const glyphOf=(g,t)=>TG[String(t).split(';')[0]]||CATS[g][2];
+const glyphEv=e=>({incendie:'flamme',cambriolage:'cadenas',tentative:'cadenas',agression:'personne','home-jacking':'voiture',squat:'maison'})[e.type]||(tInfo(e.type)[2]==='immobilier'?'maison':'alerte');
 
-  // Masque hors zone + contour
-  L.polygon([[[-89,-179],[-89,179],[89,179],[89,-179]],...rings],{renderer:L.svg({padding:3}),stroke:false,fillColor:'#121417',fillOpacity:1,interactive:false}).addTo(map);
-  const zone=L.polygon(rings,{color:'#ff1a1a',weight:3,fill:false,interactive:false}).addTo(map);
-  bounds=zone.getBounds();
-  map.setMaxBounds(bounds.pad(0.08));
-  // Marge réservée au panneau : en haut en portrait, à gauche en paysage
-  const paysage=()=>matchMedia('(orientation:landscape) and (max-height:540px)').matches;
-  const marge=()=>$('.mpanel').hidden?[10,64]:paysage()?[$('.mpanel').offsetWidth+20,10]:[10,120];
-  const fit=()=>map.fitBounds(bounds,{paddingTopLeft:marge(),paddingBottomRight:[10,10]});
-  fit();
-  const majMin=()=>{const m=marge();map.setMinZoom(map.getBoundsZoom(bounds,false,L.point(m[0]+10,m[1]+10)))};
-  majMin();map.on('resize',majMin);
-  // Changement d'orientation : on recadre la zone
-  let orient=paysage();addEventListener('resize',()=>{const o=paysage();if(o!==orient){orient=o;setTimeout(()=>{map.invalidateSize();majMin();fit()},150)}});
-  $('#bFit').onclick=fit;
-  $('#bFond').onclick=()=>{const a=fond==='sat'?sat:plan,b=fond==='sat'?plan:sat;a.forEach(l=>map.removeLayer(l));b.forEach(l=>l.addTo(map));fond=fond==='sat'?'plan':'sat';$('#bFond').textContent=fond==='sat'?'Plan':'Satellite'};
+// Pastille ronde colorée + pictogramme blanc, dessinée en image pour la carte
+const icone=(col,glyph)=>new Promise(res=>{
+  const s='<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.6" fill="'+col+'" stroke="#fff" stroke-width="1.6"/><g transform="translate(6.5 6.5) scale(.625)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[glyph]+'"/></g></svg>';
+  const im=new Image();
+  im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=68;const x=c.getContext('2d');x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=5;x.shadowOffsetY=1.5;x.drawImage(im,6,5);res(x.getImageData(0,0,68,68))};
+  im.onerror=()=>res(null);
+  im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s);
+});
 
-  // Communes : un point sur chaque mairie
-  const grandes=new Set(['Aubagne','Saint-Maximin-la-Sainte-Baume','Cotignac','Lorgues','Saint-Tropez','Toulon','La Ciotat']);
-  const cp=map.createPane('communes');cp.style.zIndex=640;
-  const comMk=COM.map(([n,la,ln])=>{const big=grandes.has(n);return [big,n,L.circleMarker([la,ln],{pane:'communes',radius:big?7:4.5,color:'#fff',weight:2,fillColor:'#e30613',fillOpacity:1}).bindTooltip(esc(n),{permanent:true,direction:'right',offset:[big?8:6,0],className:big?'lbl':'lbl clbl',pane:'communes'}).addTo(map)]});
-  // En mode Commerces : points des communes plus discrets, noms seulement au zoom
-  const tailleCom=m=>{comMk.forEach(([big,n,mk])=>mk.setStyle(m==='com'?{radius:big?4.5:3,weight:1.5}:{radius:big?7:4.5,weight:2}));map.getContainer().classList.toggle('mode-com',m==='com');map.getContainer().classList.toggle('mode-res',m==='res')};
-  const majLbl=()=>map.getContainer().classList.toggle('loin',map.getZoom()<11);
-  majLbl();map.on('zoomend',majLbl);
+// ---------- Fond de carte vectoriel (OpenFreeMap), clair ou sombre selon le téléphone ----------
+const STY={clair:'https://tiles.openfreemap.org/styles/liberty',sombre:'https://tiles.openfreemap.org/styles/dark'};
+const sombre=matchMedia('(prefers-color-scheme: dark)');
+const theme=()=>sombre.matches?'sombre':'clair';
+const styleCache={};
+const prepStyle=async th=>{
+  if(!styleCache[th]){
+    try{
+      const s=await (await fetch(STY[th])).json();
+      // On enlève les noms de villes, les commerces du fond et les cartouches de routes ;
+      // les noms des rues n'apparaissent qu'à partir du zoom 14
+      const ote=new Set(['place','poi','aerodrome_label','housenumber','mountain_peak','park']);
+      s.layers=s.layers.filter(l=>!(l.type==='symbol'&&ote.has(l['source-layer']))&&!/shield/.test(l.id));
+      s.layers.forEach(l=>{if(l['source-layer']==='transportation_name')l.minzoom=Math.max(l.minzoom||0,14)});
+      styleCache[th]=s;
+    }catch(e){ // hors ligne : fond uni
+      return {version:8,glyphs:'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',sources:{},layers:[{id:'fond',type:'background',paint:{'background-color':th==='sombre'?'#1c1c1e':'#ecebe7'}}]};
+    }
+  }
+  return JSON.parse(JSON.stringify(styleCache[th]));
+};
+const FB=['Noto Sans Bold'];
 
-  // Commerces : choix par groupe et par type, mémorisé sur l'appareil
-  const cats=[['Alimentation','#4cd27a'],['Restaurants, cafés, bars','#ffb020'],['Santé, pharmacies','#3ec1ff'],['Mode, beauté, coiffure','#ff5fa2'],['Services, auto, banques','#b58cff'],['Autres commerces','#d9dce0']];
-  const cv=L.canvas({padding:.5});
-  const comL=L.layerGroup();
-  const typL=new Map(),typN=new Map(),grpT=cats.map(()=>[]);
-  SHOPS.forEach(([la,ln,g,n,t])=>{
-    const k=g+'|'+t;
-    if(!typL.has(k)){typL.set(k,L.layerGroup());typN.set(k,0);grpT[g].push(k)}
-    typN.set(k,typN.get(k)+1);
-    L.circleMarker([la,ln],{renderer:cv,radius:4,weight:1,color:'#000',fillColor:cats[g][1],fillOpacity:.95}).bindPopup('<b>'+esc(n||'Sans nom')+'</b><br>'+esc(typeFR(t))).addTo(typL.get(k));
+// ---------- État ----------
+const paysage=()=>matchMedia('(orientation:landscape) and (max-height:540px)').matches;
+const estIOS=/iPhone|iPad|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document;
+let EV=[],seen=new Set(store.get('vu',[]));
+let mode=store.get('mode','com');if(!['com','res','ale'].includes(mode))mode='com';
+let fond=store.get('fond2','plan');
+let det=store.get('det','min');
+let fiche=null,extra=null;
+const vis={immo:store.get('showImmo',true)};
+const cache=new Set(store.get('comCaches',[]));
+let COM=[],SHOPS=[],JOUR=[],B=null,shopsFC=null,typN=new Map(),grpT=[],counts=[];
+const IMG={};let imgPret=null;
+const mkRes={},mkAle={};
+let moi=null;
+
+// ---------- Feuille en bas (portrait) / panneau flottant (paysage) ----------
+const sheet=$('#sheet'),head=$('#sheetHead'),body=$('#sheetBody');
+const hauteurs=()=>{
+  const vh=$('#v-carte').clientHeight,min=head.offsetHeight;
+  if(paysage())return {min,mid:vh-16,max:vh-16};
+  return {min,mid:Math.max(min+120,Math.round(vh*.42)),max:vh-Math.max(64,$('.ctrls').offsetTop)};
+};
+const majAttr=h=>document.documentElement.style.setProperty('--attr',paysage()?'0px':(h??sheet.offsetHeight)+'px');
+function placer(d,anim=true){
+  if(paysage()&&d==='mid')d='max';
+  det=d;store.set('det',d);
+  sheet.classList.toggle('drag',!anim);
+  const h=hauteurs()[d];sheet.style.height=h+'px';majAttr(h);
+}
+(()=>{ // glisser la feuille
+  let y0,h0,t0,bouge=false,id=null;
+  head.addEventListener('pointerdown',e=>{if(paysage())return;y0=e.clientY;h0=sheet.offsetHeight;t0=performance.now();bouge=false;id=e.pointerId});
+  addEventListener('pointermove',e=>{
+    if(id!==e.pointerId)return;const dy=e.clientY-y0;
+    if(!bouge&&Math.abs(dy)>6){bouge=true;sheet.classList.add('drag')}
+    if(bouge){const H=hauteurs();const h=Math.min(H.max,Math.max(H.min,h0-dy));sheet.style.height=h+'px';majAttr(h)}
   });
-  grpT.forEach(a=>a.sort((x,y)=>typN.get(y)-typN.get(x)||typeFR(x.split('|')[1]).localeCompare(typeFR(y.split('|')[1]),'fr')));
-  const counts=cats.map((_,i)=>grpT[i].reduce((s,k)=>s+typN.get(k),0));
-  const cache=new Set(store.get('comCaches',[]));
-  const visible=k=>!cache.has(k);
-  const appliquer=()=>{typL.forEach((l,k)=>visible(k)?comL.hasLayer(l)||comL.addLayer(l):comL.removeLayer(l));store.set('comCaches',[...cache])};
-  const legend=$('#legend');
-  let ouvert=false,ouverts=new Set();
-  const majLegende=()=>{
-    const nVis=[...typN].reduce((s,[k,n])=>s+(visible(k)?n:0),0);
-    legend.querySelector('summary').textContent=nVis.toLocaleString('fr-FR')+' commerces affichés sur '+SHOPS.length.toLocaleString('fr-FR')+' · choisir';
-    legend.querySelectorAll('input[data-g]').forEach(cb=>{const ks=grpT[cb.dataset.g],v=ks.filter(visible).length;cb.checked=v>0;cb.indeterminate=v>0&&v<ks.length;cb.closest('.grp').querySelector('.gn').textContent=ks.reduce((s,k)=>s+(visible(k)?typN.get(k):0),0).toLocaleString('fr-FR')+' / '+counts[cb.dataset.g].toLocaleString('fr-FR')});
-    legend.querySelectorAll('input[data-k]').forEach(cb=>cb.checked=visible(cb.dataset.k));
+  const fin=e=>{
+    if(id!==e.pointerId)return;id=null;
+    if(!bouge){if(e.target.closest('.seg button'))return;placer(det==='min'?'mid':det==='mid'?'max':'min');return}
+    const H=hauteurs(),h=sheet.offsetHeight,v=(y0-e.clientY)/Math.max(1,performance.now()-t0);
+    let d;if(v>.5)d=h>H.mid?'max':'mid';else if(v<-.5)d=h<H.mid?'min':'mid';
+    else d=['min','mid','max'].reduce((a,k)=>Math.abs(H[k]-h)<Math.abs(H[a]-h)?k:a,'min');
+    placer(d);
+    // après un glissement, on ignore le clic qui peut suivre (pas celui d'après)
+    const stop=ev=>ev.stopPropagation();addEventListener('click',stop,{capture:true,once:true});setTimeout(()=>removeEventListener('click',stop,{capture:true}),350);
   };
-  const filtrerTypes=q=>{q=q.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-    legend.querySelectorAll('.grp').forEach(gr=>{let n=0;gr.querySelectorAll('label.ty').forEach(l=>{const ok=!q||l.dataset.s.includes(q);l.style.display=ok?'':'none';n+=ok});gr.style.display=n?'':'none';if(q)gr.querySelector('.tys').hidden=false;else gr.querySelector('.tys').hidden=!ouverts.has(gr.dataset.g)})};
-  const dessinerLegende=()=>{
-    legend.innerHTML='<details'+(ouvert?' open':'')+'><summary></summary><div class="cpick">'
-      +'<div class="row" style="margin:6px 0"><button class="mini" data-a="tout">Tout afficher</button><button class="mini" data-a="rien">Tout masquer</button></div>'
-      +'<input type="search" class="qtype" placeholder="Chercher un type (boulangerie, banque…)">'
-      +cats.map(([n,c],i)=>'<div class="grp" data-g="'+i+'"><div class="gh"><label><input type="checkbox" data-g="'+i+'"><i style="background:'+c+'"></i>'+n+'</label><span class="gn"></span><button class="mini dep" aria-label="Voir les types">'+(ouverts.has(String(i))?'▾':'▸')+'</button></div><div class="tys"'+(ouverts.has(String(i))?'':' hidden')+'>'
-        +grpT[i].map(k=>{const t=typeFR(k.split('|')[1]);return '<label class="ty" data-s="'+esc(t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''))+'"><input type="checkbox" data-k="'+esc(k)+'">'+esc(t)+'<b>'+typN.get(k).toLocaleString('fr-FR')+'</b></label>'}).join('')+'</div></div>').join('')
-      +'</div></details>';
-    const det=legend.querySelector('details');det.ontoggle=()=>ouvert=det.open;
-    legend.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='tout')cache.clear();else typL.forEach((_,k)=>cache.add(k));appliquer();majLegende()});
-    legend.querySelectorAll('input[data-g]').forEach(cb=>cb.onchange=()=>{grpT[cb.dataset.g].forEach(k=>cb.checked?cache.delete(k):cache.add(k));appliquer();majLegende()});
-    legend.querySelectorAll('input[data-k]').forEach(cb=>cb.onchange=()=>{cb.checked?cache.delete(cb.dataset.k):cache.add(cb.dataset.k);appliquer();majLegende()});
-    legend.querySelectorAll('.dep').forEach(b=>b.onclick=()=>{const gr=b.closest('.grp'),tys=gr.querySelector('.tys');tys.hidden=!tys.hidden;tys.hidden?ouverts.delete(gr.dataset.g):ouverts.add(gr.dataset.g);b.textContent=tys.hidden?'▸':'▾'});
-    legend.querySelector('.qtype').oninput=e=>filtrerTypes(e.target.value);
-    majLegende();
-  };
-  const setMode=m=>{
-    store.set('mode',m);tailleCom(m);
-    mode=m;
-    $('#mLbl').textContent={com:'Commerces',res:'Résidentiel',ale:'Alertes du jour'}[m];
-    $('#mCom').classList.toggle('on',m==='com');$('#mRes').classList.toggle('on',m==='res');$('#mAle').classList.toggle('on',m==='ale');
-    if(m==='com'){comL.addTo(map);appliquer();dessinerLegende()}
-    else map.removeLayer(comL);
-    if(m==='res')legend.textContent=COM.length+' communes, point sur la mairie';
-    if(window._evMode)window._evMode();
-  };
-  let mode='com';
-  // Panneau du haut (Commerces / Résidentiel, filtres) : masquable, choix mémorisé
-  const panneau=v=>{$('.mpanel').hidden=!v;$('#bMontre').hidden=v;store.set('panneau',v);majMin()};
-  $('#bCache').onclick=()=>panneau(false);$('#bMontre').onclick=()=>panneau(true);
-  panneau(store.get('panneau',true));
-  $('#mAle').onclick=()=>setMode('ale');
-  $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');
-  setMode(store.get('mode','com'));
+  addEventListener('pointerup',fin);addEventListener('pointercancel',fin);
+  head.addEventListener('click',e=>{if(paysage()&&!e.target.closest('.seg button'))placer(det==='min'?'max':'min')});
+})();
+const ouvrirFeuille=()=>{if(det!=='mid')placer('mid')}; // fiche : feuille à mi-hauteur pour voir le lieu au-dessus
 
-  // Événements des agents
-  EV=EVS.filter(e=>e&&e.id).sort((a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement)));
-  const ep=map.createPane('events');ep.style.zIndex=660;
-  const secL=L.layerGroup(),immoL=L.layerGroup();
-  const mk={};
+// Marges de la carte pour ne pas cacher ce qui est montré sous la feuille / le panneau
+const marges=()=>{
+  const c=$('.ctrls'),cw=c.offsetWidth+20;
+  if(paysage())return {top:24,bottom:24,left:sheet.offsetWidth+30,right:cw};
+  return {top:c.offsetTop+10,bottom:sheet.offsetHeight+20,left:20,right:cw};
+};
+const voir=(ll,z=15.5)=>map.flyTo({center:ll,zoom:Math.max(map.getZoom(),z),padding:marges(),speed:1.4});
+const recentrer=(dur=700)=>map.fitBounds(B,{padding:marges(),duration:dur});
+
+// ---------- Contenu de la feuille ----------
+const lienItin=(lat,lng)=>estIOS?'https://maps.apple.com/?daddr='+lat+','+lng:'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng;
+const prochCommune=(lat,lng)=>{let b=null,d=1e9;COM.forEach(([n,la,ln])=>{const x=(la-lat)**2+((ln-lng)*.73)**2;if(x<d){d=x;b=n}});return b};
+function renderSheet(){
+  document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
+  if(fiche){body.innerHTML=ficheHTML();lierFiche();body.scrollTop=0;return}
+  if(mode==='com'){body.innerHTML=comHTML();lierCom();majCom()}
+  else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
+  else{body.innerHTML=aleHTML();lierAle()}
+}
+const ligneEv=e=>{const [nom,col]=tInfo(e.type);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),2.2)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
+const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
+
+function comHTML(){
+  return '<div class="search">'+svgG('loupe')+'<input type="search" class="qtype" placeholder="Chercher un type (boulangerie, banque…)"></div>'
+    +'<div class="pills"><button class="pill" data-a="tout">Tout afficher</button><button class="pill" data-a="rien">Tout masquer</button></div>'
+    +'<div class="sec-t" id="nVis"></div><div class="group">'
+    +CATS.map(([n,c,gl],i)=>'<div class="gwrap" data-g="'+i+'"><div class="rowi"><span class="ico" style="background:'+c+'">'+svgG(gl,2.2)+'</span><span class="tx"><b>'+n+'</b><span class="gn"></span></span><input type="checkbox" class="sw" data-g="'+i+'" aria-label="Afficher '+n+'"><span class="chev">›</span></div><div class="tys" hidden>'
+      +grpT[i].map(k=>{const t=typeFR(k.split('|')[1]);return '<label class="ty" data-s="'+esc(sansAcc(t))+'"><input type="checkbox" class="ck" data-k="'+esc(k)+'">'+esc(t)+'<b>'+typN.get(k).toLocaleString('fr-FR')+'</b></label>'}).join('')+'</div></div>').join('')
+    +'</div><p class="note">De loin, chaque commerce est un point ; en zoomant apparaissent les pictogrammes, puis les noms. Touchez un commerce pour sa fiche.</p>';
+}
+const sansAcc=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const visible=k=>!cache.has(k);
+function appliquerFiltre(){
+  store.set('comCaches',[...cache]);
+  if(!map||!map.getLayer('shops-dot'))return;
+  const f=cache.size?['!',['in',['get','k'],['literal',[...cache]]]]:null;
+  map.setFilter('shops-dot',f);map.setFilter('shops-ico',f);
+}
+function majCom(){
+  const nVis=[...typN].reduce((s,[k,n])=>s+(visible(k)?n:0),0);
+  const e=$('#nVis');if(!e)return;
+  e.textContent=nVis.toLocaleString('fr-FR')+' commerces affichés sur '+SHOPS.length.toLocaleString('fr-FR');
+  body.querySelectorAll('input[data-g]').forEach(cb=>{const ks=grpT[cb.dataset.g],v=ks.filter(visible).length;cb.checked=v>0;cb.classList.toggle('part',v>0&&v<ks.length);
+    cb.closest('.gwrap').querySelector('.gn').textContent=ks.reduce((s,k)=>s+(visible(k)?typN.get(k):0),0).toLocaleString('fr-FR')+' sur '+counts[cb.dataset.g].toLocaleString('fr-FR')+' · '+ks.length+' types'});
+  body.querySelectorAll('input[data-k]').forEach(cb=>cb.checked=visible(cb.dataset.k));
+}
+function lierCom(){
+  const maj=()=>{appliquerFiltre();majCom()};
+  body.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='tout')cache.clear();else typN.forEach((_,k)=>cache.add(k));maj()});
+  body.querySelectorAll('input[data-g]').forEach(cb=>{cb.onclick=e=>e.stopPropagation();cb.onchange=()=>{grpT[cb.dataset.g].forEach(k=>cb.checked?cache.delete(k):cache.add(k));maj()}});
+  body.querySelectorAll('input[data-k]').forEach(cb=>cb.onchange=()=>{cb.checked?cache.delete(cb.dataset.k):cache.add(cb.dataset.k);maj()});
+  body.querySelectorAll('.gwrap>.rowi').forEach(r=>r.onclick=()=>{const w=r.parentNode,t=w.querySelector('.tys');t.hidden=!t.hidden;w.classList.toggle('open',!t.hidden)});
+  const q=body.querySelector('.qtype');
+  q.onfocus=()=>{if(!paysage())placer('max')};
+  q.oninput=()=>{const s=sansAcc(q.value.trim());
+    body.querySelectorAll('.gwrap').forEach(w=>{let n=0;w.querySelectorAll('.ty').forEach(l=>{const ok=!s||l.dataset.s.includes(s);l.style.display=ok?'':'none';n+=ok});w.style.display=n?'':'none';const t=w.querySelector('.tys');t.hidden=!s&&!w.classList.contains('open');if(s)t.hidden=false})};
+}
+function resHTML(){
+  const IM=EV.filter(e=>tInfo(e.type)[2]==='immobilier'&&e.lat!=null);
+  return '<div class="group"><label class="rowi"><span class="ico" style="background:var(--immo)">'+svgG('maison',2.2)+'</span><span class="tx"><b>Immobilier</b><span>'+IM.length+' programme'+(IM.length>1?'s':'')+' sur la carte</span></span><input type="checkbox" class="sw" id="swImmo"'+(vis.immo?' checked':'')+'></label></div>'
+    +(IM.length?'<div class="sec-t">Programmes</div><div class="group">'+IM.map(ligneEv).join('')+'</div>':'')
+    +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Zoomez pour voir leurs noms.</p>';
+}
+function lierRes(){$('#swImmo').onchange=e=>{vis.immo=e.target.checked;store.set('showImmo',vis.immo);majMarqueurs()};lierLignes()}
+function aleHTML(){
+  return (JOUR.length?'<div class="sec-t">Aujourd\'hui · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
+    :'<div class="empty">Aucune alerte aujourd\'hui pour le moment.</div>')
+    +'<p class="note">Seules les communes concernées gardent leur point rouge. <a href="#" id="toutes">Voir toutes les alertes</a></p>';
+}
+function lierAle(){lierLignes();$('#toutes').onclick=e=>{e.preventDefault();show('alertes')}}
+
+function ficheHTML(){
+  const x='<button class="close" aria-label="Fermer">✕</button>';
+  if(fiche.kind==='shop'){const p=fiche.p,[lng,lat]=fiche.ll;
+    return '<div class="place">'+x+'<h2>'+esc(p.n||'Commerce sans nom')+'</h2><div class="st">'+esc(typeFR(p.t))+' · près de '+esc(prochCommune(lat,lng))+'</div>'
+      +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
+      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>Source : OpenStreetMap</span></span></div></div></div>';
+  }
+  const e=fiche.e,[nom,col]=tInfo(e.type);
+  return '<div class="place">'+x+'<h2>'+esc(e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
+    +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
+    +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
+    +'<p>'+esc(e.resume)+'</p>'+srcHTML(e)+'</div>';
+}
+function lierFiche(){
+  body.querySelector('.close').onclick=fermerFiche;
+  const ll=fiche.kind==='shop'?fiche.ll:[fiche.e.lng,fiche.e.lat];
+  body.querySelector('[data-zoom]').onclick=()=>voir(ll,17);
+  lierLignes();
+}
+function fermerFiche(){fiche=null;selection(null);renderSheet()}
+function selection(ll){
+  const s=map&&map.getSource('sel');if(s)s.setData({type:'FeatureCollection',features:ll?[{type:'Feature',geometry:{type:'Point',coordinates:ll}}]:[]});
+  document.querySelectorAll('.pin.sel').forEach(p=>p.classList.remove('sel'));
+}
+function ouvrirShop(f){fiche={kind:'shop',p:f.properties,ll:f.geometry.coordinates};selection(fiche.ll);renderSheet();ouvrirFeuille();voir(fiche.ll,map.getZoom())}
+function ouvrirEv(e){
+  if(!e)return;
+  const sec=tInfo(e.type)[2]==='securite';
+  if(sec&&mode!=='ale')setMode('ale',true);
+  if(!sec&&mode!=='res')setMode('res',true);
+  if(sec&&!JOUR.includes(e))extra=e;
+  if(!sec&&!vis.immo){vis.immo=true;store.set('showImmo',true)}
+  majMarqueurs();
+  fiche={kind:'ev',e};selection(null);
+  const m=(sec?mkAle:mkRes)[e.id];if(m)m.getElement().classList.add('sel');
+  renderSheet();ouvrirFeuille();
+  if(e.lat!=null)setTimeout(()=>voir([e.lng,e.lat],14),40);
+}
+
+// ---------- Modes : Commerces / Résidentiel / Alertes ----------
+function setMode(m,garder){
+  mode=m;store.set('mode',m);if(!garder){fiche=null;selection(null)}
+  if(m!=='ale')extra=null;
+  appliquerMode();renderSheet();
+}
+function appliquerMode(){
+  if(!map||!map.getLayer('com-dot'))return;
+  const com=mode==='com',ale=mode==='ale';
+  ['shops-dot','shops-ico','sel-ring'].forEach(l=>map.setLayoutProperty(l,'visibility',com?'visible':'none'));
+  map.setPaintProperty('com-dot','circle-radius',com?['case',['get','big'],4.5,3.2]:['case',['get','big'],7,5]);
+  map.setPaintProperty('com-dot','circle-stroke-width',com?1.5:2);
+  const touchees=[...new Set([...JOUR,...(extra?[extra]:[])].map(e=>e.commune))];
+  const f=ale?['in',['get','n'],['literal',touchees]]:null;
+  map.setFilter('com-dot',f);map.setFilter('com-lbl',f);
+  map.setLayerZoomRange('com-lbl',ale?0:11,24);
+  majMarqueurs();
+}
+function majMarqueurs(){
+  if(!map)return;
   EV.forEach(e=>{
-    if(e.lat==null||e.lng==null)return;
-    const [nom,col,ag]=tInfo(e.type);
-    const icon=L.divIcon({className:'',html:'<div class="evmk" style="background:'+col+'">'+(ag==='securite'?'!':'⌂')+'</div>',iconSize:[22,22],iconAnchor:[11,11]});
-    const m=L.marker([e.lat,e.lng],{icon,pane:'events'}).bindPopup(popupHTML(e));
-    (ag==='securite'?secL:immoL).addLayer(m);mk[e.id]=m;
+    if(e.lat==null)return;
+    const sec=tInfo(e.type)[2]==='securite';
+    const onA=mode==='ale'&&sec&&(JOUR.includes(e)||extra===e);
+    const onR=mode==='res'&&!sec&&vis.immo;
+    if(onA&&!mkAle[e.id])mkAle[e.id]=marqueur(e,true);
+    if(onR&&!mkRes[e.id])mkRes[e.id]=marqueur(e,false);
+    if(mkAle[e.id])onA?mkAle[e.id].addTo(map):mkAle[e.id].remove();
+    if(mkRes[e.id])onR?mkRes[e.id].addTo(map):mkRes[e.id].remove();
   });
-  const nS=EV.filter(e=>tInfo(e.type)[2]==='securite').length,nI=EV.length-nS;
-  $('#nSec').textContent=nS;$('#nImmo').textContent=nI;
-  // Alertes du jour : marqueurs avec le nom du commerce ou de la résidence affiché en permanence
-  // L'immobilier n'est affiché que dans l'onglet Résidentiel : les alertes du jour ne gardent que les incidents
-  const JOUR=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');
-  const jSec=L.layerGroup(),jImmo=L.layerGroup(),jmk={};
-  JOUR.forEach(e=>{
-    if(e.lat==null||e.lng==null)return;
-    const [nom,col,ag]=tInfo(e.type);
-    const icon=L.divIcon({className:'',html:'<div class="evmk" style="background:'+col+';width:28px;height:28px;font-size:15px">'+(CIBLES[e.cible]||['!'])[0]+'</div>',iconSize:[28,28],iconAnchor:[14,14]});
-    const m=L.marker([e.lat,e.lng],{icon,pane:'events'}).bindPopup(popupHTML(e)).bindTooltip(esc(cibleTxt(e))+' <span style="font-weight:400;color:#bbb">· '+esc(nom)+'</span>',{permanent:true,direction:'right',offset:[16,0],className:'jlbl',pane:'events'});
-    (ag==='securite'?jSec:jImmo).addLayer(m);jmk[e.id]=m;
-  });
+}
+function marqueur(e,lbl){
+  const [,col]=tInfo(e.type),d=document.createElement('div');
+  d.className='pin';d.innerHTML='<div class="b" style="background:'+col+'">'+svgG(glyphEv(e),2.4)+'</div>'+(lbl?'<div class="l">'+esc(cibleTxt(e))+'</div>':'');
+  d.onclick=ev=>{ev.stopPropagation();ouvrirEv(e)};
+  return new maplibregl.Marker({element:d,anchor:'top',offset:[0,-17]}).setLngLat([e.lng,e.lat]);
+}
+
+// ---------- Couches ajoutées par l'appli (à refaire à chaque changement de fond) ----------
+async function couches(){
+  await imgPret;
+  const sombreOn=theme()==='sombre',st=map.getStyle();
+  const baseIds=st.layers.filter(l=>l.type!=='symbol').map(l=>l.id);
+  const sym=st.layers.find(l=>l.type==='symbol');
+  map.__baseIds=baseIds;
+  for(const [id,im] of Object.entries(IMG))if(im&&!map.hasImage(id))map.addImage(id,im,{pixelRatio:2});
+  map.addSource('sat',{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19,attribution:'Imagerie © Esri'});
+  map.addLayer({id:'sat',type:'raster',source:'sat',layout:{visibility:'none'}},sym&&sym.id);
+  // Masque hors zone + contour rouge
+  const rings=ZONE.rings.map(r=>r.map(([la,ln])=>[ln,la]));
+  map.addSource('masque',{type:'geojson',data:{type:'Feature',geometry:{type:'Polygon',coordinates:[[[-179,-85],[179,-85],[179,85],[-179,85],[-179,-85]],...rings]}}});
+  map.addLayer({id:'masque',type:'fill',source:'masque',paint:{'fill-color':sombreOn?'#000':'#f2f2f7','fill-opacity':.9}});
+  map.addSource('zone',{type:'geojson',data:{type:'MultiLineString',coordinates:rings}});
+  map.addLayer({id:'zone',type:'line',source:'zone',layout:{'line-join':'round'},paint:{'line-color':'#ff3b30','line-width':['interpolate',['linear'],['zoom'],8,2,14,4]}});
+  // Commerces : points de loin, pastilles en zoomant, noms tout près
+  map.addSource('shops',{type:'geojson',data:shopsFC});
+  map.addLayer({id:'shops-dot',type:'circle',source:'shops',paint:{
+    'circle-color':['get','c'],'circle-radius':['interpolate',['linear'],['zoom'],8,1.3,11,2.6,13,3.6,16,4.5],
+    'circle-stroke-color':sombreOn?'#1c1c1e':'#fff','circle-stroke-width':['interpolate',['linear'],['zoom'],8,.3,12,1]}});
+  map.addSource('sel',{type:'geojson',data:{type:'FeatureCollection',features:[]}});
+  map.addLayer({id:'sel-ring',type:'circle',source:'sel',paint:{'circle-radius':21,'circle-color':'rgba(10,132,255,.18)','circle-stroke-color':'#0a84ff','circle-stroke-width':2.5}});
+  map.addLayer({id:'shops-ico',type:'symbol',source:'shops',minzoom:13,layout:{
+    'icon-image':['get','ic'],'icon-size':['interpolate',['linear'],['zoom'],13,.66,15,.85,17,1],
+    'icon-allow-overlap':false,'icon-padding':1,'symbol-sort-key':['get','r'],
+    'text-field':['step',['zoom'],'',15.4,['get','n']],'text-font':FB,'text-size':11.5,'text-anchor':'top','text-offset':[0,1.2],
+    'text-optional':true,'text-max-width':8},
+    paint:{'text-color':['get','c'],'text-halo-color':sombreOn?'#000':'#fff','text-halo-width':1.4,'icon-opacity':['interpolate',['linear'],['zoom'],13,0,13.5,1],'text-opacity':['interpolate',['linear'],['zoom'],15.4,0,15.8,1]}});
+  // Communes : point rouge sur la mairie, nom en zoomant
+  map.addSource('communes',{type:'geojson',data:{type:'FeatureCollection',features:COM.map(([n,la,ln])=>({type:'Feature',properties:{n,big:GRANDES.has(n)},geometry:{type:'Point',coordinates:[ln,la]}}))}});
+  map.addLayer({id:'com-dot',type:'circle',source:'communes',paint:{'circle-color':'#e30613','circle-radius':5,'circle-stroke-color':'#fff','circle-stroke-width':2}});
+  map.addLayer({id:'com-lbl',type:'symbol',source:'communes',minzoom:11,layout:{'text-field':['get','n'],'text-font':FB,'text-size':['case',['get','big'],14,12.5],'text-anchor':'left','text-offset':[.8,0]},
+    paint:{'text-color':sombreOn?'#fff':'#1c1c1e','text-halo-color':sombreOn?'rgba(0,0,0,.85)':'rgba(255,255,255,.95)','text-halo-width':1.6}});
+  appliquerFond();appliquerFiltre();appliquerMode();
+  if(fiche&&fiche.kind==='shop')selection(fiche.ll);
+}
+function appliquerFond(){
+  if(!map.getLayer('sat'))return;
+  const s=fond==='sat';
+  map.setLayoutProperty('sat','visibility',s?'visible':'none');
+  (map.__baseIds||[]).forEach(id=>map.getLayer(id)&&map.setLayoutProperty(id,'visibility',s?'none':'visible'));
+  $('#bFond').classList.toggle('act',s);
+}
+const GRANDES=new Set(['Aubagne','Saint-Maximin-la-Sainte-Baume','Cotignac','Lorgues','Saint-Tropez','Toulon','La Ciotat']);
+let ZONE=null;
+
+// ---------- Démarrage ----------
+(async()=>{
+  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[])]);
+  ZONE=Z;COM=C;SHOPS=S;
+  // Données des commerces
+  grpT=CATS.map(()=>[]);const imgs=new Set();
+  shopsFC={type:'FeatureCollection',features:SHOPS.map(([la,ln,g,n,t])=>{
+    const k=g+'|'+t;if(!typN.has(k)){typN.set(k,0);grpT[g].push(k)}typN.set(k,typN.get(k)+1);
+    const ic='c'+g+'-'+glyphOf(g,t);imgs.add(ic);
+    return {type:'Feature',properties:{k,g,t,n:n||'',c:CATS[g][1],ic,r:PRIO[g]},geometry:{type:'Point',coordinates:[ln,la]}};
+  })};
+  grpT.forEach(a=>a.sort((x,y)=>typN.get(y)-typN.get(x)||typeFR(x.split('|')[1]).localeCompare(typeFR(y.split('|')[1]),'fr')));
+  counts=grpT.map(ks=>ks.reduce((s,k)=>s+typN.get(k),0));
+  imgPret=Promise.all([...imgs].map(async id=>{const [g,gl]=id.slice(1).split('-');IMG[id]=await icone(CATS[g][1],gl)}));
+  // Alertes
+  EV=EVS.filter(e=>e&&e.id).sort((a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement)));
+  JOUR=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');
   $('#nJour').textContent=JOUR.length||'';
-  const vis={sec:store.get('showSec',true),immo:store.get('showImmo',true)};
-  // Incidents : seulement dans l'onglet Alertes. Immobilier : seulement dans Résidentiel.
-  // En mode Alertes, seules les communes concernées par une alerte gardent leur point rouge.
-  const extraL=L.layerGroup();let extra=null;
-  const majEv=()=>{const a=mode==='ale';
-    if(!a){extraL.clearLayers();extra=null}
-    [[secL,false],[immoL,mode==='res'&&vis.immo],[jSec,a],[jImmo,false],[extraL,a]].forEach(([l,on])=>on?l.addTo(map):map.removeLayer(l));
-    const touchees=new Set(JOUR.map(e=>e.commune));if(extra)touchees.add(extra.commune);
-    comMk.forEach(([big,n,m])=>(!a||touchees.has(n))?m.addTo(map):map.removeLayer(m));
-    $('#tSec').hidden=true;$('#tImmo').hidden=mode!=='res';$('.chips').hidden=mode!=='res';
-    $('#tImmo').classList.toggle('off',!vis.immo);$('#nImmo').textContent=nI;
-    if(a)listeJour();
+  // Carte
+  const pts=Z.rings.flat();
+  B=new maplibregl.LngLatBounds([Math.min(...pts.map(p=>p[1])),Math.min(...pts.map(p=>p[0]))],[Math.max(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0]))]);
+  renderSheet();placer(det,false);
+  map=new maplibregl.Map({container:'map',style:await prepStyle(theme()),bounds:B,fitBoundsOptions:{padding:marges()},
+    attributionControl:false,maxPitch:60,fadeDuration:150,dragRotate:true,touchPitch:true,cooperativeGestures:false});
+  window._map=map;
+  map.addControl(new maplibregl.AttributionControl({compact:true}),'bottom-right');
+  map.once('idle',()=>{const a=document.querySelector('.maplibregl-ctrl-attrib');if(a){a.classList.remove('maplibregl-compact-show');a.removeAttribute('open')}});
+  const ext=1.2,dx=(B.getEast()-B.getWest())*ext,dy=(B.getNorth()-B.getSouth())*ext;
+  map.setMaxBounds([[B.getWest()-dx,B.getSouth()-dy],[B.getEast()+dx,B.getNorth()+dy]]);
+  const majMin=()=>{const c=map.cameraForBounds(B,{padding:marges()});if(c)map.setMinZoom(Math.max(0,c.zoom-.6))};
+  map.on('style.load',()=>{couches()});
+  map.once('load',majMin);
+  // Toucher un commerce → sa fiche
+  const tap=e=>{const f=e.features&&e.features[0];if(f)ouvrirShop(f)};
+  map.on('click','shops-ico',tap);
+  map.on('click',e=>{if(mode!=='com'||map.getZoom()<12)return;const r=12,fs=map.queryRenderedFeatures([[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],{layers:['shops-dot']});if(fs.length&&!map.queryRenderedFeatures(e.point,{layers:['shops-ico']}).length)ouvrirShop(fs[0])});
+  ['shops-ico'].forEach(l=>{map.on('mouseenter',l,()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave',l,()=>map.getCanvas().style.cursor='')});
+  // Boussole
+  const nord=()=>{const b=map.getBearing(),p=map.getPitch();$('#bNordG').hidden=Math.abs(b)<.5&&p<1;$('#bNord svg').style.transform='rotate('+(-b)+'deg)'};
+  map.on('rotate',nord);map.on('pitch',nord);
+  $('#bNord').onclick=()=>map.easeTo({bearing:0,pitch:0});
+  $('#bPlus').onclick=()=>map.zoomIn();$('#bMoins').onclick=()=>map.zoomOut();
+  $('#bFit').onclick=()=>recentrer();
+  $('#bFond').onclick=()=>{fond=fond==='sat'?'plan':'sat';store.set('fond2',fond);appliquerFond();toast(fond==='sat'?'Satellite':'Plan')};
+  $('#bMoi').onclick=()=>{
+    if(!navigator.geolocation){toast('Position indisponible');return}
+    navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.longitude,p.coords.latitude];
+      if(!moi){const d=document.createElement('div');d.className='me';moi=new maplibregl.Marker({element:d})}
+      moi.setLngLat(ll).addTo(map);
+      if(!B.contains(ll))toast('Vous êtes hors de la zone');
+      voir(ll,15);$('#bMoi').classList.add('act')},()=>toast('Position indisponible'),{enableHighAccuracy:true,timeout:10000});
   };
-  let jOuvert=true;
-  const listeJour=()=>{
-    const L3=JOUR;
-    if(!JOUR.length){legend.textContent='Aucune alerte aujourd\'hui pour le moment.';return}
-    legend.innerHTML='<details'+(jOuvert?' open':'')+'><summary>'+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+' aujourd\'hui · liste</summary>'
-      +'<div class="jour">'+L3.map(e=>{const [nom,col]=tInfo(e.type);return '<button class="jl" data-j="'+esc(e.id)+'"><i style="background:'+col+'">'+(CIBLES[e.cible]||['!'])[0]+'</i><div><b>'+esc(cibleTxt(e))+'</b><span>'+esc(nom)+' · '+esc(e.commune)+'</span></div></button>'}).join('')+'</div></details>';
-    const det=legend.querySelector('details');det.ontoggle=()=>jOuvert=det.open;
-    legend.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const m=jmk[b.dataset.j];if(!m)return;if(!paysage()){det.open=false}setTimeout(()=>{map.setView(m.getLatLng(),15);m.openPopup()},60)});
-  };
-  window._evMode=majEv;
-  $('#tImmo').onclick=()=>{vis.immo=!vis.immo;store.set('showImmo',vis.immo);majEv()};
-  majEv();
-  window._goto=id=>{const e=EV.find(x=>x.id===id),m=mk[id];if(!e||!m)return;show('carte');
-    let cible=m;
-    if(tInfo(e.type)[2]==='securite'){
-      // Incident : affiché dans l'onglet Alertes (ajouté temporairement s'il n'est pas du jour)
-      if(mode!=='ale')setMode('ale');
-      if(jmk[id])cible=jmk[id];else{extraL.clearLayers();extraL.addLayer(m);extra=e;majEv()}
-    }else{if(mode!=='res')setMode('res');if(!vis.immo){vis.immo=true;store.set('showImmo',true);majEv()}}
-    setTimeout(()=>{map.setView([e.lat,e.lng],15);cible.openPopup()},80)};
+  // Clair / sombre : on change le fond quand le téléphone change de thème
+  sombre.addEventListener('change',async()=>map.setStyle(await prepStyle(theme()),{diff:false}));
+  // Rotation de l'écran
+  let orient=paysage();
+  addEventListener('resize',()=>{const o=paysage();placer(det,false);if(o!==orient){orient=o;setTimeout(()=>{map.resize();majMin();recentrer(0)},150)}});
+  $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');$('#mAle').onclick=()=>setMode('ale');
+  window._goto=id=>{const e=EV.find(x=>x.id===id);if(!e)return;show('carte');setTimeout(()=>ouvrirEv(e),60)};
 
   renderList();renderBilan(BIL);majBadge();
   const last=EV[0];$('#maj').textContent=EV.length?EV.length+' alertes · dernière détection '+fmtD(last.date_detection||last.date_evenement):'Aucune alerte pour le moment';
 })();
 
-function popupHTML(e){
-  const [nom,col]=tInfo(e.type);
-  return '<span class="tag" style="background:'+col+'">'+esc(nom)+'</span> <b>'+esc(e.commune)+'</b><br><b>'+esc(e.titre)+'</b><br>'+(e.cible?'<span style="font-size:13px">'+CIBLES[e.cible]?.[0]+' '+esc(cibleTxt(e))+'</span><br>':'')+'<span style="color:#a9adb4;font-size:12px">'+esc(fmtD(e.date_evenement))+(e.precision?' · position : '+esc(e.precision):'')+'</span><p style="margin:6px 0">'+esc(e.resume)+'</p>'+srcHTML(e);
-}
+
 function srcHTML(e){return '<div class="src">'+(e.fiabilite?'<b>'+esc(e.fiabilite)+'</b> · ':'')+'Sources : '+(e.sources||[]).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.nom||'lien')+'</a>').join(', ')+'</div>'}
 
 // ---------- Alertes ----------

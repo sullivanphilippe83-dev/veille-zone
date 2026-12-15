@@ -1,8 +1,8 @@
 // Service worker : fonctionnement hors-ligne + réception des notifications
-const V = 'veille-v12';
+const V = 'veille-v13';
 const COQUILLE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png',
   'data/zone.json', 'data/communes.json', 'data/commerces.json',
-  'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
+  'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css', 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(COQUILLE)).then(() => self.skipWaiting()));
@@ -17,7 +17,7 @@ self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET') return;
   const frais = u.origin === self.location.origin;
-  const tuile = /arcgisonline\.com/.test(u.host);
+  const tuile = /arcgisonline\.com|openfreemap\.org/.test(u.host);
   if (tuile) return; // les fonds de carte passent directement
   if (frais) {
     // cache: 'no-cache' : on redemande toujours au serveur, sinon le navigateur peut resservir une vieille page pendant 10 min
