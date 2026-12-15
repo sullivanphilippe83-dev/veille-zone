@@ -69,5 +69,24 @@ Jamais de nom de victime, de suspect ni de témoin, jamais de numéro de rue pr�
 }
 ```
 
-## Notification
-Titre : `<Type> – <Commune>` ; texte : le titre de l'événement. Champ `id` = id de l'événement.
+## Notification (ntfy)
+Une notification par **nouvelle** alerte (pas pour une simple source ajoutée à une alerte existante), envoyée **après** le `git push` réussi.
+L'adresse du canal ntfy (`https://ntfy.sh/<canal>`) est donnée dans le prompt de la routine : ne jamais l'écrire dans un fichier du dépôt (il est public).
+Envoi en JSON (gère les accents) :
+```bash
+python3 - <<'PY'
+import json, urllib.request
+msg = {
+  "topic": "<canal>",
+  "title": "<Type> – <Commune>",          # ex. « Incendie – La Crau »
+  "message": "<titre de l'événement>",
+  "tags": ["<emoji>"],                     # fire, house, lock, rotating_light, car
+  "priority": 4,
+  "click": "https://sullivanphilippe83-dev.github.io/veille-zone/#alerte=<id>"
+}
+req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), headers={"Content-Type": "application/json"})
+print(urllib.request.urlopen(req, timeout=20).status)
+PY
+```
+Emoji (`tags`) : incendie → `fire`, cambriolage / tentative → `lock`, home-jacking → `car`, squat → `house`, agression → `rotating_light`.
+Si l'envoi échoue, le signaler dans le résumé final (l'alerte reste publiée).

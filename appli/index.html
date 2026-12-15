@@ -632,6 +632,9 @@ let ZONE=null;
   addEventListener('resize',()=>{const o=paysage();placer(det,false);if(o!==orient){orient=o;setTimeout(()=>{map.resize();majMin();recentrer(0)},150)}});
   $('#mCom').onclick=()=>setMode('com');$('#mRes').onclick=()=>setMode('res');$('#mAle').onclick=()=>setMode('ale');
   window._goto=id=>{const e=EV.find(x=>x.id===id);if(!e)return;show('carte');setTimeout(()=>ouvrirEv(e),60)};
+  // Lien d'une notification : …/#alerte=<id> ouvre directement l'alerte sur la carte
+  const ouvrirLien=()=>{const m=location.hash.match(/^#alerte=(.+)$/);if(!m)return;const id=decodeURIComponent(m[1]);history.replaceState(null,'',location.pathname);map.loaded()?window._goto(id):map.once('load',()=>window._goto(id))};
+  ouvrirLien();addEventListener('hashchange',ouvrirLien);
 
   renderList();renderBilan(BIL);majBadge();
   const last=EV[0];$('#maj').textContent=EV.length?EV.length+' alertes · dernière détection '+fmtD(last.date_detection||last.date_evenement):'Aucune alerte pour le moment';
