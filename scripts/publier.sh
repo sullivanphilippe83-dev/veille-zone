@@ -13,6 +13,10 @@ for f in "$@"; do
     python3 scripts/verifier.py "$f" || { echo "ÉCHEC : le contrôle qualité a trouvé des ERREURS (voir ci-dessus). Corrige-les puis relance."; exit 1; };;
   esac
 done
+# Le classement des secteurs à prospecter suit toujours les dernières données
+case " $* " in *evenements.json*)
+  python3 scripts/prospection.py -q && set -- "$@" appli/data/prospection.json || echo "ATTENTION : classement de prospection non recalculé";;
+esac
 git add -- "$@"
 if git diff --cached --quiet; then echo "Rien à publier (aucun changement)."; exit 0; fi
 git commit -m "$msg" || { echo "ÉCHEC : commit impossible"; exit 1; }

@@ -148,7 +148,17 @@ h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacin
 .meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mute);align-items:center}
 .card p{margin:6px 0;font-size:15px;color:var(--ink2)}
 .card .act{display:flex;gap:8px;margin-top:8px}
-.card .act button{background:var(--fill);border-radius:9px;padding:8px 12px;font-size:14px;font-weight:600;color:var(--acc);min-height:36px}
+.card .act button,.card .act a.btn{background:var(--fill);border-radius:9px;padding:8px 12px;font-size:14px;font-weight:600;color:var(--acc);min-height:36px;text-decoration:none;display:inline-flex;align-items:center}
+.place ul.raisons{margin:8px 0;padding-left:18px;font-size:15px}.place ul.raisons li{margin:3px 0}
+.pcard .rk{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:#fff;background:var(--acc)}
+.pcard .hd{display:flex;gap:10px;align-items:flex-start}
+.pcard .hd div{flex:1;min-width:0}
+.pcard ul{margin:6px 0 4px;padding-left:18px;font-size:15px;color:var(--ink2)}
+.pcard ul li{margin:2px 0}
+.pcard .cs{font-size:14px;color:var(--mute);margin:4px 0}
+.ptag{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px;color:#fff}
+.ptag.haute{background:#ff3b30}.ptag.moyenne{background:#ff9f0a}.ptag.basse{background:#8e8e93}
+.ptag.seg{background:var(--fill);color:var(--ink2)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
 .kpi{background:var(--card);border-radius:13px;padding:12px}
 .kpi b{display:block;font-size:28px;line-height:1.1}
@@ -223,12 +233,23 @@ h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacin
   </div>
 </section>
 
+<section id="v-prospect" class="view">
+  <div class="wrap">
+    <h1>Prospection</h1>
+    <p class="sub" id="pMaj"></p>
+    <div class="filters" id="pFilt"><button data-f="tout" class="on">Tout</button><button data-f="résidentiel">Résidentiel</button><button data-f="professionnel">Professionnel</button></div>
+    <div id="pList"></div>
+    <p class="note">Classement recalculé à chaque nouvelle donnée : faits récents (les plus proches comptent plus), fiabilité des sources, résidences livrées ou à livrer, commerces exposés autour des faits. On vise les quartiers et les commerces voisins, jamais le logement d'une victime.</p>
+  </div>
+</section>
+
 <section id="v-bilan" class="view">
   <div class="wrap bilan" id="bilan"></div>
 </section>
 
 <nav class="blur">
   <button data-v="carte" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>Carte</button>
+  <button data-v="prospect"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Prospection</button>
   <button data-v="alertes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>Alertes<span class="badge" id="badge"></span></button>
   <button data-v="bilan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Bilan du jour</button>
 </nav>
@@ -420,7 +441,32 @@ const recentrer=(dur=700)=>map.fitBounds(B,{padding:marges(),duration:dur});
 // ---------- Contenu de la feuille ----------
 const lienItin=(lat,lng)=>estIOS?'https://maps.apple.com/?daddr='+lat+','+lng:'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng;
 const prochCommune=(lat,lng)=>{let b=null,d=1e9;COM.forEach(([n,la,ln])=>{const x=(la-lat)**2+((ln-lng)*.73)**2;if(x<d){d=x;b=n}});return b};
-let JOURNAL=[];
+let JOURNAL=[],PROS={secteurs:[]},pFiltre=store.get('pFiltre','tout');
+// ---------- Prospection : secteurs classés par scripts/prospection.py ----------
+const NOMSEG={'résidentiel':'Résidentiel','professionnel':'Professionnel','mixte':'Résidentiel + pro'};
+function renderProspect(){
+  const L=$('#pList');if(!L)return;
+  const g=PROS.genere?new Date(PROS.genere):null;
+  $('#pMaj').textContent=g&&!isNaN(g)?'Classement mis à jour le '+g.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+' à '+g.getHours()+' h '+String(g.getMinutes()).padStart(2,'0'):'';
+  document.querySelectorAll('#pFilt button').forEach(b=>b.classList.toggle('on',b.dataset.f===pFiltre));
+  const S=PROS.secteurs.filter(s=>pFiltre==='tout'||s.segment===pFiltre||s.segment==='mixte');
+  L.innerHTML=S.length?S.map(s=>'<div class="card pcard"><div class="hd"><span class="rk">'+s.rang+'</span><div><h3>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+'</h3>'
+    +'<div class="meta"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span><span class="ptag seg">'+esc(NOMSEG[s.segment]||s.segment)+'</span>'+(s.precis===false?'<span>secteur : toute la commune</span>':'')+'</div></div></div>'
+    +'<ul>'+s.raisons.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>'
+    +(s.conseils||[]).map(c=>'<p class="cs">→ '+esc(c)+'</p>').join('')
+    +'<div class="act"><button data-p="'+s.rang+'">Voir sur la carte'+(s.nb_commerces&&s.segment!=='résidentiel'?' · '+s.nb_commerces+' commerces':'')+'</button><a class="btn" href="'+lienItin(s.lat,s.lng)+'" target="_blank" rel="noopener">Itinéraire</a></div></div>').join('')
+    :'<div class="empty">Aucun secteur à prospecter pour le moment.</div>';
+  L.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>ouvrirSecteur(PROS.secteurs.find(s=>s.rang==+b.dataset.p)));
+}
+document.querySelectorAll('#pFilt button').forEach(b=>b.onclick=()=>{pFiltre=b.dataset.f;store.set('pFiltre',pFiltre);renderProspect()});
+function ouvrirSecteur(s){
+  if(!s)return;show('carte');
+  const pro=s.segment!=='résidentiel'&&s.commerces&&s.commerces.length;
+  setMode(pro?'com':'res',true);
+  fiche={kind:'sect',s};
+  setTimeout(()=>{if(!map)return;selection([s.lng,s.lat]);map.setLayoutProperty('sel-ring','visibility','visible');renderSheet();ouvrirFeuille();voir([s.lng,s.lat],pro?16:14.5)},60);
+}
+
 // Dernier passage d'un agent : rassure (point vert) ou signale un retard (orange)
 function veilleHTML(ag){
   const j=JOURNAL.find(x=>x.agent===ag);const nom=ag==='securite'?'sécurité':'immobilier';
@@ -495,10 +541,19 @@ function lierAle(){lierLignes();$('#toutes').onclick=e=>{e.preventDefault();show
 
 function ficheHTML(){
   const x='<button class="close" aria-label="Fermer">✕</button>';
+  if(fiche.kind==='sect'){const s=fiche.s;
+    return '<div class="place">'+x+'<h2>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+'</h2><div class="st"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span> n° '+s.rang+' · '+esc(NOMSEG[s.segment]||s.segment)+'</div>'
+      +'<div class="acts"><a href="'+lienItin(s.lat,s.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
+      +'<ul class="raisons">'+s.raisons.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>'+(s.conseils||[]).map(c=>'<p>→ '+esc(c)+'</p>').join('')
+      +(s.evenements||[]).map(id=>EV.find(e=>e.id===id)).filter(Boolean).map(e=>'<div class="group">'+ligneEv(e)+'</div>').join('')
+      +(s.commerces&&s.commerces.length?'<div class="sec-t">Commerces à visiter'+(s.nb_commerces>s.commerces.length?' · les '+s.commerces.length+' premiers sur '+s.nb_commerces:'')+'</div><div class="group">'
+        +s.commerces.map((c,i)=>'<button class="rowi" data-c="'+i+'"><span class="ico" style="background:'+CATS[c[2]][1]+'">'+svgG(glyphOf(c[2],c[4]),2.2)+'</span><span class="tx"><b>'+esc(c[3]||typeFR(c[4]))+'</b><span>'+esc(typeFR(c[4]))+' · '+c[5]+' m</span></span></button>').join('')+'</div>':'')
+      +'</div>';
+  }
   if(fiche.kind==='shop'){const p=fiche.p,[lng,lat]=fiche.ll;
     return '<div class="place">'+x+'<h2>'+esc(p.n||'Commerce sans nom')+'</h2><div class="st">'+esc(typeFR(p.t))+' · près de '+esc(prochCommune(lat,lng))+'</div>'
       +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
-      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>Source : OpenStreetMap</span></span></div></div></div>';
+      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>Source : OpenStreetMap</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
   }
   const e=fiche.e,[nom,col]=tInfo(e.type);
   return '<div class="place">'+x+'<h2>'+esc(e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
@@ -508,6 +563,12 @@ function ficheHTML(){
 }
 function lierFiche(){
   body.querySelector('.close').onclick=fermerFiche;
+  if(fiche.kind==='sect'){const s=fiche.s;
+    body.querySelector('[data-zoom]').onclick=()=>voir([s.lng,s.lat],16.5);
+    body.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const c=s.commerces[+b.dataset.c];if(mode!=='com')setMode('com',true);
+      ouvrirShop({properties:{n:c[3],t:c[4],g:c[2]},geometry:{coordinates:[c[1],c[0]]}});fiche.retour=s;renderSheet()});
+    lierLignes();return}
+  const rt=body.querySelector('[data-retour]');if(rt)rt.onclick=e=>{e.preventDefault();const s=fiche.retour;fiche={kind:'sect',s};selection([s.lng,s.lat]);renderSheet();voir([s.lng,s.lat],16)};
   const ll=fiche.kind==='shop'?fiche.ll:[fiche.e.lng,fiche.e.lat];
   body.querySelector('[data-zoom]').onclick=()=>voir(ll,17);
   lierLignes();
@@ -630,7 +691,7 @@ let ZONE=null;
 
 // ---------- Démarrage ----------
 (async()=>{
-  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]})]);
+  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]}),getJSON('data/prospection.json',{secteurs:[]}).then(p=>{PROS=p&&Array.isArray(p.secteurs)?p:{secteurs:[]};renderProspect()})]);
   ZONE=Z;COM=C;SHOPS=S;
   // Données des commerces
   grpT=CATS.map(()=>[]);const imgs=new Set();

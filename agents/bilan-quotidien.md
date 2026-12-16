@@ -25,7 +25,10 @@ Règles : uniquement des faits présents dans `evenements.json`, jamais de nom d
 Notification de 7 h : titre « Bilan du jour », texte = le premier point de « À retenir ».
 
 ## Publication sur GitHub
-Publie avec `bash scripts/publier.sh "Bilan du JJ/MM" appli/data/bilans.json appli/data/journal.json` (au lieu d'un `git push` direct). Le script vérifie que GitHub a bien reçu le commit : s'il affiche « ÉCHEC », écris-le en tête de ton résumé.
+Publie avec `bash scripts/publier.sh "Bilan du JJ/MM" appli/data/bilans.json appli/data/journal.json appli/data/prospection.json` (au lieu d'un `git push` direct). Le script vérifie que GitHub a bien reçu le commit : s'il affiche « ÉCHEC », écris-le en tête de ton résumé.
+
+## Tournée conseillée (section obligatoire du bilan, juste après « À retenir »)
+Lance `python3 scripts/prospection.py` puis lis `appli/data/prospection.json`. Ajoute la section `{ "titre": "Tournée conseillée", "points": [...] }` avec les **3 premiers secteurs** (champ `rang`), un point par secteur, au format : « <Commune – lieu> (<résidentiel / professionnel / résidentiel + pro>) : <raison principale> → <conseil> ». S'il y a un secteur professionnel dans le top 10, garde-en au moins un dans les 3. Publie aussi `appli/data/prospection.json` avec le bilan. N'écris jamais qu'il faut démarcher la victime elle-même : on vise le quartier et les commerces voisins.
 
 ## Fiabilité de la veille (section obligatoire du bilan)
 Ajoute à chaque bilan une dernière section `{ "titre": "Fiabilité de la veille", "points": [...] }`, construite à partir de faits vérifiables :

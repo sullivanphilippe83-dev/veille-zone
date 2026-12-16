@@ -1,0 +1,252 @@
+{
+ "genere": "2026-12-16T09:32:37+01:00",
+ "secteurs": [
+  {
+   "commune": "Brignoles",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.4065,
+   "lng": 6.0614,
+   "segment": "résidentiel",
+   "score": 10.5,
+   "raisons": [
+    "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-brignoles-31-lots"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 1,
+   "priorite": "haute"
+  },
+  {
+   "commune": "La Ciotat",
+   "lieu": "avenue Fernand Gassion",
+   "precis": true,
+   "lat": 43.1798,
+   "lng": 5.6058,
+   "segment": "résidentiel",
+   "score": 8.3,
+   "raisons": [
+    "« Cap Méditerranée » – programme neuf, livraison 31/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-ciotat-cap-mediterranee"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 2,
+   "priorite": "haute"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1021,
+   "lng": 5.8811,
+   "segment": "résidentiel",
+   "score": 6.1,
+   "raisons": [
+    "« Sanha » – en vente, livraison 15/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-seyne-sanha"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 3,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Solliès-Pont",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1929,
+   "lng": 6.0422,
+   "segment": "résidentiel",
+   "score": 5.8,
+   "raisons": [
+    "« Cœur Village » – programme neuf, livraison 31/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-sollies-pont-coeur-village"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 4,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Carcès",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.4764,
+   "lng": 6.182,
+   "segment": "résidentiel",
+   "score": 5.6,
+   "raisons": [
+    "« Les Bastides Ensoleillées » – livrée, 11 logements, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-carces-les-bastides-ensoleillees"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 5,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Crau",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1478,
+   "lng": 6.073,
+   "segment": "résidentiel",
+   "score": 3.6,
+   "raisons": [
+    "« Le Jardin des Pourpres » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-crau-jardin-des-pourpres"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 6,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Hyères",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1197,
+   "lng": 6.1301,
+   "segment": "résidentiel",
+   "score": 3.6,
+   "raisons": [
+    "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-hyeres-clos-des-palmiers"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 7,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.0933,
+   "lng": 5.8393,
+   "segment": "résidentiel",
+   "score": 3.6,
+   "raisons": [
+    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-six-fours-terrasses-du-fort"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 8,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Crau",
+   "lieu": "avenue de la 1re Division Française Libre",
+   "precis": true,
+   "lat": 43.14904,
+   "lng": 6.06982,
+   "segment": "résidentiel",
+   "score": 2.5,
+   "raisons": [
+    "1 incendie visant des logements (12/12)"
+   ],
+   "conseils": [
+    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents."
+   ],
+   "evenements": [
+    "sec-2026-12-12-la-crau-incendie-1"
+   ],
+   "commerces": [
+    [
+     43.14763,
+     6.07006,
+     4,
+     "BNP Paribas",
+     "bank",
+     158
+    ],
+    [
+     43.14901,
+     6.07279,
+     0,
+     "Les 2 Frères: Boucherie fine, Charcuterie et Traiteur",
+     "supermarket",
+     241
+    ],
+    [
+     43.14769,
+     6.07016,
+     4,
+     "Garage Sartori",
+     "car_repair",
+     153
+    ],
+    [
+     43.14766,
+     6.07044,
+     1,
+     "Absolu",
+     "restaurant",
+     161
+    ],
+    [
+     43.1476,
+     6.06867,
+     3,
+     "Tendance",
+     "hairdresser",
+     185
+    ],
+    [
+     43.14883,
+     6.0725,
+     3,
+     "Aprecial",
+     "hairdresser",
+     219
+    ]
+   ],
+   "nb_commerces": 6,
+   "rang": 9,
+   "priorite": "basse"
+  }
+ ]
+}
