@@ -81,8 +81,8 @@ def main():
     for d, nom, t, lien, touchees, desc in res:
         quand = d.astimezone(timezone(timedelta(hours=1))).strftime("%d/%m %H:%M") if d else "?"
         print(f"\n- [{quand}] {nom} — {t}\n  Communes : {', '.join(touchees)}\n  {lien}\n  {desc}")
-    if echecs:
-        print("\nFlux en échec : " + ", ".join(echecs))
+    lus = [n for n in FLUX if n not in echecs]
+    print("\nPour le journal : --lus \"" + ",".join(lus) + "\" --echecs \"" + ",".join(echecs) + "\"")
 
 try:
     main()

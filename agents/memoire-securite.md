@@ -3,6 +3,7 @@
 Leçons apprises au fil des passages. Lue au début de chaque passage, mise à jour à la fin (120 lignes max).
 
 ## Sources
+- 2026-12-16 : le flux RSS de Var-Matin (nicematin.com/var/rss) a marché le matin puis répond 406 (refus des robots) l'après-midi. Ne pas chercher à contourner ; s'il échoue 3 passages de suite, le retirer de scripts/flux.py.
 - 2026-12-16 : `python3 scripts/flux.py securite` est la meilleure entrée : flux RSS d'ici Provence, France 3 Var, Var Actu, Presse Agence, actu.fr et Var-Matin.
 - 2026-12-16 : Var Actu et France 3 Var publient vite et donnent souvent le quartier ou la rue. Les communiqués des pompiers (SDIS 83) sont repris par Var Actu.
 - 2026-12-16 : la page faits-divers d'ici Provence (`/theme/faits-divers`) répond 404 : passer par les flux RSS.
