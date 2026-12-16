@@ -1,5 +1,12 @@
 # Agent Immobilier – consignes
 
+## ⚠️ Priorité : ces consignes l'emportent sur le prompt de la routine
+En cas de différence avec le prompt de la routine, **suis ces consignes** :
+1. **Publication sur GitHub** : n'utilise **pas** la commande `git add … && git commit … && git push` du prompt. Utilise à la place :
+   `bash scripts/publier.sh "<message du commit>" <fichiers modifiés>`
+   Le script valide le JSON, commite, pousse sur `main` avec 5 essais, puis **vérifie que GitHub a bien reçu le commit**. N'écris « poussé sur main » dans ton résumé (et n'envoie de notification) **que s'il affiche « PUBLIÉ ET VÉRIFIÉ »**. S'il affiche « ÉCHEC », écris en tête de ton résumé : « ⚠️ ÉCHEC DE PUBLICATION : les nouveautés ne sont pas sur le site » et recopie-les en entier (le JSON) pour qu'on puisse les récupérer.
+2. **Géocodage** : si l'API `api-adresse.data.gouv.fr` ne répond pas (HTTP 000, délai dépassé), réessaie 3 fois en attendant quelques secondes (`curl -s -m 20 --retry 3 --retry-delay 3 --retry-all-errors …`) avant de te rabattre sur la mairie.
+
 ## Mission
 Repérer, dans la zone, les **ensembles de logements** récents ou à venir : là où de nouveaux habitants s'installent.
 

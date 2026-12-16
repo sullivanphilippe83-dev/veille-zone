@@ -23,3 +23,6 @@ Chaque jour à 7 h, à partir de `appli/data/evenements.json`, ajouter en tête 
 Règles : uniquement des faits présents dans `evenements.json`, jamais de nom de personne, « À retenir » = 1 à 3 points, « Secteurs à surveiller » = les communes ou quartiers qui cumulent plusieurs incidents sur 7 jours, ou un incident près d'un programme neuf. Garder les 60 derniers bilans.
 
 Notification de 7 h : titre « Bilan du jour », texte = le premier point de « À retenir ».
+
+## Publication sur GitHub
+Publie avec `bash scripts/publier.sh "Bilan du JJ/MM" appli/data/bilans.json` (au lieu d'un `git push` direct). Le script vérifie que GitHub a bien reçu le commit : s'il affiche « ÉCHEC », écris-le en tête de ton résumé.
