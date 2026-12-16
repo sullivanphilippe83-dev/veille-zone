@@ -1,228 +1,255 @@
 [
-  {
-    "id": "immo-la-ciotat-cap-mediterranee",
-    "agent": "immobilier",
-    "type": "programme-neuf",
-    "cible": "residence",
-    "cible_nom": "Cap Méditerranée",
-    "titre": "Programme « Cap Méditerranée » – appartements neufs (Bouygues Immobilier)",
-    "resume": "Programme d'appartements neufs de Bouygues Immobilier, 915 avenue Fernand Gassion à La Ciotat. Étape : chantier en cours, commercialisation ouverte (T3 à T5, de 299 000 à 990 000 € selon les annonces). Livraison annoncée au 4e trimestre 2026. Nombre de logements non précisé dans les sources.",
-    "commune": "La Ciotat",
-    "lieu": "avenue Fernand Gassion",
-    "lat": 43.1798,
-    "lng": 5.6058,
-    "precision": "rue",
-    "date_evenement": "2026-12-31",
-    "date_detection": "2026-12-16",
-    "sources": [
-      {
-        "nom": "Bouygues Immobilier – Cap Méditerranée La Ciotat",
-        "url": "https://www.bouygues-immobilier.com/programme-neuf-la-ciotat/ref/5743"
-      },
-      {
-        "nom": "Plan Immobilier – Cap Méditerranée",
-        "url": "https://www.plan-immobilier.fr/immobilier-neuf/la-ciotat-13600/cap-mediterranee/1018409"
-      }
-    ],
-    "fiabilite": "confirmé"
-  },
-  {
-    "id": "immo-carces-les-bastides-ensoleillees",
-    "agent": "immobilier",
-    "type": "livraison",
-    "cible": "residence",
-    "cible_nom": "Les Bastides Ensoleillées",
-    "titre": "Résidence « Les Bastides Ensoleillées » – 11 appartements livrés",
-    "resume": "Résidence de 11 appartements (T2 à T4, à partir de 198 000 €), promoteur Daprom Immobilier, à Carcès. Livraison annoncée au 2e trimestre 2026, désormais proposée en livraison immédiate. Adresse exacte à confirmer.",
-    "commune": "Carcès",
-    "lieu": "centre-ville",
-    "lat": 43.4764,
-    "lng": 6.182,
-    "precision": "commune",
-    "date_evenement": "2026-06-30",
-    "date_detection": "2026-12-16",
-    "sources": [
-      {
-        "nom": "SeLoger Neuf – Carcès, livraison immédiate",
-        "url": "https://www.selogerneuf.com/immobilier/neuf/immo-carces-83/bien-programme/livraison-immediate/"
-      },
-      {
-        "nom": "Le Site Immo – programmes neufs Carcès",
-        "url": "https://www.lesiteimmo.com/neuf/programme/carces-83570"
-      }
-    ],
-    "fiabilite": "probable"
-  },
-  {
-    "id": "sec-2026-12-12-la-crau-incendie-1",
-    "agent": "securite",
-    "type": "incendie",
-    "cible": "residence",
-    "cible_nom": "Immeuble d'habitation",
-    "titre": "Incendie dans un immeuble d'habitation, avenue de la 1re DFL",
-    "resume": "Samedi vers 23 h 15, un feu s'est déclaré dans un appartement d'un immeuble de trois étages. Deux blessés graves, 42 résidents évacués, une cinquantaine de pompiers engagés. Origine inconnue à ce stade.",
-    "commune": "La Crau",
-    "lieu": "avenue de la 1re Division Française Libre",
-    "lat": 43.14904,
-    "lng": 6.06982,
-    "precision": "rue",
-    "date_evenement": "2026-12-12",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "ICI Provence",
-        "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/la-crau/incendie-42-personnes-evacuees-et-deux-blesses-graves-a-la-crau-var-4485677"
-      },
-      {
-        "nom": "France 3",
-        "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/la-crau-un-incendie-dans-un-immeuble-fait-deux-blesses-graves-42-residents-evacues-3465467.html"
-      },
-      {
-        "nom": "Presse Agence",
-        "url": "https://presseagence.fr/la-crau-violent-incendie-dans-un-immeuble-dhabitation-deux-blesses-graves-et-quarante-deux-residents-evacues/"
-      },
-      {
-        "nom": "Var Actu",
-        "url": "https://www.varactu.fr/deux-blesses-graves-et-42-habitants-evacues-apres-un-incendie-dans-un-immeuble-a-la-crau/"
-      }
-    ],
-    "fiabilite": "confirmé"
-  },
-  {
-    "id": "immo-la-crau-jardin-des-pourpres",
-    "agent": "immobilier",
-    "type": "programme-neuf",
-    "cible": "residence",
-    "cible_nom": "Le Jardin des Pourpres",
-    "titre": "Résidence « Le Jardin des Pourpres » – appartements neufs",
-    "resume": "Programme d'appartements neufs au centre de La Crau, annoncé à partir de 216 000 €, livraison annoncée au 2e trimestre 2026 : résidence probablement livrée ou en cours de livraison. Adresse exacte à confirmer auprès du promoteur.",
-    "commune": "La Crau",
-    "lieu": "centre-ville",
-    "lat": 43.1478,
-    "lng": 6.073,
-    "precision": "commune",
-    "date_evenement": "2026-06-30",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "Immoneuf – La Crau",
-        "url": "https://www.immoneuf.com/programme/immobilier-neuf/la-crau-83260-g40954"
-      },
-      {
-        "nom": "Figaro Immoneuf – La Crau",
-        "url": "https://www.explorimmoneuf.com/programme/immobilier-la+crau-83-promoteur-1"
-      }
-    ],
-    "fiabilite": "probable"
-  },
-  {
-    "id": "immo-hyeres-clos-des-palmiers",
-    "agent": "immobilier",
-    "type": "programme-neuf",
-    "cible": "residence",
-    "cible_nom": "Le Clos des Palmiers",
-    "titre": "Résidence « Le Clos des Palmiers »",
-    "resume": "Programme neuf à Hyères, livraison annoncée au 2e trimestre 2026 : résidence récemment livrée ou en cours de livraison. Nombre de logements et adresse à confirmer.",
-    "commune": "Hyères",
-    "lat": 43.1197,
-    "lng": 6.1301,
-    "precision": "commune",
-    "date_evenement": "2026-06-30",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "Programmes neufs Var (agrégateur)",
-        "url": "https://www.immoneuf.com/programme/immobilier-neuf/var-83-g447/terrasse/6"
-      }
-    ],
-    "fiabilite": "probable"
-  },
-  {
-    "id": "immo-six-fours-terrasses-du-fort",
-    "agent": "immobilier",
-    "type": "programme-neuf",
-    "cible": "residence",
-    "cible_nom": "Les Terrasses du Fort",
-    "titre": "Résidence « Les Terrasses du Fort »",
-    "resume": "Appartements neufs à partir de 321 800 €, livraison annoncée au 2e trimestre 2026 : résidence récemment livrée ou en cours de livraison. Adresse à confirmer.",
-    "commune": "Six-Fours-les-Plages",
-    "lat": 43.0933,
-    "lng": 5.8393,
-    "precision": "commune",
-    "date_evenement": "2026-06-30",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "Programmes neufs Var (agrégateur)",
-        "url": "https://www.hagnere-patrimoine.fr/programmes-immobilier-neuf/var"
-      }
-    ],
-    "fiabilite": "probable"
-  },
-  {
-    "id": "immo-sollies-pont-coeur-village",
-    "agent": "immobilier",
-    "type": "programme-neuf",
-    "cible": "residence",
-    "cible_nom": "Cœur Village",
-    "titre": "Programme « Cœur Village »",
-    "resume": "Programme neuf au cœur de Solliès-Pont ; livraison annoncée au 4e trimestre 2026 selon un site (2e trimestre selon un autre) : livraison imminente ou récente, à vérifier.",
-    "commune": "Solliès-Pont",
-    "lat": 43.1929,
-    "lng": 6.0422,
-    "precision": "commune",
-    "date_evenement": "2026-12-31",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "Programmes neufs Var (agrégateur)",
-        "url": "https://www.plan-immobilier.fr/immobilier-neuf/paca/var"
-      }
-    ],
-    "fiabilite": "probable"
-  },
-  {
-    "id": "immo-la-seyne-sanha",
-    "agent": "immobilier",
-    "type": "mise-en-vente",
-    "cible": "residence",
-    "cible_nom": "Sanha",
-    "titre": "Résidence « Sanha » – du T2 au T4 en vente",
-    "resume": "Programme en commercialisation, du T2 au T4, à partir de 164 000 à 182 200 € selon les sites ; livraison annoncée au 4e trimestre 2027.",
-    "commune": "La Seyne-sur-Mer",
-    "lat": 43.1021,
-    "lng": 5.8811,
-    "precision": "commune",
-    "date_evenement": "2026-12-15",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "Figaro Immoneuf – La Seyne",
-        "url": "https://www.explorimmoneuf.com/programme/immobilier-la+seyne+sur+mer-83-promoteur-1"
-      }
-    ],
-    "fiabilite": "probable"
-  },
-  {
-    "id": "immo-brignoles-31-lots",
-    "agent": "immobilier",
-    "type": "lotissement",
-    "cible": "residence",
-    "cible_nom": "Ensemble neuf de 31 logements",
-    "titre": "Ensemble neuf de 31 logements en vente",
-    "resume": "Programme de 31 lots d'habitation proposé à la vente à Brignoles. Nom, adresse et calendrier à confirmer auprès de la mairie ou du vendeur.",
-    "commune": "Brignoles",
-    "lat": 43.4065,
-    "lng": 6.0614,
-    "precision": "commune",
-    "date_evenement": "2026-12-15",
-    "date_detection": "2026-12-15",
-    "sources": [
-      {
-        "nom": "Capifrance",
-        "url": "https://www.capifrance.fr/en/realestate/sale/development/brignoles/new-real-estate-development-of-31-units-in-brignoles-83170/466345"
-      }
-    ],
-    "fiabilite": "probable"
-  }
+ {
+  "id": "sec-2026-12-16-hyeres-incendie-1",
+  "agent": "securite",
+  "type": "incendie",
+  "cible": "residence",
+  "cible_nom": "Immeuble d'habitation (commerces au rez-de-chaussée)",
+  "titre": "Incendie dans un immeuble d'habitation traverse du Béal à Hyères, occupants évacués",
+  "resume": "Un feu s'est déclaré au premier étage d'un immeuble de trois étages dont le rez-de-chaussée abrite des commerces. Vingt sapeurs-pompiers du Var sont intervenus dès 12h33 ; tous les occupants ont été évacués, aucun blessé signalé à la publication.",
+  "commune": "Hyères",
+  "lieu": "traverse du Béal",
+  "lat": 43.120722,
+  "lng": 6.128299,
+  "precision": "rue",
+  "date_evenement": "2026-12-16",
+  "date_detection": "2026-12-16T15:20:00+01:00",
+  "sources": [
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/un-incendie-se-declare-dans-un-immeuble-a-hyeres-tous-les-occupants-evacues/"
+   },
+   {
+    "nom": "Presse Agence",
+    "url": "https://presseagence.fr/hyeres-vingt-sapeurs-pompiers-mobilises-sur-un-incendie-dimmeuble-traverse-du-beal/"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-la-ciotat-cap-mediterranee",
+  "agent": "immobilier",
+  "type": "programme-neuf",
+  "cible": "residence",
+  "cible_nom": "Cap Méditerranée",
+  "titre": "Programme « Cap Méditerranée » – appartements neufs (Bouygues Immobilier)",
+  "resume": "Programme d'appartements neufs de Bouygues Immobilier, 915 avenue Fernand Gassion à La Ciotat. Étape : chantier en cours, commercialisation ouverte (T3 à T5, de 299 000 à 990 000 € selon les annonces). Livraison annoncée au 4e trimestre 2026. Nombre de logements non précisé dans les sources.",
+  "commune": "La Ciotat",
+  "lieu": "avenue Fernand Gassion",
+  "lat": 43.1798,
+  "lng": 5.6058,
+  "precision": "rue",
+  "date_evenement": "2026-12-31",
+  "date_detection": "2026-12-16",
+  "sources": [
+   {
+    "nom": "Bouygues Immobilier – Cap Méditerranée La Ciotat",
+    "url": "https://www.bouygues-immobilier.com/programme-neuf-la-ciotat/ref/5743"
+   },
+   {
+    "nom": "Plan Immobilier – Cap Méditerranée",
+    "url": "https://www.plan-immobilier.fr/immobilier-neuf/la-ciotat-13600/cap-mediterranee/1018409"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-carces-les-bastides-ensoleillees",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Bastides Ensoleillées",
+  "titre": "Résidence « Les Bastides Ensoleillées » – 11 appartements livrés",
+  "resume": "Résidence de 11 appartements (T2 à T4, à partir de 198 000 €), promoteur Daprom Immobilier, à Carcès. Livraison annoncée au 2e trimestre 2026, désormais proposée en livraison immédiate. Adresse exacte à confirmer.",
+  "commune": "Carcès",
+  "lieu": "centre-ville",
+  "lat": 43.4764,
+  "lng": 6.182,
+  "precision": "commune",
+  "date_evenement": "2026-06-30",
+  "date_detection": "2026-12-16",
+  "sources": [
+   {
+    "nom": "SeLoger Neuf – Carcès, livraison immédiate",
+    "url": "https://www.selogerneuf.com/immobilier/neuf/immo-carces-83/bien-programme/livraison-immediate/"
+   },
+   {
+    "nom": "Le Site Immo – programmes neufs Carcès",
+    "url": "https://www.lesiteimmo.com/neuf/programme/carces-83570"
+   }
+  ],
+  "fiabilite": "probable"
+ },
+ {
+  "id": "sec-2026-12-12-la-crau-incendie-1",
+  "agent": "securite",
+  "type": "incendie",
+  "cible": "residence",
+  "cible_nom": "Immeuble d'habitation",
+  "titre": "Incendie dans un immeuble d'habitation, avenue de la 1re DFL",
+  "resume": "Samedi vers 23 h 15, un feu s'est déclaré dans un appartement d'un immeuble de trois étages. Deux blessés graves, 42 résidents évacués, une cinquantaine de pompiers engagés. Origine inconnue à ce stade.",
+  "commune": "La Crau",
+  "lieu": "avenue de la 1re Division Française Libre",
+  "lat": 43.14904,
+  "lng": 6.06982,
+  "precision": "rue",
+  "date_evenement": "2026-12-12",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "ICI Provence",
+    "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/la-crau/incendie-42-personnes-evacuees-et-deux-blesses-graves-a-la-crau-var-4485677"
+   },
+   {
+    "nom": "France 3",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/la-crau-un-incendie-dans-un-immeuble-fait-deux-blesses-graves-42-residents-evacues-3465467.html"
+   },
+   {
+    "nom": "Presse Agence",
+    "url": "https://presseagence.fr/la-crau-violent-incendie-dans-un-immeuble-dhabitation-deux-blesses-graves-et-quarante-deux-residents-evacues/"
+   },
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/deux-blesses-graves-et-42-habitants-evacues-apres-un-incendie-dans-un-immeuble-a-la-crau/"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-la-crau-jardin-des-pourpres",
+  "agent": "immobilier",
+  "type": "programme-neuf",
+  "cible": "residence",
+  "cible_nom": "Le Jardin des Pourpres",
+  "titre": "Résidence « Le Jardin des Pourpres » – appartements neufs",
+  "resume": "Programme d'appartements neufs au centre de La Crau, annoncé à partir de 216 000 €, livraison annoncée au 2e trimestre 2026 : résidence probablement livrée ou en cours de livraison. Adresse exacte à confirmer auprès du promoteur.",
+  "commune": "La Crau",
+  "lieu": "centre-ville",
+  "lat": 43.1478,
+  "lng": 6.073,
+  "precision": "commune",
+  "date_evenement": "2026-06-30",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "Immoneuf – La Crau",
+    "url": "https://www.immoneuf.com/programme/immobilier-neuf/la-crau-83260-g40954"
+   },
+   {
+    "nom": "Figaro Immoneuf – La Crau",
+    "url": "https://www.explorimmoneuf.com/programme/immobilier-la+crau-83-promoteur-1"
+   }
+  ],
+  "fiabilite": "probable"
+ },
+ {
+  "id": "immo-hyeres-clos-des-palmiers",
+  "agent": "immobilier",
+  "type": "programme-neuf",
+  "cible": "residence",
+  "cible_nom": "Le Clos des Palmiers",
+  "titre": "Résidence « Le Clos des Palmiers »",
+  "resume": "Programme neuf à Hyères, livraison annoncée au 2e trimestre 2026 : résidence récemment livrée ou en cours de livraison. Nombre de logements et adresse à confirmer.",
+  "commune": "Hyères",
+  "lat": 43.1197,
+  "lng": 6.1301,
+  "precision": "commune",
+  "date_evenement": "2026-06-30",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "Programmes neufs Var (agrégateur)",
+    "url": "https://www.immoneuf.com/programme/immobilier-neuf/var-83-g447/terrasse/6"
+   }
+  ],
+  "fiabilite": "probable"
+ },
+ {
+  "id": "immo-six-fours-terrasses-du-fort",
+  "agent": "immobilier",
+  "type": "programme-neuf",
+  "cible": "residence",
+  "cible_nom": "Les Terrasses du Fort",
+  "titre": "Résidence « Les Terrasses du Fort »",
+  "resume": "Appartements neufs à partir de 321 800 €, livraison annoncée au 2e trimestre 2026 : résidence récemment livrée ou en cours de livraison. Adresse à confirmer.",
+  "commune": "Six-Fours-les-Plages",
+  "lat": 43.0933,
+  "lng": 5.8393,
+  "precision": "commune",
+  "date_evenement": "2026-06-30",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "Programmes neufs Var (agrégateur)",
+    "url": "https://www.hagnere-patrimoine.fr/programmes-immobilier-neuf/var"
+   }
+  ],
+  "fiabilite": "probable"
+ },
+ {
+  "id": "immo-sollies-pont-coeur-village",
+  "agent": "immobilier",
+  "type": "programme-neuf",
+  "cible": "residence",
+  "cible_nom": "Cœur Village",
+  "titre": "Programme « Cœur Village »",
+  "resume": "Programme neuf au cœur de Solliès-Pont ; livraison annoncée au 4e trimestre 2026 selon un site (2e trimestre selon un autre) : livraison imminente ou récente, à vérifier.",
+  "commune": "Solliès-Pont",
+  "lat": 43.1929,
+  "lng": 6.0422,
+  "precision": "commune",
+  "date_evenement": "2026-12-31",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "Programmes neufs Var (agrégateur)",
+    "url": "https://www.plan-immobilier.fr/immobilier-neuf/paca/var"
+   }
+  ],
+  "fiabilite": "probable"
+ },
+ {
+  "id": "immo-la-seyne-sanha",
+  "agent": "immobilier",
+  "type": "mise-en-vente",
+  "cible": "residence",
+  "cible_nom": "Sanha",
+  "titre": "Résidence « Sanha » – du T2 au T4 en vente",
+  "resume": "Programme en commercialisation, du T2 au T4, à partir de 164 000 à 182 200 € selon les sites ; livraison annoncée au 4e trimestre 2027.",
+  "commune": "La Seyne-sur-Mer",
+  "lat": 43.1021,
+  "lng": 5.8811,
+  "precision": "commune",
+  "date_evenement": "2026-12-15",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "Figaro Immoneuf – La Seyne",
+    "url": "https://www.explorimmoneuf.com/programme/immobilier-la+seyne+sur+mer-83-promoteur-1"
+   }
+  ],
+  "fiabilite": "probable"
+ },
+ {
+  "id": "immo-brignoles-31-lots",
+  "agent": "immobilier",
+  "type": "lotissement",
+  "cible": "residence",
+  "cible_nom": "Ensemble neuf de 31 logements",
+  "titre": "Ensemble neuf de 31 logements en vente",
+  "resume": "Programme de 31 lots d'habitation proposé à la vente à Brignoles. Nom, adresse et calendrier à confirmer auprès de la mairie ou du vendeur.",
+  "commune": "Brignoles",
+  "lat": 43.4065,
+  "lng": 6.0614,
+  "precision": "commune",
+  "date_evenement": "2026-12-15",
+  "date_detection": "2026-12-15",
+  "sources": [
+   {
+    "nom": "Capifrance",
+    "url": "https://www.capifrance.fr/en/realestate/sale/development/brignoles/new-real-estate-development-of-31-units-in-brignoles-83170/466345"
+   }
+  ],
+  "fiabilite": "probable"
+ }
 ]

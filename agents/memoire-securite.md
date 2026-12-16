@@ -24,3 +24,5 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 
 ## Sites à faire autoriser
 - (aucun pour l'instant)
+
+- 2026-12-16 (passage 15h) : Var Actu + Presse Agence recoupent bien les incendies d'immeuble (Hyères, traverse du Béal). Géocodage « traverse du Béal 83400 Hyères » + citycode OK. Toulon « hommes armés » du 18/11 revu : toujours trop ancien.

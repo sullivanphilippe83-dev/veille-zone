@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T12:05:28+01:00",
+ "genere": "2026-12-16T15:05:47+01:00",
  "secteurs": [
   {
    "commune": "Brignoles",
@@ -178,6 +178,349 @@
    "priorite": "moyenne"
   },
   {
+   "commune": "Hyères",
+   "lieu": "traverse du Béal",
+   "precis": true,
+   "lat": 43.12072,
+   "lng": 6.1283,
+   "segment": "résidentiel",
+   "score": 3.0,
+   "raisons": [
+    "1 incendie visant des logements (16/12)"
+   ],
+   "conseils": [
+    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents."
+   ],
+   "evenements": [
+    "sec-2026-12-16-hyeres-incendie-1"
+   ],
+   "commerces": [
+    [
+     43.12078,
+     6.12856,
+     0,
+     "Eyraud & Fils",
+     "butcher",
+     22
+    ],
+    [
+     43.12034,
+     6.12844,
+     5,
+     "Tabac Le Celtique",
+     "newsagent",
+     44
+    ],
+    [
+     43.12043,
+     6.12872,
+     2,
+     "Pharmacie du Portalet",
+     "pharmacy",
+     47
+    ],
+    [
+     43.12038,
+     6.12786,
+     3,
+     "Hélène D.",
+     "jewelry",
+     52
+    ],
+    [
+     43.12022,
+     6.12865,
+     2,
+     "Alain Afflelou",
+     "optician",
+     62
+    ],
+    [
+     43.12057,
+     6.12905,
+     0,
+     "Boucherie des Porches",
+     "butcher",
+     63
+    ],
+    [
+     43.1213,
+     6.1287,
+     5,
+     "",
+     "newsagent",
+     72
+    ],
+    [
+     43.12011,
+     6.12866,
+     5,
+     "Vapostore",
+     "e-cigarette",
+     74
+    ],
+    [
+     43.12034,
+     6.12909,
+     4,
+     "Crédit Agricole",
+     "bank",
+     77
+    ],
+    [
+     43.12054,
+     6.12927,
+     4,
+     "Recyclos",
+     "bicycle",
+     81
+    ],
+    [
+     43.12032,
+     6.12739,
+     2,
+     "Amplifon",
+     "hearing_aids",
+     86
+    ],
+    [
+     43.11998,
+     6.12869,
+     4,
+     "Crédit Mutuel",
+     "bank",
+     88
+    ],
+    [
+     43.12136,
+     6.12895,
+     0,
+     "Spar",
+     "supermarket",
+     89
+    ],
+    [
+     43.11992,
+     6.12845,
+     2,
+     "Atol",
+     "optician",
+     90
+    ],
+    [
+     43.12035,
+     6.12718,
+     0,
+     "Épicerie Napoléon",
+     "convenience",
+     100
+    ],
+    [
+     43.12163,
+     6.12859,
+     0,
+     "Lou Boulanger",
+     "bakery",
+     104
+    ],
+    [
+     43.11976,
+     6.12845,
+     3,
+     "Anne Daury",
+     "jewelry",
+     107
+    ],
+    [
+     43.12101,
+     6.12963,
+     3,
+     "Joia",
+     "jewelry",
+     113
+    ],
+    [
+     43.11969,
+     6.12807,
+     4,
+     "BNP Paribas",
+     "bank",
+     116
+    ],
+    [
+     43.11961,
+     6.12866,
+     4,
+     "Société Marseillaise de Crédit",
+     "bank",
+     127
+    ],
+    [
+     43.12088,
+     6.12987,
+     0,
+     "Cave Massillon",
+     "alcohol",
+     129
+    ],
+    [
+     43.11981,
+     6.12934,
+     4,
+     "Save",
+     "mobile_phone",
+     132
+    ],
+    [
+     43.11954,
+     6.12866,
+     2,
+     "Optic 2000",
+     "optician",
+     134
+    ],
+    [
+     43.11986,
+     6.12953,
+     4,
+     "Société Générale",
+     "bank",
+     138
+    ],
+    [
+     43.11958,
+     6.1275,
+     4,
+     "Casden",
+     "bank",
+     142
+    ],
+    [
+     43.11946,
+     6.12867,
+     0,
+     "Nicolas",
+     "alcohol",
+     143
+    ],
+    [
+     43.12049,
+     6.13004,
+     3,
+     "Agnès Scherman Création",
+     "jewelry",
+     144
+    ],
+    [
+     43.12074,
+     6.13023,
+     2,
+     "Pharmacie Centrale",
+     "pharmacy",
+     157
+    ],
+    [
+     43.12061,
+     6.13024,
+     2,
+     "Pharmacie Thermale et Centrale",
+     "pharmacy",
+     158
+    ],
+    [
+     43.12083,
+     6.13029,
+     0,
+     "Utile",
+     "convenience",
+     162
+    ],
+    [
+     43.12079,
+     6.13043,
+     0,
+     "Stéphane Blanchard",
+     "butcher",
+     173
+    ],
+    [
+     43.12053,
+     6.13044,
+     2,
+     "Vision Plus",
+     "optician",
+     175
+    ],
+    [
+     43.11914,
+     6.12842,
+     4,
+     "HSBC",
+     "bank",
+     176
+    ],
+    [
+     43.12064,
+     6.13057,
+     2,
+     "Optique Lafayette",
+     "optician",
+     184
+    ],
+    [
+     43.11904,
+     6.12902,
+     0,
+     "La Mie Câline",
+     "bakery",
+     196
+    ],
+    [
+     43.12001,
+     6.12606,
+     5,
+     "Tabac des Palmiers",
+     "tobacco",
+     198
+    ],
+    [
+     43.12058,
+     6.1308,
+     2,
+     "Pharmacie Massillon",
+     "pharmacy",
+     204
+    ],
+    [
+     43.11881,
+     6.12795,
+     0,
+     "Carrefour City",
+     "convenience",
+     214
+    ],
+    [
+     43.11876,
+     6.12877,
+     2,
+     "Audition Conseil",
+     "hearing_aids",
+     221
+    ],
+    [
+     43.12064,
+     6.13108,
+     1,
+     "La Caravelle",
+     "tobacco",
+     226
+    ]
+   ],
+   "nb_commerces": 281,
+   "rang": 9,
+   "priorite": "basse"
+  },
+  {
    "commune": "La Crau",
    "lieu": "avenue de la 1re Division Française Libre",
    "precis": true,
@@ -245,7 +588,7 @@
     ]
    ],
    "nb_commerces": 6,
-   "rang": 9,
+   "rang": 10,
    "priorite": "basse"
   }
  ]

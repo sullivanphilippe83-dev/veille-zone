@@ -1,6 +1,27 @@
 [
  {
   "agent": "securite",
+  "date": "2026-12-16T15:05:47+01:00",
+  "nouveaux": 1,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [
+   "Var-Matin"
+  ],
+  "note": "1 incendie d'immeuble à Hyères ajouté ; braquage Toulon du 18/11 ignoré (ancien)"
+ },
+ {
+  "agent": "securite",
   "date": "2026-12-16T12:05:28+01:00",
   "nouveaux": 0,
   "mises_a_jour": 0,
