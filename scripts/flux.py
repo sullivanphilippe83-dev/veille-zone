@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Lit les flux RSS de la presse locale et liste les articles récents qui parlent
+d'une commune de la zone. Usage :
+  python3 scripts/flux.py securite      (incidents, 48 h par défaut)
+  python3 scripts/flux.py immobilier    (logement, 7 jours par défaut)
+  python3 scripts/flux.py securite --heures 24
+"""
+import json, re, subprocess, sys, unicodedata, html
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+import xml.etree.ElementTree as ET
+
+FLUX = {
+    "ici Provence (à la une)": "https://www.ici.fr/rss/provence/a-la-une.xml",
+    "ici Provence (infos)": "https://www.ici.fr/rss/provence/rubrique/infos.xml",
+    "ici Provence (vie quotidienne)": "https://www.ici.fr/rss/provence/rubrique/vie-quotidienne.xml",
+    "ici Azur (infos)": "https://www.ici.fr/rss/azur/rubrique/infos.xml",
+    "France 3 Var": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/rss",
+    "France 3 Provence-Alpes": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/rss",
+    "Var Actu": "https://www.varactu.fr/feed/",
+    "Presse Agence": "https://presseagence.fr/feed/",
+}
+MOTS = {
+    "securite": r"cambriol|vol |vols |volé|braqu|agress|home.?jacking|car.?jacking|incendi|feu |pompier|squat|effraction|cambrioleur|vol à main|arm[eé]|interpell|gendarm|police|dégradation|vandal|explosion|rixe|tir |fusillade",
+    "immobilier": r"logement|résidence|lotissement|programme|immobili|promoteur|permis de construire|construction|chantier|livraison|bailleur|HLM|habitat|appartement|villas?\b|quartier neuf|ZAC|inaugur",
+}
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+
+def sans_accents(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
+
+def lire(url):
+    r = subprocess.run(["curl", "-sL", "-m", "25", "--retry", "2", "-A", UA, url], capture_output=True)
+    return r.stdout if r.returncode == 0 else None
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in MOTS else "securite"
+    heures = 48 if mode == "securite" else 24 * 7
+    if "--heures" in sys.argv:
+        heures = int(sys.argv[sys.argv.index("--heures") + 1])
+    communes = json.load(open("appli/data/zone.json"))["communes"]
+    # motif par commune (« Hyères » ou « Hyeres », « La Seyne » pour La Seyne-sur-Mer…)
+    motifs = []
+    for c in communes:
+        n = sans_accents(c).replace("-", "[- ]")
+        motifs.append((c, re.compile(r"\b" + n + r"\b")))
+        court = sans_accents(c).split("-sur-")[0].split("-les-")[0]
+        if court != sans_accents(c) and len(court) > 5:
+            motifs.append((c, re.compile(r"\b" + court.replace("-", "[- ]") + r"\b")))
+    mots = re.compile(MOTS[mode], re.I)
+    limite = datetime.now(timezone.utc) - timedelta(hours=heures)
+    vus, res, echecs = set(), [], []
+    for nom, url in FLUX.items():
+        data = lire(url)
+        try:
+            racine = ET.fromstring(data)
+        except Exception:
+            echecs.append(nom); continue
+        for it in racine.iter("item"):
+            t = html.unescape(it.findtext("title") or "").strip()
+            lien = (it.findtext("link") or "").strip()
+            desc = re.sub("<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+            try:
+                d = parsedate_to_datetime(it.findtext("pubDate"))
+            except Exception:
+                d = None
+            if d and d < limite:
+                continue
+            texte = sans_accents(t + " " + desc)
+            if not mots.search(t + " " + desc):
+                continue
+            touchees = sorted({c for c, m in motifs if m.search(texte)})
+            if not touchees or lien in vus:
+                continue
+            vus.add(lien)
+            res.append((d, nom, t, lien, touchees, " ".join(desc.split())[:250]))
+    res.sort(key=lambda x: x[0] or limite, reverse=True)
+    print(f"# {len(res)} article(s) {mode} sur les {heures} dernières heures dans la zone")
+    for d, nom, t, lien, touchees, desc in res:
+        quand = d.astimezone(timezone(timedelta(hours=1))).strftime("%d/%m %H:%M") if d else "?"
+        print(f"\n- [{quand}] {nom} — {t}\n  Communes : {', '.join(touchees)}\n  {lien}\n  {desc}")
+    if echecs:
+        print("\nFlux en échec : " + ", ".join(echecs))
+
+try:
+    main()
+except BrokenPipeError:
+    pass
