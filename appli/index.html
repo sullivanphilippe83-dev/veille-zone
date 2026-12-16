@@ -262,8 +262,9 @@ const typeFR=t=>{const p=String(t).split(';').map(x=>TFR[x]||x.replace(/_/g,' ')
 // Cible d'une alerte : commerce ou résidence, avec son nom si l'article le donne
 const CIBLES={commerce:['🏪','Commerce'],residence:['🏠','Résidence']};
 const cibleTxt=e=>{const c=CIBLES[e.cible];if(!c)return e.lieu||e.commune;return e.cible_nom||c[1]+(e.lieu?' · '+e.lieu:'')};
-const aujourdhui=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const duJour=e=>{const j=aujourdhui(),dd=String(e.date_detection||''),de=String(e.date_evenement||'');const loc=x=>x.length>10?(()=>{const t=new Date(x);return isNaN(t)?x.slice(0,10):t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')})():x;return loc(dd)===j||loc(de)===j};
+// Une alerte reste « récente » 24 h après sa détection (date seule = midi ce jour-là)
+const quand=x=>{x=String(x||'');if(!x)return NaN;return new Date(x.length===10?x+'T12:00:00':x).getTime()};
+const duJour=e=>{const t=quand(e.date_detection||e.date_evenement);return !isNaN(t)&&Date.now()-t<24*3600e3&&t-Date.now()<3600e3};
 const tInfo=t=>TYPES[t]||[t,'#ccc','securite'];
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
 
@@ -471,8 +472,8 @@ function resHTML(){
 }
 function lierRes(){$('#swImmo').onchange=e=>{vis.immo=e.target.checked;store.set('showImmo',vis.immo);majMarqueurs()};lierLignes()}
 function aleHTML(){
-  return (JOUR.length?'<div class="sec-t">Aujourd\'hui · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
-    :'<div class="empty">Aucune alerte aujourd\'hui pour le moment.</div>')
+  return (JOUR.length?'<div class="sec-t">Dernières 24 h · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
+    :'<div class="empty">Aucune alerte ces dernières 24 h.</div>')
     +'<p class="note">Seules les communes concernées gardent leur point rouge. <a href="#" id="toutes">Voir toutes les alertes</a></p>';
 }
 function lierAle(){lierLignes();$('#toutes').onclick=e=>{e.preventDefault();show('alertes')}}
@@ -628,8 +629,10 @@ let ZONE=null;
   imgPret=Promise.all([...imgs].map(async id=>{const [g,gl]=id.slice(1).split('-');IMG[id]=await icone(CATS[g][1],gl)}));
   // Alertes
   EV=EVS.filter(e=>e&&e.id).sort((a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement)));
-  JOUR=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');
-  $('#nJour').textContent=JOUR.length||'';
+  // Alertes des dernières 24 h, recalculées régulièrement (une alerte disparaît de l'onglet 24 h après sa détection)
+  const majJour=()=>{const n=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');const ch=n.length!==JOUR.length||n.some((e,i)=>e!==JOUR[i]);JOUR=n;$('#nJour').textContent=JOUR.length||'';
+    if(ch&&map){Object.values(mkAle).forEach(m=>m.remove());appliquerMode();if(mode==='ale'&&!fiche)renderSheet()}};
+  majJour();setInterval(majJour,60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)majJour()});
   // Carte
   const pts=Z.rings.flat();
   B=new maplibregl.LngLatBounds([Math.min(...pts.map(p=>p[1])),Math.min(...pts.map(p=>p[0]))],[Math.max(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0]))]);
