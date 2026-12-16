@@ -19,6 +19,7 @@ FLUX = {
     "France 3 Provence-Alpes": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/rss",
     "Var Actu": "https://www.varactu.fr/feed/",
     "Presse Agence": "https://presseagence.fr/feed/",
+    "actu.fr Provence-Alpes-Côte d'Azur": "https://actu.fr/provence-alpes-cote-d-azur/rss.xml",
 }
 MOTS = {
     "securite": r"cambriol|vol |vols |volé|braqu|agress|home.?jacking|car.?jacking|incendi|feu |pompier|squat|effraction|cambrioleur|vol à main|arm[eé]|interpell|gendarm|police|dégradation|vandal|explosion|rixe|tir |fusillade",
