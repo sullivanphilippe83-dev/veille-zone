@@ -159,6 +159,7 @@ h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacin
 .ptag{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px;color:#fff}
 .ptag.haute{background:#ff3b30}.ptag.moyenne{background:#ff9f0a}.ptag.basse{background:#8e8e93}
 .ptag.seg{background:var(--fill);color:var(--ink2)}
+.ticos{display:inline-flex;gap:4px;vertical-align:-5px;margin-left:6px}.tico{width:24px;height:24px;border-radius:50%;display:inline-grid;place-items:center;color:#fff}.tico svg{width:15px;height:15px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
 .kpi{background:var(--card);border-radius:13px;padding:12px}
 .kpi b{display:block;font-size:28px;line-height:1.1}
@@ -443,6 +444,9 @@ const lienItin=(lat,lng)=>estIOS?'https://maps.apple.com/?daddr='+lat+','+lng:'h
 const prochCommune=(lat,lng)=>{let b=null,d=1e9;COM.forEach(([n,la,ln])=>{const x=(la-lat)**2+((ln-lng)*.73)**2;if(x<d){d=x;b=n}});return b};
 let JOURNAL=[],PROS={secteurs:[]},pFiltre=store.get('pFiltre','tout');
 // ---------- Prospection : secteurs classés par scripts/prospection.py ----------
+// Pictos des types de faits d'un secteur (cambriolage, incendie, programme neuf…), comme sur la carte
+const icoTypes=s=>{const vus=new Set();return '<span class="ticos">'+(s.evenements||[]).map(id=>EV.find(e=>e.id===id)).filter(e=>e&&!vus.has(e.type)&&vus.add(e.type))
+  .map(e=>{const [nom,col]=tInfo(e.type);return '<span class="tico" style="background:'+col+'" title="'+esc(nom)+'" aria-label="'+esc(nom)+'">'+svgG(glyphEv(e),2.2)+'</span>'}).join('')+'</span>'};
 const NOMSEG={'résidentiel':'Résidentiel','professionnel':'Professionnel','mixte':'Résidentiel + pro'};
 function renderProspect(){
   const L=$('#pList');if(!L)return;
@@ -450,7 +454,7 @@ function renderProspect(){
   $('#pMaj').textContent=g&&!isNaN(g)?'Classement mis à jour le '+g.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+' à '+g.getHours()+' h '+String(g.getMinutes()).padStart(2,'0'):'';
   document.querySelectorAll('#pFilt button').forEach(b=>b.classList.toggle('on',b.dataset.f===pFiltre));
   const S=PROS.secteurs.filter(s=>pFiltre==='tout'||s.segment===pFiltre||s.segment==='mixte');
-  L.innerHTML=S.length?S.map(s=>'<div class="card pcard"><div class="hd"><span class="rk">'+s.rang+'</span><div><h3>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+'</h3>'
+  L.innerHTML=S.length?S.map(s=>'<div class="card pcard"><div class="hd"><span class="rk">'+s.rang+'</span><div><h3>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+icoTypes(s)+'</h3>'
     +'<div class="meta"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span><span class="ptag seg">'+esc(NOMSEG[s.segment]||s.segment)+'</span>'+(s.precis===false?'<span>secteur : toute la commune</span>':'')+'</div></div></div>'
     +'<ul>'+s.raisons.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>'
     +(s.conseils||[]).map(c=>'<p class="cs">→ '+esc(c)+'</p>').join('')
@@ -542,7 +546,7 @@ function lierAle(){lierLignes();$('#toutes').onclick=e=>{e.preventDefault();show
 function ficheHTML(){
   const x='<button class="close" aria-label="Fermer">✕</button>';
   if(fiche.kind==='sect'){const s=fiche.s;
-    return '<div class="place">'+x+'<h2>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+'</h2><div class="st"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span> n° '+s.rang+' · '+esc(NOMSEG[s.segment]||s.segment)+'</div>'
+    return '<div class="place">'+x+'<h2>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+icoTypes(s)+'</h2><div class="st"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span> n° '+s.rang+' · '+esc(NOMSEG[s.segment]||s.segment)+'</div>'
       +'<div class="acts"><a href="'+lienItin(s.lat,s.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
       +'<ul class="raisons">'+s.raisons.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>'+(s.conseils||[]).map(c=>'<p>→ '+esc(c)+'</p>').join('')
       +(s.evenements||[]).map(id=>EV.find(e=>e.id===id)).filter(Boolean).map(e=>'<div class="group">'+ligneEv(e)+'</div>').join('')
@@ -705,6 +709,7 @@ let ZONE=null;
   imgPret=Promise.all([...imgs].map(async id=>{const [g,gl]=id.slice(1).split('-');IMG[id]=await icone(CATS[g][1],gl)}));
   // Alertes
   EV=EVS.filter(e=>e&&e.id).sort((a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement)));
+  renderProspect();
   // Alertes des dernières 24 h, recalculées régulièrement (une alerte disparaît de l'onglet 24 h après sa détection)
   const majJour=()=>{const n=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');const ch=n.length!==JOUR.length||n.some((e,i)=>e!==JOUR[i]);JOUR=n;$('#nJour').textContent=JOUR.length||'';
     if(ch&&map){Object.values(mkAle).forEach(m=>m.remove());appliquerMode();if(mode==='ale'&&!fiche)renderSheet()}};
