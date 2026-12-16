@@ -13,6 +13,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - 2026-12-16 : les conventions de sécurité, bilans de délinquance et arrestations pour des faits anciens (> 7 jours) ne sont pas des alertes.
 - Saint-Raphaël, Fréjus, Draguignan et Marseille ne sont pas dans la zone (vérifier toujours dans `appli/data/zone.json`).
 
+- 2026-12-16 : Var Actu « deux hommes armés surgissent » (Toulon) : faits du 18/11, annoncés le 15/12 par la police après interpellation → trop ancien, pas d'alerte. Toujours lire la date des faits dans l'article, pas celle de publication.
+
 ## Géocodage
 - Toulon a 3 codes postaux (83000, 83100, 83200) : sans code dans l'article, n'en mettre aucun et filtrer avec `citycode=83137`.
 

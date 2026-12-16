@@ -1,4 +1,46 @@
 [
- {"agent": "securite", "date": "2026-12-16T09:05:30+01:00", "nouveaux": 0, "mises_a_jour": 0, "sources_lues": ["ici Provence", "France 3 Var", "Var Actu", "Presse Agence"], "sources_echec": ["TPBM"], "note": "Aucun nouvel incident ; incendie de bateaux à Hyères écarté (ni logement ni commerce)."},
- {"agent": "immobilier", "date": "2026-12-16T05:07:52+01:00", "nouveaux": 2, "mises_a_jour": 0, "sources_lues": ["recherche web"], "sources_echec": ["Cogedim", "Explorimmo", "API adresse"], "note": "La Ciotat (Cap Méditerranée) et Carcès (Les Bastides Ensoleillées) ; publication récupérée à la main."}
+ {
+  "agent": "securite",
+  "date": "2026-12-16T12:05:28+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "flux RSS (flux.py)",
+   "Var Actu",
+   "recherches web"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouvel incident logement/commerce dans les 48 h ; home-jacking de Toulon écarté (faits du 18/11)."
+ },
+ {
+  "agent": "securite",
+  "date": "2026-12-16T09:05:30+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence",
+   "France 3 Var",
+   "Var Actu",
+   "Presse Agence"
+  ],
+  "sources_echec": [
+   "TPBM"
+  ],
+  "note": "Aucun nouvel incident ; incendie de bateaux à Hyères écarté (ni logement ni commerce)."
+ },
+ {
+  "agent": "immobilier",
+  "date": "2026-12-16T05:07:52+01:00",
+  "nouveaux": 2,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "recherche web"
+  ],
+  "sources_echec": [
+   "Cogedim",
+   "Explorimmo",
+   "API adresse"
+  ],
+  "note": "La Ciotat (Cap Méditerranée) et Carcès (Les Bastides Ensoleillées) ; publication récupérée à la main."
+ }
 ]
