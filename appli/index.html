@@ -110,6 +110,7 @@ nav svg{width:25px;height:25px}
 .pills{display:flex;gap:8px;margin-top:10px}
 .pill{flex:1;background:var(--fill);border-radius:10px;padding:9px 6px;font-size:14px;font-weight:600;color:var(--acc)}
 .note{font-size:13px;color:var(--mute);margin:10px 4px 0}
+.veille{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin:2px 4px 8px}.veille i{flex:none;width:8px;height:8px;border-radius:50%;background:#34c759}.veille.retard i{background:#ff9f0a}.veille.retard{color:#ff9f0a}
 .empty{color:var(--mute);text-align:center;padding:26px 10px;font-size:15px}
 /* fiche d'un lieu */
 .place{position:relative}
@@ -419,6 +420,20 @@ const recentrer=(dur=700)=>map.fitBounds(B,{padding:marges(),duration:dur});
 // ---------- Contenu de la feuille ----------
 const lienItin=(lat,lng)=>estIOS?'https://maps.apple.com/?daddr='+lat+','+lng:'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng;
 const prochCommune=(lat,lng)=>{let b=null,d=1e9;COM.forEach(([n,la,ln])=>{const x=(la-lat)**2+((ln-lng)*.73)**2;if(x<d){d=x;b=n}});return b};
+let JOURNAL=[];
+// Dernier passage d'un agent : rassure (point vert) ou signale un retard (orange)
+function veilleHTML(ag){
+  const j=JOURNAL.find(x=>x.agent===ag);const nom=ag==='securite'?'sécurité':'immobilier';
+  if(!j)return '';
+  const t=new Date(j.date).getTime();if(isNaN(t))return '';
+  const h=(Date.now()-t)/36e5,now=new Date(),hr=now.getHours()+now.getMinutes()/60;
+  const retard=ag==='securite'?(hr>=6.5&&hr<22.5?h>3.6:h>10):h>26;
+  const d=new Date(t),auj=d.toDateString()===now.toDateString(),hier=new Date(now-864e5).toDateString()===d.toDateString();
+  const quand=(auj?"aujourd'hui":hier?'hier':'le '+d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+' à '+d.getHours()+' h '+String(d.getMinutes()).padStart(2,'0');
+  const n=(j.sources_lues||[]).length,e=(j.sources_echec||[]).length;
+  return '<div class="veille'+(retard?' retard':'')+'"><i></i><span>Veille '+nom+' : '+(retard?'en retard, dernier passage ':'dernier passage ')+quand
+    +(n?' · '+n+' source'+(n>1?'s':'')+' lue'+(n>1?'s':''):'')+(e?' · '+e+' en échec':'')+'</span></div>';
+}
 function renderSheet(){
   document.querySelectorAll('#sheetHead .seg button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
   if(fiche){body.innerHTML=ficheHTML();lierFiche();body.scrollTop=0;return}
@@ -466,13 +481,13 @@ function lierCom(){
 }
 function resHTML(){
   const IM=EV.filter(e=>tInfo(e.type)[2]==='immobilier'&&e.lat!=null);
-  return '<div class="group"><label class="rowi"><span class="ico" style="background:var(--immo)">'+svgG('maison',2.2)+'</span><span class="tx"><b>Immobilier</b><span>'+IM.length+' programme'+(IM.length>1?'s':'')+' sur la carte</span></span><input type="checkbox" class="sw" id="swImmo"'+(vis.immo?' checked':'')+'></label></div>'
+  return veilleHTML('immobilier')+'<div class="group"><label class="rowi"><span class="ico" style="background:var(--immo)">'+svgG('maison',2.2)+'</span><span class="tx"><b>Immobilier</b><span>'+IM.length+' programme'+(IM.length>1?'s':'')+' sur la carte</span></span><input type="checkbox" class="sw" id="swImmo"'+(vis.immo?' checked':'')+'></label></div>'
     +(IM.length?'<div class="sec-t">Programmes</div><div class="group">'+IM.map(ligneEv).join('')+'</div>':'')
     +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Zoomez pour voir leurs noms.</p>';
 }
 function lierRes(){$('#swImmo').onchange=e=>{vis.immo=e.target.checked;store.set('showImmo',vis.immo);majMarqueurs()};lierLignes()}
 function aleHTML(){
-  return (JOUR.length?'<div class="sec-t">Dernières 24 h · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
+  return veilleHTML('securite')+(JOUR.length?'<div class="sec-t">Dernières 24 h · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
     :'<div class="empty">Aucune alerte ces dernières 24 h.</div>')
     +'<p class="note">Seules les communes concernées gardent leur point rouge. <a href="#" id="toutes">Voir toutes les alertes</a></p>';
 }
@@ -615,7 +630,7 @@ let ZONE=null;
 
 // ---------- Démarrage ----------
 (async()=>{
-  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[])]);
+  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]})]);
   ZONE=Z;COM=C;SHOPS=S;
   // Données des commerces
   grpT=CATS.map(()=>[]);const imgs=new Set();
@@ -689,7 +704,7 @@ let ZONE=null;
 })();
 
 
-function srcHTML(e){return '<div class="src">'+(e.fiabilite?'<b>'+esc(e.fiabilite)+'</b> · ':'')+'Sources : '+(e.sources||[]).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.nom||'lien')+'</a>').join(', ')+'</div>'}
+function srcHTML(e){const md=e.maj?new Date(String(e.maj).length===10?e.maj+'T12:00:00':e.maj):null;return '<div class="src">'+(e.fiabilite?'<b>'+esc(e.fiabilite.charAt(0).toUpperCase()+e.fiabilite.slice(1))+'</b> · ':'')+(md&&!isNaN(md)?'mis à jour le '+md.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' · ':'')+'Sources : '+(e.sources||[]).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.nom||'lien')+'</a>').join(', ')+'</div>'}
 
 // ---------- Alertes ----------
 let filtre='tout';

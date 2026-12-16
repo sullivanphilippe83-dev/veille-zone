@@ -8,6 +8,11 @@ msg="$1"; shift
 for f in "$@"; do
   case "$f" in *.json) python3 -m json.tool "$f" >/dev/null || { echo "ÉCHEC : $f n'est pas un JSON valide"; exit 1; };; esac
 done
+for f in "$@"; do
+  case "$f" in */evenements.json)
+    python3 scripts/verifier.py "$f" || { echo "ÉCHEC : le contrôle qualité a trouvé des ERREURS (voir ci-dessus). Corrige-les puis relance."; exit 1; };;
+  esac
+done
 git add -- "$@"
 if git diff --cached --quiet; then echo "Rien à publier (aucun changement)."; exit 0; fi
 git commit -m "$msg" || { echo "ÉCHEC : commit impossible"; exit 1; }
