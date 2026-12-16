@@ -1,6 +1,27 @@
 [
  {
   "agent": "securite",
+  "date": "2026-12-16T21:05:25+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [
+   "Var-Matin"
+  ],
+  "note": "Aucun nouvel incident dans la zone sur les 48 dernières heures."
+ },
+ {
+  "agent": "securite",
   "date": "2026-12-16T18:05:31+01:00",
   "nouveaux": 0,
   "mises_a_jour": 0,
