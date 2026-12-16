@@ -18,3 +18,6 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 
 ## Requêtes utiles
 - « cambriolage <commune> », « braquage <commune> », « incendie appartement <commune> », « home-jacking Var ».
+
+## Sites à faire autoriser
+- (aucun pour l'instant)

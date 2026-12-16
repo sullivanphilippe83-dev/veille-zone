@@ -14,3 +14,6 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Programmes suivis (à compléter)
 - Cap Méditerranée (La Ciotat, Bouygues, 915 av. Fernand Gassion) : nombre de logements inconnu.
 - Les Bastides Ensoleillées (Carcès, Daprom) : adresse exacte inconnue.
+
+## Sites à faire autoriser
+- (aucun pour l'instant)
