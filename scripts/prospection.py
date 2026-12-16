@@ -26,6 +26,13 @@ TFR = {"tobacco": "Tabac", "jewelry": "Bijouterie", "pharmacy": "Pharmacie", "op
        "car_repair": "Garage", "car": "Concession auto", "computer": "Informatique", "watches": "Horlogerie", "florist": "Fleuriste",
        "shoes": "Chaussures", "pastry": "Pâtisserie", "deli": "Épicerie fine", "greengrocer": "Primeur", "hearing_aids": "Audioprothésiste",
        "medical_supply": "Matériel médical", "laundry": "Laverie", "travel_agency": "Agence de voyage", "gift": "Cadeaux", "books": "Librairie"}
+MEME_TYPE = {"tabac": {"tobacco", "newsagent", "e-cigarette"}, "presse": {"newsagent", "tobacco"}, "pharmac": {"pharmacy"},
+             "bijout": {"jewelry", "watches"}, "boulang": {"bakery", "pastry"}, "pâtiss": {"pastry", "bakery"},
+             "supérette": {"convenience"}, "superette": {"convenience"}, "épicerie": {"convenience", "deli"},
+             "supermarch": {"supermarket"}, "opticien": {"optician"}, "optique": {"optician"}, "téléphon": {"mobile_phone", "electronics"},
+             "station": {"gas", "convenience;gas"}, "banque": {"bank"}, "boucher": {"butcher"}, "cave": {"wine", "alcohol"},
+             "caviste": {"wine", "alcohol"}, "restaurant": {"restaurant", "fast_food"}, "bar": {"bar", "pub", "cafe"},
+             "coiffeur": {"hairdresser", "beauty"}, "garage": {"car_repair", "car"}, "fleur": {"florist"}}
 TYPE_FR = {"cambriolage": "cambriolage", "tentative": "tentative de cambriolage", "home-jacking": "home-jacking",
            "agression": "agression", "incendie": "incendie", "squat": "squat"}
 
@@ -122,7 +129,13 @@ for s in secteurs:
             d = km(s["lat"], s["lng"], la, ln)
             if d <= rayon:
                 voisins.append([la, ln, g, n or "", t, round(d * 1000), t in EXPOSES])
-        voisins.sort(key=lambda v: (not v[6], v[5]))
+        # même type que le commerce visé d'abord (ex. un tabac braqué → les autres tabacs du secteur), puis les plus exposés
+        memes = set()
+        for i in sec_pro:
+            cn = (i["e"].get("cible_nom") or "").lower()
+            for mot, types in MEME_TYPE.items():
+                if mot in cn: memes |= types
+        voisins.sort(key=lambda v: (v[4] not in memes, not v[6], v[5]))
         if sec_pro:
             nx = sum(1 for v in voisins if v[6])
             raisons.append(f"{len(voisins)} commerces à moins de 500 m, dont {nx} très exposés")
