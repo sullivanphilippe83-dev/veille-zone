@@ -30,3 +30,4 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - 2026-12-16 (passage 17h) : flux = rien de nouveau (Hyères immeuble déjà publié, Toulon braquage du 18/11 trop ancien). WebSearch générique ne renvoie que des bilans/archives : les flux RSS restent la meilleure source.
 - 2026-12-16 (passage 21h) : flux + 2 recherches web = rien de nouveau dans la zone ; la recherche web ne renvoie que des archives (Six-Fours mars 2026) ou d'autres départements.
 - 2026-12-17 (passage 6h) : flux (11 articles, tous déjà traités ou hors critères) + 3 recherches web = rien de nouveau ; la recherche « cambriolage Var <date> » renvoie des spoilers de série TV (Un si grand soleil) : l'éviter.
+- 2026-12-17 (passage 9h) : flux (La Garde tirs de police après refus d'obtempérer = pas logement/commerce, ignoré) + 3 recherches web = rien de nouveau ; les requêtes génériques renvoient brocantes/stats.
