@@ -1,6 +1,26 @@
 [
  {
   "agent": "securite",
+  "date": "2026-12-17T12:05:26+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucune nouvelle alerte : flux et recherches web sans cambriolage, braquage ou incendie neuf dans la zone."
+ },
+ {
+  "agent": "securite",
   "date": "2026-12-17T09:06:07+01:00",
   "nouveaux": 0,
   "mises_a_jour": 0,
