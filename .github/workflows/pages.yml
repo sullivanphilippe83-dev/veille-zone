@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths: ['appli/**', '.github/workflows/pages.yml']
   workflow_dispatch:
+  schedule:
+    # filet de sécurité : remet le site à jour 35 min après chaque passage des agents, même si une mise en ligne a échoué
+    - cron: '40 4,5,6,8,11,14,17,20 * * *'
 permissions:
   contents: read
   pages: write
@@ -16,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.d.outputs.page_url }}
+      url: ${{ steps.d.outputs.page_url || steps.d2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
@@ -24,4 +27,11 @@ jobs:
         with:
           path: appli
       - id: d
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # panne passagère de GitHub : on attend 1 min et on réessaie une fois
+      - if: steps.d.outcome == 'failure'
+        run: sleep 60
+      - id: d2
+        if: steps.d.outcome == 'failure'
         uses: actions/deploy-pages@v4
