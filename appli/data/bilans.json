@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-17",
+    "periode": "Du 16 décembre 7 h au 17 décembre 7 h",
+    "chiffres": [
+      {
+        "valeur": "1",
+        "label": "incendie d'habitation"
+      },
+      {
+        "valeur": "0",
+        "label": "cambriolage"
+      },
+      {
+        "valeur": "22",
+        "label": "éléments immobiliers repérés (20 permis, 1 programme neuf, 1 livraison)"
+      }
+    ],
+    "sections": [
+      {
+        "titre": "À retenir",
+        "points": [
+          "Hyères : incendie d'un immeuble d'habitation avec commerces au rez-de-chaussée, traverse du Béal ; occupants évacués, aucun blessé signalé.",
+          "Immobilier : 20 permis de construire accordés repérés (Solliès-Toucas 135 logements, La Garde-Freinet 99, La Seyne-sur-Mer 69, Six-Fours 80).",
+          "Aucun cambriolage nouveau sur la période."
+        ]
+      },
+      {
+        "titre": "Tournée conseillée",
+        "points": [
+          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée », livraison fin 2026, plus un permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+          "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la période → repérer le chantier et le promoteur, se présenter à la livraison."
+        ]
+      },
+      {
+        "titre": "Incidents",
+        "points": [
+          "Hyères – incendie d'un immeuble d'habitation, traverse du Béal, 20 pompiers mobilisés (Var Actu, Presse Agence)."
+        ]
+      },
+      {
+        "titre": "Immobilier",
+        "points": [
+          "20 permis de construire accordés (source Sitadel) : La Seyne-sur-Mer (5 permis, de 6 à 69 logements), La Ciotat (3), Six-Fours-les-Plages (2), Hyères (29 logements), Solliès-Toucas (135), La Garde-Freinet (99), Cuges-les-Pins (43), Aubagne (21), Brignoles (18), Le Beausset (14), Sainte-Maxime (24), Carqueiranne (11), Grimaud (10).",
+          "La Ciotat – « Cap Méditerranée » (Bouygues Immobilier), avenue Fernand Gassion, livraison annoncée T4 2026.",
+          "Carcès – « Les Bastides Ensoleillées », 11 appartements en livraison immédiate."
+        ]
+      },
+      {
+        "titre": "Secteurs à surveiller",
+        "points": [
+          "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
+          "La Crau : incendie d'immeuble avenue de la 1re DFL (15/12) à proximité du programme « Le Jardin des Pourpres ».",
+          "La Seyne-sur-Mer : cinq permis de construire accordés d'un coup (dont 69 logements rue Le Corbusier)."
+        ]
+      },
+      {
+        "titre": "Fiabilité de la veille",
+        "points": [
+          "Veille complète : 6 passages sécurité, 1 passage immobilier, aucune erreur de données (0 erreur, 15 points d'attention : positions à la mairie et alertes immobilières encore « probable »). Aucun site à faire autoriser."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "periode": "Du 15 décembre 7 h au 16 décembre 7 h",
     "chiffres": [

@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-17T07:07:26+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 17/12 : 1 incendie, 22 éléments immobiliers dont 20 permis ; veille complète."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-17T06:05:26+01:00",
   "nouveaux": 0,
