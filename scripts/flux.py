@@ -5,7 +5,7 @@ d'une commune de la zone. Usage :
   python3 scripts/flux.py immobilier    (logement, 7 jours par défaut)
   python3 scripts/flux.py securite --heures 24
 """
-import json, re, subprocess, sys, unicodedata, html
+import json, re, subprocess, sys, time, unicodedata, html
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
@@ -53,10 +53,13 @@ def main():
     limite = datetime.now(timezone.utc) - timedelta(hours=heures)
     vus, res, echecs = set(), [], []
     for nom, url in FLUX.items():
-        data = lire(url)
-        try:
-            racine = ET.fromstring(data)
-        except Exception:
+        racine = None
+        for essai in range(2):  # une seconde tentative 20 s plus tard (pannes passagères)
+            try:
+                racine = ET.fromstring(lire(url)); break
+            except Exception:
+                if essai == 0: time.sleep(20)
+        if racine is None:
             echecs.append(nom); continue
         for it in racine.iter("item"):
             t = html.unescape(it.findtext("title") or "").strip()
@@ -83,6 +86,20 @@ def main():
         print(f"\n- [{quand}] {nom} — {t}\n  Communes : {', '.join(touchees)}\n  {lien}\n  {desc}")
     lus = [n for n in FLUX if n not in echecs]
     print("\nPour le journal : --lus \"" + ",".join(lus) + "\" --echecs \"" + ",".join(echecs) + "\"")
+    # Sources en échec plusieurs passages de suite (d'après appli/data/journal.json + ce passage)
+    try:
+        import os
+        jp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "appli", "data", "journal.json")
+        hist = [e for e in json.load(open(jp, encoding="utf-8")) if e.get("agent") in ("securite", "immobilier")]
+        for nom in echecs:
+            n = 1
+            for e in hist:  # du plus récent au plus ancien
+                if nom in (e.get("sources_echec") or []): n += 1
+                elif nom in (e.get("sources_lues") or []): break
+            if n >= 3:
+                print(f"ALERTE : « {nom} » échoue depuis {n} passages de suite → retire-le de scripts/flux.py et note-le dans ta mémoire.")
+    except Exception:
+        pass
 
 try:
     main()

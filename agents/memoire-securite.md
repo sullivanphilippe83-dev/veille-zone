@@ -3,8 +3,9 @@
 Leçons apprises au fil des passages. Lue au début de chaque passage, mise à jour à la fin (120 lignes max).
 
 ## Sources
-- 2026-12-16 : le flux RSS de Var-Matin (nicematin.com/var/rss) a marché le matin puis répond 406 (refus des robots) l'après-midi. Ne pas chercher à contourner ; s'il échoue 3 passages de suite, le retirer de scripts/flux.py.
-- 2026-12-16 : `python3 scripts/flux.py securite` est la meilleure entrée : flux RSS d'ici Provence, France 3 Var, Var Actu, Presse Agence, actu.fr et Var-Matin.
+- 2026-12-16 : le flux RSS de Var-Matin (nicematin.com/var/rss) a marché le matin puis répond 406 (refus des robots) l'après-midi. Ne pas chercher à contourner (pas de changement d'identité du navigateur).
+- 2026-12-16 : `python3 scripts/flux.py securite` est la meilleure entrée : flux RSS d'ici Provence, France 3 Var, Var Actu, Presse Agence, Var-Matin (intermittent) et actu.fr.
+- 2026-12-17 : le flux Var-Matin est intermittent (406 à 15 h, 18 h, 21 h et 6 h, mais lu à 5 h et à 8 h) : on le garde, flux.py retente une fois après 20 s. Quand il échoue, passe par les extraits du moteur de recherche (WebSearch) et recoupe avec une autre source. flux.py affiche désormais une ligne « ALERTE » quand une source échoue 3 passages de suite : applique-la.
 - 2026-12-16 : Var Actu et France 3 Var publient vite et donnent souvent le quartier ou la rue. Les communiqués des pompiers (SDIS 83) sont repris par Var Actu.
 - 2026-12-16 : la page faits-divers d'ici Provence (`/theme/faits-divers`) répond 404 : passer par les flux RSS.
 - 2026-12-16 : TPBM (redirigé vers mesinfos.fr) et les pages de Var-Matin bloquent les robots : ne pas insister, Var-Matin est lu via son flux RSS.
