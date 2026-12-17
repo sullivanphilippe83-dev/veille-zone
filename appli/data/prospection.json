@@ -1,6 +1,30 @@
 {
- "genere": "2026-12-16T21:05:25+01:00",
+ "genere": "2026-12-17T05:10:19+01:00",
  "secteurs": [
+  {
+   "commune": "La Ciotat",
+   "lieu": "avenue Fernand Gassion",
+   "precis": true,
+   "lat": 43.18132,
+   "lng": 5.60857,
+   "segment": "résidentiel",
+   "score": 15.2,
+   "raisons": [
+    "« Cap Méditerranée » – programme neuf, livraison 31/12/2026",
+    "« Permis 33 logements – 53 Av Ernest Subilia » – permis accordé, 33 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-ciotat-cap-mediterranee",
+    "immo-permis-01302824B0057"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 1,
+   "priorite": "haute"
+  },
   {
    "commune": "Brignoles",
    "lieu": "",
@@ -20,30 +44,228 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 1,
+   "rang": 2,
    "priorite": "haute"
   },
   {
-   "commune": "La Ciotat",
-   "lieu": "avenue Fernand Gassion",
+   "commune": "Solliès-Toucas",
+   "lieu": "Route Rd 554",
    "precis": true,
-   "lat": 43.1798,
-   "lng": 5.6058,
+   "lat": 43.21454,
+   "lng": 6.02484,
    "segment": "résidentiel",
-   "score": 8.3,
+   "score": 10.0,
    "raisons": [
-    "« Cap Méditerranée » – programme neuf, livraison 31/12/2026"
+    "« Permis 135 logements – Route Rd 554 » – permis accordé, 135 logements"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-la-ciotat-cap-mediterranee"
+    "immo-permis-0831312500015"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 2,
+   "rang": 3,
    "priorite": "haute"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "Rue Le Corbusier",
+   "precis": true,
+   "lat": 43.11234,
+   "lng": 5.86464,
+   "segment": "résidentiel",
+   "score": 9.0,
+   "raisons": [
+    "« Permis 69 logements – 28 Rue Le Corbusier » – permis accordé, 69 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831262600025"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 4,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Garde-Freinet",
+   "lieu": "Chemin Du DaéBat",
+   "precis": true,
+   "lat": 43.3151,
+   "lng": 6.46939,
+   "segment": "résidentiel",
+   "score": 8.7,
+   "raisons": [
+    "« Permis 99 logements – 138 Chemin Du DaéBat » – permis accordé, 99 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0830632600006"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 5,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "Rocade Des Playes",
+   "precis": true,
+   "lat": 43.10082,
+   "lng": 5.82676,
+   "segment": "résidentiel",
+   "score": 8.5,
+   "raisons": [
+    "« Permis 80 logements – 451 Rocade Des Playes » – permis accordé, 80 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831292600039"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 6,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "Avenue Pierre Fraysse",
+   "precis": true,
+   "lat": 43.09882,
+   "lng": 5.88714,
+   "segment": "résidentiel",
+   "score": 7.3,
+   "raisons": [
+    "« Permis 50 logements – 31 Avenue Pierre Fraysse » – permis accordé, 50 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831262600023"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 7,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Cuges-les-Pins",
+   "lieu": "D8N Zac Des Vigneaux",
+   "precis": true,
+   "lat": 43.27325,
+   "lng": 5.69275,
+   "segment": "résidentiel",
+   "score": 7.3,
+   "raisons": [
+    "« Permis 43 logements – D8N Zac Des Vigneaux » – permis accordé, 43 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0130302600011"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 8,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Hyères",
+   "lieu": "Boulevard De La Marine",
+   "precis": true,
+   "lat": 43.08747,
+   "lng": 6.15688,
+   "segment": "résidentiel",
+   "score": 7.0,
+   "raisons": [
+    "« Permis 29 logements – Boulevard De La Marine » – permis accordé, 29 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0830692600084"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 9,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "Boulevard De La Corse Resistante",
+   "precis": true,
+   "lat": 43.09892,
+   "lng": 5.90211,
+   "segment": "résidentiel",
+   "score": 6.8,
+   "raisons": [
+    "« Permis 25 logements – 31 Boulevard De La Corse Resistante » – permis accordé, 25 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831262600043"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 10,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Ciotat",
+   "lieu": "Chemin De Roumagoua",
+   "precis": true,
+   "lat": 43.199,
+   "lng": 5.60651,
+   "segment": "résidentiel",
+   "score": 6.4,
+   "raisons": [
+    "« Permis 20 logements – 661 Chemin De Roumagoua » – permis accordé, 20 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0130282600062"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 11,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Aubagne",
+   "lieu": "Rue Tessala Caserne Vienot",
+   "precis": true,
+   "lat": 43.29549,
+   "lng": 5.55662,
+   "segment": "résidentiel",
+   "score": 6.2,
+   "raisons": [
+    "« Permis 21 logements – Rue Tessala Caserne Vienot » – permis accordé, 21 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0130052600049"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 12,
+   "priorite": "moyenne"
   },
   {
    "commune": "La Seyne-sur-Mer",
@@ -64,7 +286,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 3,
+   "rang": 13,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Sainte-Maxime",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.3101,
+   "lng": 6.6406,
+   "segment": "résidentiel",
+   "score": 6.0,
+   "raisons": [
+    "« Permis 24 logements – 55 Route Du Plan De La Tour FiguiaéRe Fere » – permis accordé, 24 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831152600014"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 14,
    "priorite": "moyenne"
   },
   {
@@ -86,7 +330,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 4,
+   "rang": 15,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Brignoles",
+   "lieu": "Avenue Des Martyrs De La Resistance",
+   "precis": true,
+   "lat": 43.41265,
+   "lng": 6.06853,
+   "segment": "résidentiel",
+   "score": 5.7,
+   "raisons": [
+    "« Permis 18 logements – Avenue Des Martyrs De La Resistance » – permis accordé, 18 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0830232600026"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 16,
    "priorite": "moyenne"
   },
   {
@@ -108,8 +374,162 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 5,
+   "rang": 17,
    "priorite": "moyenne"
+  },
+  {
+   "commune": "Carqueiranne",
+   "lieu": "Avenue Beau Rivage",
+   "precis": true,
+   "lat": 43.08981,
+   "lng": 6.08423,
+   "segment": "résidentiel",
+   "score": 4.9,
+   "raisons": [
+    "« Permis 11 logements – 29 Avenue Beau Rivage » – permis accordé, 11 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0830342600016"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 18,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Le Beausset",
+   "lieu": "Rue Alphonse Daudet",
+   "precis": true,
+   "lat": 43.19782,
+   "lng": 5.79862,
+   "segment": "résidentiel",
+   "score": 4.8,
+   "raisons": [
+    "« Permis 14 logements – Rue Alphonse Daudet » – permis accordé, 14 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-08301626T0022"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 19,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Ciotat",
+   "lieu": "Avenue Emile Ripert",
+   "precis": true,
+   "lat": 43.18878,
+   "lng": 5.61606,
+   "segment": "résidentiel",
+   "score": 4.3,
+   "raisons": [
+    "« Permis 8 logements – 689 Avenue Emile Ripert » – permis accordé, 8 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0130282600055"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 20,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Grimaud",
+   "lieu": "Chemin Des Vignaux",
+   "precis": true,
+   "lat": 43.26516,
+   "lng": 6.53417,
+   "segment": "résidentiel",
+   "score": 4.2,
+   "raisons": [
+    "« Permis 10 logements – 457 Chemin Des Vignaux » – permis accordé, 10 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0830682600048"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 21,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "Avenue Salvador Allende",
+   "precis": true,
+   "lat": 43.0881,
+   "lng": 5.88159,
+   "segment": "résidentiel",
+   "score": 4.0,
+   "raisons": [
+    "« Permis 8 logements – 190 Avenue Salvador Allende » – permis accordé, 8 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831262500090"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 22,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "Rue RaéPublique",
+   "precis": true,
+   "lat": 43.09257,
+   "lng": 5.83986,
+   "segment": "résidentiel",
+   "score": 3.8,
+   "raisons": [
+    "« Permis 5 logements – 69 Rue RaéPublique » – permis accordé, 5 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831292600047"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 23,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "Chemin De Carriere",
+   "precis": true,
+   "lat": 43.09025,
+   "lng": 5.85909,
+   "segment": "résidentiel",
+   "score": 3.7,
+   "raisons": [
+    "« Permis 6 logements – Chemin De Carriere » – permis accordé, 6 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831262600037"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 24,
+   "priorite": "basse"
   },
   {
    "commune": "La Crau",
@@ -130,8 +550,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 6,
-   "priorite": "moyenne"
+   "rang": 25,
+   "priorite": "basse"
   },
   {
    "commune": "Hyères",
@@ -152,8 +572,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 7,
-   "priorite": "moyenne"
+   "rang": 26,
+   "priorite": "basse"
   },
   {
    "commune": "Six-Fours-les-Plages",
@@ -174,8 +594,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 8,
-   "priorite": "moyenne"
+   "rang": 27,
+   "priorite": "basse"
   },
   {
    "commune": "Hyères",
@@ -184,7 +604,7 @@
    "lat": 43.12072,
    "lng": 6.1283,
    "segment": "résidentiel",
-   "score": 3.0,
+   "score": 2.9,
    "raisons": [
     "1 incendie visant des logements (16/12)"
    ],
@@ -517,7 +937,7 @@
     ]
    ],
    "nb_commerces": 281,
-   "rang": 9,
+   "rang": 28,
    "priorite": "basse"
   },
   {
@@ -527,7 +947,7 @@
    "lat": 43.14904,
    "lng": 6.06982,
    "segment": "résidentiel",
-   "score": 2.5,
+   "score": 2.3,
    "raisons": [
     "1 incendie visant des logements (12/12)"
    ],
@@ -588,7 +1008,7 @@
     ]
    ],
    "nb_commerces": 6,
-   "rang": 10,
+   "rang": 29,
    "priorite": "basse"
   }
  ]

@@ -8,6 +8,9 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - 2026-12-16 : Nexity répond normalement ; Cogedim et Bouygues Immobilier ont des pages programmes lisibles.
 - 2026-12-16 : les sites d'annonces donnent rarement l'adresse exacte : la chercher sur la page du promoteur ou dans Sitadel (même promoteur, même commune).
 
+## Sitadel
+- 2026-12-17 : 1er import de 20 permis (≥5 logements, août-oct 2026) en `immo-permis-<n° PC>`. Les accents des adresses Sitadel sont corrompus (« RaãÂPublique ») : corriger à la main. Ne pas mettre de n° de rue dans `lieu`. À rapprocher des programmes existants (ex. Cogedim La Seyne 69 logts, Bouygues Six-Fours 80 logts) pour trouver le nom commercial.
+
 ## Géocodage
 - 2026-12-16 : l'API adresse peut ne pas répondre (HTTP 000) : réessayer avant de se rabattre sur la mairie.
 
@@ -17,3 +20,4 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 
 ## Sites à faire autoriser
 - (aucun pour l'instant)
+- 2026-12-17 : flux d'actualités du jour sans programme neuf nouveau (surtout incendies/logement social) ; pistes à creuser : Ollioules (promoteur centre-village), Cogolin (12 logements sociaux).

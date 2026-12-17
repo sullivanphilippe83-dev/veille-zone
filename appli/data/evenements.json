@@ -1,5 +1,465 @@
 [
  {
+  "id": "immo-permis-0130282600062",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 20 logements – 661 Chemin De Roumagoua",
+  "titre": "Permis de construire – 20 logements à La Ciotat",
+  "resume": "Permis de construire accordé le 2026-10-28 pour 20 logements (20 collectifs, 0 individuels, dont 5 logements sociaux). Demandeur : La Ciotat 661. Adresse du terrain : 661 Chemin De Roumagoua. Étape : permis accordé (source Sitadel).",
+  "commune": "La Ciotat",
+  "lieu": "Chemin De Roumagoua",
+  "lat": 43.199,
+  "lng": 5.60651,
+  "precision": "adresse",
+  "date_evenement": "2026-10-28",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831262600025",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 69 logements – 28 Rue Le Corbusier",
+  "titre": "Permis de construire – 69 logements à La Seyne-sur-Mer",
+  "resume": "Permis de construire accordé le 2026-10-26 pour 69 logements (69 collectifs, 0 individuels, dont 26 logements sociaux). Demandeur : Cogedim Promotion. Adresse du terrain : 28 Rue Le Corbusier. Étape : permis accordé (source Sitadel).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Rue Le Corbusier",
+  "lat": 43.11234,
+  "lng": 5.86464,
+  "precision": "adresse",
+  "date_evenement": "2026-10-26",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831262600043",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 25 logements – 31 Boulevard De La Corse Resistante",
+  "titre": "Permis de construire – 25 logements à La Seyne-sur-Mer",
+  "resume": "Permis de construire accordé le 2026-10-26 pour 25 logements (25 collectifs, 0 individuels, dont 8 logements sociaux). Demandeur : Societe D'Etude Et De Gestion De Programmes Immobiliers. Adresse du terrain : 31 Boulevard De La Corse Resistante. Étape : permis accordé (source Sitadel).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Boulevard De La Corse Resistante",
+  "lat": 43.09892,
+  "lng": 5.90211,
+  "precision": "adresse",
+  "date_evenement": "2026-10-26",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830692600084",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 29 logements – Boulevard De La Marine",
+  "titre": "Permis de construire – 29 logements à Hyères",
+  "resume": "Permis de construire accordé le 2026-10-21 pour 29 logements (29 collectifs, 0 individuels). Demandeur : Ingeprim Location. Adresse du terrain : Boulevard De La Marine. Étape : permis accordé (source Sitadel).",
+  "commune": "Hyères",
+  "lieu": "Boulevard De La Marine",
+  "lat": 43.08747,
+  "lng": 6.15688,
+  "precision": "rue",
+  "date_evenement": "2026-10-21",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0130052600049",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 21 logements – Rue Tessala Caserne Vienot",
+  "titre": "Permis de construire – 21 logements à Aubagne",
+  "resume": "Permis de construire accordé le 2026-10-13 pour 21 logements (21 collectifs, 0 individuels). Demandeur : Nove. Adresse du terrain : Rue Tessala Caserne Vienot. Étape : permis accordé (source Sitadel).",
+  "commune": "Aubagne",
+  "lieu": "Rue Tessala Caserne Vienot",
+  "lat": 43.29549,
+  "lng": 5.55662,
+  "precision": "rue",
+  "date_evenement": "2026-10-13",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831312500015",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 135 logements – Route Rd 554",
+  "titre": "Permis de construire – 135 logements à Solliès-Toucas",
+  "resume": "Permis de construire accordé le 2026-10-09 pour 135 logements (135 collectifs, 0 individuels, dont 102 logements sociaux). Demandeur : Omnium Constructions Develop Locations. Adresse du terrain : Route Rd 554. Étape : permis accordé (source Sitadel).",
+  "commune": "Solliès-Toucas",
+  "lieu": "Route Rd 554",
+  "lat": 43.21454,
+  "lng": 6.02484,
+  "precision": "rue",
+  "date_evenement": "2026-10-09",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830342600016",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 11 logements – 29 Avenue Beau Rivage",
+  "titre": "Permis de construire – 11 logements à Carqueiranne",
+  "resume": "Permis de construire accordé le 2026-10-08 pour 11 logements (11 collectifs, 0 individuels). Demandeur : Artemis. Adresse du terrain : 29 Avenue Beau Rivage. Étape : permis accordé (source Sitadel).",
+  "commune": "Carqueiranne",
+  "lieu": "Avenue Beau Rivage",
+  "lat": 43.08981,
+  "lng": 6.08423,
+  "precision": "adresse",
+  "date_evenement": "2026-10-08",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-01302824B0057",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 33 logements – 53 Av Ernest Subilia",
+  "titre": "Permis de construire – 33 logements à La Ciotat",
+  "resume": "Permis de construire accordé le 2026-10-06 pour 33 logements (32 collectifs, 1 individuels, dont 20 logements sociaux). Demandeur : Sccv Voie Verte. Adresse du terrain : 53 Av Ernest Subilia. Étape : permis accordé (source Sitadel).",
+  "commune": "La Ciotat",
+  "lieu": "Av Ernest Subilia",
+  "lat": 43.18314,
+  "lng": 5.6119,
+  "precision": "adresse",
+  "date_evenement": "2026-10-06",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830232600026",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 18 logements – Avenue Des Martyrs De La Resistance",
+  "titre": "Permis de construire – 18 logements à Brignoles",
+  "resume": "Permis de construire accordé le 2026-10-06 pour 18 logements (18 collectifs, 0 individuels). Demandeur : Azur Realisation. Adresse du terrain : Avenue Des Martyrs De La Resistance. Étape : permis accordé (source Sitadel).",
+  "commune": "Brignoles",
+  "lieu": "Avenue Des Martyrs De La Resistance",
+  "lat": 43.41265,
+  "lng": 6.06853,
+  "precision": "rue",
+  "date_evenement": "2026-10-06",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831292600047",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 5 logements – 69 Rue RaéPublique",
+  "titre": "Permis de construire – 5 logements à Six-Fours-les-Plages",
+  "resume": "Permis de construire accordé le 2026-10-05 pour 5 logements (5 collectifs, 0 individuels). Demandeur : Coeur De Ville. Adresse du terrain : 69 Rue RaéPublique. Étape : permis accordé (source Sitadel).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue RaéPublique",
+  "lat": 43.09257,
+  "lng": 5.83986,
+  "precision": "adresse",
+  "date_evenement": "2026-10-05",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0130282600055",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 8 logements – 689 Avenue Emile Ripert",
+  "titre": "Permis de construire – 8 logements à La Ciotat",
+  "resume": "Permis de construire accordé le 2026-10-01 pour 8 logements (8 collectifs, 0 individuels, dont 2 logements sociaux). Demandeur : Makako. Adresse du terrain : 689 Avenue Emile Ripert. Étape : permis accordé (source Sitadel).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Emile Ripert",
+  "lat": 43.18878,
+  "lng": 5.61606,
+  "precision": "adresse",
+  "date_evenement": "2026-10-01",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0130302600011",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 43 logements – D8N Zac Des Vigneaux",
+  "titre": "Permis de construire – 43 logements à Cuges-les-Pins",
+  "resume": "Permis de construire accordé le 2026-09-28 pour 43 logements (43 collectifs, 0 individuels). Demandeur : Immobilier Developpement Aix-Marseille-Provence. Adresse du terrain : D8N Zac Des Vigneaux. Étape : permis accordé (source Sitadel).",
+  "commune": "Cuges-les-Pins",
+  "lieu": "D8N Zac Des Vigneaux",
+  "lat": 43.27325,
+  "lng": 5.69275,
+  "precision": "rue",
+  "date_evenement": "2026-09-28",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831292600039",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 80 logements – 451 Rocade Des Playes",
+  "titre": "Permis de construire – 80 logements à Six-Fours-les-Plages",
+  "resume": "Permis de construire accordé le 2026-09-24 pour 80 logements (80 collectifs, 0 individuels, dont 54 logements sociaux). Demandeur : Bouygues Immobilier. Adresse du terrain : 451 Rocade Des Playes. Étape : permis accordé (source Sitadel).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rocade Des Playes",
+  "lat": 43.10082,
+  "lng": 5.82676,
+  "precision": "adresse",
+  "date_evenement": "2026-09-24",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831152600014",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 24 logements – 55 Route Du Plan De La Tour FiguiaéRe Fere",
+  "titre": "Permis de construire – 24 logements à Sainte-Maxime",
+  "resume": "Permis de construire accordé le 2026-09-24 pour 24 logements (24 collectifs, 0 individuels). Demandeur : Terres Et Provence. Adresse du terrain : 55 Route Du Plan De La Tour FiguiaéRe Fere. Étape : permis accordé (source Sitadel).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Route Du Plan De La Tour FiguiaéRe Fere",
+  "lat": 43.3101,
+  "lng": 6.6406,
+  "precision": "commune",
+  "date_evenement": "2026-09-24",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831262600023",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 50 logements – 31 Avenue Pierre Fraysse",
+  "titre": "Permis de construire – 50 logements à La Seyne-sur-Mer",
+  "resume": "Permis de construire accordé le 2026-09-17 pour 50 logements (50 collectifs, 0 individuels, dont 15 logements sociaux). Demandeur : Sci Mediterranee. Adresse du terrain : 31 Avenue Pierre Fraysse. Étape : permis accordé (source Sitadel).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Pierre Fraysse",
+  "lat": 43.09882,
+  "lng": 5.88714,
+  "precision": "adresse",
+  "date_evenement": "2026-09-17",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830632600006",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 99 logements – 138 Chemin Du DaéBat",
+  "titre": "Permis de construire – 99 logements à La Garde-Freinet",
+  "resume": "Permis de construire accordé le 2026-09-16 pour 99 logements (99 collectifs, 0 individuels, dont 25 logements sociaux). Demandeur : La Garde St Eloi. Adresse du terrain : 138 Chemin Du DaéBat. Étape : permis accordé (source Sitadel).",
+  "commune": "La Garde-Freinet",
+  "lieu": "Chemin Du DaéBat",
+  "lat": 43.3151,
+  "lng": 6.46939,
+  "precision": "adresse",
+  "date_evenement": "2026-09-16",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831262600037",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 6 logements – Chemin De Carriere",
+  "titre": "Permis de construire – 6 logements à La Seyne-sur-Mer",
+  "resume": "Permis de construire accordé le 2026-09-07 pour 6 logements (0 collectifs, 6 individuels). Demandeur : Saint Germain. Adresse du terrain : Chemin De Carriere. Étape : permis accordé (source Sitadel).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Chemin De Carriere",
+  "lat": 43.09025,
+  "lng": 5.85909,
+  "precision": "rue",
+  "date_evenement": "2026-09-07",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-08301626T0022",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 14 logements – Rue Alphonse Daudet",
+  "titre": "Permis de construire – 14 logements à Le Beausset",
+  "resume": "Permis de construire accordé le 2026-09-03 pour 14 logements (14 collectifs, 0 individuels). Demandeur : Office Public De L'Habitat Du Var. Adresse du terrain : Rue Alphonse Daudet. Étape : permis accordé (source Sitadel).",
+  "commune": "Le Beausset",
+  "lieu": "Rue Alphonse Daudet",
+  "lat": 43.19782,
+  "lng": 5.79862,
+  "precision": "rue",
+  "date_evenement": "2026-09-03",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0831262500090",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 8 logements – 190 Avenue Salvador Allende",
+  "titre": "Permis de construire – 8 logements à La Seyne-sur-Mer",
+  "resume": "Permis de construire accordé le 2026-09-03 pour 8 logements (0 collectifs, 8 individuels). Demandeur : Nbl Immo. Adresse du terrain : 190 Avenue Salvador Allende. Étape : permis accordé (source Sitadel).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Salvador Allende",
+  "lat": 43.0881,
+  "lng": 5.88159,
+  "precision": "adresse",
+  "date_evenement": "2026-09-03",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830682600048",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 10 logements – 457 Chemin Des Vignaux",
+  "titre": "Permis de construire – 10 logements à Grimaud",
+  "resume": "Permis de construire accordé le 2026-08-24 pour 10 logements (10 collectifs, 0 individuels). Demandeur : Sensation. Adresse du terrain : 457 Chemin Des Vignaux. Étape : permis accordé (source Sitadel).",
+  "commune": "Grimaud",
+  "lieu": "Chemin Des Vignaux",
+  "lat": 43.26516,
+  "lng": 6.53417,
+  "precision": "adresse",
+  "date_evenement": "2026-08-24",
+  "date_detection": "2026-12-17",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
   "id": "sec-2026-12-16-hyeres-incendie-1",
   "agent": "securite",
   "type": "incendie",
