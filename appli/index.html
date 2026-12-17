@@ -386,7 +386,9 @@ let mode=store.get('mode','com');if(!['com','res','ale'].includes(mode))mode='co
 let fond=store.get('fond2','plan');
 let det=store.get('det','min');
 let fiche=null,extra=null;
-const vis={immo:store.get('showImmo',true)};
+const TYPES_IMMO=()=>Object.keys(TYPES).filter(k=>TYPES[k][2]==='immobilier');
+const immoCache=new Set(store.get('immoCaches',store.get('showImmo',true)?[]:Object.keys(TYPES).filter(k=>TYPES[k][2]==='immobilier')));
+const immoVis=t=>!immoCache.has(t);
 const cache=new Set(store.get('comCaches',[]));
 let COM=[],SHOPS=[],JOUR=[],B=null,shopsFC=null,typN=new Map(),grpT=[],counts=[];
 const IMG={};let imgPret=null;
@@ -531,11 +533,20 @@ function lierCom(){
 }
 function resHTML(){
   const IM=EV.filter(e=>tInfo(e.type)[2]==='immobilier'&&e.lat!=null);
-  return veilleHTML('immobilier')+'<div class="group"><label class="rowi"><span class="ico" style="background:var(--immo)">'+svgG('maison',2.2)+'</span><span class="tx"><b>Immobilier</b><span>'+IM.length+' programme'+(IM.length>1?'s':'')+' sur la carte</span></span><input type="checkbox" class="sw" id="swImmo"'+(vis.immo?' checked':'')+'></label></div>'
-    +(IM.length?'<div class="sec-t">Programmes</div><div class="group">'+IM.map(ligneEv).join('')+'</div>':'')
+  const n=t=>IM.filter(e=>e.type===t).length,V=IM.filter(e=>immoVis(e.type));
+  return veilleHTML('immobilier')
+    +'<div class="pills"><button class="pill" data-ia="tout">Tout afficher</button><button class="pill" data-ia="rien">Tout masquer</button></div>'
+    +'<div class="sec-t">'+V.length+' sur '+IM.length+' affiché'+(V.length>1?'s':'')+' sur la carte</div><div class="group">'
+    +TYPES_IMMO().map(t=>{const [nom,col]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:'+col+'">'+svgG('maison',2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
+    +(V.length?'<div class="sec-t">Programmes affichés</div><div class="group">'+V.map(ligneEv).join('')+'</div>':'')
     +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Zoomez pour voir leurs noms.</p>';
 }
-function lierRes(){$('#swImmo').onchange=e=>{vis.immo=e.target.checked;store.set('showImmo',vis.immo);majMarqueurs()};lierLignes()}
+function lierRes(){
+  const maj=()=>{store.set('immoCaches',[...immoCache]);majMarqueurs();const y=body.scrollTop;renderSheet();body.scrollTop=y};
+  body.querySelectorAll('[data-ia]').forEach(b=>b.onclick=()=>{if(b.dataset.ia==='tout')immoCache.clear();else TYPES_IMMO().forEach(t=>immoCache.add(t));maj()});
+  body.querySelectorAll('input[data-it]').forEach(cb=>cb.onchange=()=>{cb.checked?immoCache.delete(cb.dataset.it):immoCache.add(cb.dataset.it);maj()});
+  lierLignes();
+}
 function aleHTML(){
   return veilleHTML('securite')+(JOUR.length?'<div class="sec-t">Dernières 24 h · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
     :'<div class="empty">Aucune alerte ces dernières 24 h.</div>')
@@ -589,7 +600,7 @@ function ouvrirEv(e){
   if(sec&&mode!=='ale')setMode('ale',true);
   if(!sec&&mode!=='res')setMode('res',true);
   if(sec&&!JOUR.includes(e))extra=e;
-  if(!sec&&!vis.immo){vis.immo=true;store.set('showImmo',true)}
+  if(!sec&&immoCache.has(e.type)){immoCache.delete(e.type);store.set('immoCaches',[...immoCache])}
   majMarqueurs();
   fiche={kind:'ev',e};selection(null);
   const m=(sec?mkAle:mkRes)[e.id];if(m)m.getElement().classList.add('sel');
@@ -622,7 +633,7 @@ function majMarqueurs(){
     if(e.lat==null)return;
     const sec=tInfo(e.type)[2]==='securite';
     const onA=mode==='ale'&&sec&&(JOUR.includes(e)||extra===e);
-    const onR=mode==='res'&&!sec&&vis.immo;
+    const onR=mode==='res'&&!sec&&immoVis(e.type);
     if(onA&&!mkAle[e.id])mkAle[e.id]=marqueur(e,true);
     if(onR&&!mkRes[e.id])mkRes[e.id]=marqueur(e,false);
     if(mkAle[e.id])onA?mkAle[e.id].addTo(map):mkAle[e.id].remove();
