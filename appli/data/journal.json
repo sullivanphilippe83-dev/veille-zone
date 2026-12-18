@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-18T07:07:22+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 18/12 : période calme, aucun nouvel incident ni élément immobilier ; Var-Matin en échec sur 4 passages."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-18T06:06:15+01:00",
   "nouveaux": 0,
