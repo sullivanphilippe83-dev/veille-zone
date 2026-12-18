@@ -5,7 +5,7 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Sources
 - 2026-12-16 : le flux RSS de Var-Matin (nicematin.com/var/rss) a marché le matin puis répond 406 (refus des robots) l'après-midi. Ne pas chercher à contourner (pas de changement d'identité du navigateur).
 - 2026-12-16 : `python3 scripts/flux.py securite` est la meilleure entrée : flux RSS d'ici Provence, France 3 Var, Var Actu, Presse Agence, Var-Matin (intermittent) et actu.fr.
-- 2026-12-17 : le flux Var-Matin est intermittent (406 à 15 h, 18 h, 21 h et 6 h, mais lu à 5 h et à 8 h) : on le garde, flux.py retente une fois après 20 s. Quand il échoue, passe par les extraits du moteur de recherche (WebSearch) et recoupe avec une autre source. flux.py affiche désormais une ligne « ALERTE » quand une source échoue 3 passages de suite : applique-la.
+- 2026-12-17 : le flux Var-Matin est intermittent (406 à 15 h, 18 h, 21 h et 6 h, mais lu à 5 h et à 8 h) : on le garde, flux.py retente une fois après 20 s. Quand il échoue, passe par les extraits du moteur de recherche (WebSearch) et recoupe avec une autre source. flux.py affiche « ATTENTION » après 3 échecs de suite (on garde la source) et « ALERTE » après plus d'une journée d'échecs (on la retire).
 - 2026-12-16 : Var Actu et France 3 Var publient vite et donnent souvent le quartier ou la rue. Les communiqués des pompiers (SDIS 83) sont repris par Var Actu.
 - 2026-12-16 : la page faits-divers d'ici Provence (`/theme/faits-divers`) répond 404 : passer par les flux RSS.
 - 2026-12-16 : TPBM (redirigé vers mesinfos.fr) et les pages de Var-Matin bloquent les robots : ne pas insister, Var-Matin est lu via son flux RSS.
@@ -36,3 +36,5 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - 2026-12-17 (passage 18h) : flux (La Garde tirs policiers, Hyères arme+drogue/brigades, Barjols trafics = hors critères) + 2 recherches web = rien de nouveau ; l'incendie d'immeuble Toulon vu au passage 15h reste introuvable/non daté (probablement archive) ; La Crau 12/12 déjà publié.
 - 2026-12-17 (passage 21h) : flux (La Garde tirs policiers, Hyères brigades/arme, Barjols trafics = hors critères) + 2 recherches web (cambriolage/braquage commerce Var, incendie appartement Toulon/La Seyne/Hyères) = rien de nouveau, que des archives. ALERTE flux.py sur Var-Matin (3 échecs) : conservé car il répond par intermittence (lu à 5 h et 8 h le 17/12).
 - 2026-12-18 (passage 6h) : flux (23 articles : tirs policiers La Garde, Hyères arme/brigades, manifestations Aubagne = hors critères) + 1 recherche web = rien de nouveau. Var-Matin « feu d'appartement rue de Limans, Hyères, 16/12 » = même incendie que traverse du Béal (12h30, 12 évacués) : source ajoutée, pas de doublon.
+
+- 2026-12-18 : Var-Matin a échoué à 9 h, 15 h, 18 h et 21 h le 17/12 mais a marché à 12 h et à 6 h le 18/12 (il a permis de compléter l'incendie de Hyères) : source intermittente à garder.

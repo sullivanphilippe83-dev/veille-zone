@@ -96,8 +96,10 @@ def main():
             for e in hist:  # du plus récent au plus ancien
                 if nom in (e.get("sources_echec") or []): n += 1
                 elif nom in (e.get("sources_lues") or []): break
-            if n >= 3:
-                print(f"ALERTE : « {nom} » échoue depuis {n} passages de suite → retire-le de scripts/flux.py et note-le dans ta mémoire.")
+            if n >= 7:
+                print(f"ALERTE : « {nom} » échoue depuis {n} passages de suite (plus d'une journée) → retire-le de scripts/flux.py et note-le dans ta mémoire.")
+            elif n >= 3:
+                print(f"ATTENTION : « {nom} » échoue depuis {n} passages de suite (panne passagère possible) → garde-le, cherche ses articles via WebSearch et recoupe avec une autre source.")
     except Exception:
         pass
 
