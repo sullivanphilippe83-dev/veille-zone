@@ -1,5 +1,25 @@
 [
  {
+  "agent": "securite",
+  "date": "2026-12-18T06:06:15+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 1,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouvel incident ; source Var-Matin ajoutée à l'incendie de Hyères du 16/12."
+ },
+ {
   "agent": "immobilier",
   "date": "2026-12-18T05:08:35+01:00",
   "nouveaux": 0,

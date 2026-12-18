@@ -482,9 +482,14 @@
    {
     "nom": "Presse Agence",
     "url": "https://presseagence.fr/hyeres-vingt-sapeurs-pompiers-mobilises-sur-un-incendie-dimmeuble-traverse-du-beal/"
+   },
+   {
+    "nom": "Var-Matin",
+    "url": "https://www.nicematin.com/faits-divers/un-feu-d-appartement-se-declare-dans-la-zone-pietonne-du-centre-ville-de-hyeres-douze-personnes-evacuees-10776604"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2026-12-18"
  },
  {
   "id": "immo-la-ciotat-cap-mediterranee",
