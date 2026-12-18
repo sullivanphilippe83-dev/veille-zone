@@ -1,12 +1,12 @@
 {
- "genere": "2026-12-17T21:05:50+01:00",
+ "genere": "2026-12-18T05:08:36+01:00",
  "secteurs": [
   {
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
-   "lat": 43.18132,
-   "lng": 5.60857,
+   "lat": 43.18131,
+   "lng": 5.60856,
    "segment": "résidentiel",
    "score": 15.2,
    "raisons": [
@@ -32,7 +32,7 @@
    "lat": 43.4065,
    "lng": 6.0614,
    "segment": "résidentiel",
-   "score": 10.5,
+   "score": 10.4,
    "raisons": [
     "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
    ],
@@ -120,7 +120,7 @@
    "lat": 43.10082,
    "lng": 5.82676,
    "segment": "résidentiel",
-   "score": 8.5,
+   "score": 8.4,
    "raisons": [
     "« Permis 80 logements – 451 Rocade Des Playes » – permis accordé, 80 logements"
    ],
@@ -164,7 +164,7 @@
    "lat": 43.27325,
    "lng": 5.69275,
    "segment": "résidentiel",
-   "score": 7.3,
+   "score": 7.2,
    "raisons": [
     "« Permis 43 logements – D8N Zac Des Vigneaux » – permis accordé, 43 logements"
    ],
@@ -230,7 +230,7 @@
    "lat": 43.199,
    "lng": 5.60651,
    "segment": "résidentiel",
-   "score": 6.4,
+   "score": 6.3,
    "raisons": [
     "« Permis 20 logements – 661 Chemin De Roumagoua » – permis accordé, 20 logements"
    ],
@@ -252,7 +252,7 @@
    "lat": 43.29549,
    "lng": 5.55662,
    "segment": "résidentiel",
-   "score": 6.2,
+   "score": 6.1,
    "raisons": [
     "« Permis 21 logements – Rue Tessala Caserne Vienot » – permis accordé, 21 logements"
    ],
@@ -450,7 +450,7 @@
    "lat": 43.26516,
    "lng": 6.53417,
    "segment": "résidentiel",
-   "score": 4.2,
+   "score": 4.1,
    "raisons": [
     "« Permis 10 logements – 457 Chemin Des Vignaux » – permis accordé, 10 logements"
    ],
@@ -604,7 +604,7 @@
    "lat": 43.12072,
    "lng": 6.1283,
    "segment": "résidentiel",
-   "score": 2.9,
+   "score": 2.7,
    "raisons": [
     "1 incendie visant des logements (16/12)"
    ],
@@ -947,7 +947,7 @@
    "lat": 43.14904,
    "lng": 6.06982,
    "segment": "résidentiel",
-   "score": 2.3,
+   "score": 2.2,
    "raisons": [
     "1 incendie visant des logements (12/12)"
    ],

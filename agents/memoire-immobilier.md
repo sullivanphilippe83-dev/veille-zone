@@ -21,3 +21,4 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Sites à faire autoriser
 - (aucun pour l'instant)
 - 2026-12-17 : flux d'actualités du jour sans programme neuf nouveau (surtout incendies/logement social) ; pistes à creuser : Ollioules (promoteur centre-village), Cogolin (12 logements sociaux).
+- 2026-12-18 : passage sans nouveauté : Sitadel (13 permis déjà importés), flux sans programme neuf. Pistes non vérifiées (annonces seulement) : L'Oustau Ollioules (Vinci, livraison 2028), 15 lots Cogolin (T3 2027) : chercher une page promoteur/mairie avant d'ajouter.
