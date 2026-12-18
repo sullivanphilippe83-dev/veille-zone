@@ -38,3 +38,4 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - 2026-12-18 (passage 6h) : flux (23 articles : tirs policiers La Garde, Hyères arme/brigades, manifestations Aubagne = hors critères) + 1 recherche web = rien de nouveau. Var-Matin « feu d'appartement rue de Limans, Hyères, 16/12 » = même incendie que traverse du Béal (12h30, 12 évacués) : source ajoutée, pas de doublon.
 
 - 2026-12-18 : Var-Matin a échoué à 9 h, 15 h, 18 h et 21 h le 17/12 mais a marché à 12 h et à 6 h le 18/12 (il a permis de compléter l'incendie de Hyères) : source intermittente à garder.
+- 2026-12-18 (passage 9h) : flux (tirs policiers La Garde, Hyères arme/brigades, interdictions manif Toulon = hors critères) + 2 recherches web (cambriolage Var, incendie/braquage Toulon-La Seyne-Hyères) = rien de nouveau ; Var-Matin lu ce passage.

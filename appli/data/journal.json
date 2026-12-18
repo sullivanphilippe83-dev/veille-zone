@@ -1,5 +1,25 @@
 [
  {
+  "agent": "securite",
+  "date": "2026-12-18T09:05:58+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouvel incident logement/commerce dans la zone en 48 h."
+ },
+ {
   "agent": "bilan",
   "date": "2026-12-18T07:07:22+01:00",
   "nouveaux": 0,
