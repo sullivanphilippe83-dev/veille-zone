@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-19",
+    "periode": "Du 18 décembre 7 h au 19 décembre 7 h",
+    "chiffres": [
+      {
+        "valeur": "0",
+        "label": "cambriolage"
+      },
+      {
+        "valeur": "0",
+        "label": "nouvel incendie d'habitation"
+      },
+      {
+        "valeur": "0",
+        "label": "nouvel élément immobilier repéré"
+      }
+    ],
+    "sections": [
+      {
+        "titre": "À retenir",
+        "points": [
+          "Période calme : aucun nouvel incident ni nouveau programme immobilier repéré entre le 18 à 7 h et le 19 à 7 h.",
+          "Hyères : l'incendie d'immeuble de la traverse du Béal (16/12) reste le dernier incident en zone ; aucune évolution depuis.",
+          "Source Var-Matin en échec sur 3 des 6 passages sécurité de la période."
+        ]
+      },
+      {
+        "titre": "Tournée conseillée",
+        "points": [
+          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+          "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la liste → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+        ]
+      },
+      {
+        "titre": "Incidents",
+        "points": [
+          "Rien de nouveau sur la période."
+        ]
+      },
+      {
+        "titre": "Immobilier",
+        "points": [
+          "Rien de nouveau sur la période. Passage immobilier de 5 h : aucune nouveauté vérifiée, 20 permis Sitadel déjà importés."
+        ]
+      },
+      {
+        "titre": "Secteurs à surveiller",
+        "points": [
+          "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
+          "La Crau : incendie d'immeuble avenue de la 1re DFL (12/12, détecté le 15/12) à proximité du programme « Le Jardin des Pourpres ».",
+          "La Seyne-sur-Mer : cinq permis de construire récents (dont 69 logements rue Le Corbusier)."
+        ]
+      },
+      {
+        "titre": "Fiabilité de la veille",
+        "points": [
+          "Passages complets : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
+          "Source en échec sur plusieurs passages : Var-Matin (3 passages sur 6 : 12 h, 15 h, 21 h) ; les autres sources ont été lues, et Var-Matin est revenue au passage de 6 h.",
+          "Contrôle des données : 0 erreur ; 15 points d'attention (positions à la mairie et alertes immobilières encore « probable » à confirmer).",
+          "Sites à faire autoriser : aucun pour l'instant."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "periode": "Du 17 décembre 7 h au 18 décembre 7 h",
     "chiffres": [

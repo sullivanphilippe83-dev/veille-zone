@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-19T07:07:19+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 19/12 : période calme, aucun nouvel incident ni programme ; Var-Matin en échec sur 3 passages."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-19T06:05:36+01:00",
   "nouveaux": 0,
