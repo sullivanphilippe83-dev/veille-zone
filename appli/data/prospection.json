@@ -1,12 +1,12 @@
 {
- "genere": "2026-12-18T21:05:45+01:00",
+ "genere": "2026-12-19T05:08:58+01:00",
  "secteurs": [
   {
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
    "lat": 43.18131,
-   "lng": 5.60856,
+   "lng": 5.60855,
    "segment": "résidentiel",
    "score": 15.2,
    "raisons": [
@@ -98,7 +98,7 @@
    "lat": 43.3151,
    "lng": 6.46939,
    "segment": "résidentiel",
-   "score": 8.7,
+   "score": 8.6,
    "raisons": [
     "« Permis 99 logements – 138 Chemin Du Daubat » – permis accordé, 99 logements"
    ],
@@ -186,7 +186,7 @@
    "lat": 43.08747,
    "lng": 6.15688,
    "segment": "résidentiel",
-   "score": 7.0,
+   "score": 6.9,
    "raisons": [
     "« Permis 29 logements – Boulevard De La Marine » – permis accordé, 29 logements"
    ],
@@ -208,7 +208,7 @@
    "lat": 43.09892,
    "lng": 5.90211,
    "segment": "résidentiel",
-   "score": 6.8,
+   "score": 6.7,
    "raisons": [
     "« Permis 25 logements – 31 Boulevard De La Corse Resistante » – permis accordé, 25 logements"
    ],
@@ -274,7 +274,7 @@
    "lat": 43.1021,
    "lng": 5.8811,
    "segment": "résidentiel",
-   "score": 6.1,
+   "score": 6.0,
    "raisons": [
     "« Sanha » – en vente, livraison 15/12/2026"
    ],
@@ -494,7 +494,7 @@
    "lat": 43.09257,
    "lng": 5.83986,
    "segment": "résidentiel",
-   "score": 3.8,
+   "score": 3.7,
    "raisons": [
     "« Permis 5 logements – 69 Rue République » – permis accordé, 5 logements"
    ],
@@ -516,7 +516,7 @@
    "lat": 43.09025,
    "lng": 5.85909,
    "segment": "résidentiel",
-   "score": 3.7,
+   "score": 3.6,
    "raisons": [
     "« Permis 6 logements – Chemin De Carriere » – permis accordé, 6 logements"
    ],
@@ -604,7 +604,7 @@
    "lat": 43.12072,
    "lng": 6.1283,
    "segment": "résidentiel",
-   "score": 2.7,
+   "score": 2.6,
    "raisons": [
     "1 incendie visant des logements (16/12)"
    ],
@@ -947,7 +947,7 @@
    "lat": 43.14904,
    "lng": 6.06982,
    "segment": "résidentiel",
-   "score": 2.2,
+   "score": 2.1,
    "raisons": [
     "1 incendie visant des logements (12/12)"
    ],

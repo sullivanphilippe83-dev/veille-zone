@@ -22,3 +22,4 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - (aucun pour l'instant)
 - 2026-12-17 : flux d'actualités du jour sans programme neuf nouveau (surtout incendies/logement social) ; pistes à creuser : Ollioules (promoteur centre-village), Cogolin (12 logements sociaux).
 - 2026-12-18 : passage sans nouveauté : Sitadel (13 permis déjà importés), flux sans programme neuf. Pistes non vérifiées (annonces seulement) : L'Oustau Ollioules (Vinci, livraison 2028), 15 lots Cogolin (T3 2027) : chercher une page promoteur/mairie avant d'ajouter.
+- 2026-12-19 : passage sans nouveauté : Sitadel (20 permis, tous déjà importés), flux = Noël/urbanisme seulement. Recherches Aubagne/Brignoles/Saint-Maximin/Hyères/Bormes : que des pages d'annonces sans date ni adresse (non retenues). Piste : Villa Terracotta (Bormes, 23 logts), Clos Azur Hyères (Promogim, 85 logts, livré 2024 : ancien).
