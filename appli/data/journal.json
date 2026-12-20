@@ -1,5 +1,25 @@
 [
  {
+  "agent": "securite",
+  "date": "2026-12-20T06:05:34+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouvel incident logement/commerce dans les 48 h ; manifestations Toulon et tirs policiers La Garde hors critères."
+ },
+ {
   "agent": "immobilier",
   "date": "2026-12-20T05:09:32+01:00",
   "nouveaux": 1,
