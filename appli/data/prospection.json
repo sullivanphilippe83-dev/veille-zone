@@ -1,12 +1,36 @@
 {
- "genere": "2026-12-19T21:05:35+01:00",
+ "genere": "2026-12-20T05:09:32+01:00",
  "secteurs": [
+  {
+   "commune": "Hyères",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1197,
+   "lng": 6.1301,
+   "segment": "résidentiel",
+   "score": 19.8,
+   "raisons": [
+    "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
+    "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-hyeres-helio-marin",
+    "immo-hyeres-clos-des-palmiers"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 1,
+   "priorite": "haute"
+  },
   {
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
-   "lat": 43.18131,
-   "lng": 5.60855,
+   "lat": 43.1813,
+   "lng": 5.60854,
    "segment": "résidentiel",
    "score": 15.2,
    "raisons": [
@@ -22,7 +46,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 1,
+   "rang": 2,
    "priorite": "haute"
   },
   {
@@ -32,7 +56,7 @@
    "lat": 43.4065,
    "lng": 6.0614,
    "segment": "résidentiel",
-   "score": 10.4,
+   "score": 10.3,
    "raisons": [
     "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
    ],
@@ -44,8 +68,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 2,
-   "priorite": "haute"
+   "rang": 3,
+   "priorite": "moyenne"
   },
   {
    "commune": "Solliès-Toucas",
@@ -54,7 +78,7 @@
    "lat": 43.21454,
    "lng": 6.02484,
    "segment": "résidentiel",
-   "score": 10.0,
+   "score": 9.9,
    "raisons": [
     "« Permis 135 logements – Route Rd 554 » – permis accordé, 135 logements"
    ],
@@ -66,8 +90,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 3,
-   "priorite": "haute"
+   "rang": 4,
+   "priorite": "moyenne"
   },
   {
    "commune": "La Seyne-sur-Mer",
@@ -76,7 +100,7 @@
    "lat": 43.11234,
    "lng": 5.86464,
    "segment": "résidentiel",
-   "score": 9.0,
+   "score": 8.9,
    "raisons": [
     "« Permis 69 logements – 28 Rue Le Corbusier » – permis accordé, 69 logements"
    ],
@@ -88,7 +112,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 4,
+   "rang": 5,
    "priorite": "moyenne"
   },
   {
@@ -110,7 +134,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 5,
+   "rang": 6,
    "priorite": "moyenne"
   },
   {
@@ -132,7 +156,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 6,
+   "rang": 7,
    "priorite": "moyenne"
   },
   {
@@ -154,7 +178,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 7,
+   "rang": 8,
    "priorite": "moyenne"
   },
   {
@@ -176,7 +200,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 8,
+   "rang": 9,
    "priorite": "moyenne"
   },
   {
@@ -198,7 +222,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 9,
+   "rang": 10,
    "priorite": "moyenne"
   },
   {
@@ -220,7 +244,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 10,
+   "rang": 11,
    "priorite": "moyenne"
   },
   {
@@ -242,7 +266,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 11,
+   "rang": 12,
    "priorite": "moyenne"
   },
   {
@@ -264,7 +288,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 12,
+   "rang": 13,
    "priorite": "moyenne"
   },
   {
@@ -286,7 +310,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 13,
+   "rang": 14,
    "priorite": "moyenne"
   },
   {
@@ -308,7 +332,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 14,
+   "rang": 15,
    "priorite": "moyenne"
   },
   {
@@ -318,7 +342,7 @@
    "lat": 43.1929,
    "lng": 6.0422,
    "segment": "résidentiel",
-   "score": 5.8,
+   "score": 5.9,
    "raisons": [
     "« Cœur Village » – programme neuf, livraison 31/12/2026"
    ],
@@ -330,8 +354,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 15,
-   "priorite": "moyenne"
+   "rang": 16,
+   "priorite": "basse"
   },
   {
    "commune": "Brignoles",
@@ -352,8 +376,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 16,
-   "priorite": "moyenne"
+   "rang": 17,
+   "priorite": "basse"
   },
   {
    "commune": "Carcès",
@@ -374,8 +398,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 17,
-   "priorite": "moyenne"
+   "rang": 18,
+   "priorite": "basse"
   },
   {
    "commune": "Carqueiranne",
@@ -396,8 +420,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 18,
-   "priorite": "moyenne"
+   "rang": 19,
+   "priorite": "basse"
   },
   {
    "commune": "Le Beausset",
@@ -406,7 +430,7 @@
    "lat": 43.19782,
    "lng": 5.79862,
    "segment": "résidentiel",
-   "score": 4.8,
+   "score": 4.7,
    "raisons": [
     "« Permis 14 logements – Rue Alphonse Daudet » – permis accordé, 14 logements"
    ],
@@ -418,8 +442,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 19,
-   "priorite": "moyenne"
+   "rang": 20,
+   "priorite": "basse"
   },
   {
    "commune": "La Ciotat",
@@ -440,7 +464,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 20,
+   "rang": 21,
    "priorite": "basse"
   },
   {
@@ -462,7 +486,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 21,
+   "rang": 22,
    "priorite": "basse"
   },
   {
@@ -472,7 +496,7 @@
    "lat": 43.0881,
    "lng": 5.88159,
    "segment": "résidentiel",
-   "score": 4.0,
+   "score": 3.9,
    "raisons": [
     "« Permis 8 logements – 190 Avenue Salvador Allende » – permis accordé, 8 logements"
    ],
@@ -484,7 +508,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 22,
+   "rang": 23,
    "priorite": "basse"
   },
   {
@@ -506,7 +530,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 23,
+   "rang": 24,
    "priorite": "basse"
   },
   {
@@ -528,7 +552,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 24,
+   "rang": 25,
    "priorite": "basse"
   },
   {
@@ -547,28 +571,6 @@
    ],
    "evenements": [
     "immo-la-crau-jardin-des-pourpres"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 25,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Hyères",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1197,
-   "lng": 6.1301,
-   "segment": "résidentiel",
-   "score": 3.6,
-   "raisons": [
-    "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-hyeres-clos-des-palmiers"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -604,7 +606,7 @@
    "lat": 43.12072,
    "lng": 6.1283,
    "segment": "résidentiel",
-   "score": 2.6,
+   "score": 2.5,
    "raisons": [
     "1 incendie visant des logements (16/12)"
    ],
@@ -947,7 +949,7 @@
    "lat": 43.14904,
    "lng": 6.06982,
    "segment": "résidentiel",
-   "score": 2.1,
+   "score": 2.0,
    "raisons": [
     "1 incendie visant des logements (12/12)"
    ],

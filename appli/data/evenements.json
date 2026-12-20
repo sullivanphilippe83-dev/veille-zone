@@ -1,5 +1,31 @@
 [
  {
+  "id": "immo-hyeres-helio-marin",
+  "agent": "immobilier",
+  "type": "programme-neuf",
+  "cible": "residence",
+  "cible_nom": "Hélio Marin",
+  "titre": "Programme « Hélio Marin » (démolition lancée)",
+  "resume": "Environ 80 logements (appartements T2 à T5, deux résidences), promoteur Ingeprim. Étape : démolition du premier des trois bâtiments du site historique du port d'Hyères cette semaine, puis reconstruction ; livraison annoncée en 2028. Adresse exacte non confirmée (sources discordantes).",
+  "commune": "Hyères",
+  "lat": 43.1197,
+  "lng": 6.1301,
+  "precision": "commune",
+  "date_evenement": "2026-12-19",
+  "date_detection": "2026-12-20",
+  "sources": [
+   {
+    "nom": "Var-Matin",
+    "url": "https://www.nicematin.com/societe/vie-locale/la-demolition-du-site-historique-d-helio-marin-a-hyeres-a-debute-10777169"
+   },
+   {
+    "nom": "Ingeprim (promoteur)",
+    "url": "https://www.ingeprim.com/"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
   "id": "immo-permis-0130282600062",
   "agent": "immobilier",
   "type": "permis",
