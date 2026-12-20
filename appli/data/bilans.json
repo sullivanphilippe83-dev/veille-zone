@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-20",
+    "periode": "Du 19 décembre 7 h au 20 décembre 7 h",
+    "chiffres": [
+      {
+        "valeur": "0",
+        "label": "cambriolage"
+      },
+      {
+        "valeur": "0",
+        "label": "nouvel incendie d'habitation"
+      },
+      {
+        "valeur": "1",
+        "label": "programme immobilier repéré"
+      }
+    ],
+    "sections": [
+      {
+        "titre": "À retenir",
+        "points": [
+          "Nouveau programme repéré : « Hélio Marin » à Hyères (environ 80 logements, promoteur Ingeprim), démolition du premier bâtiment lancée, livraison annoncée en 2028.",
+          "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone entre le 19 à 7 h et le 20 à 7 h.",
+          "Hyères concentre l'activité de la semaine : incendie d'immeuble (16/12) et trois éléments immobiliers (Hélio Marin, Clos des Palmiers, permis de 29 logements)."
+        ]
+      },
+      {
+        "titre": "Tournée conseillée",
+        "points": [
+          "Hyères – secteur Hélio Marin, adresse à préciser (résidentiel) : programme d'environ 80 logements (démolition lancée, livraison 2028) et résidence « Le Clos des Palmiers » → programme encore en chantier : repérer le bureau de vente et se présenter à l'approche de l'emménagement (syndic, gardien).",
+          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+        ]
+      },
+      {
+        "titre": "Incidents",
+        "points": [
+          "Rien de nouveau sur la période."
+        ]
+      },
+      {
+        "titre": "Immobilier",
+        "points": [
+          "Hyères – programme « Hélio Marin » : environ 80 logements (T2 à T5, deux résidences), promoteur Ingeprim, démolition du premier des trois bâtiments du site du port cette semaine, livraison annoncée en 2028 ; adresse exacte non confirmée (Var-Matin, Ingeprim)."
+        ]
+      },
+      {
+        "titre": "Secteurs à surveiller",
+        "points": [
+          "Hyères : incendie d'immeuble traverse du Béal (16/12) et trois éléments immobiliers récents (Hélio Marin, Clos des Palmiers, permis de 29 logements boulevard de la Marine).",
+          "La Crau : incendie d'immeuble avenue de la 1re Division Française Libre (15/12) et résidence neuve « Le Jardin des Pourpres » au centre-ville."
+        ]
+      },
+      {
+        "titre": "Fiabilité de la veille",
+        "points": [
+          "Veille complète : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
+          "Source Var-Matin en échec sur 2 passages sécurité consécutifs (15 h et 18 h le 19/12), rétablie ensuite.",
+          "Contrôle des données : 0 erreur ; 16 points d'attention (alertes immobilières encore « probable » et positions à la mairie à préciser, dont Hélio Marin dont l'adresse reste à confirmer).",
+          "Aucun site à faire autoriser (rubriques vides dans les mémoires sécurité et immobilier)."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "periode": "Du 18 décembre 7 h au 19 décembre 7 h",
     "chiffres": [
