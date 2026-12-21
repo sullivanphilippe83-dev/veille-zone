@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-21T07:07:27+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 21/12 : aucun incident, Hélio Marin (Hyères) ; Var-Matin en échec sur 8 passages"
+ },
+ {
   "agent": "securite",
   "date": "2026-12-21T06:05:39+01:00",
   "nouveaux": 0,
