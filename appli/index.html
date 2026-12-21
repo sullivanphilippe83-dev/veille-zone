@@ -593,7 +593,7 @@ function resHTML(){
     +'<div class="sec-t">'+V.length+' sur '+IM.length+' affiché'+(V.length>1?'s':'')+' sur la carte</div><div class="group">'
     +TYPES_IMMO().map(t=>{const [nom,col]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:'+col+'">'+svgG(glyphEv({type:t}),2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
     +(V.length?'<div class="sec-t">Programmes affichés</div><div class="group">'+V.map(ligneEv).join('')+'</div>':'')
-    +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Zoomez pour voir leurs noms. Les points cerclés de jaune sont vos ajouts.</p>';
+    +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Les points cerclés de jaune sont vos ajouts. Astuce : un appui long sur la carte ajoute un lieu à cet endroit.</p>';
 }
 function lierRes(){
   body.querySelectorAll('[data-rt]').forEach(b=>b.onclick=()=>{resTab=b.dataset.rt;store.set('resTab',resTab);renderSheet()});
@@ -612,9 +612,10 @@ function lierRes(){
 
 // ---------- Formulaire : ajouter un lieu ou corriger une fiche ----------
 let viseurPos=null;
-function ouvrirForm(e){
+function ouvrirForm(e,pos){
   if(mode!=='res')setMode('res',true);
-  fiche={kind:'form',e,pos:e&&e.agent==='moi'?[e.lng,e.lat]:null};
+  fiche={kind:'form',e,pos:e&&e.agent==='moi'?[e.lng,e.lat]:(pos||null)};
+  if(pos){$('#viseur').hidden=true;selection(pos);renderSheet();ouvrirFeuille();if(!paysage())placer('max');return}
   if(!e){const c=map.getCenter();fiche.pos=null;fiche.centre=[c.lng,c.lat]}
   selection(null);renderSheet();ouvrirFeuille();if(!paysage())placer('max');
 }
@@ -872,6 +873,13 @@ let ZONE=null;
   const majMin=()=>{const c=map.cameraForBounds(B,{padding:marges()});if(c)map.setMinZoom(Math.max(0,c.zoom-.6))};
   map.on('style.load',()=>{couches()});
   map.once('load',majMin);
+  // Appui long sur la carte (Résidentiel) : ajouter un lieu à cet endroit
+  {let t=null,p0=null;const stop=()=>{clearTimeout(t);t=null};
+   const go=ll=>{if(mode!=='res')return;if(navigator.vibrate)navigator.vibrate(30);ouvrirForm(null,[ll.lng,ll.lat])};
+   map.on('touchstart',e=>{stop();if(mode!=='res'||!e.originalEvent||e.originalEvent.touches.length>1)return;p0=e.point;const ll=e.lngLat;t=setTimeout(()=>{t=null;go(ll)},650)});
+   map.on('touchmove',e=>{if(t&&p0&&Math.hypot(e.point.x-p0.x,e.point.y-p0.y)>10)stop()});
+   map.on('touchend',stop);map.on('touchcancel',stop);map.on('movestart',e=>{if(e.originalEvent&&e.originalEvent.touches&&e.originalEvent.touches.length>1)stop()});
+   map.on('contextmenu',e=>{if(mode==='res')go(e.lngLat)})}
   // Toucher un commerce → sa fiche
   const tap=e=>{const f=e.features&&e.features[0];if(f)ouvrirShop(f)};
   map.on('click','shops-ico',tap);
