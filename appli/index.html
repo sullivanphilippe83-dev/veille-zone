@@ -535,7 +535,7 @@ const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>
 
 function cbilHTML(){
   if(!CBIL)return '';const N=(CBIL.nouveaux_ouverts||[]).slice(0,30),d=new Date(CBIL.date+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
-  return '<details class="cbil"><summary class="sec-t">Mise à jour du '+esc(d)+' · +'+CBIL.ajoutes+' commerce'+(CBIL.ajoutes>1?'s':'')+(CBIL.fermes?' · −'+CBIL.fermes+' fermé'+(CBIL.fermes>1?'s':''):'')+(N.length?' · '+N.length+' ouvert'+(N.length>1?'s':'')+' récemment':'')+'</summary>'
+  return '<details class="cbil"><summary class="sec-t">Mise à jour du '+esc(d)+' · +'+CBIL.ajoutes+' commerce'+(CBIL.ajoutes>1?'s':'')+(CBIL.fermes?' · −'+CBIL.fermes+' fermé'+(CBIL.fermes>1?'s':''):'')+(N.length?' · '+CBIL.nouveaux_ouverts.length+' ouvert'+(CBIL.nouveaux_ouverts.length>1?'s':'')+' ces 2 derniers mois':'')+'</summary>'
     +(N.length?'<div class="group">'+N.map((a,i)=>'<button class="rowi" data-nv="'+i+'"><span class="ico" style="background:#ffd60a;color:#000">'+svgG('etoile',2.2)+'</span><span class="tx"><b>'+esc(a.nom)+'</b><span>'+esc(typeFR(a.type))+' · '+esc(a.commune)+' · ouvert le '+esc(new Date(a.creation+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+'</span></span><span class="chev">›</span></button>').join('')+'</div>':'')
     +'<p class="note">Vérification chaque semaine avec le répertoire officiel des entreprises (SIRENE) : ajout des nouveaux commerces, retrait de ceux qui ont fermé. Les commerces ouverts récemment sont de bons prospects.</p></details>';
 }
