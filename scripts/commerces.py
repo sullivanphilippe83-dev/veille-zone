@@ -86,13 +86,23 @@ def km(a, b, c, d):
     return math.hypot((a - c) * 111.2, (b - d) * 111.2 * math.cos(math.radians(a)))
 
 
+# Activités souvent exercées à domicile par un entrepreneur individuel (mandataire immobilier, courtier,
+# esthéticienne à domicile, revendeur auto, vente diverse) : sans société, on ne les affiche pas.
+A_DOMICILE = {"68.31Z", "66.22Z", "96.02B", "45.11Z", "47.78C", "47.79Z", "79.11Z"}
+
+
 def nom_affiche(r, m):
-    ens = [e for e in (m.get("liste_enseignes") or []) if e]
+    ei = str(r.get("nature_juridique", "")).startswith("1")
+    if ei and m.get("activite_principale") in A_DOMICILE:
+        return None
+    ens = [e for e in (m.get("liste_enseignes") or []) if e] + ([m["nom_commercial"]] if m.get("nom_commercial") else [])
     if ens:
-        return joli(ens[0])
-    if m.get("nom_commercial"):
-        return joli(m["nom_commercial"])
-    if str(r.get("nature_juridique", "")).startswith("1"):
+        nom = ens[0]
+        # entrepreneur individuel dont l'enseigne reprend son nom de personne : ignoré (jamais de nom de particulier)
+        if ei and jetons(nom) & jetons(re.sub(r"\(.*?\)", " ", r.get("nom_complet") or "")):
+            return None
+        return joli(nom)
+    if ei:
         return None  # entrepreneur individuel sans enseigne : nom de personne, possible domicile → ignoré
     return joli(r.get("nom_raison_sociale") or r.get("nom_complet"))
 
@@ -160,8 +170,10 @@ def main():
                     js = jetons(s[3])
                     if jt and js and (jt & js) and (len(jt & js) / min(len(jt), len(js)) >= 0.5):
                         return True  # même nom à moins de 150 m
-                    if dist < 0.03 and s[2] == c["g"]:
-                        return True  # même activité quasiment à la même adresse
+                    if dist < 0.04 and s[2] == c["g"]:
+                        return True  # même famille d'activité quasiment à la même adresse
+                    if dist < 0.08 and s[4] == c["t"]:
+                        return True  # même type de commerce à moins de 80 m (même boutique, nom différent)
         return False
 
     connus = {s[5] for s in shops if len(s) > 5 and s[5]}  # SIRET des commerces déjà importés
@@ -212,7 +224,7 @@ def main():
         shops = garde
 
     aujourd = date.today()
-    recents = sorted([a for a in ajoutes if a["creation"] and a["creation"] >= (aujourd - timedelta(days=60)).isoformat()],
+    recents = sorted([a for a in ajoutes if a["creation"] and (aujourd - timedelta(days=60)).isoformat() <= a["creation"] <= aujourd.isoformat()],
                      key=lambda a: a["creation"], reverse=True)
     bilan = dict(date=aujourd.isoformat(), total=len(shops), ajoutes=len(ajoutes), fermes=len(fermes),
                  par_commune={k: v for k, v in sorted(par_commune.items(), key=lambda x: -x[1]) if v},
