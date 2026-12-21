@@ -1,5 +1,94 @@
 [
  {
+  "id": "immo-la-valette-clos-monin",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Clos Monin",
+  "titre": "Résidence « Le Clos Monin » livrée – 19 logements",
+  "resume": "19 logements sociaux (7 T2, 7 T3, 4 T4, 1 T5), bailleur Var Habitat, inaugurés le 6 novembre 2026. 36 avenue du Docteur-Schweitzer.",
+  "commune": "La Valette-du-Var",
+  "lieu": "Avenue Du Docteur Schweitzer",
+  "lat": 43.13698,
+  "lng": 5.98991,
+  "precision": "rue",
+  "date_evenement": "2026-11-06",
+  "date_detection": "2026-12-21T22:02:27+00:00",
+  "sources": [
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/a-la-valette-du-var-19-nouveaux-logements-sociaux-inaugures-pour-427-millions-deuros/"
+   },
+   {
+    "nom": "Presse Agence",
+    "url": "https://presseagence.fr/la-valette-du-var-logement-social-var-habitat-inaugure-une-residence-de-19-logements-sans-artificialisation-des-sols/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "nb_appartements": 19,
+  "nb_maisons": 0,
+  "nb_sociaux": 19
+ },
+ {
+  "id": "immo-la-valette-famille-passion-4",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Famille Passion IV (étudiants et jeunes actifs)",
+  "titre": "Résidence « Famille Passion IV (étudiants et jeunes actifs) » livrée – 419 logements",
+  "resume": "Résidence de 419 logements pour étudiants et jeunes actifs (dont 214 logements sociaux), Cogedim et Semexval, inaugurée en novembre 2026. Adresse exacte à préciser.",
+  "commune": "La Valette-du-Var",
+  "lieu": "",
+  "lat": 43.1377,
+  "lng": 5.984,
+  "precision": "commune",
+  "date_evenement": "2026-11-18",
+  "date_detection": "2026-12-21T22:02:27+00:00",
+  "sources": [
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/une-nouvelle-residence-de-419-logements-inauguree-pour-les-etudiants-et-jeunes-actifs-a-la-valette-du-var/"
+   },
+   {
+    "nom": "Presse Agence",
+    "url": "https://presseagence.fr/la-valette-du-var-logement-cogedim-et-semexval-inaugurent-419-logements-pour-etudiants-et-jeunes-actifs/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 419,
+  "nb_appartements": 419,
+  "nb_maisons": 0,
+  "nb_sociaux": 214
+ },
+ {
+  "id": "immo-sanary-les-odyssees",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Odyssées",
+  "titre": "Résidence « Les Odyssées » livrée – 38 logements",
+  "resume": "38 logements sociaux du T2 au T5, bailleur Erilia, remis aux premiers locataires fin novembre 2026. Quartier de La Poussaraque, 2219 ancien chemin de Toulon.",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Ancien Chemin De Toulon",
+  "lat": 43.12893,
+  "lng": 5.79645,
+  "precision": "adresse",
+  "date_evenement": "2026-11-24",
+  "date_detection": "2026-12-21T22:02:27+00:00",
+  "sources": [
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/38-nouveaux-logements-sociaux-accueillent-leurs-premiers-residents-a-sanary-sur-mer/"
+   }
+  ],
+  "fiabilite": "probable",
+  "nb_logements": 38,
+  "nb_appartements": 38,
+  "nb_maisons": 0,
+  "nb_sociaux": 38
+ },
+ {
   "id": "immo-livre-08306921Y0186",
   "agent": "immobilier",
   "type": "livraison",
@@ -301,9 +390,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 07/2026 – 93 appartements – Avenue Joseph Gasquet",
-  "titre": "Livré – 93 appartements à Toulon",
-  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "cible_nom": "Campus Gasquet (93 logements étudiants)",
+  "titre": "Résidence « Campus Gasquet » livrée – 93 logements",
+  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux). Résidence « Campus Gasquet » pour étudiants et jeunes actifs, inaugurée fin septembre 2026.",
   "commune": "Toulon",
   "lieu": "Avenue Joseph Gasquet",
   "lat": 43.12205,
@@ -315,13 +404,18 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/2-000-logements-etudiants-manqueraient-a-toulon-les-93-nouveaux-studios-deja-pris-dassaut/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 93,
   "nb_appartements": 93,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2026-12-21T22:02:27+00:00"
  },
  {
   "id": "immo-livre-0831302100055",

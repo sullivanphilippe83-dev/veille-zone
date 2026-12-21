@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-21T23:01:30+01:00",
+ "genere": "2026-12-21T23:02:42+01:00",
  "secteurs": [
   {
    "commune": "Toulon",
@@ -10,7 +10,7 @@
    "segment": "résidentiel",
    "score": 37.9,
    "raisons": [
-    "« Livré 07/2026 – 93 appartements – Avenue Joseph Gasquet » – livrée, 93 logements, livraison 23/07/2026",
+    "« Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026",
     "« Livré 06/2026 – 40 appartements – Rue Charles Lejeune » – livrée, 40 logements, livraison 17/06/2026",
     "« Livré 04/2026 – 40 appartements – Avenue Joseph Gasquet » – livrée, 40 logements, livraison 30/04/2026"
    ],
@@ -336,6 +336,28 @@
    "priorite": "moyenne"
   },
   {
+   "commune": "La Valette-du-Var",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1377,
+   "lng": 5.984,
+   "segment": "résidentiel",
+   "score": 18.4,
+   "raisons": [
+    "« Famille Passion IV (étudiants et jeunes actifs) » – livrée, 419 logements, livraison 18/11/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-valette-famille-passion-4"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 9,
+   "priorite": "moyenne"
+  },
+  {
    "commune": "Roquefort-la-Bédoule",
    "lieu": "Boulevard Theodore Aubanel",
    "precis": true,
@@ -356,7 +378,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 9,
+   "rang": 10,
    "priorite": "moyenne"
   },
   {
@@ -380,7 +402,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 10,
+   "rang": 11,
    "priorite": "moyenne"
   },
   {
@@ -402,7 +424,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 11,
+   "rang": 12,
    "priorite": "moyenne"
   },
   {
@@ -424,7 +446,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 12,
+   "rang": 13,
    "priorite": "moyenne"
   },
   {
@@ -446,7 +468,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 13,
+   "rang": 14,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Valette-du-Var",
+   "lieu": "Avenue Du Docteur Schweitzer",
+   "precis": true,
+   "lat": 43.13698,
+   "lng": 5.98991,
+   "segment": "résidentiel",
+   "score": 13.7,
+   "raisons": [
+    "« Le Clos Monin » – livrée, 19 logements, livraison 06/11/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-valette-clos-monin"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 15,
    "priorite": "moyenne"
   },
   {
@@ -470,7 +514,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 14,
+   "rang": 16,
    "priorite": "moyenne"
   },
   {
@@ -492,7 +536,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 15,
+   "rang": 17,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Sanary-sur-Mer",
+   "lieu": "Ancien Chemin De Toulon",
+   "precis": true,
+   "lat": 43.12893,
+   "lng": 5.79645,
+   "segment": "résidentiel",
+   "score": 12.6,
+   "raisons": [
+    "« Les Odyssées » – livrée, 38 logements, livraison 24/11/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-sanary-les-odyssees"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 18,
    "priorite": "moyenne"
   },
   {
@@ -514,7 +580,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 16,
+   "rang": 19,
    "priorite": "moyenne"
   },
   {
@@ -538,7 +604,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 17,
+   "rang": 20,
    "priorite": "moyenne"
   },
   {
@@ -562,7 +628,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 18,
+   "rang": 21,
    "priorite": "moyenne"
   },
   {
@@ -584,7 +650,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 19,
+   "rang": 22,
    "priorite": "basse"
   },
   {
@@ -606,7 +672,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 20,
+   "rang": 23,
    "priorite": "basse"
   },
   {
@@ -630,7 +696,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 21,
+   "rang": 24,
    "priorite": "basse"
   },
   {
@@ -652,7 +718,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 22,
+   "rang": 25,
    "priorite": "basse"
   },
   {
@@ -674,7 +740,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 23,
+   "rang": 26,
    "priorite": "basse"
   },
   {
@@ -696,7 +762,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 24,
+   "rang": 27,
    "priorite": "basse"
   },
   {
@@ -718,7 +784,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 25,
+   "rang": 28,
    "priorite": "basse"
   },
   {
@@ -740,7 +806,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 26,
+   "rang": 29,
    "priorite": "basse"
   },
   {
@@ -762,7 +828,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 27,
+   "rang": 30,
    "priorite": "basse"
   },
   {
@@ -784,7 +850,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 28,
+   "rang": 31,
    "priorite": "basse"
   },
   {
@@ -806,7 +872,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 29,
+   "rang": 32,
    "priorite": "basse"
   },
   {
@@ -872,7 +938,7 @@
     ]
    ],
    "nb_commerces": 5,
-   "rang": 30,
+   "rang": 33,
    "priorite": "basse"
   },
   {
@@ -894,7 +960,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 31,
+   "rang": 34,
    "priorite": "basse"
   },
   {
@@ -916,7 +982,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 32,
+   "rang": 35,
    "priorite": "basse"
   },
   {
@@ -938,7 +1004,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 33,
+   "rang": 36,
    "priorite": "basse"
   },
   {
@@ -960,7 +1026,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 34,
+   "rang": 37,
    "priorite": "basse"
   },
   {
@@ -982,7 +1048,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 35,
+   "rang": 38,
    "priorite": "basse"
   },
   {
@@ -1004,7 +1070,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 36,
+   "rang": 39,
    "priorite": "basse"
   },
   {
@@ -1026,7 +1092,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 37,
+   "rang": 40,
    "priorite": "basse"
   },
   {
@@ -1048,7 +1114,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 38,
+   "rang": 41,
    "priorite": "basse"
   },
   {
@@ -1070,7 +1136,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 39,
+   "rang": 42,
    "priorite": "basse"
   },
   {
@@ -1092,7 +1158,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 40,
+   "rang": 43,
    "priorite": "basse"
   },
   {
@@ -1114,7 +1180,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 41,
+   "rang": 44,
    "priorite": "basse"
   },
   {
@@ -1136,7 +1202,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 42,
+   "rang": 45,
    "priorite": "basse"
   },
   {
@@ -1160,7 +1226,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 43,
+   "rang": 46,
    "priorite": "basse"
   },
   {
@@ -1182,7 +1248,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 44,
+   "rang": 47,
    "priorite": "basse"
   },
   {
@@ -1204,7 +1270,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 45,
+   "rang": 48,
    "priorite": "basse"
   },
   {
@@ -1226,7 +1292,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 46,
+   "rang": 49,
    "priorite": "basse"
   },
   {
@@ -1248,7 +1314,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 47,
+   "rang": 50,
    "priorite": "basse"
   },
   {
@@ -1270,7 +1336,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 48,
+   "rang": 51,
    "priorite": "basse"
   },
   {
@@ -1292,7 +1358,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 49,
+   "rang": 52,
    "priorite": "basse"
   },
   {
@@ -1314,7 +1380,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 50,
+   "rang": 53,
    "priorite": "basse"
   },
   {
@@ -1336,7 +1402,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 51,
+   "rang": 54,
    "priorite": "basse"
   },
   {
@@ -1358,7 +1424,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 52,
+   "rang": 55,
    "priorite": "basse"
   },
   {
@@ -1380,7 +1446,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 53,
+   "rang": 56,
    "priorite": "basse"
   },
   {
@@ -1402,7 +1468,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 54,
+   "rang": 57,
    "priorite": "basse"
   },
   {
@@ -1424,7 +1490,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 55,
+   "rang": 58,
    "priorite": "basse"
   },
   {
@@ -1446,7 +1512,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 56,
+   "rang": 59,
    "priorite": "basse"
   }
  ]
