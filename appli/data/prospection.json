@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-20T21:05:36+01:00",
+ "genere": "2026-12-21T05:08:59+01:00",
  "secteurs": [
   {
    "commune": "Hyères",
@@ -8,7 +8,7 @@
    "lat": 43.1197,
    "lng": 6.1301,
    "segment": "résidentiel",
-   "score": 19.8,
+   "score": 19.7,
    "raisons": [
     "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
     "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
@@ -29,8 +29,8 @@
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
-   "lat": 43.1813,
-   "lng": 5.60854,
+   "lat": 43.18129,
+   "lng": 5.60853,
    "segment": "résidentiel",
    "score": 15.2,
    "raisons": [
@@ -166,7 +166,7 @@
    "lat": 43.09882,
    "lng": 5.88714,
    "segment": "résidentiel",
-   "score": 7.3,
+   "score": 7.2,
    "raisons": [
     "« Permis 50 logements – 31 Avenue Pierre Fraysse » – permis accordé, 50 logements"
    ],
@@ -408,7 +408,7 @@
    "lat": 43.08981,
    "lng": 6.08423,
    "segment": "résidentiel",
-   "score": 4.9,
+   "score": 4.8,
    "raisons": [
     "« Permis 11 logements – 29 Avenue Beau Rivage » – permis accordé, 11 logements"
    ],
@@ -606,7 +606,7 @@
    "lat": 43.12072,
    "lng": 6.1283,
    "segment": "résidentiel",
-   "score": 2.5,
+   "score": 2.3,
    "raisons": [
     "1 incendie visant des logements (16/12)"
    ],
@@ -949,7 +949,7 @@
    "lat": 43.14904,
    "lng": 6.06982,
    "segment": "résidentiel",
-   "score": 2.0,
+   "score": 1.9,
    "raisons": [
     "1 incendie visant des logements (12/12)"
    ],

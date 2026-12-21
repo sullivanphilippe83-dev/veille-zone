@@ -1,5 +1,22 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-21T05:08:59+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence",
+   "France 3",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr",
+   "Sitadel (permis officiels)"
+  ],
+  "sources_echec": [],
+  "note": "Aucune nouveauté : 20 permis Sitadel déjà importés, flux sans programme neuf."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-20T21:05:36+01:00",
   "nouveaux": 0,
