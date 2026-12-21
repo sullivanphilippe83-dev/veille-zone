@@ -77,6 +77,11 @@ for e in EV:
         proche = math.exp(-abs((liv - AUJ).days) / 150) if liv else 0.5
         items.append(dict(e=e, seg="immo", w=taille * mult * (0.4 + 0.6 * proche) * fiab, d=liv, n=n))
 
+# Un élément placé sur la mairie (adresse inconnue) est moins utile pour une tournée : on ne sait pas où frapper.
+for it in items:
+    if it["e"].get("precision") == "commune":
+        it["w"] *= 0.6
+
 # 2. Regroupement en secteurs (même commune, moins de 1 km) ------------------------------
 items.sort(key=lambda x: -x["w"])
 secteurs = []
