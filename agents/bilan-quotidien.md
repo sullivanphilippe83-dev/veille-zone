@@ -30,6 +30,9 @@ Publie avec `bash scripts/publier.sh "Bilan du JJ/MM" appli/data/bilans.json app
 ## Tournée conseillée (section obligatoire du bilan, juste après « À retenir »)
 Lance `python3 scripts/prospection.py` puis lis `appli/data/prospection.json`. Ajoute la section `{ "titre": "Tournée conseillée", "points": [...] }` avec les **3 premiers secteurs** (champ `rang`), un point par secteur, au format : « <Commune – lieu> (<résidentiel / professionnel / résidentiel + pro>) : <raison principale> → <conseil> ». S'il y a un secteur professionnel dans le top 10, garde-en au moins un dans les 3. Publie aussi `appli/data/prospection.json` avec le bilan. N'écris jamais qu'il faut démarcher la victime elle-même : on vise le quartier et les commerces voisins.
 
+## Commerces (le lundi, ou quand une mise à jour a eu lieu depuis le dernier bilan)
+Lis `appli/data/commerces-bilan.json` (mis à jour chaque dimanche soir à partir du répertoire officiel des entreprises SIRENE). Si sa `date` est postérieure au bilan précédent, ajoute une section `{ "titre": "Commerces de la semaine", "points": [...] }` : nombre de commerces ajoutés et fermés, total, communes qui gagnent le plus de commerces (`par_commune`), et les 5 commerces ouverts le plus récemment (`nouveaux_ouverts` : nom, type, commune, date d'ouverture) — ce sont des prospects professionnels à visiter tôt. S'il manque des pages (`ATTENTION` dans le journal), dis-le.
+
 ## Fiabilité de la veille (section obligatoire du bilan)
 Ajoute à chaque bilan une dernière section `{ "titre": "Fiabilité de la veille", "points": [...] }`, construite à partir de faits vérifiables :
 1. `appli/data/journal.json` : nombre de passages de l'agent sécurité sur les dernières 24 h (6 attendus : 6 h, 9 h, 12 h, 15 h, 18 h, 21 h) et de l'agent immobilier (1 attendu, vers 5 h). Signale tout passage manquant.
