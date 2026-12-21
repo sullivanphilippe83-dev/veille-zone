@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 
 F = sys.argv[1] if len(sys.argv) > 1 else "appli/data/evenements.json"
 TYPES = {"securite": {"cambriolage", "tentative", "home-jacking", "agression", "incendie", "squat"},
-         "immobilier": {"programme-neuf", "lotissement", "livraison", "mise-en-vente", "permis"}}
+         "immobilier": {"programme-neuf", "lotissement", "livraison", "mise-en-vente", "permis", "construction", "residence"}}
 PRECISIONS = {"adresse", "rue", "quartier", "commune"}
 FIAB = {"confirmé", "probable"}
 # Sources officielles : une seule suffit pour « confirmé »
@@ -94,6 +94,9 @@ for n, e in enumerate(ev):
     f = e.get("fiabilite")
     if f not in FIAB: E(i, f"fiabilite « {f} » invalide (confirmé ou probable)")
     officiel = any(OFFICIEL.search(d) for d in doms)
+    # relevé terrain du propriétaire (issue « ajout-terrain » du dépôt) : vaut confirmé
+    terrain = any("github.com/sullivanphilippe83-dev/veille-zone/issues/" in (x.get("url") or "") for x in e.get("sources") or [])
+    officiel = officiel or terrain
     promo = any(PROMOTEURS.search(d) for d in doms)
     if f == "confirmé" and not (len(doms) >= 2 or officiel or (ag == "immobilier" and promo)):
         E(i, "« confirmé » exige une source officielle ou deux sites différents : mettre « probable » ou ajouter une source")

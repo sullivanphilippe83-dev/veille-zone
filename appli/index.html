@@ -110,6 +110,22 @@ nav svg{width:25px;height:25px}
 .pills{display:flex;gap:8px;margin-top:10px}
 .pill{flex:1;background:var(--fill);border-radius:10px;padding:9px 6px;font-size:14px;font-weight:600;color:var(--acc)}
 .note{font-size:13px;color:var(--mute);margin:10px 4px 0}
+.seg.sub{margin:0 0 12px}
+.cbil{margin-bottom:10px}.cbil summary{cursor:pointer;list-style:none}.cbil summary::-webkit-details-marker{display:none}.cbil summary::after{content:' ›'}.cbil[open] summary::after{content:' ⌄'}
+.btnp{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--acc);color:#fff;border-radius:12px;padding:12px;font-size:16px;font-weight:600;margin:4px 0 12px}
+.btnp svg{width:20px;height:20px}
+.btnd{display:block;width:100%;background:var(--fill);color:#ff3b30;border-radius:12px;padding:11px;font-size:15px;font-weight:600;margin:6px 0}
+.form label{display:block;font-size:13px;color:var(--mute);font-weight:600;margin:10px 2px 4px}
+.form input,.form select,.form textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;background:var(--matb);color:var(--ink);border:0;border-radius:10px;padding:11px 12px;font:inherit;font-size:16px;font-weight:400}
+.form .row2{display:flex;gap:10px}.form .row2 label{flex:1}
+.compo{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--fill)}
+.compo div{background:var(--matb);padding:10px 6px;text-align:center}
+.compo b{display:block;font-size:22px;font-weight:700}.compo span{font-size:12px;color:var(--mute)}
+.pin.moi .b{border-color:#ffd60a;box-shadow:0 0 0 2px #ffd60a,0 3px 10px rgba(0,0,0,.35)}
+#viseur{position:absolute;inset:0;z-index:5;pointer-events:none;display:grid;place-items:center}
+#viseur[hidden]{display:none}
+#viseur>svg{width:46px;height:46px;color:#ff3b30;filter:drop-shadow(0 0 2px #fff)}
+#viseur button{pointer-events:auto;position:absolute;left:50%;transform:translateX(-50%);top:calc(50% + 40px);background:var(--acc);color:#fff;border-radius:22px;padding:11px 18px;font-weight:600;font-size:15px;box-shadow:0 3px 12px rgba(0,0,0,.3)}
 .veille{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin:2px 4px 8px}.veille i{flex:none;width:8px;height:8px;border-radius:50%;background:#34c759}.veille.retard i{background:#ff9f0a}.veille.retard{color:#ff9f0a}
 .empty{color:var(--mute);text-align:center;padding:26px 10px;font-size:15px}
 /* fiche d'un lieu */
@@ -193,6 +209,7 @@ h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacin
 
 <section id="v-carte" class="view on">
   <div id="map"></div>
+  <div id="viseur" hidden></div>
   <div class="ctrls">
     <div class="cgrp blur">
       <button id="bFond" aria-label="Plan ou satellite" title="Plan / satellite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></button>
@@ -273,11 +290,13 @@ const TYPES={
   'agression':['Agression','#ff9f0a','securite'],
   'incendie':['Incendie','#ff6a00','securite'],
   'squat':['Squat','#bf5af2','securite'],
-  'programme-neuf':['Programme neuf','#3ec1ff','immobilier'],
-  'lotissement':['Lotissement','#30d0c0','immobilier'],
-  'livraison':['Résidence livrée','#64d2ff','immobilier'],
-  'mise-en-vente':['Mise en vente','#5e9cff','immobilier'],
-  'permis':['Permis de construire','#8fb3ff','immobilier']
+  'livraison':['Résidence livrée','#34c759','immobilier'],
+  'construction':['En construction','#ff9500','immobilier'],
+  'lotissement':['Lotissement','#d4a000','immobilier'],
+  'programme-neuf':['Programme neuf','#0a84ff','immobilier'],
+  'mise-en-vente':['Mise en vente','#af52de','immobilier'],
+  'residence':['Résidence existante','#8e8e93','immobilier'],
+  'permis':['Permis de construire','#5e5ce6','immobilier']
 };
 // Libellés français des types de commerces (données OpenStreetMap)
 const TFR={bakery:'Boulangerie',convenience:'Supérette',supermarket:'Supermarché',butcher:'Boucherie',greengrocer:'Primeur',alcohol:'Cave, alcools',wine:'Caviste',marketplace:'Marché',pastry:'Pâtisserie',deli:'Traiteur, épicerie fine',seafood:'Poissonnerie',farm:'Vente à la ferme',frozen_food:'Surgelés',chocolate:'Chocolatier',confectionery:'Confiserie',cheese:'Fromagerie',coffee:'Café (torréfacteur)',beverages:'Boissons',health_food:'Produits bio, diététique',tea:'Thé',spices:'Épices',restaurant:'Restaurant',fast_food:'Restauration rapide',bar:'Bar',cafe:'Café',ice_cream:'Glacier',pub:'Pub',tobacco:'Tabac',newsagent:'Presse',lottery:'Loterie',pharmacy:'Pharmacie',optician:'Opticien',medical_supply:'Matériel médical',hearing_aids:'Audioprothésiste',chemist:'Droguerie, parapharmacie',florist:'Fleuriste',clothes:'Vêtements',hairdresser:'Coiffeur',beauty:'Institut de beauté',shoes:'Chaussures',jewelry:'Bijouterie',cosmetics:'Cosmétiques',fashion_accessories:'Accessoires de mode',tattoo:'Tatoueur',perfumery:'Parfumerie',bag:'Maroquinerie',massage:'Massage',boutique:'Boutique',leather:'Cuir',watches:'Horlogerie',car_repair:'Garage, réparation auto',bank:'Banque',car:'Concession auto',laundry:'Laverie',bicycle:'Vélos',funeral_directors:'Pompes funèbres',travel_agency:'Agence de voyages',car_parts:'Pièces auto',electronics:'Électronique',motorcycle:'Motos',mobile_phone:'Téléphonie',computer:'Informatique',pet_grooming:'Toilettage',dry_cleaning:'Pressing',rental:'Location',copyshop:'Reprographie',tyres:'Pneus',storage_rental:'Garde-meubles',estate_agent:'Agence immobilière',insurance:'Assurance',pawnbroker:'Prêteur sur gages',gift:'Cadeaux',doityourself:'Bricolage',gas:'Station-service',furniture:'Meubles',yes:'Commerce (non précisé)',no:'Commerce (non précisé)',general:'Commerce général',retail:'Commerce',books:'Librairie',kitchen:'Cuisines',interior_decoration:'Décoration',garden_centre:'Jardinerie',boat:'Bateaux',sports:'Sport',swimming_pool:'Piscines',variety_store:'Bazar',"e-cigarette":'Cigarette électronique',trade:'Négoce pro',mall:'Centre commercial',toys:'Jouets',hardware:'Quincaillerie',pet:'Animalerie',stationery:'Papeterie',tiles:'Carrelage',second_hand:'Dépôt-vente, occasion',electrical:'Matériel électrique',wholesale:'Grossiste',paint:'Peinture',kiosk:'Kiosque',bed:'Literie',baby_goods:'Puériculture',scuba_diving:'Plongée',ticket:'Billetterie',tool_hire:'Location d\'outils',cannabis:'CBD',antiques:'Antiquités',grocery:'Épicerie',telecommunication:'Télécoms',locksmith:'Serrurier',fabric:'Tissus',motorcycle_repair:'Réparation motos',window_blind:'Stores',pottery:'Poterie',art:'Galerie d\'art',craft:'Loisirs créatifs',pasta:'Pâtes fraîches',shoe_repair:'Cordonnerie',appliance:'Électroménager',photo:'Photographe',gold_buyer:'Rachat d\'or',games:'Jeux',musical_instrument:'Instruments de musique',erotic:'Érotique',agrarian:'Fournitures agricoles',frame:'Encadrement',department_store:'Grand magasin',tailor:'Retouches, tailleur',fireplace:'Cheminées',hairdresser_supply:'Fournitures coiffure',glaziery:'Vitrerie',charity:'Boutique solidaire',houseware:'Arts de la table',party:'Fêtes',honey:'Miel',hifi:'Hi-fi',bathroom_furnishing:'Salles de bain',nutrition_supplements:'Compléments alimentaires',music:'Disques',water_sports:'Sports nautiques',caravan:'Caravanes',video_games:'Jeux vidéo',ship_chandler:'Accastillage',soap:'Savonnerie',outdoor:'Plein air',fishing:'Pêche',surf:'Surf',sewing:'Mercerie',household_linen:'Linge de maison',repair:'Réparation',camera:'Photo',haberdashery:'Mercerie',doors:'Portes',security:'Sécurité',building_materials:'Matériaux',fruit:'Fruits',dairy:'Crémerie',wool:'Laine',weapons:'Armurerie',fitness:'Fitness',lighting:'Luminaires',herbalist:'Herboristerie',delicatessen:'Épicerie fine',vacant:'Local vacant'};
@@ -326,7 +345,15 @@ const G={
   cadenas:'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
   personne:'M12 4a3.5 3.5 0 1 0 0 7 3.5 3.5 0 1 0 0-7M5 20.5c.8-3.8 3.6-6 7-6s6.2 2.2 7 6',
   itin:'M12 3 20 21l-8-4-8 4z',
-  loupe:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13M15.5 15.5 20 20'
+  loupe:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13M15.5 15.5 20 20',
+  grue:'M6 21V4M6 4h14M6 8.5 10.5 4M17 4v5M15.5 9h3v3h-3zM3 21h6M9 4l-3 4.5',
+  cone:'M10 4h4l4.2 15H5.8zM8.3 10.5h7.4M7.2 14.8h9.6M3.5 19h17',
+  euro:'M17.5 6.7A7 7 0 1 0 17.5 17.3M4 10.3h9.5M4 13.7h9.5',
+  document:'M7 3h7l4 4v14H7zM14 3v4h4M9.5 11.5h6M9.5 15h6M9.5 18h3.5',
+  immeuble:'M5.5 21V4h9v17M14.5 9H19v12M3.5 21h17M8.5 7.5h3M8.5 11h3M8.5 14.5h3M16.5 12.5h.5M16.5 16h.5',
+  etoile:'M12 3.5l2.5 5.4 5.9.7-4.4 4 1.2 5.9L12 16.6l-5.2 2.9 1.2-5.9-4.4-4 5.9-.7z',
+  crayon:'M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4',
+  viseur:'M12 5a7 7 0 1 0 0 14 7 7 0 1 0 0-14M12 2v4M12 18v4M2 12h4M18 12h4'
 };
 const svgG=(k,w=2)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[k]+'"/></svg>';
 
@@ -335,7 +362,7 @@ const TG={restaurant:'fourchette',fast_food:'burger',cafe:'tasse',coffee:'tasse'
 const CATS=[['Alimentation','#2fb350','panier'],['Restaurants, cafés, bars','#ff8a00','fourchette'],['Santé, pharmacies','#0a84ff','croix'],['Mode, beauté, coiffure','#d14fd6','tshirt'],['Services, auto, banques','#5e5ce6','cle'],['Autres commerces','#8a8f98','sac']];
 const PRIO=[1,2,0,3,4,5]; // ordre d'affichage quand les pastilles se chevauchent (santé d'abord)
 const glyphOf=(g,t)=>TG[String(t).split(';')[0]]||CATS[g][2];
-const glyphEv=e=>({incendie:'flamme',cambriolage:'cadenas',tentative:'cadenas',agression:'personne','home-jacking':'voiture',squat:'maison'})[e.type]||(tInfo(e.type)[2]==='immobilier'?'maison':'alerte');
+const glyphEv=e=>({incendie:'flamme',cambriolage:'cadenas',tentative:'cadenas',agression:'personne','home-jacking':'voiture',squat:'maison',livraison:'maison',construction:'grue',lotissement:'cone','programme-neuf':'etoile','mise-en-vente':'euro',residence:'immeuble',permis:'document'})[e.type]||(tInfo(e.type)[2]==='immobilier'?'maison':'alerte');
 
 // Pastille ronde colorée + pictogramme blanc, dessinée en image pour la carte
 const icone=(col,glyph)=>new Promise(res=>{
@@ -381,7 +408,17 @@ const FB=['Noto Sans Bold'];
 // ---------- État ----------
 const paysage=()=>matchMedia('(orientation:landscape) and (max-height:540px)').matches;
 const estIOS=/iPhone|iPad|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document;
-let EV=[],seen=new Set(store.get('vu',[]));
+let EV=[],EV0=[],seen=new Set(store.get('vu',[]));
+// ---------- Mes ajouts (relevés terrain du propriétaire) et mes corrections, gardés sur l'appareil ----------
+let CBIL=null;
+let MES=store.get('mesAjouts',[]),MODIFS=store.get('mesModifs',{}),resTab=store.get('resTab','veille');
+const triEV=(a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement));
+function majEV(){
+  EV=EV0.map(e=>MODIFS[e.id]?Object.assign({},e,MODIFS[e.id],{_modif:true}):e).concat(MES).sort(triEV);
+}
+const nbLog=e=>{if(e.nb_logements)return +e.nb_logements;if(e.nb_maisons||e.nb_appartements)return (+e.nb_maisons||0)+(+e.nb_appartements||0);const m=/(\d+)\s*(logements|appartements|lots|villas|maisons)/i.exec((e.titre||'')+' '+(e.resume||''));return m?+m[1]:null};
+function sauverMes(){store.set('mesAjouts',MES);store.set('mesModifs',MODIFS);const old=EV.map(e=>e.id);majEV();
+  old.forEach(id=>{if(mkRes[id]){mkRes[id].remove();delete mkRes[id]}});majMarqueurs()}
 let mode=store.get('mode','com');if(!['com','res','ale'].includes(mode))mode='com';
 let fond=store.get('fond2','plan');
 let det=store.get('det','min');
@@ -493,11 +530,17 @@ function renderSheet(){
   else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
   else{body.innerHTML=aleHTML();lierAle()}
 }
-const ligneEv=e=>{const [nom,col]=tInfo(e.type);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),2.2)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
+const ligneEv=e=>{const [nom,col]=tInfo(e.type);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),2.2)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
 const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
 
+function cbilHTML(){
+  if(!CBIL)return '';const N=(CBIL.nouveaux_ouverts||[]).slice(0,30),d=new Date(CBIL.date+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
+  return '<details class="cbil"><summary class="sec-t">Mise à jour du '+esc(d)+' · +'+CBIL.ajoutes+' commerce'+(CBIL.ajoutes>1?'s':'')+(CBIL.fermes?' · −'+CBIL.fermes+' fermé'+(CBIL.fermes>1?'s':''):'')+(N.length?' · '+N.length+' ouvert'+(N.length>1?'s':'')+' récemment':'')+'</summary>'
+    +(N.length?'<div class="group">'+N.map((a,i)=>'<button class="rowi" data-nv="'+i+'"><span class="ico" style="background:#ffd60a;color:#000">'+svgG('etoile',2.2)+'</span><span class="tx"><b>'+esc(a.nom)+'</b><span>'+esc(typeFR(a.type))+' · '+esc(a.commune)+' · ouvert le '+esc(new Date(a.creation+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+'</span></span><span class="chev">›</span></button>').join('')+'</div>':'')
+    +'<p class="note">Vérification chaque semaine avec le répertoire officiel des entreprises (SIRENE) : ajout des nouveaux commerces, retrait de ceux qui ont fermé. Les commerces ouverts récemment sont de bons prospects.</p></details>';
+}
 function comHTML(){
-  return '<div class="search">'+svgG('loupe')+'<input type="search" class="qtype" placeholder="Chercher un type (boulangerie, banque…)"></div>'
+  return cbilHTML()+'<div class="search">'+svgG('loupe')+'<input type="search" class="qtype" placeholder="Chercher un type (boulangerie, banque…)"></div>'
     +'<div class="pills"><button class="pill" data-a="tout">Tout afficher</button><button class="pill" data-a="rien">Tout masquer</button></div>'
     +'<div class="sec-t" id="nVis"></div><div class="group">'
     +CATS.map(([n,c,gl],i)=>'<div class="gwrap" data-g="'+i+'"><div class="rowi"><span class="ico" style="background:'+c+'">'+svgG(gl,2.2)+'</span><span class="tx"><b>'+n+'</b><span class="gn"></span></span><input type="checkbox" class="sw" data-g="'+i+'" aria-label="Afficher '+n+'"><span class="chev">›</span></div><div class="tys" hidden>'
@@ -521,6 +564,8 @@ function majCom(){
   body.querySelectorAll('input[data-k]').forEach(cb=>cb.checked=visible(cb.dataset.k));
 }
 function lierCom(){
+  body.querySelectorAll('[data-nv]').forEach(b=>b.onclick=()=>{const a=CBIL.nouveaux_ouverts[+b.dataset.nv],sh=SHOPS.find(x=>x[0]===a.lat&&x[1]===a.lng&&x[3]===a.nom);
+    ouvrirShop({properties:{n:a.nom,t:a.type,g:sh?sh[2]:5,s:1,cr:a.creation},geometry:{coordinates:[a.lng,a.lat]}})});
   const maj=()=>{appliquerFiltre();majCom()};
   body.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='tout')cache.clear();else typN.forEach((_,k)=>cache.add(k));maj()});
   body.querySelectorAll('input[data-g]').forEach(cb=>{cb.onclick=e=>e.stopPropagation();cb.onchange=()=>{grpT[cb.dataset.g].forEach(k=>cb.checked?cache.delete(k):cache.add(k));maj()}});
@@ -533,19 +578,100 @@ function lierCom(){
 }
 function resHTML(){
   const IM=EV.filter(e=>tInfo(e.type)[2]==='immobilier'&&e.lat!=null);
+  const sub='<div class="seg sub"><button data-rt="veille"'+(resTab==='veille'?' class="on"':'')+'>Veille</button><button data-rt="moi"'+(resTab==='moi'?' class="on"':'')+'>Mes ajouts'+(MES.length?' ('+MES.length+')':'')+'</button></div>';
+  if(resTab==='moi'){
+    const L=MES.slice().sort(triEV);
+    return sub+'<button class="btnp" id="bAjout">'+svgG('croix',2.6)+'Ajouter un lotissement, une résidence…</button>'
+      +(L.length?'<div class="sec-t">Mes relevés terrain · '+L.length+'</div><div class="group">'+L.map(ligneEv).join('')+'</div>'
+        :'<div class="empty">Vous n’avez encore rien ajouté. Sur le terrain, touchez « Ajouter » : type, nom, nombre de maisons et d’appartements, emplacement.</div>')
+      +'<div class="sec-t">Sauvegarde</div><div class="pills"><button class="pill" id="bExport">Exporter</button><button class="pill" id="bImport">Importer</button></div>'
+      +'<p class="note">Vos ajouts et vos corrections sont gardés sur ce téléphone. « Exporter » crée un fichier de sauvegarde, à réimporter sur un autre appareil. Pour qu’un ajout entre dans la veille (prospection, bilan), ouvrez-le et touchez « Envoyer à la veille ».</p>';
+  }
   const n=t=>IM.filter(e=>e.type===t).length,V=IM.filter(e=>immoVis(e.type));
-  return veilleHTML('immobilier')
+  return sub+veilleHTML('immobilier')
     +'<div class="pills"><button class="pill" data-ia="tout">Tout afficher</button><button class="pill" data-ia="rien">Tout masquer</button></div>'
     +'<div class="sec-t">'+V.length+' sur '+IM.length+' affiché'+(V.length>1?'s':'')+' sur la carte</div><div class="group">'
-    +TYPES_IMMO().map(t=>{const [nom,col]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:'+col+'">'+svgG('maison',2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
+    +TYPES_IMMO().map(t=>{const [nom,col]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:'+col+'">'+svgG(glyphEv({type:t}),2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
     +(V.length?'<div class="sec-t">Programmes affichés</div><div class="group">'+V.map(ligneEv).join('')+'</div>':'')
-    +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Zoomez pour voir leurs noms.</p>';
+    +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Zoomez pour voir leurs noms. Les points cerclés de jaune sont vos ajouts.</p>';
 }
 function lierRes(){
+  body.querySelectorAll('[data-rt]').forEach(b=>b.onclick=()=>{resTab=b.dataset.rt;store.set('resTab',resTab);renderSheet()});
+  if(resTab==='moi'){
+    $('#bAjout').onclick=()=>ouvrirForm(null);
+    $('#bExport').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,date:new Date().toISOString(),ajouts:MES,modifs:MODIFS},null,1)],{type:'application/json'});
+      const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='veille-zone-mes-ajouts-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove()};
+    $('#bImport').onclick=()=>{const f=document.createElement('input');f.type='file';f.accept='.json,application/json';f.onchange=async()=>{try{const d=JSON.parse(await f.files[0].text());
+      const ids=new Set(MES.map(e=>e.id));(d.ajouts||[]).forEach(e=>{if(e&&e.id&&!ids.has(e.id))MES.push(e)});Object.assign(MODIFS,d.modifs||{});sauverMes();renderSheet();alert('Import terminé.')}catch(e){alert('Fichier illisible.')}};f.click()};
+    lierLignes();return}
   const maj=()=>{store.set('immoCaches',[...immoCache]);majMarqueurs();const y=body.scrollTop;renderSheet();body.scrollTop=y};
   body.querySelectorAll('[data-ia]').forEach(b=>b.onclick=()=>{if(b.dataset.ia==='tout')immoCache.clear();else TYPES_IMMO().forEach(t=>immoCache.add(t));maj()});
   body.querySelectorAll('input[data-it]').forEach(cb=>cb.onchange=()=>{cb.checked?immoCache.delete(cb.dataset.it):immoCache.add(cb.dataset.it);maj()});
   lierLignes();
+}
+
+// ---------- Formulaire : ajouter un lieu ou corriger une fiche ----------
+let viseurPos=null;
+function ouvrirForm(e){
+  if(mode!=='res')setMode('res',true);
+  fiche={kind:'form',e,pos:e&&e.agent==='moi'?[e.lng,e.lat]:null};
+  if(!e){const c=map.getCenter();fiche.pos=null;fiche.centre=[c.lng,c.lat]}
+  selection(null);renderSheet();ouvrirFeuille();if(!paysage())placer('max');
+}
+function formHTML(){
+  const e=fiche.e,moi=!e||e.agent==='moi',v=(k,d='')=>e&&e[k]!=null?e[k]:d;
+  const types=TYPES_IMMO().filter(t=>t!=='permis'||(e&&e.type==='permis'));
+  return '<div class="place"><button class="close" aria-label="Fermer">✕</button><h2>'+(e?(moi?'Modifier mon ajout':'Corriger la fiche'):'Ajouter un lieu')+'</h2><div class="form">'
+    +'<label>Type<select id="fType">'+types.map(t=>'<option value="'+t+'"'+(v('type','lotissement')===t?' selected':'')+'>'+esc(TYPES[t][0])+'</option>').join('')+'</select></label>'
+    +'<label>Nom<input id="fNom" maxlength="80" placeholder="Ex. Lotissement Les Oliviers" value="'+esc(v('cible_nom'))+'"></label>'
+    +'<div class="row2"><label>Maisons<input id="fMai" type="number" inputmode="numeric" min="0" value="'+esc(v('nb_maisons'))+'"></label><label>Appartements<input id="fApp" type="number" inputmode="numeric" min="0" value="'+esc(v('nb_appartements'))+'"></label></div>'
+    +(moi?'':'<label>Total de logements (si différent)<input id="fTot" type="number" inputmode="numeric" min="0" value="'+esc(v('nb_logements'))+'"></label>')
+    +'<label>Notes'+(moi?'':' (les vôtres, gardées sur ce téléphone)')+'<textarea id="fNote" rows="3" maxlength="600" placeholder="Accès, état du chantier, syndic, gardien… (pas de nom de particulier)">'+esc(moi?v('resume'):v('note'))+'</textarea></label>'
+    +(moi?'<div class="sec-t">Emplacement</div><div class="pills"><button class="pill" id="fGps">'+'Ma position'+'</button><button class="pill" id="fCarte">Choisir sur la carte</button></div><p class="note" id="fPos">'+(fiche.pos?'Emplacement choisi ✓ ('+esc(prochCommune(fiche.pos[1],fiche.pos[0]))+')':'Aucun emplacement : touchez « Ma position » sur place, ou « Choisir sur la carte ».')+'</p>':'')
+    +'</div><button class="btnp" id="fOk">Enregistrer</button>'
+    +(e&&moi?'<button class="btnd" id="fDel">Supprimer cet ajout</button>':'')
+    +(e&&!moi&&MODIFS[e.id]?'<button class="btnd" id="fReset">Annuler mes corrections</button>':'')
+    +'</div>';
+}
+function lierForm(){
+  const e=fiche.e,moi=!e||e.agent==='moi',num=id=>{const x=$(id);if(!x||x.value==='')return null;const n=Math.max(0,parseInt(x.value,10));return isNaN(n)?null:n};
+  const lire=()=>{fiche.brouillon={type:$('#fType').value,cible_nom:$('#fNom').value.trim(),nb_maisons:num('#fMai'),nb_appartements:num('#fApp'),nb_logements:num('#fTot'),note:$('#fNote').value.trim()}};
+  const remettre=()=>{const b=fiche.brouillon;if(!b)return;$('#fType').value=b.type;$('#fNom').value=b.cible_nom;$('#fMai').value=b.nb_maisons??'';$('#fApp').value=b.nb_appartements??'';if($('#fTot'))$('#fTot').value=b.nb_logements??'';$('#fNote').value=b.note};
+  remettre();
+  if(moi){
+    $('#fGps').onclick=()=>{lire();if(!navigator.geolocation){alert('Position indisponible sur cet appareil.');return}$('#fPos').textContent='Recherche de votre position…';
+      navigator.geolocation.getCurrentPosition(p=>{fiche.pos=[p.coords.longitude,p.coords.latitude];renderSheet();voir(fiche.pos,16)},()=>{$('#fPos').textContent='Position refusée ou introuvable : utilisez « Choisir sur la carte ».'},{enableHighAccuracy:true,timeout:15000})};
+    $('#fCarte').onclick=()=>{lire();const vz=$('#viseur');vz.innerHTML=svgG('viseur',2.4)+'<button>Valider cet emplacement</button>';vz.hidden=false;
+      if(fiche.pos)voir(fiche.pos,17);else if(map.getZoom()<15)voir([map.getCenter().lng,map.getCenter().lat],15);placer('min');
+      vz.querySelector('button').onclick=()=>{const c=map.getCenter();fiche.pos=[c.lng,c.lat];vz.hidden=true;renderSheet();placer(paysage()?'max':'max')}};
+  }
+  $('#fOk').onclick=()=>{lire();const b=fiche.brouillon,tot=b.nb_logements??((b.nb_maisons!=null||b.nb_appartements!=null)?(b.nb_maisons||0)+(b.nb_appartements||0):null);
+    if(moi){
+      if(!fiche.pos){alert('Choisissez d’abord l’emplacement (« Ma position » ou « Choisir sur la carte »).');return}
+      const [lng,lat]=fiche.pos,nom=b.cible_nom||TYPES[b.type][0],maintenant=new Date().toISOString();
+      const x=Object.assign(e?MES.find(m=>m.id===e.id):{id:'moi-'+Date.now(),agent:'moi',cible:'residence',precision:'adresse',sources:[],fiabilite:'relevé terrain',date_detection:maintenant,date_evenement:maintenant.slice(0,10)},
+        {type:b.type,cible_nom:nom,titre:nom,resume:b.note,commune:prochCommune(lat,lng),lieu:'',lat:+lat.toFixed(6),lng:+lng.toFixed(6),nb_maisons:b.nb_maisons,nb_appartements:b.nb_appartements,nb_logements:tot,maj:e?maintenant:undefined});
+      if(!e)MES.push(x);immoCache.delete(b.type);store.set('immoCaches',[...immoCache]);sauverMes();resTab='moi';store.set('resTab',resTab);ouvrirEv(EV.find(y=>y.id===x.id));
+    }else{
+      const o=EV0.find(y=>y.id===e.id)||{},m={};
+      ['type','cible_nom','nb_maisons','nb_appartements','nb_logements'].forEach(k=>{if(b[k]!=null&&b[k]!==''&&b[k]!==o[k])m[k]=b[k]});
+      if(b.note)m.note=b.note;
+      if(Object.keys(m).length)MODIFS[e.id]=m;else delete MODIFS[e.id];
+      sauverMes();ouvrirEv(EV.find(y=>y.id===e.id));
+    }};
+  const del=$('#fDel');if(del)del.onclick=()=>{if(!confirm('Supprimer cet ajout ?'))return;MES=MES.filter(m=>m.id!==e.id);if(mkRes[e.id]){mkRes[e.id].remove();delete mkRes[e.id]}sauverMes();fermerFiche()};
+  const rs=$('#fReset');if(rs)rs.onclick=()=>{delete MODIFS[e.id];sauverMes();ouvrirEv(EV.find(y=>y.id===e.id))};
+}
+function compoHTML(e){
+  const ma=e.nb_maisons,ap=e.nb_appartements,t=nbLog(e),c=(v,l)=>'<div><b>'+(v==null||v===''?'–':v)+'</b><span>'+l+'</span></div>';
+  return '<div class="sec-t">Composition'+(e._modif?' · corrigée par vous':'')+'</div><div class="group"><div class="compo">'+c(ma,'maisons')+c(ap,'appartements')+c(t,'logements au total')+'</div></div>'
+    +(e.nb_sociaux?'<p class="note">dont '+e.nb_sociaux+' logements sociaux</p>':'')
+    +(e.note?'<div class="sec-t">Mes notes</div><p>'+esc(e.note)+'</p>':'');
+}
+function lienVeille(e){
+  const d={type:e.type,nom:e.cible_nom,commune:e.commune,lat:e.lat,lng:e.lng,nb_maisons:e.nb_maisons,nb_appartements:e.nb_appartements,nb_logements:e.nb_logements,date:e.date_evenement};
+  return 'https://github.com/sullivanphilippe83-dev/veille-zone/issues/new?labels=ajout-terrain&title='+encodeURIComponent('Ajout terrain : '+(e.cible_nom||'')+' ('+e.commune+')')
+    +'&body='+encodeURIComponent('Relevé terrain ajouté depuis l’appli (les notes restent sur le téléphone).\n\n```json\n'+JSON.stringify(d,null,1)+'\n```');
 }
 function aleHTML(){
   return veilleHTML('securite')+(JOUR.length?'<div class="sec-t">Dernières 24 h · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
@@ -555,6 +681,7 @@ function aleHTML(){
 function lierAle(){lierLignes();$('#toutes').onclick=e=>{e.preventDefault();show('alertes')}}
 
 function ficheHTML(){
+  if(fiche.kind==='form')return formHTML();
   const x='<button class="close" aria-label="Fermer">✕</button>';
   if(fiche.kind==='sect'){const s=fiche.s;
     return '<div class="place">'+x+'<h2>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+icoTypes(s)+'</h2><div class="st"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span> n° '+s.rang+' · '+esc(NOMSEG[s.segment]||s.segment)+'</div>'
@@ -568,16 +695,22 @@ function ficheHTML(){
   if(fiche.kind==='shop'){const p=fiche.p,[lng,lat]=fiche.ll;
     return '<div class="place">'+x+'<h2>'+esc(p.n||'Commerce sans nom')+'</h2><div class="st">'+esc(typeFR(p.t))+' · près de '+esc(prochCommune(lat,lng))+'</div>'
       +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
-      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>Source : OpenStreetMap</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
+      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>'+(p.s?'Source : répertoire officiel des entreprises (SIRENE)'+(p.cr?' · créé le '+esc(new Date(p.cr+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})):''):'Source : OpenStreetMap')+'</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
   }
-  const e=fiche.e,[nom,col]=tInfo(e.type);
-  return '<div class="place">'+x+'<h2>'+esc(e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
-    +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
-    +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
-    +'<p>'+esc(e.resume)+'</p>'+srcHTML(e)+'</div>';
+  const e=fiche.e,[nom,col]=tInfo(e.type),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi';
+  return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
+    +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+(immo?'<button data-modif>'+svgG('crayon')+'Modifier</button>':'')+'</div>'
+    +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':immo?glyphEv(e):'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
+    +(immo?compoHTML(e):'')
+    +(moi?(e.resume?'<div class="sec-t">Mes notes</div><p>'+esc(e.resume)+'</p>':'')
+      +'<div class="src"><b>Mon relevé terrain</b> · ajouté le '+esc(fmtD(e.date_detection))+(e.maj?' · modifié le '+esc(fmtD(e.maj)):'')+'</div>'
+      +'<a class="btnp" style="text-decoration:none" href="'+lienVeille(e)+'" target="_blank" rel="noopener">Envoyer à la veille</a><p class="note">Ouvre GitHub (connecté à votre compte) avec la fiche pré-remplie : l’agent immobilier l’intègre à son prochain passage, sur tous vos appareils, dans la prospection et le bilan. Les notes ne sont pas envoyées (le dépôt est public).</p>'
+     :'<p>'+esc(e.resume)+'</p>'+srcHTML(e))+'</div>';
 }
 function lierFiche(){
   body.querySelector('.close').onclick=fermerFiche;
+  if(fiche.kind==='form'){lierForm();return}
+  const bm=body.querySelector('[data-modif]');if(bm)bm.onclick=()=>ouvrirForm(fiche.e);
   if(fiche.kind==='sect'){const s=fiche.s;
     body.querySelector('[data-zoom]').onclick=()=>voir([s.lng,s.lat],16.5);
     body.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const c=s.commerces[+b.dataset.c];if(mode!=='com')setMode('com',true);
@@ -588,7 +721,7 @@ function lierFiche(){
   body.querySelector('[data-zoom]').onclick=()=>voir(ll,17);
   lierLignes();
 }
-function fermerFiche(){fiche=null;selection(null);renderSheet()}
+function fermerFiche(){fiche=null;$('#viseur').hidden=true;selection(null);renderSheet()}
 function selection(ll){
   const s=map&&map.getSource('sel');if(s)s.setData({type:'FeatureCollection',features:ll?[{type:'Feature',geometry:{type:'Point',coordinates:ll}}]:[]});
   document.querySelectorAll('.pin.sel').forEach(p=>p.classList.remove('sel'));
@@ -642,7 +775,7 @@ function majMarqueurs(){
 }
 function marqueur(e,lbl){
   const [,col]=tInfo(e.type),d=document.createElement('div');
-  d.className='pin';d.innerHTML='<div class="b" style="background:'+col+'">'+svgG(glyphEv(e),2.4)+'</div>'+(lbl?'<div class="l">'+esc(cibleTxt(e))+'</div>':'');
+  d.className='pin'+(e.agent==='moi'?' moi':'');d.innerHTML='<div class="b" style="background:'+col+'">'+svgG(glyphEv(e),2.4)+'</div>'+(lbl?'<div class="l">'+esc(cibleTxt(e))+'</div>':'');
   d.onclick=ev=>{ev.stopPropagation();ouvrirEv(e)};
   return new maplibregl.Marker({element:d,anchor:'top',offset:[0,-17]}).setLngLat([e.lng,e.lat]);
 }
@@ -706,20 +839,20 @@ let ZONE=null;
 
 // ---------- Démarrage ----------
 (async()=>{
-  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]}),getJSON('data/prospection.json',{secteurs:[]}).then(p=>{PROS=p&&Array.isArray(p.secteurs)?p:{secteurs:[]};renderProspect()})]);
+  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]}),getJSON('data/commerces-bilan.json',null).then(c=>{CBIL=c&&c.date?c:null}),getJSON('data/prospection.json',{secteurs:[]}).then(p=>{PROS=p&&Array.isArray(p.secteurs)?p:{secteurs:[]};renderProspect()})]);
   ZONE=Z;COM=C;SHOPS=S;
   // Données des commerces
   grpT=CATS.map(()=>[]);const imgs=new Set();
-  shopsFC={type:'FeatureCollection',features:SHOPS.map(([la,ln,g,n,t])=>{
+  shopsFC={type:'FeatureCollection',features:SHOPS.map(([la,ln,g,n,t,sir,cr])=>{
     const k=g+'|'+t;if(!typN.has(k)){typN.set(k,0);grpT[g].push(k)}typN.set(k,typN.get(k)+1);
     const ic='c'+g+'-'+glyphOf(g,t);imgs.add(ic);
-    return {type:'Feature',properties:{k,g,t,n:n||'',c:CATS[g][1],ic,r:PRIO[g]},geometry:{type:'Point',coordinates:[ln,la]}};
+    return {type:'Feature',properties:{k,g,t,n:n||'',c:CATS[g][1],ic,r:PRIO[g],s:sir?1:0,cr:cr||''},geometry:{type:'Point',coordinates:[ln,la]}};
   })};
   grpT.forEach(a=>a.sort((x,y)=>typN.get(y)-typN.get(x)||typeFR(x.split('|')[1]).localeCompare(typeFR(y.split('|')[1]),'fr')));
   counts=grpT.map(ks=>ks.reduce((s,k)=>s+typN.get(k),0));
   imgPret=Promise.all([...imgs].map(async id=>{const [g,gl]=id.slice(1).split('-');IMG[id]=await icone(CATS[g][1],gl)}));
   // Alertes
-  EV=EVS.filter(e=>e&&e.id).sort((a,b)=>String(b.date_detection||b.date_evenement).localeCompare(String(a.date_detection||a.date_evenement)));
+  EV0=EVS.filter(e=>e&&e.id);majEV();
   renderProspect();
   // Alertes des dernières 24 h, recalculées régulièrement (une alerte disparaît de l'onglet 24 h après sa détection)
   const majJour=()=>{const n=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');const ch=n.length!==JOUR.length||n.some((e,i)=>e!==JOUR[i]);JOUR=n;$('#nJour').textContent=JOUR.length||'';

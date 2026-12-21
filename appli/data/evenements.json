@@ -1,5 +1,1274 @@
 [
  {
+  "id": "immo-livre-08306921Y0186",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 46 appartements – Avenu Ambroise Thomas",
+  "titre": "Livré – 46 appartements à Hyères",
+  "resume": "Travaux terminés le 2026-10-16 : 46 appartements. Permis accordé le 2022-04-07 à Nexity Ir Programmes Cote D'Azur. Adresse du terrain : Avenu Ambroise Thomas. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Hyères",
+  "lieu": "Avenu Ambroise Thomas",
+  "lat": 43.11345,
+  "lng": 6.13447,
+  "precision": "adresse",
+  "date_evenement": "2026-10-16",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 46,
+  "nb_appartements": 46,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08302322O0053",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 19 appartements – Rue Paul Blanc",
+  "titre": "Livré – 19 appartements à Brignoles",
+  "resume": "Travaux terminés le 2026-10-15 : 19 appartements. Permis accordé le 2023-01-24 à Blanc Prestige. Adresse du terrain : Rue Paul Blanc. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Brignoles",
+  "lieu": "Rue Paul Blanc",
+  "lat": 43.4039,
+  "lng": 6.06821,
+  "precision": "adresse",
+  "date_evenement": "2026-10-15",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "nb_appartements": 19,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08307121O0037",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 25 appartements – La Cheilane",
+  "titre": "Livré – 25 appartements à La Londe-les-Maures",
+  "resume": "Travaux terminés le 2026-10-14 : 25 appartements. Permis accordé le 2022-05-04 à Soc Gardeenne D Economie Mixte. Adresse du terrain : La Cheilane. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Londe-les-Maures",
+  "lieu": "La Cheilane",
+  "lat": 43.1456,
+  "lng": 6.25013,
+  "precision": "rue",
+  "date_evenement": "2026-10-14",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "nb_appartements": 25,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0130051900176",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 46 appartements – Rd 396",
+  "titre": "Livré – 46 appartements à Aubagne",
+  "resume": "Travaux terminés le 2026-10-06 : 46 appartements. Permis accordé le 2020-03-16 à Immo Jce. Adresse du terrain : Rd 396. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Aubagne",
+  "lieu": "Rd 396",
+  "lat": 43.2924,
+  "lng": 5.5695,
+  "precision": "commune",
+  "date_evenement": "2026-10-06",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 46,
+  "nb_appartements": 46,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0830622310012",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 19 appartements – Vieux Chemin de Sainte Mus",
+  "titre": "Livré – 19 appartements à La Garde",
+  "resume": "Travaux terminés le 2026-10-06 : 19 appartements. Permis accordé le 2023-06-14 à Soc Gardeenne D Economie Mixte. Adresse du terrain : Vieux Chemin de Sainte Mus. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Garde",
+  "lieu": "Vieux Chemin de Sainte Mus",
+  "lat": 43.13513,
+  "lng": 6.03968,
+  "precision": "rue",
+  "date_evenement": "2026-10-06",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "nb_appartements": 19,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08304924C0029",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 08/2026 – 6 maisons – Chemin du Haut Pas Redon",
+  "titre": "Livré – 6 maisons à Cuers",
+  "resume": "Travaux terminés le 2026-08-28 : 6 maisons. Permis accordé le 2024-10-01 à Moderny. Adresse du terrain : Chemin du Haut Pas Redon. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Cuers",
+  "lieu": "Chemin du Haut Pas Redon",
+  "lat": 43.24721,
+  "lng": 6.0744,
+  "precision": "rue",
+  "date_evenement": "2026-08-28",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 0,
+  "nb_maisons": 6,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0831162500093",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 08/2026 – 3 maisons – Allee des Lauriers Tins",
+  "titre": "Livré – 3 maisons à Saint-Maximin-la-Sainte-Baume",
+  "resume": "Travaux terminés le 2026-08-27 : 3 maisons. Permis accordé le 2026-01-15. Adresse du terrain : Allee des Lauriers Tins. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "lieu": "Allee des Lauriers Tins",
+  "lat": 43.45116,
+  "lng": 5.85584,
+  "precision": "rue",
+  "date_evenement": "2026-08-27",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0831292300152",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 08/2026 – 6 maisons – Impasse des Lilas",
+  "titre": "Livré – 6 maisons à Six-Fours-les-Plages",
+  "resume": "Travaux terminés le 2026-08-05 : 6 maisons. Permis accordé le 2024-03-22 à Moderny. Adresse du terrain : Impasse des Lilas. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Impasse des Lilas",
+  "lat": 43.08962,
+  "lng": 5.84264,
+  "precision": "rue",
+  "date_evenement": "2026-08-05",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 0,
+  "nb_maisons": 6,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0831152400059",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 5 appartements – Avenue Georges Clemenceau",
+  "titre": "Livré – 5 appartements à Sainte-Maxime",
+  "resume": "Travaux terminés le 2026-07-31 : 5 appartements. Permis accordé le 2024-08-09 à Cepia. Adresse du terrain : Avenue Georges Clemenceau. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Avenue Georges Clemenceau",
+  "lat": 43.31017,
+  "lng": 6.63743,
+  "precision": "adresse",
+  "date_evenement": "2026-07-31",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0831292100170",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 7 maisons – Impasse de la Pertuade",
+  "titre": "Livré – 7 maisons à Six-Fours-les-Plages",
+  "resume": "Travaux terminés le 2026-07-30 : 7 maisons. Permis accordé le 2022-07-04 à La Pertuade. Adresse du terrain : Impasse de la Pertuade. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Impasse de la Pertuade",
+  "lat": 43.11008,
+  "lng": 5.83435,
+  "precision": "adresse",
+  "date_evenement": "2026-07-30",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "nb_appartements": 0,
+  "nb_maisons": 7,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-01308516A0028",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 27 appartements – Boulevard Theodore Aubanel",
+  "titre": "Livré – 27 appartements à Roquefort-la-Bédoule",
+  "resume": "Travaux terminés le 2026-07-28 : 27 appartements, dont 27 logements sociaux. Permis accordé le 2017-01-23. Adresse du terrain : Boulevard Theodore Aubanel. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Roquefort-la-Bédoule",
+  "lieu": "Boulevard Theodore Aubanel",
+  "lat": 43.25129,
+  "lng": 5.59002,
+  "precision": "rue",
+  "date_evenement": "2026-07-28",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 27,
+  "nb_appartements": 27,
+  "nb_maisons": 0,
+  "nb_sociaux": 27
+ },
+ {
+  "id": "immo-livre-08313723C0063",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 93 appartements – Avenue Joseph Gasquet",
+  "titre": "Livré – 93 appartements à Toulon",
+  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Toulon",
+  "lieu": "Avenue Joseph Gasquet",
+  "lat": 43.12205,
+  "lng": 5.9706,
+  "precision": "rue",
+  "date_evenement": "2026-07-23",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 93,
+  "nb_appartements": 93,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0831302100055",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 79 appartements – Place General de Gaulle",
+  "titre": "Livré – 79 appartements à Solliès-Pont",
+  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Solliès-Pont",
+  "lieu": "Place General de Gaulle",
+  "lat": 43.19069,
+  "lng": 6.04075,
+  "precision": "rue",
+  "date_evenement": "2026-07-06",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 79,
+  "nb_appartements": 79,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08313723C0042",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 40 appartements – Rue Charles Lejeune",
+  "titre": "Livré – 40 appartements à Toulon",
+  "resume": "Travaux terminés le 2026-06-17 : 40 appartements. Permis accordé le 2023-07-26 à Sci Mediterranee. Adresse du terrain : Rue Charles Lejeune. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Toulon",
+  "lieu": "Rue Charles Lejeune",
+  "lat": 43.11968,
+  "lng": 5.98047,
+  "precision": "rue",
+  "date_evenement": "2026-06-17",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 40,
+  "nb_appartements": 40,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0130221700055",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 30 appartements – Avenue Alphonse Daudet",
+  "titre": "Livré – 30 appartements à Cassis",
+  "resume": "Travaux terminés le 2026-06-12 : 30 appartements, dont 30 logements sociaux. Permis accordé le 2019-01-18 à Sa Hlm Le Nouveau Logis Provencal. Adresse du terrain : Avenue Alphonse Daudet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Cassis",
+  "lieu": "Avenue Alphonse Daudet",
+  "lat": 43.21828,
+  "lng": 5.53618,
+  "precision": "rue",
+  "date_evenement": "2026-06-12",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "nb_appartements": 30,
+  "nb_maisons": 0,
+  "nb_sociaux": 30
+ },
+ {
+  "id": "immo-livre-0830192500050",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 6 appartements – Chemin des Vignerons",
+  "titre": "Livré – 6 appartements à Bormes-les-Mimosas",
+  "resume": "Travaux terminés le 2026-06-09 : 6 appartements. Permis accordé le 2026-01-20 à Novia. Adresse du terrain : Chemin des Vignerons. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Chemin des Vignerons",
+  "lat": 43.13674,
+  "lng": 6.33536,
+  "precision": "adresse",
+  "date_evenement": "2026-06-09",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 6,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08303422C0099",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 9 appartements – Route de la Benoite",
+  "titre": "Livré – 9 appartements à Carqueiranne",
+  "resume": "Travaux terminés le 2026-06-08 : 9 appartements. Permis accordé le 2023-02-08 à Fontbrun. Adresse du terrain : Route de la Benoite. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Carqueiranne",
+  "lieu": "Route de la Benoite",
+  "lat": 43.09863,
+  "lng": 6.07964,
+  "precision": "adresse",
+  "date_evenement": "2026-06-08",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "nb_appartements": 9,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0830572300024",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 6 appartements",
+  "titre": "Livré – 6 appartements à Flassans-sur-Issole",
+  "resume": "Travaux terminés le 2026-06-08 : 6 appartements. Permis accordé le 2023-11-06. Adresse du terrain : non précisée. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Flassans-sur-Issole",
+  "lieu": "",
+  "lat": 43.3694,
+  "lng": 6.2224,
+  "precision": "commune",
+  "date_evenement": "2026-06-08",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 6,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08313722C0077",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 40 appartements – Boulevard Picon",
+  "titre": "Livré – 40 appartements à Toulon",
+  "resume": "Travaux terminés le 2026-06-05 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-11-07 à Sci Mediterranee. Adresse du terrain : Boulevard Picon. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Toulon",
+  "lieu": "Boulevard Picon",
+  "lat": 43.13333,
+  "lng": 5.91285,
+  "precision": "rue",
+  "date_evenement": "2026-06-05",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 40,
+  "nb_appartements": 40,
+  "nb_maisons": 0,
+  "nb_sociaux": 12
+ },
+ {
+  "id": "immo-livre-0830632400001",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 05/2026 – 12 appartements – Boulevard de l'esplanade",
+  "titre": "Livré – 12 appartements à La Garde-Freinet",
+  "resume": "Travaux terminés le 2026-05-29 : 12 appartements. Permis accordé le 2024-03-11 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard de l'esplanade. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Garde-Freinet",
+  "lieu": "Boulevard de l'esplanade",
+  "lat": 43.31604,
+  "lng": 6.47072,
+  "precision": "rue",
+  "date_evenement": "2026-05-29",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "nb_appartements": 12,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08307015H0054",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 05/2026 – 79 logements – Impas du Puits Michel",
+  "titre": "Livré – 79 logements à Le Lavandou",
+  "resume": "Travaux terminés le 2026-05-15 : 74 appartements et 5 maisons. Permis accordé le 2016-04-07 à Sci Le Lavandou Le Village. Adresse du terrain : Impas du Puits Michel. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Le Lavandou",
+  "lieu": "Impas du Puits Michel",
+  "lat": 43.13652,
+  "lng": 6.35365,
+  "precision": "rue",
+  "date_evenement": "2026-05-15",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 79,
+  "nb_appartements": 74,
+  "nb_maisons": 5,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0830422200031",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 05/2026 – 36 appartements – Rue du Peyron",
+  "titre": "Livré – 36 appartements à Cogolin",
+  "resume": "Travaux terminés le 2026-05-06 : 36 appartements, dont 4 logements sociaux. Permis accordé le 2022-10-21 à Cogolin Peyron 2. Adresse du terrain : Rue du Peyron. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Cogolin",
+  "lieu": "Rue du Peyron",
+  "lat": 43.25336,
+  "lng": 6.53614,
+  "precision": "adresse",
+  "date_evenement": "2026-05-06",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 36,
+  "nb_appartements": 36,
+  "nb_maisons": 0,
+  "nb_sociaux": 4
+ },
+ {
+  "id": "immo-livre-01308522A0004",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 05/2026 – 4 maisons – Route de Roquefort",
+  "titre": "Livré – 4 maisons à Roquefort-la-Bédoule",
+  "resume": "Travaux terminés le 2026-05-05 : 4 maisons. Permis accordé le 2022-08-11. Adresse du terrain : Route de Roquefort. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Roquefort-la-Bédoule",
+  "lieu": "Route de Roquefort",
+  "lat": 43.2488,
+  "lng": 5.60052,
+  "precision": "adresse",
+  "date_evenement": "2026-05-05",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0830692400096",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 3 maisons – Avenue de la Caravelle",
+  "titre": "Livré – 3 maisons à Hyères",
+  "resume": "Travaux terminés le 2026-04-30 : 3 maisons. Permis accordé le 2024-10-02. Adresse du terrain : Avenue de la Caravelle. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Hyères",
+  "lieu": "Avenue de la Caravelle",
+  "lat": 43.1062,
+  "lng": 6.17769,
+  "precision": "adresse",
+  "date_evenement": "2026-04-30",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08313721C0185",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 40 appartements – Avenue Joseph Gasquet",
+  "titre": "Livré – 40 appartements à Toulon",
+  "resume": "Travaux terminés le 2026-04-30 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-06-16 à Cite Des Arenas Vitrolles. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Toulon",
+  "lieu": "Avenue Joseph Gasquet",
+  "lat": 43.12205,
+  "lng": 5.9706,
+  "precision": "rue",
+  "date_evenement": "2026-04-30",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 40,
+  "nb_appartements": 40,
+  "nb_maisons": 0,
+  "nb_sociaux": 12
+ },
+ {
+  "id": "immo-livre-08303421C0062",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 25 appartements – Avenue General de Gaulle",
+  "titre": "Livré – 25 appartements à Carqueiranne",
+  "resume": "Travaux terminés le 2026-04-27 : 25 appartements, dont 25 logements sociaux. Permis accordé le 2021-10-27 à Cdc Habitat Social Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Avenue General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Carqueiranne",
+  "lieu": "Avenue General de Gaulle",
+  "lat": 43.09067,
+  "lng": 6.07551,
+  "precision": "adresse",
+  "date_evenement": "2026-04-27",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "nb_appartements": 25,
+  "nb_maisons": 0,
+  "nb_sociaux": 25
+ },
+ {
+  "id": "immo-livre-0830352100092",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 20 appartements – Lotissement le Hameau du P",
+  "titre": "Livré – 20 appartements à Le Castellet",
+  "resume": "Travaux terminés le 2026-04-27 : 20 appartements, dont 20 logements sociaux. Permis accordé le 2022-05-03. Adresse du terrain : Lotissement le Hameau du P. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Le Castellet",
+  "lieu": "Lotissement le Hameau du P",
+  "lat": 43.22941,
+  "lng": 5.7637,
+  "precision": "rue",
+  "date_evenement": "2026-04-27",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 20,
+  "nb_appartements": 20,
+  "nb_maisons": 0,
+  "nb_sociaux": 20
+ },
+ {
+  "id": "immo-livre-08312321O0103",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 31 appartements – Chemin Saint Roch",
+  "titre": "Livré – 31 appartements à Sanary-sur-Mer",
+  "resume": "Travaux terminés le 2026-04-21 : 31 appartements, dont 16 logements sociaux. Permis accordé le 2022-06-28 à Bouygues Immobilier. Adresse du terrain : Chemin Saint Roch. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Chemin Saint Roch",
+  "lat": 43.12319,
+  "lng": 5.80758,
+  "precision": "adresse",
+  "date_evenement": "2026-04-21",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 31,
+  "nb_appartements": 31,
+  "nb_maisons": 0,
+  "nb_sociaux": 16
+ },
+ {
+  "id": "immo-livre-08306921Y0188",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 5 appartements – Avenu du Huit Mai",
+  "titre": "Livré – 5 appartements à Hyères",
+  "resume": "Travaux terminés le 2026-04-20 : 5 appartements. Permis accordé le 2021-12-15 à Rigal Immobilier. Adresse du terrain : Avenu du Huit Mai. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Hyères",
+  "lieu": "Avenu du Huit Mai",
+  "lat": 43.11558,
+  "lng": 6.12938,
+  "precision": "adresse",
+  "date_evenement": "2026-04-20",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08301922B0075",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 30 appartements – Avenue de la Mer",
+  "titre": "Livré – 30 appartements à Bormes-les-Mimosas",
+  "resume": "Travaux terminés le 2026-04-15 : 30 appartements, dont 6 logements sociaux. Permis accordé le 2023-03-03 à Promobat. Adresse du terrain : Avenue de la Mer. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Avenue de la Mer",
+  "lat": 43.12372,
+  "lng": 6.35126,
+  "precision": "adresse",
+  "date_evenement": "2026-04-15",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "nb_appartements": 30,
+  "nb_maisons": 0,
+  "nb_sociaux": 6
+ },
+ {
+  "id": "immo-livre-08307221K0101",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 31 appartements – Rue de l'enclos",
+  "titre": "Livré – 31 appartements à Lorgues",
+  "resume": "Travaux terminés le 2026-04-10 : 31 appartements, dont 31 logements sociaux. Permis accordé le 2022-03-15 à Icade Promotion. Adresse du terrain : Rue de l'enclos. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Lorgues",
+  "lieu": "Rue de l'enclos",
+  "lat": 43.49421,
+  "lng": 6.36466,
+  "precision": "rue",
+  "date_evenement": "2026-04-10",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 31,
+  "nb_appartements": 31,
+  "nb_maisons": 0,
+  "nb_sociaux": 31
+ },
+ {
+  "id": "immo-livre-0831152300013",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 4 maisons – Chemin du Soleil",
+  "titre": "Livré – 4 maisons à Sainte-Maxime",
+  "resume": "Travaux terminés le 2026-04-09 : 4 maisons. Permis accordé le 2023-02-21 à Giordanengo Promotion. Adresse du terrain : Chemin du Soleil. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Chemin du Soleil",
+  "lat": 43.3063,
+  "lng": 6.6292,
+  "precision": "rue",
+  "date_evenement": "2026-04-09",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08312621C0143",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 04/2026 – 95 appartements – Boulevard Jean Rostand",
+  "titre": "Livré – 95 appartements à La Seyne-sur-Mer",
+  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Boulevard Jean Rostand",
+  "lat": 43.10965,
+  "lng": 5.87329,
+  "precision": "rue",
+  "date_evenement": "2026-04-08",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 95,
+  "nb_appartements": 95,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-01302823B0074",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 03/2026 – 14 appartements – Chemin du Puits de Brunet",
+  "titre": "Livré – 14 appartements à La Ciotat",
+  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Ciotat",
+  "lieu": "Chemin du Puits de Brunet",
+  "lat": 43.18642,
+  "lng": 5.59999,
+  "precision": "adresse",
+  "date_evenement": "2026-03-31",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 14,
+  "nb_appartements": 14,
+  "nb_maisons": 0,
+  "nb_sociaux": 8
+ },
+ {
+  "id": "immo-livre-08302321O0179",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 03/2026 – 25 appartements – Rue Lice de Signon",
+  "titre": "Livré – 25 appartements à Brignoles",
+  "resume": "Travaux terminés le 2026-03-31 : 25 appartements. Permis accordé le 2022-08-19 à Sccv 36 Signon. Adresse du terrain : Rue Lice de Signon. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Brignoles",
+  "lieu": "Rue Lice de Signon",
+  "lat": 43.40749,
+  "lng": 6.06082,
+  "precision": "adresse",
+  "date_evenement": "2026-03-31",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "nb_appartements": 25,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08304220C0026",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 03/2026 – 35 appartements – Notre Dame des Anges",
+  "titre": "Livré – 35 appartements à Cogolin",
+  "resume": "Travaux terminés le 2026-03-27 : 35 appartements. Permis accordé le 2020-10-28 à Societe Civile Immobiliere Le 256. Adresse du terrain : Notre Dame des Anges. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Cogolin",
+  "lieu": "Notre Dame des Anges",
+  "lat": 43.25423,
+  "lng": 6.52271,
+  "precision": "rue",
+  "date_evenement": "2026-03-27",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 35,
+  "nb_appartements": 35,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-01300718A0036",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 03/2026 – 180 logements – Chemin du Pont de Joux",
+  "titre": "Livré – 180 logements à Auriol",
+  "resume": "Travaux terminés le 2026-03-13 : 174 appartements et 6 maisons, dont 90 logements sociaux. Permis accordé le 2019-03-04 à Sam Immobilier. Adresse du terrain : Chemin du Pont de Joux. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Auriol",
+  "lieu": "Chemin du Pont de Joux",
+  "lat": 43.36653,
+  "lng": 5.61649,
+  "precision": "rue",
+  "date_evenement": "2026-03-13",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 180,
+  "nb_appartements": 174,
+  "nb_maisons": 6,
+  "nb_sociaux": 90
+ },
+ {
+  "id": "immo-livre-0130052200168",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 03/2026 – 55 maisons – Avenue du 21 Aout 1944",
+  "titre": "Livré – 55 maisons à Aubagne",
+  "resume": "Travaux terminés le 2026-03-11 : 55 maisons. Permis accordé le 2023-01-24 à Cogedim Provence. Adresse du terrain : Avenue du 21 Aout 1944. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Aubagne",
+  "lieu": "Avenue du 21 Aout 1944",
+  "lat": 43.28737,
+  "lng": 5.56203,
+  "precision": "rue",
+  "date_evenement": "2026-03-11",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 55,
+  "nb_appartements": 0,
+  "nb_maisons": 55,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08300919T0058",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 02/2026 – 30 appartements – Boulevard de Marseille",
+  "titre": "Livré – 30 appartements à Bandol",
+  "resume": "Travaux terminés le 2026-02-17 : 30 appartements, dont 15 logements sociaux. Permis accordé le 2020-03-11 à Sccv Le 115. Adresse du terrain : Boulevard de Marseille. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Bandol",
+  "lieu": "Boulevard de Marseille",
+  "lat": 43.14203,
+  "lng": 5.74783,
+  "precision": "adresse",
+  "date_evenement": "2026-02-17",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "nb_appartements": 30,
+  "nb_maisons": 0,
+  "nb_sociaux": 15
+ },
+ {
+  "id": "immo-livre-08312614C0053",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 02/2026 – 352 logements – Corniche Philippe Giovanni",
+  "titre": "Livré – 352 logements à La Seyne-sur-Mer",
+  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Corniche Philippe Giovanni",
+  "lat": 43.10233,
+  "lng": 5.90332,
+  "precision": "rue",
+  "date_evenement": "2026-02-16",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 352,
+  "nb_appartements": 344,
+  "nb_maisons": 8,
+  "nb_sociaux": 87
+ },
+ {
+  "id": "immo-livre-0831292300091",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 02/2026 – 5 logements – Avenue du Brusc",
+  "titre": "Livré – 5 logements à Six-Fours-les-Plages",
+  "resume": "Travaux terminés le 2026-02-05 : 4 appartements et 1 maison. Permis accordé le 2023-11-30. Adresse du terrain : Avenue du Brusc. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Avenue du Brusc",
+  "lat": 43.09332,
+  "lng": 5.82715,
+  "precision": "adresse",
+  "date_evenement": "2026-02-05",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 4,
+  "nb_maisons": 1,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08312624P0647",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 02/2026 – 3 appartements – Chemin des 4 Moulins (vc 1",
+  "titre": "Livré – 3 appartements à La Seyne-sur-Mer",
+  "resume": "Travaux terminés le 2026-02-01 : 3 appartements. Permis accordé le 2025-01-09 à Fraissimon. Adresse du terrain : Chemin des 4 Moulins (vc 1. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Chemin des 4 Moulins (vc 1",
+  "lat": 43.1021,
+  "lng": 5.8811,
+  "precision": "commune",
+  "date_evenement": "2026-02-01",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 3,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-01302822B0011",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 01/2026 – 36 appartements – Avenue Boiteux",
+  "titre": "Livré – 36 appartements à La Ciotat",
+  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Boiteux",
+  "lat": 43.20379,
+  "lng": 5.61816,
+  "precision": "adresse",
+  "date_evenement": "2026-01-28",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 36,
+  "nb_appartements": 36,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0831292100085",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 01/2026 – 6 appartements – Avenue Marechal Juin",
+  "titre": "Livré – 6 appartements à Six-Fours-les-Plages",
+  "resume": "Travaux terminés le 2026-01-23 : 6 appartements. Permis accordé le 2022-05-06 à Louena Invest. Adresse du terrain : Avenue Marechal Juin. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Avenue Marechal Juin",
+  "lat": 43.09773,
+  "lng": 5.85089,
+  "precision": "adresse",
+  "date_evenement": "2026-01-23",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 6,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08302321O0085",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 01/2026 – 32 appartements – Avenue du Souvenir Francai",
+  "titre": "Livré – 32 appartements à Brignoles",
+  "resume": "Travaux terminés le 2026-01-20 : 32 appartements. Permis accordé le 2021-11-17 à Sccv Rambla Liberte 3. Adresse du terrain : Avenue du Souvenir Francai. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Brignoles",
+  "lieu": "Avenue du Souvenir Francai",
+  "lat": 43.40332,
+  "lng": 6.06489,
+  "precision": "rue",
+  "date_evenement": "2026-01-20",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "nb_appartements": 32,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08301920B0096",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 01/2026 – 40 appartements – Avenue des Mimosas",
+  "titre": "Livré – 40 appartements à Bormes-les-Mimosas",
+  "resume": "Travaux terminés le 2026-01-12 : 40 appartements. Permis accordé le 2021-03-11 à Iloa Park. Adresse du terrain : Avenue des Mimosas. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Avenue des Mimosas",
+  "lat": 43.12537,
+  "lng": 6.35901,
+  "precision": "adresse",
+  "date_evenement": "2026-01-12",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 40,
+  "nb_appartements": 40,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08304723H0016",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 01/2026 – 6 appartements – Avenue de la Gare",
+  "titre": "Livré – 6 appartements à La Crau",
+  "resume": "Travaux terminés le 2026-01-12 : 6 appartements. Permis accordé le 2023-07-07 à Villa Maddy. Adresse du terrain : Avenue de la Gare. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Crau",
+  "lieu": "Avenue de la Gare",
+  "lat": 43.14693,
+  "lng": 6.06919,
+  "precision": "adresse",
+  "date_evenement": "2026-01-12",
+  "date_detection": "2026-12-21T21:54:21+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 6,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
   "id": "immo-hyeres-helio-marin",
   "agent": "immobilier",
   "type": "programme-neuf",
