@@ -182,7 +182,7 @@ def main():
         return i, tr
 
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(3) as pool:  # 3 communes à la fois (limite de l'API : 7 requêtes par seconde)
+    with ThreadPoolExecutor(6) as pool:  # 6 communes à la fois (limite de l'API : 7 requêtes par seconde)
         resultats = dict(pool.map(charge, sorted(insee.items(), key=lambda x: x[1])))
 
     vus, ajoutes, par_commune = set(), [], {}
