@@ -1,30 +1,6 @@
 {
- "genere": "2026-12-21T09:05:22+01:00",
+ "genere": "2026-12-21T09:41:04+01:00",
  "secteurs": [
-  {
-   "commune": "Hyères",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1197,
-   "lng": 6.1301,
-   "segment": "résidentiel",
-   "score": 19.7,
-   "raisons": [
-    "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
-    "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-hyeres-helio-marin",
-    "immo-hyeres-clos-des-palmiers"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 1,
-   "priorite": "haute"
-  },
   {
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
@@ -46,30 +22,32 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 2,
+   "rang": 1,
    "priorite": "haute"
   },
   {
-   "commune": "Brignoles",
+   "commune": "Hyères",
    "lieu": "",
    "precis": false,
-   "lat": 43.4065,
-   "lng": 6.0614,
+   "lat": 43.1197,
+   "lng": 6.1301,
    "segment": "résidentiel",
-   "score": 10.3,
+   "score": 11.8,
    "raisons": [
-    "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
+    "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
+    "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-brignoles-31-lots"
+    "immo-hyeres-helio-marin",
+    "immo-hyeres-clos-des-palmiers"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 3,
-   "priorite": "moyenne"
+   "rang": 2,
+   "priorite": "haute"
   },
   {
    "commune": "Solliès-Toucas",
@@ -90,8 +68,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 4,
-   "priorite": "moyenne"
+   "rang": 3,
+   "priorite": "haute"
   },
   {
    "commune": "La Seyne-sur-Mer",
@@ -112,7 +90,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 5,
+   "rang": 4,
    "priorite": "moyenne"
   },
   {
@@ -134,7 +112,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 6,
+   "rang": 5,
    "priorite": "moyenne"
   },
   {
@@ -156,7 +134,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 7,
+   "rang": 6,
    "priorite": "moyenne"
   },
   {
@@ -178,7 +156,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 8,
+   "rang": 7,
    "priorite": "moyenne"
   },
   {
@@ -200,7 +178,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 9,
+   "rang": 8,
    "priorite": "moyenne"
   },
   {
@@ -222,7 +200,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 10,
+   "rang": 9,
    "priorite": "moyenne"
   },
   {
@@ -244,7 +222,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 11,
+   "rang": 10,
    "priorite": "moyenne"
   },
   {
@@ -263,6 +241,28 @@
    ],
    "evenements": [
     "immo-permis-0130282600062"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 11,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Brignoles",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.4065,
+   "lng": 6.0614,
+   "segment": "résidentiel",
+   "score": 6.2,
+   "raisons": [
+    "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-brignoles-31-lots"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -292,72 +292,6 @@
    "priorite": "moyenne"
   },
   {
-   "commune": "La Seyne-sur-Mer",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1021,
-   "lng": 5.8811,
-   "segment": "résidentiel",
-   "score": 6.0,
-   "raisons": [
-    "« Sanha » – en vente, livraison 15/12/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-la-seyne-sanha"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 14,
-   "priorite": "moyenne"
-  },
-  {
-   "commune": "Sainte-Maxime",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.3101,
-   "lng": 6.6406,
-   "segment": "résidentiel",
-   "score": 6.0,
-   "raisons": [
-    "« Permis 24 logements – 55 Route Du Plan De La Tour Figuière » – permis accordé, 24 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-permis-0831152600014"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 15,
-   "priorite": "moyenne"
-  },
-  {
-   "commune": "Solliès-Pont",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1929,
-   "lng": 6.0422,
-   "segment": "résidentiel",
-   "score": 5.9,
-   "raisons": [
-    "« Cœur Village » – programme neuf, livraison 31/12/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-sollies-pont-coeur-village"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 16,
-   "priorite": "basse"
-  },
-  {
    "commune": "Brignoles",
    "lieu": "Avenue Des Martyrs De La Resistance",
    "precis": true,
@@ -376,30 +310,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 17,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Carcès",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.4764,
-   "lng": 6.182,
-   "segment": "résidentiel",
-   "score": 5.6,
-   "raisons": [
-    "« Les Bastides Ensoleillées » – livrée, 11 logements, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-carces-les-bastides-ensoleillees"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 18,
-   "priorite": "basse"
+   "rang": 14,
+   "priorite": "moyenne"
   },
   {
    "commune": "Carqueiranne",
@@ -420,8 +332,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 19,
-   "priorite": "basse"
+   "rang": 15,
+   "priorite": "moyenne"
   },
   {
    "commune": "Le Beausset",
@@ -442,8 +354,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 20,
-   "priorite": "basse"
+   "rang": 16,
+   "priorite": "moyenne"
   },
   {
    "commune": "La Ciotat",
@@ -464,7 +376,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 21,
+   "rang": 17,
    "priorite": "basse"
   },
   {
@@ -486,7 +398,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 22,
+   "rang": 18,
    "priorite": "basse"
   },
   {
@@ -508,7 +420,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 23,
+   "rang": 19,
    "priorite": "basse"
   },
   {
@@ -530,7 +442,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 24,
+   "rang": 20,
    "priorite": "basse"
   },
   {
@@ -552,51 +464,95 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
+   "rang": 21,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1021,
+   "lng": 5.8811,
+   "segment": "résidentiel",
+   "score": 3.6,
+   "raisons": [
+    "« Sanha » – en vente, livraison 15/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-seyne-sanha"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 22,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Sainte-Maxime",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.3101,
+   "lng": 6.6406,
+   "segment": "résidentiel",
+   "score": 3.6,
+   "raisons": [
+    "« Permis 24 logements – 55 Route Du Plan De La Tour Figuière » – permis accordé, 24 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831152600014"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 23,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Solliès-Pont",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1929,
+   "lng": 6.0422,
+   "segment": "résidentiel",
+   "score": 3.5,
+   "raisons": [
+    "« Cœur Village » – programme neuf, livraison 31/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-sollies-pont-coeur-village"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 24,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Carcès",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.4764,
+   "lng": 6.182,
+   "segment": "résidentiel",
+   "score": 3.3,
+   "raisons": [
+    "« Les Bastides Ensoleillées » – livrée, 11 logements, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-carces-les-bastides-ensoleillees"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
    "rang": 25,
-   "priorite": "basse"
-  },
-  {
-   "commune": "La Crau",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1478,
-   "lng": 6.073,
-   "segment": "résidentiel",
-   "score": 3.6,
-   "raisons": [
-    "« Le Jardin des Pourpres » – programme neuf, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-la-crau-jardin-des-pourpres"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 26,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Six-Fours-les-Plages",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.0933,
-   "lng": 5.8393,
-   "segment": "résidentiel",
-   "score": 3.6,
-   "raisons": [
-    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-six-fours-terrasses-du-fort"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 27,
    "priorite": "basse"
   },
   {
@@ -939,6 +895,50 @@
     ]
    ],
    "nb_commerces": 281,
+   "rang": 26,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Crau",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1478,
+   "lng": 6.073,
+   "segment": "résidentiel",
+   "score": 2.2,
+   "raisons": [
+    "« Le Jardin des Pourpres » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-crau-jardin-des-pourpres"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 27,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.0933,
+   "lng": 5.8393,
+   "segment": "résidentiel",
+   "score": 2.2,
+   "raisons": [
+    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-six-fours-terrasses-du-fort"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
    "rang": 28,
    "priorite": "basse"
   },
