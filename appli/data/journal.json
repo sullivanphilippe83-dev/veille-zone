@@ -1,6 +1,36 @@
 [
  {
   "agent": "securite",
+  "date": "2026-12-22T12:05:56+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "France 3 Toulon",
+   "France 3 Hyères",
+   "France 3 La Seyne",
+   "France 3 La Garde",
+   "France 3 Six-Fours",
+   "France 3 Brignoles",
+   "France 3 Saint-Tropez",
+   "France 3 Sainte-Maxime",
+   "France 3 La Ciotat",
+   "France 3 Aubagne",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouvel incident logement/commerce dans les 7 derniers jours (recherches La Ciotat, Aubagne, Toulon, La Seyne, Hyères, Six-Fours/Sanary/Bandol : résultats anciens)."
+ },
+ {
+  "agent": "securite",
   "date": "2026-12-22T09:05:27+01:00",
   "nouveaux": 0,
   "mises_a_jour": 0,
