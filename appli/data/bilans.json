@@ -1,5 +1,74 @@
 [
   {
+    "date": "2026-12-22",
+    "periode": "Du 21 décembre 7 h au 22 décembre 7 h",
+    "chiffres": [
+      {
+        "valeur": "0",
+        "label": "cambriolage"
+      },
+      {
+        "valeur": "0",
+        "label": "nouvel incendie d'habitation"
+      },
+      {
+        "valeur": "50",
+        "label": "résidences livrées en 2026 repérées"
+      }
+    ],
+    "sections": [
+      {
+        "titre": "À retenir",
+        "points": [
+          "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone sur la période.",
+          "Gros ajout immobilier : 50 résidences livrées en 2026 ont été intégrées (permis officiels Sitadel et presse), soit plusieurs centaines de logements neufs à visiter, notamment « Famille Passion IV » (419 logements, La Valette-du-Var), La Seyne-sur-Mer (352 logements) et Auriol (180 logements).",
+          "Les secteurs de la tournée sont désormais dominés par les livraisons récentes : Toulon (avenue Joseph-Gasquet), Brignoles (rue Paul-Blanc) et Hyères (avenue Ambroise-Thomas)."
+        ]
+      },
+      {
+        "titre": "Tournée conseillée",
+        "points": [
+          "Toulon – avenue Joseph Gasquet (résidentiel) : résidence « Campus Gasquet » (93 logements) et plusieurs livraisons 2026 voisines → se présenter auprès des nouveaux occupants (syndic, gardien, bureau de vente).",
+          "Brignoles – rue Paul Blanc (résidentiel) : 19 appartements livrés en octobre et 25 autres rue Lice de Signon → se présenter auprès des nouveaux occupants (syndic, gardien).",
+          "Hyères – avenue Ambroise Thomas (résidentiel) : 46 appartements livrés en octobre, à proximité d'un incendie d'immeuble (16/12) → porte-à-porte dans le quartier, les habitants ont entendu parler des faits récents."
+        ]
+      },
+      {
+        "titre": "Incidents",
+        "points": [
+          "Rien de nouveau sur la période."
+        ]
+      },
+      {
+        "titre": "Immobilier",
+        "points": [
+          "50 résidences livrées en 2026 ajoutées (49 confirmées, 1 probable), repérées via les permis officiels et la presse locale (Var Actu, Presse Agence).",
+          "Les plus importantes : La Seyne-sur-Mer, corniche Philippe-Giovanni (352 logements) ; La Valette-du-Var, « Famille Passion IV » (419 logements, adresse à préciser) ; Auriol, chemin du Pont-de-Joux (180 logements) ; Toulon, « Campus Gasquet » (93 logements) ; La Seyne-sur-Mer, boulevard Jean-Rostand (95 appartements).",
+          "La Valette-du-Var – résidence « Le Clos Monin » (19 logements sociaux, avenue du Docteur-Schweitzer), inaugurée le 6 novembre.",
+          "Sanary-sur-Mer – résidence « Les Odyssées » (38 logements, ancien chemin de Toulon) : information encore à confirmer."
+        ]
+      },
+      {
+        "titre": "Secteurs à surveiller",
+        "points": [
+          "Hyères : incendie d'immeuble traverse du Béal (16/12) et plusieurs éléments immobiliers récents (Hélio Marin, Clos des Palmiers, livraison avenue Ambroise-Thomas).",
+          "La Seyne-sur-Mer : plus fortes livraisons de la période (352 logements corniche Giovanni, 95 boulevard Jean-Rostand) et permis récents.",
+          "La Ciotat : programme « Cap Méditerranée » (livraison fin 2026) et permis récents."
+        ]
+      },
+      {
+        "titre": "Fiabilité de la veille",
+        "points": [
+          "Veille complète sur la période : 6 passages sécurité et 1 passage immobilier (5 h).",
+          "Source Var-Matin en échec sur 2 des 6 passages sécurité ; script scripts/livraisons.py en dépassement de délai au passage immobilier de 5 h.",
+          "Correction faite aujourd'hui : le calcul de la tournée (scripts/prospection.py) plantait depuis l'import des commerces SIRENE (nouveau format de données) ; il est réparé et la tournée est à jour.",
+          "Contrôle des données : 0 erreur ; points d'attention sur des alertes immobilières encore « probable » et des positions à la mairie à préciser (Solliès-Pont, La Seyne-sur-Mer, Brignoles).",
+          "Aucun site à faire autoriser (rubriques vides dans les mémoires)."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "periode": "Du 18 décembre 7 h au 21 décembre 7 h",
     "chiffres": [

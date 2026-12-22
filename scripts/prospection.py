@@ -130,7 +130,7 @@ for s in secteurs:
     voisins = []
     if sec_pro or sec_res:
         rayon = 0.5 if sec_pro else 0.3
-        for la, ln, g, n, t in SHOPS:
+        for la, ln, g, n, t, *_ in SHOPS:
             d = km(s["lat"], s["lng"], la, ln)
             if d <= rayon:
                 voisins.append([la, ln, g, n or "", t, round(d * 1000), t in EXPOSES])

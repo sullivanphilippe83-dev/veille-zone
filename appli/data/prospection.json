@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-21T23:02:42+01:00",
+ "genere": "2026-12-22T07:07:06+01:00",
  "secteurs": [
   {
    "commune": "Toulon",
@@ -8,7 +8,7 @@
    "lat": 43.12132,
    "lng": 5.97362,
    "segment": "résidentiel",
-   "score": 37.9,
+   "score": 37.8,
    "raisons": [
     "« Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026",
     "« Livré 06/2026 – 40 appartements – Rue Charles Lejeune » – livrée, 40 logements, livraison 17/06/2026",
@@ -34,7 +34,7 @@
    "lat": 43.40601,
    "lng": 6.06563,
    "segment": "résidentiel",
-   "score": 36.0,
+   "score": 35.9,
    "raisons": [
     "« Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026",
     "« Livré 03/2026 – 25 appartements – Rue Lice de Signon » – livrée, 25 logements, livraison 31/03/2026",
@@ -59,10 +59,10 @@
    "commune": "Hyères",
    "lieu": "Avenu Ambroise Thomas",
    "precis": true,
-   "lat": 43.11462,
-   "lng": 6.13274,
+   "lat": 43.1146,
+   "lng": 6.13276,
    "segment": "résidentiel",
-   "score": 31.6,
+   "score": 31.4,
    "raisons": [
     "1 incendie visant des logements (16/12)",
     "« Livré 10/2026 – 46 appartements – Avenu Ambroise Thomas » – livrée, 46 logements, livraison 16/10/2026",
@@ -84,7 +84,7 @@
      0,
      "Aldi",
      "supermarket",
-     114
+     117
     ],
     [
      43.11559,
@@ -92,7 +92,7 @@
      5,
      "Le Logos Presse",
      "newsagent",
-     121
+     122
     ],
     [
      43.11373,
@@ -100,7 +100,7 @@
      2,
      "Pharmacie Olbia",
      "pharmacy",
-     146
+     144
     ],
     [
      43.1156,
@@ -108,15 +108,7 @@
      2,
      "Pharmacie de la Médiathèque",
      "pharmacy",
-     183
-    ],
-    [
-     43.11507,
-     6.13508,
-     0,
-     "Carrefour Market",
-     "supermarket",
-     196
+     186
     ],
     [
      43.11368,
@@ -124,7 +116,15 @@
      4,
      "Renault Hyères",
      "car",
-     196
+     193
+    ],
+    [
+     43.11507,
+     6.13508,
+     0,
+     "Carrefour Market",
+     "supermarket",
+     195
     ],
     [
      43.11309,
@@ -132,7 +132,23 @@
      5,
      "L'imprévu",
      "tobacco",
-     254
+     251
+    ],
+    [
+     43.11523,
+     6.13337,
+     3,
+     "K Tiff",
+     "hairdresser",
+     86
+    ],
+    [
+     43.11529,
+     6.13207,
+     5,
+     "Heimona",
+     "florist",
+     95
     ],
     [
      43.11467,
@@ -140,7 +156,7 @@
      1,
      "Flunch",
      "restaurant",
-     106
+     105
     ],
     [
      43.11565,
@@ -148,15 +164,7 @@
      1,
      "Le Logos",
      "restaurant",
-     125
-    ],
-    [
-     43.11565,
-     6.13198,
-     1,
-     "Le Noailles",
-     "bar",
-     130
+     127
     ],
     [
      43.11571,
@@ -164,7 +172,63 @@
      5,
      "Maison Augier",
      "craft",
-     131
+     132
+    ],
+    [
+     43.11565,
+     6.13198,
+     1,
+     "Le Noailles",
+     "bar",
+     133
+    ],
+    [
+     43.11573,
+     6.13328,
+     0,
+     "Le Jardin de Caseju",
+     "pastry",
+     133
+    ],
+    [
+     43.11539,
+     6.13427,
+     0,
+     "Calico",
+     "deli",
+     151
+    ],
+    [
+     43.11539,
+     6.13427,
+     3,
+     "Liloushop",
+     "clothes",
+     151
+    ],
+    [
+     43.11539,
+     6.13427,
+     4,
+     "Pricaf",
+     "insurance",
+     151
+    ],
+    [
+     43.11539,
+     6.13427,
+     5,
+     "Kdc Nutrition Hyeres",
+     "gift",
+     151
+    ],
+    [
+     43.11301,
+     6.13279,
+     3,
+     "Mademoiselle A Hair Stylist",
+     "hairdresser",
+     177
     ],
     [
      43.11527,
@@ -172,7 +236,7 @@
      5,
      "Centre Europe - La Palatine",
      "mall",
-     189
+     188
     ],
     [
      43.11661,
@@ -180,7 +244,7 @@
      5,
      "Crochet & associés",
      "accountant",
-     223
+     225
     ],
     [
      43.11299,
@@ -188,7 +252,23 @@
      1,
      "Okinawa Sushi",
      "restaurant",
+     262
+    ],
+    [
+     43.11263,
+     6.13093,
+     3,
+     "Gianni Coiffure",
+     "hairdresser",
      265
+    ],
+    [
+     43.11628,
+     6.13043,
+     3,
+     "Derma Blend",
+     "beauty",
+     266
     ],
     [
      43.11392,
@@ -196,7 +276,15 @@
      5,
      "Warm Up Moto",
      "motorcycle_repair",
-     266
+     267
+    ],
+    [
+     43.11698,
+     6.13223,
+     4,
+     "Immoconseils",
+     "estate_agent",
+     268
     ],
     [
      43.11292,
@@ -204,10 +292,18 @@
      3,
      "Coiff&moi avec Style",
      "hairdresser",
-     272
+     269
+    ],
+    [
+     43.11253,
+     6.13076,
+     1,
+     "Desbois F Bultet C Maillard V",
+     "fast_food",
+     282
     ]
    ],
-   "nb_commerces": 16,
+   "nb_commerces": 28,
    "rang": 3,
    "priorite": "haute"
   },
@@ -216,9 +312,9 @@
    "lieu": "Corniche Philippe Giovanni",
    "precis": true,
    "lat": 43.10133,
-   "lng": 5.90296,
+   "lng": 5.90297,
    "segment": "résidentiel",
-   "score": 22.8,
+   "score": 22.7,
    "raisons": [
     "« Livré 02/2026 – 352 logements – Corniche Philippe Giovanni » – livrée, 352 logements, livraison 16/02/2026",
     "« Permis 25 logements – 31 Boulevard De La Corse Resistante » – permis accordé, 25 logements"
@@ -239,7 +335,7 @@
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
-   "lat": 43.18297,
+   "lat": 43.18296,
    "lng": 5.60574,
    "segment": "résidentiel",
    "score": 22.6,
@@ -434,7 +530,7 @@
    "lat": 43.36653,
    "lng": 5.61649,
    "segment": "résidentiel",
-   "score": 14.5,
+   "score": 14.4,
    "raisons": [
     "« Livré 03/2026 – 180 logements – Chemin du Pont de Joux » – livrée, 180 logements, livraison 13/03/2026"
    ],
@@ -456,7 +552,7 @@
    "lat": 43.1456,
    "lng": 6.25013,
    "segment": "résidentiel",
-   "score": 13.8,
+   "score": 13.7,
    "raisons": [
     "« Livré 10/2026 – 25 appartements – La Cheilane » – livrée, 25 logements, livraison 14/10/2026"
    ],
@@ -478,7 +574,7 @@
    "lat": 43.13698,
    "lng": 5.98991,
    "segment": "résidentiel",
-   "score": 13.7,
+   "score": 13.6,
    "raisons": [
     "« Le Clos Monin » – livrée, 19 logements, livraison 06/11/2026"
    ],
@@ -680,7 +776,7 @@
    "lieu": "Impasse des Lilas",
    "precis": true,
    "lat": 43.09063,
-   "lng": 5.84168,
+   "lng": 5.84169,
    "segment": "résidentiel",
    "score": 10.8,
    "raisons": [
@@ -706,7 +802,7 @@
    "lat": 43.21828,
    "lng": 5.53618,
    "segment": "résidentiel",
-   "score": 10.6,
+   "score": 10.5,
    "raisons": [
     "« Livré 06/2026 – 30 appartements – Avenue Alphonse Daudet » – livrée, 30 logements, livraison 12/06/2026"
    ],
@@ -879,10 +975,10 @@
    "commune": "La Crau",
    "lieu": "Avenue de la Gare",
    "precis": true,
-   "lat": 43.1475,
+   "lat": 43.14748,
    "lng": 6.06936,
    "segment": "résidentiel",
-   "score": 9.1,
+   "score": 9.0,
    "raisons": [
     "1 incendie visant des logements (12/12)",
     "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
@@ -905,12 +1001,44 @@
      59
     ],
     [
+     43.14807,
+     6.07108,
+     0,
+     "Boucherie Vignali",
+     "butcher",
+     154
+    ],
+    [
+     43.14841,
+     6.07246,
+     4,
+     "Caisse Regionale de Credit Agricole Mutuel Provence Cote d'A",
+     "bank",
+     272
+    ],
+    [
+     43.14892,
+     6.07208,
+     2,
+     "Pharmacie Martin",
+     "pharmacy",
+     273
+    ],
+    [
+     43.14754,
+     6.06995,
+     3,
+     "Studio Avenue",
+     "hairdresser",
+     48
+    ],
+    [
      43.1476,
      6.06867,
      3,
      "Tendance",
      "hairdresser",
-     57
+     58
     ],
     [
      43.14769,
@@ -918,7 +1046,7 @@
      4,
      "Garage Sartori",
      "car_repair",
-     68
+     69
     ],
     [
      43.14766,
@@ -926,7 +1054,71 @@
      1,
      "Absolu",
      "restaurant",
-     89
+     90
+    ],
+    [
+     43.14712,
+     6.06817,
+     4,
+     "S'Thetique Car & Co 83",
+     "car_repair",
+     105
+    ],
+    [
+     43.1478,
+     6.07062,
+     5,
+     "L'Enseigne Varoise",
+     "hardware",
+     108
+    ],
+    [
+     43.14813,
+     6.07079,
+     4,
+     "Af Laveries",
+     "dry_cleaning",
+     137
+    ],
+    [
+     43.14641,
+     6.06764,
+     1,
+     "Pepou'Z",
+     "fast_food",
+     183
+    ],
+    [
+     43.14742,
+     6.07212,
+     4,
+     "Gj Auto",
+     "car_repair",
+     224
+    ],
+    [
+     43.14859,
+     6.07198,
+     1,
+     "Laure",
+     "restaurant",
+     246
+    ],
+    [
+     43.14862,
+     6.07202,
+     3,
+     "Jm Confection",
+     "clothes",
+     250
+    ],
+    [
+     43.14889,
+     6.0723,
+     5,
+     "L Atelier D Amandine",
+     "florist",
+     285
     ],
     [
      43.14883,
@@ -934,10 +1126,10 @@
      3,
      "Aprecial",
      "hairdresser",
-     295
+     296
     ]
    ],
-   "nb_commerces": 5,
+   "nb_commerces": 17,
    "rang": 33,
    "priorite": "basse"
   },
@@ -1014,7 +1206,7 @@
    "lat": 43.11008,
    "lng": 5.83435,
    "segment": "résidentiel",
-   "score": 7.4,
+   "score": 7.3,
    "raisons": [
     "« Livré 07/2026 – 7 maisons – Impasse de la Pertuade » – livrée, 7 logements, livraison 30/07/2026"
    ],
@@ -1058,7 +1250,7 @@
    "lat": 43.27325,
    "lng": 5.69275,
    "segment": "résidentiel",
-   "score": 7.2,
+   "score": 7.1,
    "raisons": [
     "« Permis 43 logements – D8N Zac Des Vigneaux » – permis accordé, 43 logements"
    ],
@@ -1146,7 +1338,7 @@
    "lat": 43.4065,
    "lng": 6.0614,
    "segment": "résidentiel",
-   "score": 6.2,
+   "score": 6.1,
    "raisons": [
     "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
    ],
@@ -1258,7 +1450,7 @@
    "lat": 43.1062,
    "lng": 6.17769,
    "segment": "résidentiel",
-   "score": 4.8,
+   "score": 4.7,
    "raisons": [
     "« Livré 04/2026 – 3 maisons – Avenue de la Caravelle » – livrée, 3 logements, livraison 30/04/2026"
    ],
@@ -1368,7 +1560,7 @@
    "lat": 43.3694,
    "lng": 6.2224,
    "segment": "résidentiel",
-   "score": 3.8,
+   "score": 3.7,
    "raisons": [
     "« Livré 06/2026 – 6 appartements » – livrée, 6 logements, livraison 08/06/2026"
    ],
@@ -1406,6 +1598,28 @@
    "priorite": "basse"
   },
   {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "Avenue Laënnec",
+   "precis": true,
+   "lat": 43.08882,
+   "lng": 5.82842,
+   "segment": "résidentiel",
+   "score": 3.6,
+   "raisons": [
+    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-six-fours-terrasses-du-fort"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 55,
+   "priorite": "basse"
+  },
+  {
    "commune": "Sainte-Maxime",
    "lieu": "",
    "precis": false,
@@ -1424,7 +1638,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 55,
+   "rang": 56,
    "priorite": "basse"
   },
   {
@@ -1446,7 +1660,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 56,
+   "rang": 57,
    "priorite": "basse"
   },
   {
@@ -1468,7 +1682,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 57,
+   "rang": 58,
    "priorite": "basse"
   },
   {
@@ -1487,28 +1701,6 @@
    ],
    "evenements": [
     "immo-la-crau-jardin-des-pourpres"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 58,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Six-Fours-les-Plages",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.0933,
-   "lng": 5.8393,
-   "segment": "résidentiel",
-   "score": 2.2,
-   "raisons": [
-    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-six-fours-terrasses-du-fort"
    ],
    "commerces": [],
    "nb_commerces": 0,
