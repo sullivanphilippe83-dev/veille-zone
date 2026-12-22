@@ -23,6 +23,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - Cap Méditerranée (La Ciotat, Bouygues, 915 av. Fernand Gassion) : nombre de logements inconnu.
 - Les Bastides Ensoleillées (Carcès, Daprom) : adresse exacte inconnue.
 
+- Terrasses du Fort (Six-Fours) : adresse trouvée 22/12 (av. Laënnec, Les Nouveaux Constructeurs). Clos des Palmiers (Hyères, Promogim) : 22/12 seule adresse trouvée = agence (263 av. Jean Moulin), non retenue ; livraison 2028.
+
 ## Sites à faire autoriser
 - (aucun pour l'instant)
 
