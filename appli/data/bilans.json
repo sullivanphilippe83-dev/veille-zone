@@ -1,496 +1,560 @@
 [
-  {
-    "date": "2026-12-22",
-    "periode": "Du 21 décembre 7 h au 22 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel incendie d'habitation"
-      },
-      {
-        "valeur": "50",
-        "label": "résidences livrées en 2026 repérées"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone sur la période.",
-          "Gros ajout immobilier : 50 résidences livrées en 2026 ont été intégrées (permis officiels Sitadel et presse), soit plusieurs centaines de logements neufs à visiter, notamment « Famille Passion IV » (419 logements, La Valette-du-Var), La Seyne-sur-Mer (352 logements) et Auriol (180 logements).",
-          "Les secteurs de la tournée sont désormais dominés par les livraisons récentes : Toulon (avenue Joseph-Gasquet), Brignoles (rue Paul-Blanc) et Hyères (avenue Ambroise-Thomas)."
-        ]
-      },
-      {
-        "titre": "Tournée conseillée",
-        "points": [
-          "Toulon – avenue Joseph Gasquet (résidentiel) : résidence « Campus Gasquet » (93 logements) et plusieurs livraisons 2026 voisines → se présenter auprès des nouveaux occupants (syndic, gardien, bureau de vente).",
-          "Brignoles – rue Paul Blanc (résidentiel) : 19 appartements livrés en octobre et 25 autres rue Lice de Signon → se présenter auprès des nouveaux occupants (syndic, gardien).",
-          "Hyères – avenue Ambroise Thomas (résidentiel) : 46 appartements livrés en octobre, à proximité d'un incendie d'immeuble (16/12) → porte-à-porte dans le quartier, les habitants ont entendu parler des faits récents."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "Rien de nouveau sur la période."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "50 résidences livrées en 2026 ajoutées (49 confirmées, 1 probable), repérées via les permis officiels et la presse locale (Var Actu, Presse Agence).",
-          "Les plus importantes : La Seyne-sur-Mer, corniche Philippe-Giovanni (352 logements) ; La Valette-du-Var, « Famille Passion IV » (419 logements, adresse à préciser) ; Auriol, chemin du Pont-de-Joux (180 logements) ; Toulon, « Campus Gasquet » (93 logements) ; La Seyne-sur-Mer, boulevard Jean-Rostand (95 appartements).",
-          "La Valette-du-Var – résidence « Le Clos Monin » (19 logements sociaux, avenue du Docteur-Schweitzer), inaugurée le 6 novembre.",
-          "Sanary-sur-Mer – résidence « Les Odyssées » (38 logements, ancien chemin de Toulon) : information encore à confirmer."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "Hyères : incendie d'immeuble traverse du Béal (16/12) et plusieurs éléments immobiliers récents (Hélio Marin, Clos des Palmiers, livraison avenue Ambroise-Thomas).",
-          "La Seyne-sur-Mer : plus fortes livraisons de la période (352 logements corniche Giovanni, 95 boulevard Jean-Rostand) et permis récents.",
-          "La Ciotat : programme « Cap Méditerranée » (livraison fin 2026) et permis récents."
-        ]
-      },
-      {
-        "titre": "Fiabilité de la veille",
-        "points": [
-          "Veille complète sur la période : 6 passages sécurité et 1 passage immobilier (5 h).",
-          "Source Var-Matin en échec sur 2 des 6 passages sécurité ; script scripts/livraisons.py en dépassement de délai au passage immobilier de 5 h.",
-          "Correction faite aujourd'hui : le calcul de la tournée (scripts/prospection.py) plantait depuis l'import des commerces SIRENE (nouveau format de données) ; il est réparé et la tournée est à jour.",
-          "Contrôle des données : 0 erreur ; points d'attention sur des alertes immobilières encore « probable » et des positions à la mairie à préciser (Solliès-Pont, La Seyne-sur-Mer, Brignoles).",
-          "Aucun site à faire autoriser (rubriques vides dans les mémoires)."
-        ]
-      }
+ {
+  "date": "2026-12-23",
+  "periode": "Du 22 décembre 7 h au 23 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "nouveau programme immobilier"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone sur la période.",
+     "Aucun nouveau programme immobilier : les permis récents étaient déjà suivis.",
+     "La tournée reste centrée sur les livraisons récentes, avec en tête Toulon (avenue Joseph-Gasquet)."
     ]
-  },
-  {
-    "date": "2026-12-21",
-    "periode": "Du 18 décembre 7 h au 21 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel incendie d'habitation"
-      },
-      {
-        "valeur": "1",
-        "label": "programme immobilier repéré"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone entre le vendredi 18 à 7 h et le lundi 21 à 7 h.",
-          "Seul élément nouveau sur la période : le programme « Hélio Marin » à Hyères (environ 80 logements, promoteur Ingeprim, démolition du premier bâtiment lancée, livraison annoncée en 2028).",
-          "Hyères reste le secteur le plus actif de la semaine : incendie d'immeuble (16/12) et plusieurs éléments immobiliers."
-        ]
-      },
-      {
-        "titre": "Tournée conseillée",
-        "points": [
-          "Hyères – secteur Hélio Marin, adresse à préciser (résidentiel) : programme d'environ 80 logements (démolition lancée, livraison 2028) et résidence « Le Clos des Palmiers » → programme encore en chantier : repérer le bureau de vente et se présenter à l'approche de l'emménagement (syndic, gardien).",
-          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter à l'arrivée des nouveaux occupants (syndic, bureau de vente)."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "Rien de nouveau sur la période."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "Hyères – programme « Hélio Marin » : environ 80 logements (T2 à T5, deux résidences), promoteur Ingeprim, démolition du premier des trois bâtiments du site du port, livraison annoncée en 2028 ; adresse exacte non confirmée (Var-Matin, Ingeprim)."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "Hyères : incendie d'immeuble traverse du Béal (16/12) et trois éléments immobiliers récents (Hélio Marin, Clos des Palmiers, permis de 29 logements boulevard de la Marine).",
-          "La Crau : incendie d'immeuble avenue de la 1re Division Française Libre (15/12) et résidence neuve « Le Jardin des Pourpres » au centre-ville.",
-          "La Ciotat : programme « Cap Méditerranée » (livraison fin 2026) et trois permis de construire récents (8, 20 et 33 logements)."
-        ]
-      },
-      {
-        "titre": "Fiabilité de la veille",
-        "points": [
-          "Veille complète sur la période : 18 passages sécurité (6 par jour) et 3 passages immobilier (5 h les 19, 20 et 21/12).",
-          "Source Var-Matin en échec sur 8 des 18 passages sécurité, dont 2 passages consécutifs les 18/12 (12 h, 15 h) et 19/12 (15 h, 18 h) ; encore en échec au passage de 6 h ce matin. Les autres sources ont répondu.",
-          "Contrôle des données : 0 erreur ; 16 points d'attention (alertes immobilières encore « probable » et positions à la mairie à préciser, dont Hélio Marin).",
-          "Aucun site à faire autoriser (rubriques vides dans les mémoires sécurité et immobilier)."
-        ]
-      }
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Toulon – avenue Joseph Gasquet (résidentiel) : résidence « Campus Gasquet » (93 logements) et plusieurs livraisons 2026 voisines → se présenter auprès des nouveaux occupants (syndic, gardien, bureau de vente).",
+     "Brignoles – rue Paul Blanc (résidentiel) : 19 appartements livrés en octobre et 25 autres rue Lice de Signon → se présenter auprès des nouveaux occupants (syndic, gardien).",
+     "Hyères – avenue Ambroise Thomas (résidentiel) : 46 appartements livrés en octobre, à proximité d'un incendie d'immeuble (16/12) → porte-à-porte dans le quartier, les habitants ont entendu parler des faits récents."
     ]
-  },
-  {
-    "date": "2026-12-20",
-    "periode": "Du 19 décembre 7 h au 20 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel incendie d'habitation"
-      },
-      {
-        "valeur": "1",
-        "label": "programme immobilier repéré"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "Nouveau programme repéré : « Hélio Marin » à Hyères (environ 80 logements, promoteur Ingeprim), démolition du premier bâtiment lancée, livraison annoncée en 2028.",
-          "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone entre le 19 à 7 h et le 20 à 7 h.",
-          "Hyères concentre l'activité de la semaine : incendie d'immeuble (16/12) et trois éléments immobiliers (Hélio Marin, Clos des Palmiers, permis de 29 logements)."
-        ]
-      },
-      {
-        "titre": "Tournée conseillée",
-        "points": [
-          "Hyères – secteur Hélio Marin, adresse à préciser (résidentiel) : programme d'environ 80 logements (démolition lancée, livraison 2028) et résidence « Le Clos des Palmiers » → programme encore en chantier : repérer le bureau de vente et se présenter à l'approche de l'emménagement (syndic, gardien).",
-          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "Rien de nouveau sur la période."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "Hyères – programme « Hélio Marin » : environ 80 logements (T2 à T5, deux résidences), promoteur Ingeprim, démolition du premier des trois bâtiments du site du port cette semaine, livraison annoncée en 2028 ; adresse exacte non confirmée (Var-Matin, Ingeprim)."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "Hyères : incendie d'immeuble traverse du Béal (16/12) et trois éléments immobiliers récents (Hélio Marin, Clos des Palmiers, permis de 29 logements boulevard de la Marine).",
-          "La Crau : incendie d'immeuble avenue de la 1re Division Française Libre (15/12) et résidence neuve « Le Jardin des Pourpres » au centre-ville."
-        ]
-      },
-      {
-        "titre": "Fiabilité de la veille",
-        "points": [
-          "Veille complète : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
-          "Source Var-Matin en échec sur 2 passages sécurité consécutifs (15 h et 18 h le 19/12), rétablie ensuite.",
-          "Contrôle des données : 0 erreur ; 16 points d'attention (alertes immobilières encore « probable » et positions à la mairie à préciser, dont Hélio Marin dont l'adresse reste à confirmer).",
-          "Aucun site à faire autoriser (rubriques vides dans les mémoires sécurité et immobilier)."
-        ]
-      }
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
     ]
-  },
-  {
-    "date": "2026-12-19",
-    "periode": "Du 18 décembre 7 h au 19 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel incendie d'habitation"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel élément immobilier repéré"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "Période calme : aucun nouvel incident ni nouveau programme immobilier repéré entre le 18 à 7 h et le 19 à 7 h.",
-          "Hyères : l'incendie d'immeuble de la traverse du Béal (16/12) reste le dernier incident en zone ; aucune évolution depuis.",
-          "Source Var-Matin en échec sur 3 des 6 passages sécurité de la période."
-        ]
-      },
-      {
-        "titre": "Tournée conseillée",
-        "points": [
-          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la liste → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "Rien de nouveau sur la période."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "Rien de nouveau sur la période. Passage immobilier de 5 h : aucune nouveauté vérifiée, 20 permis Sitadel déjà importés."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
-          "La Crau : incendie d'immeuble avenue de la 1re DFL (12/12, détecté le 15/12) à proximité du programme « Le Jardin des Pourpres ».",
-          "La Seyne-sur-Mer : cinq permis de construire récents (dont 69 logements rue Le Corbusier)."
-        ]
-      },
-      {
-        "titre": "Fiabilité de la veille",
-        "points": [
-          "Passages complets : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
-          "Source en échec sur plusieurs passages : Var-Matin (3 passages sur 6 : 12 h, 15 h, 21 h) ; les autres sources ont été lues, et Var-Matin est revenue au passage de 6 h.",
-          "Contrôle des données : 0 erreur ; 15 points d'attention (positions à la mairie et alertes immobilières encore « probable » à confirmer).",
-          "Sites à faire autoriser : aucun pour l'instant."
-        ]
-      }
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Rien de nouveau sur la période."
     ]
-  },
-  {
-    "date": "2026-12-18",
-    "periode": "Du 17 décembre 7 h au 18 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel incendie d'habitation"
-      },
-      {
-        "valeur": "0",
-        "label": "nouvel élément immobilier repéré"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "Période calme : aucun nouvel incident ni nouveau programme immobilier repéré entre le 17 à 7 h et le 18 à 7 h.",
-          "Hyères : l'incendie d'immeuble de la traverse du Béal (16/12) a été mis à jour le 18/12 ; occupants évacués, aucun blessé signalé.",
-          "Source Var-Matin en échec sur 4 des 5 passages sécurité de la période."
-        ]
-      },
-      {
-        "titre": "Tournée conseillée",
-        "points": [
-          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la liste → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "Rien de nouveau sur la période."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "Rien de nouveau sur la période. Passage immobilier de 5 h : aucune nouveauté vérifiée, 13 permis Sitadel déjà importés."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
-          "La Crau : incendie d'immeuble avenue de la 1re DFL (12/12, détecté le 15/12) à proximité du programme « Le Jardin des Pourpres ».",
-          "La Seyne-sur-Mer : cinq permis de construire récents (dont 69 logements rue Le Corbusier)."
-        ]
-      },
-      {
-        "titre": "Fiabilité de la veille",
-        "points": [
-          "Passages complets : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
-          "Source en échec sur plusieurs passages de suite : Var-Matin (4 passages sur 5, dont 15 h, 18 h et 21 h) ; les autres sources ont été lues.",
-          "Contrôle des données : 0 erreur ; 15 points d'attention (positions à la mairie et alertes immobilières encore « probable »).",
-          "Aucun site à faire autoriser."
-        ]
-      }
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble traverse du Béal (16/12) et livraison récente avenue Ambroise-Thomas.",
+     "La Seyne-sur-Mer : fortes livraisons (352 logements corniche Giovanni, 95 boulevard Jean-Rostand) et permis récents.",
+     "La Ciotat : programme « Cap Méditerranée » (livraison fin 2026) et permis récents."
     ]
-  },
-  {
-    "date": "2026-12-17",
-    "periode": "Du 16 décembre 7 h au 17 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "1",
-        "label": "incendie d'habitation"
-      },
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "22",
-        "label": "éléments immobiliers repérés (20 permis, 1 programme neuf, 1 livraison)"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "Hyères : incendie d'un immeuble d'habitation avec commerces au rez-de-chaussée, traverse du Béal ; occupants évacués, aucun blessé signalé.",
-          "Immobilier : 20 permis de construire accordés repérés (Solliès-Toucas 135 logements, La Garde-Freinet 99, La Seyne-sur-Mer 69, Six-Fours 80).",
-          "Aucun cambriolage nouveau sur la période."
-        ]
-      },
-      {
-        "titre": "Tournée conseillée",
-        "points": [
-          "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée », livraison fin 2026, plus un permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
-          "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la période → repérer le chantier et le promoteur, se présenter à la livraison."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "Hyères – incendie d'un immeuble d'habitation, traverse du Béal, 20 pompiers mobilisés (Var Actu, Presse Agence)."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "20 permis de construire accordés (source Sitadel) : La Seyne-sur-Mer (5 permis, de 6 à 69 logements), La Ciotat (3), Six-Fours-les-Plages (2), Hyères (29 logements), Solliès-Toucas (135), La Garde-Freinet (99), Cuges-les-Pins (43), Aubagne (21), Brignoles (18), Le Beausset (14), Sainte-Maxime (24), Carqueiranne (11), Grimaud (10).",
-          "La Ciotat – « Cap Méditerranée » (Bouygues Immobilier), avenue Fernand Gassion, livraison annoncée T4 2026.",
-          "Carcès – « Les Bastides Ensoleillées », 11 appartements en livraison immédiate."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
-          "La Crau : incendie d'immeuble avenue de la 1re DFL (15/12) à proximité du programme « Le Jardin des Pourpres ».",
-          "La Seyne-sur-Mer : cinq permis de construire accordés d'un coup (dont 69 logements rue Le Corbusier)."
-        ]
-      },
-      {
-        "titre": "Fiabilité de la veille",
-        "points": [
-          "Veille complète : 6 passages sécurité, 1 passage immobilier, aucune erreur de données (0 erreur, 15 points d'attention : positions à la mairie et alertes immobilières encore « probable »). Aucun site à faire autoriser."
-        ]
-      }
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité, 1 passage immobilier (5 h), aucune erreur de données (0 erreur, 20 points d'attention : alertes immobilières encore « probable » et positions à la mairie à préciser).",
+     "Au passage immobilier de 5 h, l'API d'adresses (api-adresse.data.gouv.fr) a coupé la connexion et livraisons.py a été interrompu ; aucun passage de sécurité en échec.",
+     "Aucun site à faire autoriser (rubriques vides dans les mémoires)."
     ]
-  },
-  {
-    "date": "2026-12-16",
-    "periode": "Du 15 décembre 7 h au 16 décembre 7 h",
-    "chiffres": [
-      {
-        "valeur": "1",
-        "label": "incendie d'habitation"
-      },
-      {
-        "valeur": "0",
-        "label": "cambriolage"
-      },
-      {
-        "valeur": "6",
-        "label": "programmes immobiliers repérés"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "La Crau : incendie d'un immeuble d'habitation, avenue de la 1re DFL, 2 blessés graves et 42 résidents évacués (confirmé par 4 sources).",
-          "Aucun nouvel incident enregistré sur la période ; 6 programmes immobiliers à Hyères, La Crau, Six-Fours, Solliès-Pont, La Seyne et Brignoles."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "La Crau – incendie d'un immeuble d'habitation, avenue de la 1re DFL (ICI Provence, France 3, Presse Agence, Var Actu)."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "La Crau – Le Jardin des Pourpres, centre-ville, livraison annoncée T2 2026.",
-          "Hyères – Le Clos des Palmiers, livraison annoncée T2 2026.",
-          "Six-Fours – Les Terrasses du Fort, livraison annoncée T2 2026.",
-          "Solliès-Pont – Cœur Village, livraison annoncée fin 2026.",
-          "La Seyne-sur-Mer – Sanha, en vente, livraison T4 2027.",
-          "Brignoles – ensemble de 31 logements en vente."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "La Crau : incendie grave sur 7 jours et résidence neuve (Le Jardin des Pourpres) dans la même commune."
-        ]
-      }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "periode": "Du 21 décembre 7 h au 22 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "50",
+    "label": "résidences livrées en 2026 repérées"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone sur la période.",
+     "Gros ajout immobilier : 50 résidences livrées en 2026 ont été intégrées (permis officiels Sitadel et presse), soit plusieurs centaines de logements neufs à visiter, notamment « Famille Passion IV » (419 logements, La Valette-du-Var), La Seyne-sur-Mer (352 logements) et Auriol (180 logements).",
+     "Les secteurs de la tournée sont désormais dominés par les livraisons récentes : Toulon (avenue Joseph-Gasquet), Brignoles (rue Paul-Blanc) et Hyères (avenue Ambroise-Thomas)."
     ]
-  },
-  {
-    "date": "2026-12-15",
-    "periode": "Premier passage des agents : incidents des derniers jours, programmes immobiliers en cours",
-    "chiffres": [
-      {
-        "valeur": "1",
-        "label": "incendie d'habitation"
-      },
-      {
-        "valeur": "0",
-        "label": "cambriolage confirmé trouvé"
-      },
-      {
-        "valeur": "6",
-        "label": "programmes immobiliers repérés"
-      }
-    ],
-    "sections": [
-      {
-        "titre": "À retenir",
-        "points": [
-          "La Crau : incendie d'immeuble samedi soir, avenue de la 1re DFL, 2 blessés graves et 42 résidents évacués (confirmé par 3 sources).",
-          "Plusieurs résidences neuves livrées en 2026 à La Crau, Hyères et Six-Fours : nouveaux habitants dans ces quartiers.",
-          "Aucun cambriolage précis daté de cette semaine n'a pu être vérifié : Var-Matin et La Provence bloquent la lecture automatique."
-        ]
-      },
-      {
-        "titre": "Incidents",
-        "points": [
-          "La Crau – incendie d'un immeuble d'habitation, avenue de la 1re DFL (ICI Provence, France 3, Presse Agence)."
-        ]
-      },
-      {
-        "titre": "Immobilier",
-        "points": [
-          "La Crau – Le Jardin des Pourpres, centre-ville, livraison annoncée T2 2026.",
-          "Hyères – Le Clos des Palmiers, livraison annoncée T2 2026.",
-          "Six-Fours – Les Terrasses du Fort, livraison annoncée T2 2026.",
-          "Solliès-Pont – Cœur Village, livraison annoncée fin 2026.",
-          "La Seyne-sur-Mer – Sanha, en vente, livraison T4 2027.",
-          "Brignoles – ensemble de 31 logements en vente."
-        ]
-      },
-      {
-        "titre": "Secteurs à surveiller",
-        "points": [
-          "La Crau : incident grave + résidence neuve récente dans la même commune.",
-          "Rappel tendance : décembre est le 2e pic annuel des cambriolages dans le Var (après août)."
-        ]
-      }
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Toulon – avenue Joseph Gasquet (résidentiel) : résidence « Campus Gasquet » (93 logements) et plusieurs livraisons 2026 voisines → se présenter auprès des nouveaux occupants (syndic, gardien, bureau de vente).",
+     "Brignoles – rue Paul Blanc (résidentiel) : 19 appartements livrés en octobre et 25 autres rue Lice de Signon → se présenter auprès des nouveaux occupants (syndic, gardien).",
+     "Hyères – avenue Ambroise Thomas (résidentiel) : 46 appartements livrés en octobre, à proximité d'un incendie d'immeuble (16/12) → porte-à-porte dans le quartier, les habitants ont entendu parler des faits récents."
     ]
-  }
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "50 résidences livrées en 2026 ajoutées (49 confirmées, 1 probable), repérées via les permis officiels et la presse locale (Var Actu, Presse Agence).",
+     "Les plus importantes : La Seyne-sur-Mer, corniche Philippe-Giovanni (352 logements) ; La Valette-du-Var, « Famille Passion IV » (419 logements, adresse à préciser) ; Auriol, chemin du Pont-de-Joux (180 logements) ; Toulon, « Campus Gasquet » (93 logements) ; La Seyne-sur-Mer, boulevard Jean-Rostand (95 appartements).",
+     "La Valette-du-Var – résidence « Le Clos Monin » (19 logements sociaux, avenue du Docteur-Schweitzer), inaugurée le 6 novembre.",
+     "Sanary-sur-Mer – résidence « Les Odyssées » (38 logements, ancien chemin de Toulon) : information encore à confirmer."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble traverse du Béal (16/12) et plusieurs éléments immobiliers récents (Hélio Marin, Clos des Palmiers, livraison avenue Ambroise-Thomas).",
+     "La Seyne-sur-Mer : plus fortes livraisons de la période (352 logements corniche Giovanni, 95 boulevard Jean-Rostand) et permis récents.",
+     "La Ciotat : programme « Cap Méditerranée » (livraison fin 2026) et permis récents."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète sur la période : 6 passages sécurité et 1 passage immobilier (5 h).",
+     "Source Var-Matin en échec sur 2 des 6 passages sécurité ; script scripts/livraisons.py en dépassement de délai au passage immobilier de 5 h.",
+     "Correction faite aujourd'hui : le calcul de la tournée (scripts/prospection.py) plantait depuis l'import des commerces SIRENE (nouveau format de données) ; il est réparé et la tournée est à jour.",
+     "Contrôle des données : 0 erreur ; points d'attention sur des alertes immobilières encore « probable » et des positions à la mairie à préciser (Solliès-Pont, La Seyne-sur-Mer, Brignoles).",
+     "Aucun site à faire autoriser (rubriques vides dans les mémoires)."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "periode": "Du 18 décembre 7 h au 21 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "1",
+    "label": "programme immobilier repéré"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone entre le vendredi 18 à 7 h et le lundi 21 à 7 h.",
+     "Seul élément nouveau sur la période : le programme « Hélio Marin » à Hyères (environ 80 logements, promoteur Ingeprim, démolition du premier bâtiment lancée, livraison annoncée en 2028).",
+     "Hyères reste le secteur le plus actif de la semaine : incendie d'immeuble (16/12) et plusieurs éléments immobiliers."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Hyères – secteur Hélio Marin, adresse à préciser (résidentiel) : programme d'environ 80 logements (démolition lancée, livraison 2028) et résidence « Le Clos des Palmiers » → programme encore en chantier : repérer le bureau de vente et se présenter à l'approche de l'emménagement (syndic, gardien).",
+     "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter à l'arrivée des nouveaux occupants (syndic, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Hyères – programme « Hélio Marin » : environ 80 logements (T2 à T5, deux résidences), promoteur Ingeprim, démolition du premier des trois bâtiments du site du port, livraison annoncée en 2028 ; adresse exacte non confirmée (Var-Matin, Ingeprim)."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble traverse du Béal (16/12) et trois éléments immobiliers récents (Hélio Marin, Clos des Palmiers, permis de 29 logements boulevard de la Marine).",
+     "La Crau : incendie d'immeuble avenue de la 1re Division Française Libre (15/12) et résidence neuve « Le Jardin des Pourpres » au centre-ville.",
+     "La Ciotat : programme « Cap Méditerranée » (livraison fin 2026) et trois permis de construire récents (8, 20 et 33 logements)."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète sur la période : 18 passages sécurité (6 par jour) et 3 passages immobilier (5 h les 19, 20 et 21/12).",
+     "Source Var-Matin en échec sur 8 des 18 passages sécurité, dont 2 passages consécutifs les 18/12 (12 h, 15 h) et 19/12 (15 h, 18 h) ; encore en échec au passage de 6 h ce matin. Les autres sources ont répondu.",
+     "Contrôle des données : 0 erreur ; 16 points d'attention (alertes immobilières encore « probable » et positions à la mairie à préciser, dont Hélio Marin).",
+     "Aucun site à faire autoriser (rubriques vides dans les mémoires sécurité et immobilier)."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "periode": "Du 19 décembre 7 h au 20 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "1",
+    "label": "programme immobilier repéré"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Nouveau programme repéré : « Hélio Marin » à Hyères (environ 80 logements, promoteur Ingeprim), démolition du premier bâtiment lancée, livraison annoncée en 2028.",
+     "Aucun nouvel incident (cambriolage, incendie, braquage) dans la zone entre le 19 à 7 h et le 20 à 7 h.",
+     "Hyères concentre l'activité de la semaine : incendie d'immeuble (16/12) et trois éléments immobiliers (Hélio Marin, Clos des Palmiers, permis de 29 logements)."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Hyères – secteur Hélio Marin, adresse à préciser (résidentiel) : programme d'environ 80 logements (démolition lancée, livraison 2028) et résidence « Le Clos des Palmiers » → programme encore en chantier : repérer le bureau de vente et se présenter à l'approche de l'emménagement (syndic, gardien).",
+     "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Hyères – programme « Hélio Marin » : environ 80 logements (T2 à T5, deux résidences), promoteur Ingeprim, démolition du premier des trois bâtiments du site du port cette semaine, livraison annoncée en 2028 ; adresse exacte non confirmée (Var-Matin, Ingeprim)."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble traverse du Béal (16/12) et trois éléments immobiliers récents (Hélio Marin, Clos des Palmiers, permis de 29 logements boulevard de la Marine).",
+     "La Crau : incendie d'immeuble avenue de la 1re Division Française Libre (15/12) et résidence neuve « Le Jardin des Pourpres » au centre-ville."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
+     "Source Var-Matin en échec sur 2 passages sécurité consécutifs (15 h et 18 h le 19/12), rétablie ensuite.",
+     "Contrôle des données : 0 erreur ; 16 points d'attention (alertes immobilières encore « probable » et positions à la mairie à préciser, dont Hélio Marin dont l'adresse reste à confirmer).",
+     "Aucun site à faire autoriser (rubriques vides dans les mémoires sécurité et immobilier)."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "periode": "Du 18 décembre 7 h au 19 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel élément immobilier repéré"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Période calme : aucun nouvel incident ni nouveau programme immobilier repéré entre le 18 à 7 h et le 19 à 7 h.",
+     "Hyères : l'incendie d'immeuble de la traverse du Béal (16/12) reste le dernier incident en zone ; aucune évolution depuis.",
+     "Source Var-Matin en échec sur 3 des 6 passages sécurité de la période."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la liste → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Rien de nouveau sur la période. Passage immobilier de 5 h : aucune nouveauté vérifiée, 20 permis Sitadel déjà importés."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
+     "La Crau : incendie d'immeuble avenue de la 1re DFL (12/12, détecté le 15/12) à proximité du programme « Le Jardin des Pourpres ».",
+     "La Seyne-sur-Mer : cinq permis de construire récents (dont 69 logements rue Le Corbusier)."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Passages complets : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
+     "Source en échec sur plusieurs passages : Var-Matin (3 passages sur 6 : 12 h, 15 h, 21 h) ; les autres sources ont été lues, et Var-Matin est revenue au passage de 6 h.",
+     "Contrôle des données : 0 erreur ; 15 points d'attention (positions à la mairie et alertes immobilières encore « probable » à confirmer).",
+     "Sites à faire autoriser : aucun pour l'instant."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "periode": "Du 17 décembre 7 h au 18 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel élément immobilier repéré"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Période calme : aucun nouvel incident ni nouveau programme immobilier repéré entre le 17 à 7 h et le 18 à 7 h.",
+     "Hyères : l'incendie d'immeuble de la traverse du Béal (16/12) a été mis à jour le 18/12 ; occupants évacués, aucun blessé signalé.",
+     "Source Var-Matin en échec sur 4 des 5 passages sécurité de la période."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée » (livraison fin 2026) et permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la liste → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Rien de nouveau sur la période. Passage immobilier de 5 h : aucune nouveauté vérifiée, 13 permis Sitadel déjà importés."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
+     "La Crau : incendie d'immeuble avenue de la 1re DFL (12/12, détecté le 15/12) à proximité du programme « Le Jardin des Pourpres ».",
+     "La Seyne-sur-Mer : cinq permis de construire récents (dont 69 logements rue Le Corbusier)."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Passages complets : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h) et 1 passage immobilier (5 h).",
+     "Source en échec sur plusieurs passages de suite : Var-Matin (4 passages sur 5, dont 15 h, 18 h et 21 h) ; les autres sources ont été lues.",
+     "Contrôle des données : 0 erreur ; 15 points d'attention (positions à la mairie et alertes immobilières encore « probable »).",
+     "Aucun site à faire autoriser."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "periode": "Du 16 décembre 7 h au 17 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "1",
+    "label": "incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "22",
+    "label": "éléments immobiliers repérés (20 permis, 1 programme neuf, 1 livraison)"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Hyères : incendie d'un immeuble d'habitation avec commerces au rez-de-chaussée, traverse du Béal ; occupants évacués, aucun blessé signalé.",
+     "Immobilier : 20 permis de construire accordés repérés (Solliès-Toucas 135 logements, La Garde-Freinet 99, La Seyne-sur-Mer 69, Six-Fours 80).",
+     "Aucun cambriolage nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "La Ciotat – avenue Fernand Gassion (résidentiel) : programme « Cap Méditerranée », livraison fin 2026, plus un permis de 33 logements avenue Ernest Subilia → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – secteur à préciser (résidentiel) : ensemble neuf de 31 logements en vente → se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Solliès-Toucas – route départementale 554 (résidentiel) : permis de 135 logements, le plus gros de la période → repérer le chantier et le promoteur, se présenter à la livraison."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Hyères – incendie d'un immeuble d'habitation, traverse du Béal, 20 pompiers mobilisés (Var Actu, Presse Agence)."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "20 permis de construire accordés (source Sitadel) : La Seyne-sur-Mer (5 permis, de 6 à 69 logements), La Ciotat (3), Six-Fours-les-Plages (2), Hyères (29 logements), Solliès-Toucas (135), La Garde-Freinet (99), Cuges-les-Pins (43), Aubagne (21), Brignoles (18), Le Beausset (14), Sainte-Maxime (24), Carqueiranne (11), Grimaud (10).",
+     "La Ciotat – « Cap Méditerranée » (Bouygues Immobilier), avenue Fernand Gassion, livraison annoncée T4 2026.",
+     "Carcès – « Les Bastides Ensoleillées », 11 appartements en livraison immédiate."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Hyères : incendie d'immeuble (16/12) et résidence « Le Clos des Palmiers » repérée ; permis de 29 logements boulevard de la Marine.",
+     "La Crau : incendie d'immeuble avenue de la 1re DFL (15/12) à proximité du programme « Le Jardin des Pourpres ».",
+     "La Seyne-sur-Mer : cinq permis de construire accordés d'un coup (dont 69 logements rue Le Corbusier)."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité, 1 passage immobilier, aucune erreur de données (0 erreur, 15 points d'attention : positions à la mairie et alertes immobilières encore « probable »). Aucun site à faire autoriser."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "periode": "Du 15 décembre 7 h au 16 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "1",
+    "label": "incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "6",
+    "label": "programmes immobiliers repérés"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "La Crau : incendie d'un immeuble d'habitation, avenue de la 1re DFL, 2 blessés graves et 42 résidents évacués (confirmé par 4 sources).",
+     "Aucun nouvel incident enregistré sur la période ; 6 programmes immobiliers à Hyères, La Crau, Six-Fours, Solliès-Pont, La Seyne et Brignoles."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "La Crau – incendie d'un immeuble d'habitation, avenue de la 1re DFL (ICI Provence, France 3, Presse Agence, Var Actu)."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "La Crau – Le Jardin des Pourpres, centre-ville, livraison annoncée T2 2026.",
+     "Hyères – Le Clos des Palmiers, livraison annoncée T2 2026.",
+     "Six-Fours – Les Terrasses du Fort, livraison annoncée T2 2026.",
+     "Solliès-Pont – Cœur Village, livraison annoncée fin 2026.",
+     "La Seyne-sur-Mer – Sanha, en vente, livraison T4 2027.",
+     "Brignoles – ensemble de 31 logements en vente."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "La Crau : incendie grave sur 7 jours et résidence neuve (Le Jardin des Pourpres) dans la même commune."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "periode": "Premier passage des agents : incidents des derniers jours, programmes immobiliers en cours",
+  "chiffres": [
+   {
+    "valeur": "1",
+    "label": "incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "cambriolage confirmé trouvé"
+   },
+   {
+    "valeur": "6",
+    "label": "programmes immobiliers repérés"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "La Crau : incendie d'immeuble samedi soir, avenue de la 1re DFL, 2 blessés graves et 42 résidents évacués (confirmé par 3 sources).",
+     "Plusieurs résidences neuves livrées en 2026 à La Crau, Hyères et Six-Fours : nouveaux habitants dans ces quartiers.",
+     "Aucun cambriolage précis daté de cette semaine n'a pu être vérifié : Var-Matin et La Provence bloquent la lecture automatique."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "La Crau – incendie d'un immeuble d'habitation, avenue de la 1re DFL (ICI Provence, France 3, Presse Agence)."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "La Crau – Le Jardin des Pourpres, centre-ville, livraison annoncée T2 2026.",
+     "Hyères – Le Clos des Palmiers, livraison annoncée T2 2026.",
+     "Six-Fours – Les Terrasses du Fort, livraison annoncée T2 2026.",
+     "Solliès-Pont – Cœur Village, livraison annoncée fin 2026.",
+     "La Seyne-sur-Mer – Sanha, en vente, livraison T4 2027.",
+     "Brignoles – ensemble de 31 logements en vente."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "La Crau : incident grave + résidence neuve récente dans la même commune.",
+     "Rappel tendance : décembre est le 2e pic annuel des cambriolages dans le Var (après août)."
+    ]
+   }
+  ]
+ }
 ]
