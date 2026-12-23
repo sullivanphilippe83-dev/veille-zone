@@ -1,5 +1,28 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-23T05:15:13+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence",
+   "France 3 (Var",
+   "Toulon",
+   "Hyères",
+   "La Seyne…)",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr PACA",
+   "Sitadel (permis officiels)"
+  ],
+  "sources_echec": [
+   "api-adresse.data.gouv.fr (connexion coupée",
+   "livraisons.py interrompu)"
+  ],
+  "note": "Aucun nouveau programme : les 19 permis Sitadel récents sont déjà suivis ; articles du jour centrés sur la loi SRU, sans nouveau programme précis."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-22T21:05:54+01:00",
   "nouveaux": 0,
