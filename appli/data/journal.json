@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-24T07:07:14+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 24/12 : aucun incident, 1 nouveau programme (Carqueiranne) ; veille complète"
+ },
+ {
   "agent": "securite",
   "date": "2026-12-24T06:05:40+01:00",
   "nouveaux": 0,
