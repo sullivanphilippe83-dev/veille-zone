@@ -23,7 +23,10 @@ cp = json.load(open("appli/data/codes-postaux.json"))
 insee = {v["insee"]: c for c, v in cp.items()}
 meta = curl(BASE)
 try:
-    millesime = json.loads(meta)["millesime"]
+    _m = json.loads(meta)
+    millesime = _m["millesime"]
+    if _m.get("published", "") > date.today().isoformat():  # édition pas encore publiée : prendre le mois précédent
+        a, mo = map(int, millesime.split("-")); millesime = f"{a - (mo == 1)}-{(mo - 2) % 12 + 1:02d}"
 except Exception:
     print("ÉCHEC : base Sitadel injoignable"); sys.exit(1)
 lignes = []

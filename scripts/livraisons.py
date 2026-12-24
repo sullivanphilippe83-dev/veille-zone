@@ -75,7 +75,10 @@ def main():
     insee = {v["insee"]: c for c, v in cp.items()}
     mairies = {c[0]: c for c in json.load(open(D + "communes.json", encoding="utf-8"))}
     try:
-        millesime = json.loads(curl(BASE, 60))["millesime"]
+        _m = json.loads(curl(BASE, 60))
+        millesime = _m["millesime"]
+        if _m.get("published", "") > date.today().isoformat():  # édition pas encore publiée : mois précédent
+            a, mo = map(int, millesime.split("-")); millesime = f"{a - (mo == 1)}-{(mo - 2) % 12 + 1:02d}"
     except Exception:
         print("ÉCHEC : base Sitadel injoignable"); sys.exit(1)
     lignes = []

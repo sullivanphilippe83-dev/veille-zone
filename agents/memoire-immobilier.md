@@ -11,6 +11,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Sitadel
 - 2026-12-17 : 1er import de 20 permis (≥5 logements, août-oct 2026) en `immo-permis-<n° PC>`. Les accents des adresses Sitadel sont corrompus (« RaãÂPublique ») : corriger à la main. Ne pas mettre de n° de rue dans `lieu`. À rapprocher des programmes existants (ex. Cogedim La Seyne 69 logts, Bouygues Six-Fours 80 logts) pour trouver le nom commercial.
 
+- 2026-12-24 : fin de mois, l'édition Sitadel « du mois » n'est publiée que ~le 30 : permis.py et livraisons.py (corrigés) prennent l'édition précédente. livraisons.py peut dépasser 8 min (géocodage) : le lancer en arrière-plan.
+
 ## Géocodage
 - 2026-12-16 : l'API adresse peut ne pas répondre (HTTP 000) : réessayer avant de se rabattre sur la mairie.
 
@@ -24,6 +26,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - Les Bastides Ensoleillées (Carcès, Daprom) : adresse exacte inconnue.
 
 - Terrasses du Fort (Six-Fours) : adresse trouvée 22/12 (av. Laënnec, Les Nouveaux Constructeurs). Clos des Palmiers (Hyères, Promogim) : 22/12 seule adresse trouvée = agence (263 av. Jean Moulin), non retenue ; livraison 2028.
+
+- Carqueiranne La Trélette (Cogedim, ~134 logts dont 35 sociaux) : ajouté 24/12 en mairie, adresse/chemin à trouver (géocodage « chemin de la Trélette » sans résultat).
 
 ## Sites à faire autoriser
 - (aucun pour l'instant)

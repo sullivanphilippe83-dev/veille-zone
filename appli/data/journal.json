@@ -1,5 +1,19 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-24T05:23:00+01:00",
+  "nouveaux": 1,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "flux ici/France 3/Var Actu/Presse Agence/Var-Matin/actu.fr",
+   "Sitadel (permis officiels)"
+  ],
+  "sources_echec": [
+   "nicematin.com (WebFetch refusé)"
+  ],
+  "note": "Programme La Trélette (Carqueiranne) ajouté ; scripts Sitadel corrigés (édition de décembre pas encore publiée)."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-23T21:05:28+01:00",
   "nouveaux": 0,
