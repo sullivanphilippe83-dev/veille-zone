@@ -1,5 +1,35 @@
 [
  {
+  "agent": "securite",
+  "date": "2026-12-25T09:05:53+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "France 3 Toulon",
+   "France 3 Hyères",
+   "France 3 La Seyne",
+   "France 3 La Garde",
+   "France 3 Six-Fours",
+   "France 3 Brignoles",
+   "France 3 Saint-Tropez",
+   "France 3 Sainte-Maxime",
+   "France 3 La Ciotat",
+   "France 3 Aubagne",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun incident récent (moins de 7 jours) trouvé dans les flux ni dans les recherches par commune ; rien à ajouter."
+ },
+ {
   "agent": "bilan",
   "date": "2026-12-25T07:07:14+01:00",
   "nouveaux": 0,
