@@ -1,5 +1,22 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-26T05:21:53+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence",
+   "France 3",
+   "Var-Matin",
+   "Var Actu",
+   "Sitadel (permis officiels)",
+   "cogedim.com",
+   "info.fr"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouveau permis ni livraison (19 permis Sitadel déjà suivis) ; Trélette Carqueiranne : sources discordantes, non modifié."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-25T21:05:31+01:00",
   "nouveaux": 0,
