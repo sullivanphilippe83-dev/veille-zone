@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-26T07:07:18+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 26/12 : rien de nouveau sur la période, veille complète."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-26T06:05:43+01:00",
   "nouveaux": 0,

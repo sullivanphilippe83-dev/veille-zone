@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-26",
+  "periode": "Du 25 décembre 7 h au 26 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "0",
+    "label": "nouvel incendie d'habitation"
+   },
+   {
+    "valeur": "0",
+    "label": "nouveau programme immobilier"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident (cambriolage, incendie, braquage) ni nouveau programme immobilier détecté sur la période.",
+     "La tournée reste centrée sur les livraisons récentes, avec en tête Toulon (avenue Joseph-Gasquet)."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Toulon – Avenue Joseph Gasquet (résidentiel) : « Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026 → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – Rue Paul Blanc (résidentiel) : « Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026 → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Hyères – Avenu Ambroise Thomas (résidentiel) : 1 incendie visant des logements (16/12) → Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "La Seyne-sur-Mer : fortes livraisons (352 logements corniche Giovanni, 95 boulevard Jean-Rostand) et nombreux permis récents.",
+     "La Ciotat : permis récents et programme « Cap Méditerranée » (livraison fin 2026).",
+     "Carqueiranne : programme de la Trélette (~134 logements, accord du 22/12) et livraisons récentes."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité, 1 passage immobilier (5 h), aucune erreur de données (0 erreur, 22 points d'attention : alertes immobilières encore « probable » et positions à la mairie à préciser).",
+     "Aucune source en échec sur la période ; aucun site à faire autoriser (rubriques vides dans les mémoires)."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "periode": "Du 24 décembre 7 h au 25 décembre 7 h",
   "chiffres": [
