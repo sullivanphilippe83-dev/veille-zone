@@ -1,5 +1,35 @@
 [
  {
+  "agent": "securite",
+  "date": "2026-12-26T06:05:43+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "France 3 Toulon",
+   "France 3 Hyères",
+   "France 3 La Seyne",
+   "France 3 La Garde",
+   "France 3 Six-Fours",
+   "France 3 Brignoles",
+   "France 3 Saint-Tropez",
+   "France 3 Sainte-Maxime",
+   "France 3 La Ciotat",
+   "France 3 Aubagne",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouvel incident (flux : 6 articles sans fait vérifié ; recherches Toulon, incendie, braquage, cambriolage Noël : rien dans les 48 h)."
+ },
+ {
   "agent": "immobilier",
   "date": "2026-12-26T05:21:53+01:00",
   "nouveaux": 0,

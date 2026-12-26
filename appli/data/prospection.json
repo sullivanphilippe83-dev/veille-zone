@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T12:05:46+01:00",
+ "genere": "2026-12-26T06:05:44+01:00",
  "secteurs": [
   {
    "commune": "Toulon",
@@ -8,7 +8,7 @@
    "lat": 43.12132,
    "lng": 5.97362,
    "segment": "résidentiel",
-   "score": 37.6,
+   "score": 37.5,
    "raisons": [
     "« Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026",
     "« Livré 06/2026 – 40 appartements – Rue Charles Lejeune » – livrée, 40 logements, livraison 17/06/2026",
@@ -34,7 +34,7 @@
    "lat": 43.40601,
    "lng": 6.06562,
    "segment": "résidentiel",
-   "score": 35.7,
+   "score": 35.6,
    "raisons": [
     "« Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026",
     "« Livré 03/2026 – 25 appartements – Rue Lice de Signon » – livrée, 25 logements, livraison 31/03/2026",
@@ -59,10 +59,10 @@
    "commune": "Hyères",
    "lieu": "Avenu Ambroise Thomas",
    "precis": true,
-   "lat": 43.11452,
-   "lng": 6.13281,
+   "lat": 43.1145,
+   "lng": 6.13283,
    "segment": "résidentiel",
-   "score": 30.8,
+   "score": 30.6,
    "raisons": [
     "1 incendie visant des logements (16/12)",
     "« Livré 10/2026 – 46 appartements – Avenu Ambroise Thomas » – livrée, 46 logements, livraison 16/10/2026",
@@ -84,7 +84,7 @@
      0,
      "Aldi",
      "supermarket",
-     127
+     129
     ],
     [
      43.11559,
@@ -92,7 +92,7 @@
      5,
      "Le Logos Presse",
      "newsagent",
-     129
+     130
     ],
     [
      43.11373,
@@ -100,7 +100,7 @@
      2,
      "Pharmacie Olbia",
      "pharmacy",
-     135
+     132
     ],
     [
      43.11368,
@@ -108,15 +108,7 @@
      4,
      "Renault Hyères",
      "car",
-     185
-    ],
-    [
-     43.1156,
-     6.13093,
-     2,
-     "Pharmacie de la Médiathèque",
-     "pharmacy",
-     194
+     183
     ],
     [
      43.11507,
@@ -124,7 +116,15 @@
      0,
      "Carrefour Market",
      "supermarket",
-     194
+     193
+    ],
+    [
+     43.1156,
+     6.13093,
+     2,
+     "Pharmacie de la Médiathèque",
+     "pharmacy",
+     197
     ],
     [
      43.11309,
@@ -132,7 +132,7 @@
      5,
      "L'imprévu",
      "tobacco",
-     242
+     239
     ],
     [
      43.11523,
@@ -140,7 +140,7 @@
      3,
      "K Tiff",
      "hairdresser",
-     91
+     92
     ],
     [
      43.11467,
@@ -148,7 +148,7 @@
      1,
      "Flunch",
      "restaurant",
-     102
+     101
     ],
     [
      43.11529,
@@ -156,7 +156,7 @@
      5,
      "Heimona",
      "florist",
-     105
+     107
     ],
     [
      43.11565,
@@ -164,7 +164,7 @@
      1,
      "Le Logos",
      "restaurant",
-     134
+     135
     ],
     [
      43.11571,
@@ -172,7 +172,7 @@
      5,
      "Maison Augier",
      "craft",
-     139
+     141
     ],
     [
      43.11573,
@@ -180,7 +180,7 @@
      0,
      "Le Jardin de Caseju",
      "pastry",
-     140
+     142
     ],
     [
      43.11565,
@@ -188,7 +188,7 @@
      1,
      "Le Noailles",
      "bar",
-     143
+     145
     ],
     [
      43.11539,
@@ -228,7 +228,7 @@
      3,
      "Mademoiselle A Hair Stylist",
      "hairdresser",
-     168
+     166
     ],
     [
      43.11527,
@@ -244,7 +244,7 @@
      5,
      "Crochet & associés",
      "accountant",
-     235
+     237
     ],
     [
      43.11299,
@@ -252,7 +252,7 @@
      1,
      "Okinawa Sushi",
      "restaurant",
-     253
+     250
     ],
     [
      43.11292,
@@ -260,7 +260,7 @@
      3,
      "Coiff&moi avec Style",
      "hairdresser",
-     260
+     258
     ],
     [
      43.11263,
@@ -268,7 +268,7 @@
      3,
      "Gianni Coiffure",
      "hairdresser",
-     260
+     259
     ],
     [
      43.11392,
@@ -276,15 +276,7 @@
      5,
      "Warm Up Moto",
      "motorcycle_repair",
-     268
-    ],
-    [
-     43.11628,
-     6.13043,
-     3,
-     "Derma Blend",
-     "beauty",
-     275
+     269
     ],
     [
      43.11253,
@@ -292,7 +284,15 @@
      1,
      "Desbois F Bultet C Maillard V",
      "fast_food",
-     277
+     276
+    ],
+    [
+     43.11628,
+     6.13043,
+     3,
+     "Derma Blend",
+     "beauty",
+     278
     ],
     [
      43.11698,
@@ -300,7 +300,7 @@
      4,
      "Immoconseils",
      "estate_agent",
-     278
+     280
     ]
    ],
    "nb_commerces": 28,
@@ -311,7 +311,7 @@
    "commune": "La Seyne-sur-Mer",
    "lieu": "Corniche Philippe Giovanni",
    "precis": true,
-   "lat": 43.10133,
+   "lat": 43.10134,
    "lng": 5.90297,
    "segment": "résidentiel",
    "score": 22.6,
@@ -335,7 +335,7 @@
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
-   "lat": 43.18294,
+   "lat": 43.18293,
    "lng": 5.60573,
    "segment": "résidentiel",
    "score": 22.6,
@@ -364,7 +364,7 @@
    "lat": 43.11074,
    "lng": 5.86978,
    "segment": "résidentiel",
-   "score": 21.7,
+   "score": 21.6,
    "raisons": [
     "« Livré 04/2026 – 95 appartements – Boulevard Jean Rostand » – livrée, 95 logements, livraison 08/04/2026",
     "« Permis 69 logements – 28 Rue Le Corbusier » – permis accordé, 69 logements"
@@ -385,8 +385,8 @@
    "commune": "Carqueiranne",
    "lieu": "Avenue General de Gaulle",
    "precis": true,
-   "lat": 43.09315,
-   "lng": 6.07889,
+   "lat": 43.09316,
+   "lng": 6.07888,
    "segment": "résidentiel",
    "score": 21.0,
    "raisons": [
@@ -438,7 +438,7 @@
    "lat": 43.1377,
    "lng": 5.984,
    "segment": "résidentiel",
-   "score": 18.2,
+   "score": 18.1,
    "raisons": [
     "« Famille Passion IV (étudiants et jeunes actifs) » – livrée, 419 logements, livraison 18/11/2026"
    ],
@@ -460,7 +460,7 @@
    "lat": 43.2505,
    "lng": 5.59333,
    "segment": "résidentiel",
-   "score": 16.4,
+   "score": 16.3,
    "raisons": [
     "« Livré 07/2026 – 27 appartements – Boulevard Theodore Aubanel » – livrée, 27 logements, livraison 28/07/2026",
     "« Livré 05/2026 – 4 maisons – Route de Roquefort » – livrée, 4 logements, livraison 05/05/2026"
@@ -530,7 +530,7 @@
    "lat": 43.19069,
    "lng": 6.04075,
    "segment": "résidentiel",
-   "score": 14.4,
+   "score": 14.3,
    "raisons": [
     "« Livré 07/2026 – 79 appartements – Place General de Gaulle » – livrée, 79 logements, livraison 06/07/2026"
    ],
@@ -574,7 +574,7 @@
    "lat": 43.13698,
    "lng": 5.98991,
    "segment": "résidentiel",
-   "score": 13.5,
+   "score": 13.4,
    "raisons": [
     "« Le Clos Monin » – livrée, 19 logements, livraison 06/11/2026"
    ],
@@ -664,7 +664,7 @@
    "lat": 43.13513,
    "lng": 6.03968,
    "segment": "résidentiel",
-   "score": 12.2,
+   "score": 12.1,
    "raisons": [
     "« Livré 10/2026 – 19 appartements – Vieux Chemin de Sainte Mus » – livrée, 19 logements, livraison 06/10/2026"
    ],
@@ -686,7 +686,7 @@
    "lat": 43.1197,
    "lng": 6.1301,
    "segment": "résidentiel",
-   "score": 11.7,
+   "score": 11.6,
    "raisons": [
     "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
     "« Le Clos des Palmiers » – programme neuf, livraison 30/06/2026"
@@ -708,7 +708,7 @@
    "lieu": "Avenue Georges Clemenceau",
    "precis": true,
    "lat": 43.3085,
-   "lng": 6.63389,
+   "lng": 6.63388,
    "segment": "résidentiel",
    "score": 11.5,
    "raisons": [
@@ -824,7 +824,7 @@
    "lat": 43.25336,
    "lng": 6.53614,
    "segment": "résidentiel",
-   "score": 10.4,
+   "score": 10.3,
    "raisons": [
     "« Livré 05/2026 – 36 appartements – Rue du Peyron » – livrée, 36 logements, livraison 06/05/2026"
    ],
@@ -978,7 +978,7 @@
    "lat": 43.14203,
    "lng": 5.74783,
    "segment": "résidentiel",
-   "score": 8.9,
+   "score": 8.8,
    "raisons": [
     "« Livré 02/2026 – 30 appartements – Boulevard de Marseille » – livrée, 30 logements, livraison 17/02/2026"
    ],
@@ -997,10 +997,10 @@
    "commune": "La Crau",
    "lieu": "Avenue de la Gare",
    "precis": true,
-   "lat": 43.14743,
-   "lng": 6.06934,
+   "lat": 43.14741,
+   "lng": 6.06933,
    "segment": "résidentiel",
-   "score": 8.7,
+   "score": 8.6,
    "raisons": [
     "1 incendie visant des logements (12/12)",
     "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
@@ -1020,7 +1020,7 @@
      4,
      "BNP Paribas",
      "bank",
-     63
+     64
     ],
     [
      43.14807,
@@ -1028,7 +1028,7 @@
      0,
      "Boucherie Vignali",
      "butcher",
-     158
+     160
     ],
     [
      43.14841,
@@ -1036,7 +1036,7 @@
      4,
      "Caisse Regionale de Credit Agricole Mutuel Provence Cote d'A",
      "bank",
-     276
+     277
     ],
     [
      43.14892,
@@ -1044,7 +1044,7 @@
      2,
      "Pharmacie Martin",
      "pharmacy",
-     277
+     279
     ],
     [
      43.14754,
@@ -1052,7 +1052,7 @@
      3,
      "Studio Avenue",
      "hairdresser",
-     51
+     52
     ],
     [
      43.1476,
@@ -1068,7 +1068,7 @@
      4,
      "Garage Sartori",
      "car_repair",
-     73
+     74
     ],
     [
      43.14766,
@@ -1076,7 +1076,7 @@
      1,
      "Absolu",
      "restaurant",
-     93
+     94
     ],
     [
      43.14712,
@@ -1084,7 +1084,7 @@
      4,
      "S'Thetique Car & Co 83",
      "car_repair",
-     101
+     99
     ],
     [
      43.1478,
@@ -1092,7 +1092,7 @@
      5,
      "L'Enseigne Varoise",
      "hardware",
-     112
+     113
     ],
     [
      43.14813,
@@ -1100,7 +1100,7 @@
      4,
      "Af Laveries",
      "dry_cleaning",
-     141
+     143
     ],
     [
      43.14641,
@@ -1108,7 +1108,7 @@
      1,
      "Pepou'Z",
      "fast_food",
-     179
+     177
     ],
     [
      43.14742,
@@ -1124,7 +1124,7 @@
      1,
      "Laure",
      "restaurant",
-     250
+     252
     ],
     [
      43.14862,
@@ -1132,7 +1132,7 @@
      3,
      "Jm Confection",
      "clothes",
-     255
+     256
     ],
     [
      43.14889,
@@ -1140,18 +1140,10 @@
      5,
      "L Atelier D Amandine",
      "florist",
-     290
-    ],
-    [
-     43.14883,
-     6.0725,
-     3,
-     "Aprecial",
-     "hairdresser",
-     300
+     292
     ]
    ],
-   "nb_commerces": 17,
+   "nb_commerces": 16,
    "rang": 34,
    "priorite": "basse"
   },
@@ -1206,7 +1198,7 @@
    "lat": 43.24721,
    "lng": 6.0744,
    "segment": "résidentiel",
-   "score": 7.5,
+   "score": 7.4,
    "raisons": [
     "« Livré 08/2026 – 6 maisons – Chemin du Haut Pas Redon » – livrée, 6 logements, livraison 28/08/2026"
    ],
@@ -1376,28 +1368,6 @@
    "priorite": "basse"
   },
   {
-   "commune": "Saint-Maximin-la-Sainte-Baume",
-   "lieu": "Allee des Lauriers Tins",
-   "precis": true,
-   "lat": 43.45116,
-   "lng": 5.85584,
-   "segment": "résidentiel",
-   "score": 6.1,
-   "raisons": [
-    "« Livré 08/2026 – 3 maisons – Allee des Lauriers Tins » – livrée, 3 logements, livraison 27/08/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-0831162500093"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 45,
-   "priorite": "basse"
-  },
-  {
    "commune": "La Seyne-sur-Mer",
    "lieu": "",
    "precis": false,
@@ -1415,6 +1385,28 @@
    "evenements": [
     "immo-la-seyne-sanha",
     "immo-livre-08312624P0647"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 45,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Saint-Maximin-la-Sainte-Baume",
+   "lieu": "Allee des Lauriers Tins",
+   "precis": true,
+   "lat": 43.45116,
+   "lng": 5.85584,
+   "segment": "résidentiel",
+   "score": 6.0,
+   "raisons": [
+    "« Livré 08/2026 – 3 maisons – Allee des Lauriers Tins » – livrée, 3 logements, livraison 27/08/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-0831162500093"
    ],
    "commerces": [],
    "nb_commerces": 0,
