@@ -1,6 +1,36 @@
 [
  {
   "agent": "securite",
+  "date": "2026-12-27T12:05:33+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "France 3 Toulon",
+   "France 3 Hyères",
+   "France 3 La Seyne",
+   "France 3 La Garde",
+   "France 3 Six-Fours",
+   "France 3 Brignoles",
+   "France 3 Saint-Tropez",
+   "France 3 Sainte-Maxime",
+   "France 3 La Ciotat",
+   "France 3 Aubagne",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Rien de nouveau : 10 articles lus (cyberattaque La Ciotat, météo, sorties), recherches La Ciotat, Aubagne, Toulon sans fait des 48 h."
+ },
+ {
+  "agent": "securite",
   "date": "2026-12-27T09:05:34+01:00",
   "nouveaux": 0,
   "mises_a_jour": 0,
