@@ -6,7 +6,7 @@
     "cible": "residence",
     "cible_nom": "La Trélette (Cogedim)",
     "titre": "La Trélette à Carqueiranne – accord sur un programme de ~134 logements",
-    "resume": "Programme de 132 à 134 logements dont 35 sociaux (selon les sources), promoteur Cogedim, sur environ 3 ha, réduit depuis 500 logements en 2017. Étape : permis modificatif et accord trouvé avec la préfecture et le promoteur (article du 22/12/2026). Date de livraison inconnue.",
+    "resume": "134 logements dont 35 sociaux (contre 171 dont 54 au projet initial), promoteur Cogedim, sur environ 3 ha. Étape : arrêté modificatif du permis signé par le préfet du Var (compétent car commune en carence SRU), annoncé par le maire le 23/12/2026. Date de livraison inconnue.",
     "commune": "Carqueiranne",
     "lieu": "Quartier de la Trélette",
     "lat": 43.0948,
@@ -18,11 +18,16 @@
       {
         "nom": "Var-Matin",
         "url": "https://www.nicematin.com/societe/urbanisme/il-ne-faut-jamais-rien-lacher-le-maire-de-carqueiranne-savoure-l-accord-trouve-avec-la-prefecture-sur-la-construction-de-logements-sociaux-10779267"
+      },
+      {
+        "nom": "Var Actu",
+        "url": "https://www.varactu.fr/de-plus-de-500-a-134-logements-cet-important-projet-immobilier-de-carqueiranne-revu-a-la-baisse/"
       }
     ],
-    "fiabilite": "probable",
+    "fiabilite": "confirmé",
     "nb_logements": 134,
-    "nb_sociaux": 35
+    "nb_sociaux": 35,
+    "maj": "2026-12-27"
   },
   {
     "id": "immo-la-valette-clos-monin",

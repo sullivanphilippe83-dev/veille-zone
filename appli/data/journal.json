@@ -1,5 +1,23 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-27T05:09:39+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 1,
+  "sources_lues": [
+   "ici Provence",
+   "France 3 (flux)",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr",
+   "Sitadel (permis officiels)",
+   "WebSearch"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouveau permis ni livraison Sitadel ; La Trélette (Carqueiranne) passé confirmé avec 2 sources."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-26T21:05:40+01:00",
   "nouveaux": 0,

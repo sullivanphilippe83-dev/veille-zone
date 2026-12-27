@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-26T21:05:40+01:00",
+ "genere": "2026-12-27T05:09:40+01:00",
  "secteurs": [
   {
    "commune": "Toulon",
@@ -32,7 +32,7 @@
    "lieu": "Rue Paul Blanc",
    "precis": true,
    "lat": 43.40601,
-   "lng": 6.06562,
+   "lng": 6.06561,
    "segment": "résidentiel",
    "score": 35.6,
    "raisons": [
@@ -59,10 +59,10 @@
    "commune": "Hyères",
    "lieu": "Avenu Ambroise Thomas",
    "precis": true,
-   "lat": 43.1145,
-   "lng": 6.13283,
+   "lat": 43.11448,
+   "lng": 6.13284,
    "segment": "résidentiel",
-   "score": 30.6,
+   "score": 30.4,
    "raisons": [
     "1 incendie visant des logements (16/12)",
     "« Livré 10/2026 – 46 appartements – Avenu Ambroise Thomas » – livrée, 46 logements, livraison 16/10/2026",
@@ -79,12 +79,20 @@
    ],
    "commerces": [
     [
+     43.11373,
+     6.13407,
+     2,
+     "Pharmacie Olbia",
+     "pharmacy",
+     130
+    ],
+    [
      43.11559,
      6.13228,
      0,
      "Aldi",
      "supermarket",
-     129
+     132
     ],
     [
      43.11559,
@@ -92,14 +100,6 @@
      5,
      "Le Logos Presse",
      "newsagent",
-     130
-    ],
-    [
-     43.11373,
-     6.13407,
-     2,
-     "Pharmacie Olbia",
-     "pharmacy",
      132
     ],
     [
@@ -108,7 +108,7 @@
      4,
      "Renault Hyères",
      "car",
-     183
+     181
     ],
     [
      43.11507,
@@ -124,7 +124,7 @@
      2,
      "Pharmacie de la Médiathèque",
      "pharmacy",
-     197
+     199
     ],
     [
      43.11309,
@@ -132,7 +132,7 @@
      5,
      "L'imprévu",
      "tobacco",
-     239
+     237
     ],
     [
      43.11523,
@@ -140,7 +140,7 @@
      3,
      "K Tiff",
      "hairdresser",
-     92
+     94
     ],
     [
      43.11467,
@@ -148,7 +148,7 @@
      1,
      "Flunch",
      "restaurant",
-     101
+     100
     ],
     [
      43.11529,
@@ -156,7 +156,7 @@
      5,
      "Heimona",
      "florist",
-     107
+     110
     ],
     [
      43.11565,
@@ -164,7 +164,7 @@
      1,
      "Le Logos",
      "restaurant",
-     135
+     137
     ],
     [
      43.11571,
@@ -172,7 +172,7 @@
      5,
      "Maison Augier",
      "craft",
-     141
+     143
     ],
     [
      43.11573,
@@ -180,7 +180,7 @@
      0,
      "Le Jardin de Caseju",
      "pastry",
-     142
+     144
     ],
     [
      43.11565,
@@ -188,7 +188,7 @@
      1,
      "Le Noailles",
      "bar",
-     145
+     148
     ],
     [
      43.11539,
@@ -196,7 +196,7 @@
      0,
      "Calico",
      "deli",
-     153
+     154
     ],
     [
      43.11539,
@@ -204,7 +204,7 @@
      3,
      "Liloushop",
      "clothes",
-     153
+     154
     ],
     [
      43.11539,
@@ -212,7 +212,7 @@
      4,
      "Pricaf",
      "insurance",
-     153
+     154
     ],
     [
      43.11539,
@@ -220,7 +220,7 @@
      5,
      "Kdc Nutrition Hyeres",
      "gift",
-     153
+     154
     ],
     [
      43.11301,
@@ -228,7 +228,7 @@
      3,
      "Mademoiselle A Hair Stylist",
      "hairdresser",
-     166
+     164
     ],
     [
      43.11527,
@@ -244,7 +244,7 @@
      5,
      "Crochet & associés",
      "accountant",
-     237
+     239
     ],
     [
      43.11299,
@@ -252,7 +252,7 @@
      1,
      "Okinawa Sushi",
      "restaurant",
-     250
+     248
     ],
     [
      43.11292,
@@ -260,7 +260,7 @@
      3,
      "Coiff&moi avec Style",
      "hairdresser",
-     258
+     255
     ],
     [
      43.11263,
@@ -268,7 +268,7 @@
      3,
      "Gianni Coiffure",
      "hairdresser",
-     259
+     258
     ],
     [
      43.11392,
@@ -284,7 +284,7 @@
      1,
      "Desbois F Bultet C Maillard V",
      "fast_food",
-     276
+     275
     ],
     [
      43.11628,
@@ -292,7 +292,7 @@
      3,
      "Derma Blend",
      "beauty",
-     278
+     280
     ],
     [
      43.11698,
@@ -300,7 +300,7 @@
      4,
      "Immoconseils",
      "estate_agent",
-     280
+     282
     ]
    ],
    "nb_commerces": 28,
@@ -308,35 +308,11 @@
    "priorite": "haute"
   },
   {
-   "commune": "La Seyne-sur-Mer",
-   "lieu": "Corniche Philippe Giovanni",
-   "precis": true,
-   "lat": 43.10134,
-   "lng": 5.90297,
-   "segment": "résidentiel",
-   "score": 22.6,
-   "raisons": [
-    "« Livré 02/2026 – 352 logements – Corniche Philippe Giovanni » – livrée, 352 logements, livraison 16/02/2026",
-    "« Permis 25 logements – 31 Boulevard De La Corse Resistante » – permis accordé, 25 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-08312614C0053",
-    "immo-permis-0831262600043"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 4,
-   "priorite": "haute"
-  },
-  {
    "commune": "La Ciotat",
    "lieu": "avenue Fernand Gassion",
    "precis": true,
    "lat": 43.18293,
-   "lng": 5.60573,
+   "lng": 5.60572,
    "segment": "résidentiel",
    "score": 22.6,
    "raisons": [
@@ -351,6 +327,30 @@
     "immo-la-ciotat-cap-mediterranee",
     "immo-livre-01302823B0074",
     "immo-permis-01302824B0057"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 4,
+   "priorite": "haute"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "Corniche Philippe Giovanni",
+   "precis": true,
+   "lat": 43.10134,
+   "lng": 5.90297,
+   "segment": "résidentiel",
+   "score": 22.5,
+   "raisons": [
+    "« Livré 02/2026 – 352 logements – Corniche Philippe Giovanni » – livrée, 352 logements, livraison 16/02/2026",
+    "« Permis 25 logements – 31 Boulevard De La Corse Resistante » – permis accordé, 25 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-08312614C0053",
+    "immo-permis-0831262600043"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -388,7 +388,7 @@
    "lat": 43.09316,
    "lng": 6.07888,
    "segment": "résidentiel",
-   "score": 21.0,
+   "score": 20.9,
    "raisons": [
     "« Livré 04/2026 – 25 appartements – Avenue General de Gaulle » – livrée, 25 logements, livraison 27/04/2026",
     "« Livré 06/2026 – 9 appartements – Route de la Benoite » – livrée, 9 logements, livraison 08/06/2026",
@@ -412,7 +412,7 @@
    "lieu": "Avenue de la Mer",
    "precis": true,
    "lat": 43.12454,
-   "lng": 6.35509,
+   "lng": 6.3551,
    "segment": "résidentiel",
    "score": 18.8,
    "raisons": [
@@ -438,7 +438,7 @@
    "lat": 43.1377,
    "lng": 5.984,
    "segment": "résidentiel",
-   "score": 18.1,
+   "score": 18.0,
    "raisons": [
     "« Famille Passion IV (étudiants et jeunes actifs) » – livrée, 419 logements, livraison 18/11/2026"
    ],
@@ -458,7 +458,7 @@
    "lieu": "Boulevard Theodore Aubanel",
    "precis": true,
    "lat": 43.2505,
-   "lng": 5.59333,
+   "lng": 5.59334,
    "segment": "résidentiel",
    "score": 16.3,
    "raisons": [
@@ -508,7 +508,7 @@
    "lat": 43.36653,
    "lng": 5.61649,
    "segment": "résidentiel",
-   "score": 14.4,
+   "score": 14.3,
    "raisons": [
     "« Livré 03/2026 – 180 logements – Chemin du Pont de Joux » – livrée, 180 logements, livraison 13/03/2026"
    ],
@@ -552,7 +552,7 @@
    "lat": 43.1456,
    "lng": 6.25013,
    "segment": "résidentiel",
-   "score": 13.6,
+   "score": 13.5,
    "raisons": [
     "« Livré 10/2026 – 25 appartements – La Cheilane » – livrée, 25 logements, livraison 14/10/2026"
    ],
@@ -596,7 +596,7 @@
    "lat": 43.09801,
    "lng": 5.82691,
    "segment": "résidentiel",
-   "score": 13.2,
+   "score": 13.1,
    "raisons": [
     "« Permis 80 logements – 451 Rocade Des Playes » – permis accordé, 80 logements",
     "« Livré 02/2026 – 5 logements – Avenue du Brusc » – livrée, 5 logements, livraison 05/02/2026"
@@ -642,7 +642,7 @@
    "lat": 43.12893,
    "lng": 5.79645,
    "segment": "résidentiel",
-   "score": 12.4,
+   "score": 12.3,
    "raisons": [
     "« Les Odyssées » – livrée, 38 logements, livraison 24/11/2026"
    ],
@@ -750,6 +750,28 @@
    "priorite": "basse"
   },
   {
+   "commune": "Carqueiranne",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.0948,
+   "lng": 6.0743,
+   "segment": "résidentiel",
+   "score": 10.8,
+   "raisons": [
+    "« La Trélette (Cogedim) » – programme neuf, 134 logements, livraison 22/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-carqueiranne-la-trelette"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 23,
+   "priorite": "basse"
+  },
+  {
    "commune": "Aubagne",
    "lieu": "Avenue du 21 Aout 1944",
    "precis": true,
@@ -768,7 +790,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 23,
+   "rang": 24,
    "priorite": "basse"
   },
   {
@@ -792,7 +814,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 24,
+   "rang": 25,
    "priorite": "basse"
   },
   {
@@ -802,7 +824,7 @@
    "lat": 43.21828,
    "lng": 5.53618,
    "segment": "résidentiel",
-   "score": 10.5,
+   "score": 10.4,
    "raisons": [
     "« Livré 06/2026 – 30 appartements – Avenue Alphonse Daudet » – livrée, 30 logements, livraison 12/06/2026"
    ],
@@ -814,7 +836,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 25,
+   "rang": 26,
    "priorite": "basse"
   },
   {
@@ -836,7 +858,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 26,
+   "rang": 27,
    "priorite": "basse"
   },
   {
@@ -846,7 +868,7 @@
    "lat": 43.21454,
    "lng": 6.02484,
    "segment": "résidentiel",
-   "score": 9.8,
+   "score": 9.7,
    "raisons": [
     "« Permis 135 logements – Route Rd 554 » – permis accordé, 135 logements"
    ],
@@ -858,7 +880,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 27,
+   "rang": 28,
    "priorite": "basse"
   },
   {
@@ -880,7 +902,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 28,
+   "rang": 29,
    "priorite": "basse"
   },
   {
@@ -902,7 +924,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 29,
+   "rang": 30,
    "priorite": "basse"
   },
   {
@@ -924,7 +946,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 30,
+   "rang": 31,
    "priorite": "basse"
   },
   {
@@ -946,7 +968,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 31,
+   "rang": 32,
    "priorite": "basse"
   },
   {
@@ -956,7 +978,7 @@
    "lat": 43.20379,
    "lng": 5.61816,
    "segment": "résidentiel",
-   "score": 9.2,
+   "score": 9.1,
    "raisons": [
     "« Livré 01/2026 – 36 appartements – Avenue Boiteux » – livrée, 36 logements, livraison 28/01/2026"
    ],
@@ -968,7 +990,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 32,
+   "rang": 33,
    "priorite": "basse"
   },
   {
@@ -990,160 +1012,6 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 33,
-   "priorite": "basse"
-  },
-  {
-   "commune": "La Crau",
-   "lieu": "Avenue de la Gare",
-   "precis": true,
-   "lat": 43.14741,
-   "lng": 6.06933,
-   "segment": "résidentiel",
-   "score": 8.6,
-   "raisons": [
-    "1 incendie visant des logements (12/12)",
-    "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
-   ],
-   "conseils": [
-    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents.",
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-08304723H0016",
-    "sec-2026-12-12-la-crau-incendie-1"
-   ],
-   "commerces": [
-    [
-     43.14763,
-     6.07006,
-     4,
-     "BNP Paribas",
-     "bank",
-     64
-    ],
-    [
-     43.14807,
-     6.07108,
-     0,
-     "Boucherie Vignali",
-     "butcher",
-     160
-    ],
-    [
-     43.14841,
-     6.07246,
-     4,
-     "Caisse Regionale de Credit Agricole Mutuel Provence Cote d'A",
-     "bank",
-     277
-    ],
-    [
-     43.14892,
-     6.07208,
-     2,
-     "Pharmacie Martin",
-     "pharmacy",
-     279
-    ],
-    [
-     43.14754,
-     6.06995,
-     3,
-     "Studio Avenue",
-     "hairdresser",
-     52
-    ],
-    [
-     43.1476,
-     6.06867,
-     3,
-     "Tendance",
-     "hairdresser",
-     58
-    ],
-    [
-     43.14769,
-     6.07016,
-     4,
-     "Garage Sartori",
-     "car_repair",
-     74
-    ],
-    [
-     43.14766,
-     6.07044,
-     1,
-     "Absolu",
-     "restaurant",
-     94
-    ],
-    [
-     43.14712,
-     6.06817,
-     4,
-     "S'Thetique Car & Co 83",
-     "car_repair",
-     99
-    ],
-    [
-     43.1478,
-     6.07062,
-     5,
-     "L'Enseigne Varoise",
-     "hardware",
-     113
-    ],
-    [
-     43.14813,
-     6.07079,
-     4,
-     "Af Laveries",
-     "dry_cleaning",
-     143
-    ],
-    [
-     43.14641,
-     6.06764,
-     1,
-     "Pepou'Z",
-     "fast_food",
-     177
-    ],
-    [
-     43.14742,
-     6.07212,
-     4,
-     "Gj Auto",
-     "car_repair",
-     226
-    ],
-    [
-     43.14859,
-     6.07198,
-     1,
-     "Laure",
-     "restaurant",
-     252
-    ],
-    [
-     43.14862,
-     6.07202,
-     3,
-     "Jm Confection",
-     "clothes",
-     256
-    ],
-    [
-     43.14889,
-     6.0723,
-     5,
-     "L Atelier D Amandine",
-     "florist",
-     292
-    ]
-   ],
-   "nb_commerces": 16,
    "rang": 34,
    "priorite": "basse"
   },
@@ -1170,24 +1038,156 @@
    "priorite": "basse"
   },
   {
-   "commune": "Carqueiranne",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.0948,
-   "lng": 6.0743,
+   "commune": "La Crau",
+   "lieu": "Avenue de la Gare",
+   "precis": true,
+   "lat": 43.14739,
+   "lng": 6.06933,
    "segment": "résidentiel",
-   "score": 7.6,
+   "score": 8.5,
    "raisons": [
-    "« La Trélette (Cogedim) » – programme neuf, 134 logements, livraison 22/12/2026"
+    "1 incendie visant des logements (12/12)",
+    "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
    ],
    "conseils": [
+    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents.",
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-carqueiranne-la-trelette"
+    "immo-livre-08304723H0016",
+    "sec-2026-12-12-la-crau-incendie-1"
    ],
-   "commerces": [],
-   "nb_commerces": 0,
+   "commerces": [
+    [
+     43.14763,
+     6.07006,
+     4,
+     "BNP Paribas",
+     "bank",
+     65
+    ],
+    [
+     43.14807,
+     6.07108,
+     0,
+     "Boucherie Vignali",
+     "butcher",
+     161
+    ],
+    [
+     43.14841,
+     6.07246,
+     4,
+     "Caisse Regionale de Credit Agricole Mutuel Provence Cote d'A",
+     "bank",
+     278
+    ],
+    [
+     43.14892,
+     6.07208,
+     2,
+     "Pharmacie Martin",
+     "pharmacy",
+     281
+    ],
+    [
+     43.14754,
+     6.06995,
+     3,
+     "Studio Avenue",
+     "hairdresser",
+     53
+    ],
+    [
+     43.1476,
+     6.06867,
+     3,
+     "Tendance",
+     "hairdresser",
+     58
+    ],
+    [
+     43.14769,
+     6.07016,
+     4,
+     "Garage Sartori",
+     "car_repair",
+     75
+    ],
+    [
+     43.14766,
+     6.07044,
+     1,
+     "Absolu",
+     "restaurant",
+     95
+    ],
+    [
+     43.14712,
+     6.06817,
+     4,
+     "S'Thetique Car & Co 83",
+     "car_repair",
+     99
+    ],
+    [
+     43.1478,
+     6.07062,
+     5,
+     "L'Enseigne Varoise",
+     "hardware",
+     114
+    ],
+    [
+     43.14813,
+     6.07079,
+     4,
+     "Af Laveries",
+     "dry_cleaning",
+     144
+    ],
+    [
+     43.14641,
+     6.06764,
+     1,
+     "Pepou'Z",
+     "fast_food",
+     175
+    ],
+    [
+     43.14742,
+     6.07212,
+     4,
+     "Gj Auto",
+     "car_repair",
+     226
+    ],
+    [
+     43.14859,
+     6.07198,
+     1,
+     "Laure",
+     "restaurant",
+     253
+    ],
+    [
+     43.14862,
+     6.07202,
+     3,
+     "Jm Confection",
+     "clothes",
+     258
+    ],
+    [
+     43.14889,
+     6.0723,
+     5,
+     "L Atelier D Amandine",
+     "florist",
+     293
+    ]
+   ],
+   "nb_commerces": 16,
    "rang": 36,
    "priorite": "basse"
   },
@@ -1264,7 +1264,7 @@
    "lat": 43.27325,
    "lng": 5.69275,
    "segment": "résidentiel",
-   "score": 7.1,
+   "score": 7.0,
    "raisons": [
     "« Permis 43 logements – D8N Zac Des Vigneaux » – permis accordé, 43 logements"
    ],
@@ -1286,7 +1286,7 @@
    "lat": 43.08747,
    "lng": 6.15688,
    "segment": "résidentiel",
-   "score": 6.8,
+   "score": 6.7,
    "raisons": [
     "« Permis 29 logements – Boulevard De La Marine » – permis accordé, 29 logements"
    ],
@@ -1352,7 +1352,7 @@
    "lat": 43.4065,
    "lng": 6.0614,
    "segment": "résidentiel",
-   "score": 6.1,
+   "score": 6.0,
    "raisons": [
     "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
    ],
@@ -1365,30 +1365,6 @@
    "commerces": [],
    "nb_commerces": 0,
    "rang": 44,
-   "priorite": "basse"
-  },
-  {
-   "commune": "La Seyne-sur-Mer",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1021,
-   "lng": 5.8811,
-   "segment": "résidentiel",
-   "score": 6.1,
-   "raisons": [
-    "« Sanha » – en vente, livraison 15/12/2026",
-    "« Livré 02/2026 – 3 appartements – Chemin des 4 Moulins (vc 1 » – livrée, 3 logements, livraison 01/02/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-la-seyne-sanha",
-    "immo-livre-08312624P0647"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 45,
    "priorite": "basse"
   },
   {
@@ -1410,7 +1386,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 46,
+   "rang": 45,
    "priorite": "basse"
   },
   {
@@ -1432,6 +1408,30 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
+   "rang": 46,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Seyne-sur-Mer",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.1021,
+   "lng": 5.8811,
+   "segment": "résidentiel",
+   "score": 6.0,
+   "raisons": [
+    "« Sanha » – en vente, livraison 15/12/2026",
+    "« Livré 02/2026 – 3 appartements – Chemin des 4 Moulins (vc 1 » – livrée, 3 logements, livraison 01/02/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-la-seyne-sanha",
+    "immo-livre-08312624P0647"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
    "rang": 47,
    "priorite": "basse"
   },
@@ -1442,7 +1442,7 @@
    "lat": 43.09773,
    "lng": 5.85089,
    "segment": "résidentiel",
-   "score": 5.2,
+   "score": 5.1,
    "raisons": [
     "« Livré 01/2026 – 6 appartements – Avenue Marechal Juin » – livrée, 6 logements, livraison 23/01/2026"
    ],
@@ -1486,7 +1486,7 @@
    "lat": 43.19782,
    "lng": 5.79862,
    "segment": "résidentiel",
-   "score": 4.7,
+   "score": 4.6,
    "raisons": [
     "« Permis 14 logements – Rue Alphonse Daudet » – permis accordé, 14 logements"
    ],
@@ -1530,7 +1530,7 @@
    "lat": 43.26516,
    "lng": 6.53417,
    "segment": "résidentiel",
-   "score": 4.1,
+   "score": 4.0,
    "raisons": [
     "« Permis 10 logements – 457 Chemin Des Vignaux » – permis accordé, 10 logements"
    ],
