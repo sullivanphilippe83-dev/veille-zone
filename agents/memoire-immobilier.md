@@ -21,7 +21,7 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - Les recherches génériques « programmes neufs Var livraison » ne donnent que des agrégateurs sans date fiable : chercher plutôt par promoteur (pages programmes Bouygues, Nexity, Cogedim, Vinci) et par commune.
 
 ## Programmes suivis (à compléter)
-- Hélio Marin (Hyères, Ingeprim, ~80 logts, livraison 2028) : adresse à préciser (bd de la Marine ou ch. de la Villette, sources discordantes).
+- Hélio Marin (Hyères, Ingeprim, ~80 logts, livraison 2028) : adresse trouvée 28/12 : 590 bd de la Marine (ex-institut Hélio Marin), géocodée.
 - Cap Méditerranée (La Ciotat, Bouygues, 915 av. Fernand Gassion) : nombre de logements inconnu.
 - Les Bastides Ensoleillées (Carcès, Daprom) : adresse exacte inconnue.
 
