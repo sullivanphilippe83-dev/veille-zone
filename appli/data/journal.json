@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-28T09:47:01+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Commerces : +32 ajoutés, -22 fermés, total 18 146"
+ },
+ {
   "agent": "securite",
   "date": "2026-12-28T09:05:37+01:00",
   "nouveaux": 0,
