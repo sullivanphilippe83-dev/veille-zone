@@ -97,6 +97,9 @@ def main():
         if not commune or cj.startswith("1") or n < mini:
             continue
         num = x["NUM_DAU"]
+        ancien = par_id.get(f"immo-permis-{num}")
+        if f"immo-livre-{num}" in par_id or (ancien and ancien.get("type") == "livraison"):
+            continue  # déjà connu : pas de nouveau géocodage (le passage reste rapide)
         col, ind, soc = entier(x.get("NB_LGT_COL_CREES")), entier(x.get("NB_LGT_IND_CREES")), entier(x.get("NB_LGT_PRET_LOC_SOCIAL"))
         voie = titre(x.get("ADR_LIBVOIE_TER")) or titre(x.get("ADR_LIEUDIT_TER"))
         g = None
@@ -120,15 +123,12 @@ def main():
                   + (f" à {demandeur}" if demandeur else "")
                   + f". Adresse du terrain : {voie or 'non précisée'}. Source : Sitadel (déclaration d'achèvement des travaux).")
         champs = dict(nb_logements=n, nb_appartements=col, nb_maisons=ind, nb_sociaux=soc)
-        ancien = par_id.get(f"immo-permis-{num}")
         if ancien:  # le permis déjà suivi est maintenant livré
             ancien.update(type="livraison", titre=f"Livré – {n} {genre} à {commune}", resume=resume,
                           date_evenement=x["DATE_REELLE_DAACT"], maj=maintenant, **champs)
             maj += 1
             continue
         eid = f"immo-livre-{num}"
-        if eid in par_id:
-            continue
         e = dict(id=eid, agent="immobilier", type="livraison", cible="residence",
                  cible_nom=f"Livré {x['DATE_REELLE_DAACT'][5:7]}/{x['DATE_REELLE_DAACT'][:4]} – {n} {genre}" + (f" – {voie}" if voie else ""),
                  titre=f"Livré – {n} {genre} à {commune}", resume=resume, commune=commune, lieu=voie or "",
@@ -138,7 +138,7 @@ def main():
         print(f"+ {x['DATE_REELLE_DAACT']} {commune} – {detail} – {voie} ({prec})")
     ev.sort(key=lambda e: e.get("date_detection", ""), reverse=True)
     print(f"\n# Sitadel {millesime} : {nouveaux} livraisons ajoutées, {maj} permis passés en « livré » (depuis le {depuis}, {mini}+ logements)")
-    if not essai:
+    if not essai and (nouveaux or maj):  # rien de nouveau : on ne réécrit pas le fichier
         json.dump(ev, open(D + "evenements.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

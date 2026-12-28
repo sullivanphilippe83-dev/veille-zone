@@ -91,7 +91,30 @@ def km(a, b, c, d):
 A_DOMICILE = {"68.31Z", "66.22Z", "96.02B", "45.11Z", "47.78C", "47.79Z", "79.11Z"}
 
 
+FORMES = re.compile(r"^(sarl|eurl|sasu|sas|sa|snc|selarl|selas|selafa|selca|scp)\s+|\s+(sarl|eurl|sasu|sas|sa|snc)$", re.I)
+GENERIQUE = {"pharmacy": "Pharmacie", "veterinary": "Clinique vétérinaire", "optician": "Opticien"}
+
+
+def propre(nom, naf, r):
+    """Retire la forme juridique du nom affiché. Une société d'exercice libéral (SELARL, SELAS…) porte souvent
+    le nom de ses associés : on affiche alors un nom générique (jamais de nom de personne)."""
+    if not nom:
+        return nom
+    cj = str(r.get("nature_juridique", ""))
+    if cj in ("5385", "5485", "5585", "5685", "5785", "6561") or re.match(r"(?i)sel|scp\b", nom):
+        reste = FORMES.sub("", nom).strip()
+        if GENERIQUE.get(NAF.get(naf, (0, ""))[1]) and not re.search(r"(?i)pharmacie|clinique|optique|v[ée]t[ée]rinaire", reste):
+            return GENERIQUE[NAF[naf][1]]
+        return reste or nom
+    return FORMES.sub("", nom).strip() or nom
+
+
 def nom_affiche(r, m):
+    n = _nom_affiche(r, m)
+    return propre(n, m.get("activite_principale"), r) if n else n
+
+
+def _nom_affiche(r, m):
     ei = str(r.get("nature_juridique", "")).startswith("1")
     if ei and m.get("activite_principale") in A_DOMICILE:
         return None

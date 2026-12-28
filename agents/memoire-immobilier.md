@@ -11,7 +11,7 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Sitadel
 - 2026-12-17 : 1er import de 20 permis (≥5 logements, août-oct 2026) en `immo-permis-<n° PC>`. Les accents des adresses Sitadel sont corrompus (« RaãÂPublique ») : corriger à la main. Ne pas mettre de n° de rue dans `lieu`. À rapprocher des programmes existants (ex. Cogedim La Seyne 69 logts, Bouygues Six-Fours 80 logts) pour trouver le nom commercial.
 
-- 2026-12-24 : fin de mois, l'édition Sitadel « du mois » n'est publiée que ~le 30 : permis.py et livraisons.py (corrigés) prennent l'édition précédente. livraisons.py peut dépasser 8 min (géocodage) : le lancer en arrière-plan ; il réécrit evenements.json en réordonnant sans changer le contenu : comparer en JSON, et `git checkout` si identique.
+- 2026-12-24 : fin de mois, l'édition Sitadel « du mois » n'est publiée que ~le 30 : permis.py et livraisons.py (corrigés) prennent l'édition précédente. 28/12 : livraisons.py ne géocode plus que les nouvelles livraisons (≈ 15 s au lieu de 8 min) et ne réécrit evenements.json que s'il y a du nouveau.
 
 ## Géocodage
 - 2026-12-16 : l'API adresse peut ne pas répondre (HTTP 000) : réessayer avant de se rabattre sur la mairie.
