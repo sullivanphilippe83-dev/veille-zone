@@ -103,10 +103,17 @@ def propre(nom, naf, r):
     cj = str(r.get("nature_juridique", ""))
     if cj in ("5385", "5485", "5585", "5685", "5785", "6561") or re.match(r"(?i)sel|scp\b", nom):
         reste = FORMES.sub("", nom).strip()
-        if GENERIQUE.get(NAF.get(naf, (0, ""))[1]) and not re.search(r"(?i)pharmacie|clinique|optique|v[ée]t[ée]rinaire", reste):
+        # nom générique, sauf un nom de lieu (« Pharmacie des Iles d'Or », « du Port ») qui ne désigne personne
+        if GENERIQUE.get(NAF.get(naf, (0, ""))[1]) and not re.search(r"(?i)\b(du|des|de la|de l'|d'|de)\b", reste):
             return GENERIQUE[NAF[naf][1]]
         return reste or nom
-    return FORMES.sub("", nom).strip() or nom
+    nom = FORMES.sub("", nom).strip() or nom
+    # pharmacie nommée d'après ses pharmaciens (« Pharmacie Dupont et Durand ») : nom générique
+    m = re.match(r"(?i)pharmacie\s+(.+)$", nom)
+    if m and NAF.get(naf, (0, ""))[1] == "pharmacy" and re.fullmatch(r"[A-Z][a-zé]+(\s+(et\s+)?[A-Z][a-zé]+)+", m.group(1)) \
+            and not re.search(r"(?i)\b(saint|sainte|st|ste|centrale|grande|nouvelle|gare|port|plage|centre|village|provence|var)\b", m.group(1)):
+        return "Pharmacie"
+    return nom
 
 
 def nom_affiche(r, m):
