@@ -1,5 +1,32 @@
 [
  {
+  "id": "sec-2026-12-25-la-garde-agression-1",
+  "agent": "securite",
+  "type": "agression",
+  "cible": "residence",
+  "cible_nom": "Cité d'habitation Romain-Rolland",
+  "titre": "Homme grièvement blessé par balle dans la cité Romain-Rolland à La Garde",
+  "resume": "Un homme de 24 ans a été grièvement blessé par balle le soir de Noël dans une cité résidentielle. Un suspect de 36 ans a été interpellé et placé en garde à vue ; enquête de la police du Var.",
+  "commune": "La Garde",
+  "lieu": "cité Romain-Rolland",
+  "lat": 43.118554,
+  "lng": 6.007401,
+  "precision": "rue",
+  "date_evenement": "2026-12-25",
+  "date_detection": "2026-12-29T15:10:00+01:00",
+  "sources": [
+   {
+    "nom": "Var Actu",
+    "url": "https://www.varactu.fr/le-soir-de-noel-vire-au-drame-a-la-garde-un-jeune-homme-grievement-blesse-par-balle/"
+   },
+   {
+    "nom": "Var-Matin",
+    "url": "https://www.nicematin.com/faits-divers/un-homme-grievement-blesse-par-balle-pres-de-toulon-un-suspect-interpelle-10783509"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
   "id": "immo-carqueiranne-la-trelette",
   "agent": "immobilier",
   "type": "programme-neuf",

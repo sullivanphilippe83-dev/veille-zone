@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-29T09:05:41+01:00",
+ "genere": "2026-12-29T15:06:07+01:00",
  "secteurs": [
   {
    "commune": "Toulon",
@@ -1436,6 +1436,109 @@
    "priorite": "basse"
   },
   {
+   "commune": "La Garde",
+   "lieu": "cité Romain-Rolland",
+   "precis": true,
+   "lat": 43.11855,
+   "lng": 6.0074,
+   "segment": "résidentiel",
+   "score": 4.9,
+   "raisons": [
+    "1 agression visant des logements (25/12)"
+   ],
+   "conseils": [
+    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents."
+   ],
+   "evenements": [
+    "sec-2026-12-25-la-garde-agression-1"
+   ],
+   "commerces": [
+    [
+     43.11872,
+     6.00822,
+     4,
+     "Dz Auto",
+     "car",
+     69
+    ],
+    [
+     43.11874,
+     6.00533,
+     0,
+     "Intermarché",
+     "supermarket",
+     169
+    ],
+    [
+     43.11854,
+     6.00524,
+     2,
+     "Chaillot",
+     "pharmacy",
+     175
+    ],
+    [
+     43.11699,
+     6.00567,
+     2,
+     "Pharmacie Cluzel",
+     "pharmacy",
+     223
+    ],
+    [
+     43.11793,
+     6.00658,
+     4,
+     "Autoradios",
+     "car_parts",
+     96
+    ],
+    [
+     43.11876,
+     6.00515,
+     4,
+     "",
+     "laundry",
+     184
+    ],
+    [
+     43.11787,
+     6.0102,
+     4,
+     "Cgc Services",
+     "car_repair",
+     240
+    ],
+    [
+     43.12062,
+     6.0064,
+     4,
+     "L'Agence Sud",
+     "estate_agent",
+     244
+    ],
+    [
+     43.11806,
+     6.01042,
+     1,
+     "Le Latino Bao Night",
+     "bar",
+     251
+    ],
+    [
+     43.1203,
+     6.00938,
+     5,
+     "Mon Livre Mystere",
+     "books",
+     252
+    ]
+   ],
+   "nb_commerces": 10,
+   "rang": 48,
+   "priorite": "basse"
+  },
+  {
    "commune": "Hyères",
    "lieu": "Avenue de la Caravelle",
    "precis": true,
@@ -1454,7 +1557,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 48,
+   "rang": 49,
    "priorite": "basse"
   },
   {
@@ -1476,7 +1579,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 49,
+   "rang": 50,
    "priorite": "basse"
   },
   {
@@ -1498,7 +1601,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 50,
+   "rang": 51,
    "priorite": "basse"
   },
   {
@@ -1520,7 +1623,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 51,
+   "rang": 52,
    "priorite": "basse"
   },
   {
@@ -1542,7 +1645,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 52,
+   "rang": 53,
    "priorite": "basse"
   },
   {
@@ -1564,7 +1667,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 53,
+   "rang": 54,
    "priorite": "basse"
   },
   {
@@ -1586,7 +1689,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 54,
+   "rang": 55,
    "priorite": "basse"
   },
   {
@@ -1608,7 +1711,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 55,
+   "rang": 56,
    "priorite": "basse"
   },
   {
@@ -1630,7 +1733,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 56,
+   "rang": 57,
    "priorite": "basse"
   },
   {
@@ -1652,7 +1755,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 57,
+   "rang": 58,
    "priorite": "basse"
   },
   {
@@ -1674,7 +1777,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 58,
+   "rang": 59,
    "priorite": "basse"
   },
   {
@@ -1696,7 +1799,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 59,
+   "rang": 60,
    "priorite": "basse"
   },
   {
@@ -1718,7 +1821,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 60,
+   "rang": 61,
    "priorite": "basse"
   }
  ]
