@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-28T09:05:37+01:00",
+ "genere": "2026-12-29T07:07:10+01:00",
  "secteurs": [
   {
    "commune": "Toulon",
@@ -8,7 +8,7 @@
    "lat": 43.12132,
    "lng": 5.97362,
    "segment": "résidentiel",
-   "score": 37.4,
+   "score": 37.3,
    "raisons": [
     "« Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026",
     "« Livré 06/2026 – 40 appartements – Rue Charles Lejeune » – livrée, 40 logements, livraison 17/06/2026",
@@ -34,7 +34,7 @@
    "lat": 43.40601,
    "lng": 6.06561,
    "segment": "résidentiel",
-   "score": 35.5,
+   "score": 35.4,
    "raisons": [
     "« Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026",
     "« Livré 03/2026 – 25 appartements – Rue Lice de Signon » – livrée, 25 logements, livraison 31/03/2026",
@@ -59,10 +59,10 @@
    "commune": "Hyères",
    "lieu": "Avenu Ambroise Thomas",
    "precis": true,
-   "lat": 43.11446,
-   "lng": 6.13285,
+   "lat": 43.11444,
+   "lng": 6.13287,
    "segment": "résidentiel",
-   "score": 30.2,
+   "score": 30.0,
    "raisons": [
     "1 incendie visant des logements (16/12)",
     "« Livré 10/2026 – 46 appartements – Avenu Ambroise Thomas » – livrée, 46 logements, livraison 16/10/2026",
@@ -84,15 +84,7 @@
      2,
      "Pharmacie Olbia",
      "pharmacy",
-     128
-    ],
-    [
-     43.11559,
-     6.13228,
-     0,
-     "Aldi",
-     "supermarket",
-     134
+     125
     ],
     [
      43.11559,
@@ -100,7 +92,15 @@
      5,
      "Le Logos Presse",
      "newsagent",
-     134
+     135
+    ],
+    [
+     43.11559,
+     6.13228,
+     0,
+     "Aldi",
+     "supermarket",
+     137
     ],
     [
      43.11368,
@@ -108,7 +108,7 @@
      4,
      "Renault Hyères",
      "car",
-     179
+     177
     ],
     [
      43.11507,
@@ -124,7 +124,7 @@
      2,
      "Pharmacie de la Médiathèque",
      "pharmacy",
-     201
+     204
     ],
     [
      43.11309,
@@ -132,7 +132,7 @@
      5,
      "L'imprévu",
      "tobacco",
-     235
+     233
     ],
     [
      43.11523,
@@ -140,7 +140,7 @@
      3,
      "K Tiff",
      "hairdresser",
-     95
+     97
     ],
     [
      43.11467,
@@ -148,7 +148,7 @@
      1,
      "Flunch",
      "restaurant",
-     100
+     99
     ],
     [
      43.11529,
@@ -156,7 +156,7 @@
      5,
      "Heimona",
      "florist",
-     112
+     115
     ],
     [
      43.11565,
@@ -164,7 +164,7 @@
      1,
      "Le Logos",
      "restaurant",
-     139
+     141
     ],
     [
      43.11571,
@@ -172,7 +172,7 @@
      5,
      "Maison Augier",
      "craft",
-     145
+     146
     ],
     [
      43.11573,
@@ -180,7 +180,7 @@
      0,
      "Le Jardin de Caseju",
      "pastry",
-     145
+     147
     ],
     [
      43.11565,
@@ -188,7 +188,7 @@
      1,
      "Le Noailles",
      "bar",
-     150
+     153
     ],
     [
      43.11539,
@@ -228,7 +228,7 @@
      3,
      "Mademoiselle A Hair Stylist",
      "hairdresser",
-     161
+     159
     ],
     [
      43.11527,
@@ -244,7 +244,7 @@
      5,
      "Crochet & associés",
      "accountant",
-     242
+     244
     ],
     [
      43.11299,
@@ -252,7 +252,7 @@
      1,
      "Okinawa Sushi",
      "restaurant",
-     246
+     244
     ],
     [
      43.11292,
@@ -260,7 +260,7 @@
      3,
      "Coiff&moi avec Style",
      "hairdresser",
-     253
+     251
     ],
     [
      43.11263,
@@ -276,7 +276,7 @@
      5,
      "Warm Up Moto",
      "motorcycle_repair",
-     270
+     271
     ],
     [
      43.11253,
@@ -284,7 +284,7 @@
      1,
      "Desbois F Bultet C Maillard V",
      "fast_food",
-     274
+     273
     ],
     [
      43.11628,
@@ -292,7 +292,7 @@
      3,
      "Derma Blend",
      "beauty",
-     282
+     285
     ],
     [
      43.11698,
@@ -300,7 +300,7 @@
      4,
      "Immoconseils",
      "estate_agent",
-     285
+     287
     ]
    ],
    "nb_commerces": 28,
@@ -364,7 +364,7 @@
    "lat": 43.08641,
    "lng": 6.15641,
    "segment": "résidentiel",
-   "score": 22.4,
+   "score": 22.3,
    "raisons": [
     "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
     "« Permis 29 logements – Boulevard De La Marine » – permis accordé, 29 logements"
@@ -438,7 +438,7 @@
    "lat": 43.12454,
    "lng": 6.3551,
    "segment": "résidentiel",
-   "score": 18.8,
+   "score": 18.7,
    "raisons": [
     "« Livré 04/2026 – 30 appartements – Avenue de la Mer » – livrée, 30 logements, livraison 15/04/2026",
     "« Livré 01/2026 – 40 appartements – Avenue des Mimosas » – livrée, 40 logements, livraison 12/01/2026"
@@ -462,7 +462,7 @@
    "lat": 43.1377,
    "lng": 5.984,
    "segment": "résidentiel",
-   "score": 18.0,
+   "score": 17.9,
    "raisons": [
     "« Famille Passion IV (étudiants et jeunes actifs) » – livrée, 419 logements, livraison 18/11/2026"
    ],
@@ -484,7 +484,7 @@
    "lat": 43.2505,
    "lng": 5.59334,
    "segment": "résidentiel",
-   "score": 16.3,
+   "score": 16.2,
    "raisons": [
     "« Livré 07/2026 – 27 appartements – Boulevard Theodore Aubanel » – livrée, 27 logements, livraison 28/07/2026",
     "« Livré 05/2026 – 4 maisons – Route de Roquefort » – livrée, 4 logements, livraison 05/05/2026"
@@ -554,7 +554,7 @@
    "lat": 43.19069,
    "lng": 6.04075,
    "segment": "résidentiel",
-   "score": 14.3,
+   "score": 14.2,
    "raisons": [
     "« Livré 07/2026 – 79 appartements – Place General de Gaulle » – livrée, 79 logements, livraison 06/07/2026"
    ],
@@ -576,7 +576,7 @@
    "lat": 43.1456,
    "lng": 6.25013,
    "segment": "résidentiel",
-   "score": 13.5,
+   "score": 13.4,
    "raisons": [
     "« Livré 10/2026 – 25 appartements – La Cheilane » – livrée, 25 logements, livraison 14/10/2026"
    ],
@@ -666,7 +666,7 @@
    "lat": 43.12893,
    "lng": 5.79645,
    "segment": "résidentiel",
-   "score": 12.3,
+   "score": 12.2,
    "raisons": [
     "« Les Odyssées » – livrée, 38 logements, livraison 24/11/2026"
    ],
@@ -688,7 +688,7 @@
    "lat": 43.13513,
    "lng": 6.03968,
    "segment": "résidentiel",
-   "score": 12.1,
+   "score": 12.0,
    "raisons": [
     "« Livré 10/2026 – 19 appartements – Vieux Chemin de Sainte Mus » – livrée, 19 logements, livraison 06/10/2026"
    ],
@@ -710,7 +710,7 @@
    "lat": 43.3085,
    "lng": 6.63388,
    "segment": "résidentiel",
-   "score": 11.5,
+   "score": 11.4,
    "raisons": [
     "« Livré 07/2026 – 5 appartements – Avenue Georges Clemenceau » – livrée, 5 logements, livraison 31/07/2026",
     "« Livré 04/2026 – 4 maisons – Chemin du Soleil » – livrée, 4 logements, livraison 09/04/2026"
@@ -747,29 +747,7 @@
    "commerces": [],
    "nb_commerces": 0,
    "rang": 22,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Carqueiranne",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.0948,
-   "lng": 6.0743,
-   "segment": "résidentiel",
-   "score": 10.8,
-   "raisons": [
-    "« La Trélette (Cogedim) » – programme neuf, 134 logements, livraison 22/12/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-carqueiranne-la-trelette"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 23,
-   "priorite": "basse"
+   "priorite": "moyenne"
   },
   {
    "commune": "Aubagne",
@@ -787,6 +765,28 @@
    ],
    "evenements": [
     "immo-livre-0130052200168"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 23,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Carqueiranne",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.0948,
+   "lng": 6.0743,
+   "segment": "résidentiel",
+   "score": 10.7,
+   "raisons": [
+    "« La Trélette (Cogedim) » – programme neuf, 134 logements, livraison 22/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-carqueiranne-la-trelette"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -890,7 +890,7 @@
    "lat": 43.25423,
    "lng": 6.52271,
    "segment": "résidentiel",
-   "score": 9.7,
+   "score": 9.6,
    "raisons": [
     "« Livré 03/2026 – 35 appartements – Notre Dame des Anges » – livrée, 35 logements, livraison 27/03/2026"
    ],
@@ -1041,10 +1041,10 @@
    "commune": "La Crau",
    "lieu": "Avenue de la Gare",
    "precis": true,
-   "lat": 43.14737,
+   "lat": 43.14735,
    "lng": 6.06932,
    "segment": "résidentiel",
-   "score": 8.4,
+   "score": 8.3,
    "raisons": [
     "1 incendie visant des logements (12/12)",
     "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
@@ -1064,7 +1064,7 @@
      4,
      "BNP Paribas",
      "bank",
-     67
+     68
     ],
     [
      43.14807,
@@ -1072,7 +1072,7 @@
      0,
      "Boucherie Vignali",
      "butcher",
-     163
+     164
     ],
     [
      43.14841,
@@ -1080,7 +1080,7 @@
      4,
      "Caisse Regionale de Credit Agricole Mutuel Provence Cote d'A",
      "bank",
-     280
+     281
     ],
     [
      43.14892,
@@ -1088,7 +1088,7 @@
      2,
      "Pharmacie Martin",
      "pharmacy",
-     283
+     284
     ],
     [
      43.14754,
@@ -1096,7 +1096,7 @@
      3,
      "Studio Avenue",
      "hairdresser",
-     54
+     55
     ],
     [
      43.1476,
@@ -1104,7 +1104,7 @@
      3,
      "Tendance",
      "hairdresser",
-     59
+     60
     ],
     [
      43.14769,
@@ -1112,7 +1112,7 @@
      4,
      "Garage Sartori",
      "car_repair",
-     77
+     78
     ],
     [
      43.14766,
@@ -1120,7 +1120,7 @@
      1,
      "Absolu",
      "restaurant",
-     96
+     97
     ],
     [
      43.14712,
@@ -1136,7 +1136,7 @@
      5,
      "L'Enseigne Varoise",
      "hardware",
-     116
+     117
     ],
     [
      43.14813,
@@ -1144,7 +1144,7 @@
      4,
      "Af Laveries",
      "dry_cleaning",
-     146
+     147
     ],
     [
      43.14641,
@@ -1152,7 +1152,7 @@
      1,
      "Pepou'Z",
      "fast_food",
-     173
+     172
     ],
     [
      43.14742,
@@ -1168,7 +1168,7 @@
      1,
      "Laure",
      "restaurant",
-     255
+     256
     ],
     [
      43.14862,
@@ -1176,7 +1176,7 @@
      3,
      "Jm Confection",
      "clothes",
-     259
+     261
     ],
     [
      43.14889,
@@ -1184,7 +1184,7 @@
      5,
      "L Atelier D Amandine",
      "florist",
-     295
+     296
     ]
    ],
    "nb_commerces": 16,
@@ -1530,7 +1530,7 @@
    "lat": 43.0881,
    "lng": 5.88159,
    "segment": "résidentiel",
-   "score": 3.9,
+   "score": 3.8,
    "raisons": [
     "« Permis 8 logements – 190 Avenue Salvador Allende » – permis accordé, 8 logements"
    ],
@@ -1596,7 +1596,7 @@
    "lat": 43.08882,
    "lng": 5.82842,
    "segment": "résidentiel",
-   "score": 3.6,
+   "score": 3.5,
    "raisons": [
     "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
    ],
@@ -1618,7 +1618,7 @@
    "lat": 43.09025,
    "lng": 5.85909,
    "segment": "résidentiel",
-   "score": 3.6,
+   "score": 3.5,
    "raisons": [
     "« Permis 6 logements – Chemin De Carriere » – permis accordé, 6 logements"
    ],
