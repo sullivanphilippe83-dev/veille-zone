@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-30T07:07:20+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 30/12 : 1 agression par arme à feu (La Garde), aucun nouveau programme ; veille complète."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-30T06:05:51+01:00",
   "nouveaux": 0,

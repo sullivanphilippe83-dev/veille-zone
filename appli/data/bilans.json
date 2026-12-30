@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-30",
+  "periode": "Du 29 décembre 7 h au 30 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage"
+   },
+   {
+    "valeur": "1",
+    "label": "agression par arme à feu (La Garde)"
+   },
+   {
+    "valeur": "0",
+    "label": "nouveau programme immobilier"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Un homme de 24 ans a été grièvement blessé par balle le soir de Noël dans la cité Romain-Rolland à La Garde ; un suspect de 36 ans a été interpellé et placé en garde à vue (enquête de la police du Var).",
+     "Aucun cambriolage ni incendie d'habitation détecté, aucun nouveau programme immobilier sur la période."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Toulon – Avenue Joseph Gasquet (résidentiel) : « Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026 → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – Rue Paul Blanc (résidentiel) : « Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026 → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Hyères – Avenu Ambroise Thomas (résidentiel) : 1 incendie visant des logements (16/12) → Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "La Garde – agression par arme à feu dans la cité Romain-Rolland, faits du 25/12 (signalée le 29/12 ; sources presse)."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "La Seyne-sur-Mer : fortes livraisons (352 logements corniche Giovanni, 95 boulevard Jean-Rostand) et nombreux permis récents.",
+     "La Ciotat : permis récents et programme « Cap Méditerranée » (livraison fin 2026).",
+     "Carqueiranne : programme de la Trélette (~134 logements, accord du 22/12) et livraisons récentes.",
+     "La Garde : agression par arme à feu du 25/12, cité Romain-Rolland."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité, 1 passage immobilier (5 h), aucune source en échec, aucun site à faire autoriser.",
+     "Contrôle qualité : 0 erreur ; points d'attention restants : alertes immobilières encore « probable » et positions à la mairie à préciser."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "periode": "Du 28 décembre 7 h au 29 décembre 7 h",
   "chiffres": [
