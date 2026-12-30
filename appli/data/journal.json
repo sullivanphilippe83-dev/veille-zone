@@ -1,5 +1,34 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-30T05:09:06+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence",
+   "France 3 (Var",
+   "Toulon",
+   "Hyères",
+   "La Seyne",
+   "La Garde",
+   "Six-Fours",
+   "Brignoles",
+   "Saint-Tropez",
+   "Sainte-Maxime",
+   "La Ciotat",
+   "Aubagne)",
+   "Var Actu",
+   "Presse Agence",
+   "Var-Matin",
+   "actu.fr",
+   "Sitadel (permis officiels)",
+   "Sitadel (livraisons)",
+   "recherche web programmes neufs"
+  ],
+  "sources_echec": [],
+  "note": "Aucun nouveau programme ou permis vérifié ; 8 permis Sitadel déjà suivis, flux sans article logement neuf, recherches générales sans source datée fiable."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-29T21:05:59+01:00",
   "nouveaux": 0,
