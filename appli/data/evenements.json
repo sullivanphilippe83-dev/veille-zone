@@ -1,5 +1,297 @@
 [
  {
+  "id": "immo-livre-0831292500007",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 11/2026 – 4 maisons – Avenue du Brusc",
+  "titre": "Livré – 4 maisons à Six-Fours-les-Plages",
+  "resume": "Travaux terminés le 2026-11-23 : 4 maisons. Permis accordé le 2025-06-24 à Saga Investissements. Adresse du terrain : Avenue du Brusc. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Avenue du Brusc",
+  "lat": 43.09337,
+  "lng": 5.82781,
+  "precision": "adresse",
+  "date_evenement": "2026-11-23",
+  "date_detection": "2026-12-31T04:08:18+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-0130052100074",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 11/2026 – 106 appartements – Chemin des Passons",
+  "titre": "Livré – 106 appartements à Aubagne",
+  "resume": "Travaux terminés le 2026-11-09 : 106 appartements, dont 106 logements sociaux. Permis accordé le 2021-11-18 à Aubagne Les Passons. Adresse du terrain : Chemin des Passons. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Aubagne",
+  "lieu": "Chemin des Passons",
+  "lat": 43.29127,
+  "lng": 5.58275,
+  "precision": "rue",
+  "date_evenement": "2026-11-09",
+  "date_detection": "2026-12-31T04:08:18+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 106,
+  "nb_appartements": 106,
+  "nb_maisons": 0,
+  "nb_sociaux": 106
+ },
+ {
+  "id": "immo-livre-0130052100049",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 11/2026 – 33 appartements – Avenue de la Couronne des Pins",
+  "titre": "Livré – 33 appartements à Aubagne",
+  "resume": "Travaux terminés le 2026-11-03 : 33 appartements. Permis accordé le 2021-05-29 à Societe Francaise Des Habitations Economiques - Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Avenue de la Couronne des Pins. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Aubagne",
+  "lieu": "Avenue de la Couronne des Pins",
+  "lat": 43.27692,
+  "lng": 5.55539,
+  "precision": "rue",
+  "date_evenement": "2026-11-03",
+  "date_detection": "2026-12-31T04:08:18+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 33,
+  "nb_appartements": 33,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-01302821B0011",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 11/2026 – 26 appartements – Avenue Fernand Gassion",
+  "titre": "Livré – 26 appartements à La Ciotat",
+  "resume": "Travaux terminés le 2026-11-03 : 26 appartements. Permis accordé le 2021-07-06 à Bouygues Immobilier. Adresse du terrain : Avenue Fernand Gassion. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Fernand Gassion",
+  "lat": 43.17981,
+  "lng": 5.60578,
+  "precision": "rue",
+  "date_evenement": "2026-11-03",
+  "date_detection": "2026-12-31T04:08:18+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 26,
+  "nb_appartements": 26,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08306921Y0196",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 41 appartements – Impas des Pivoines",
+  "titre": "Livré – 41 appartements à Hyères",
+  "resume": "Travaux terminés le 2026-10-30 : 41 appartements. Permis accordé le 2022-01-27 à Societe Civile Immobiliere Verts Villages. Adresse du terrain : Impas des Pivoines. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "Hyères",
+  "lieu": "Impas des Pivoines",
+  "lat": 43.11921,
+  "lng": 6.11538,
+  "precision": "rue",
+  "date_evenement": "2026-10-30",
+  "date_detection": "2026-12-31T04:08:18+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 41,
+  "nb_appartements": 41,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-livre-08304722H0041",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 45 appartements – Rue Pepin",
+  "titre": "Livré – 45 appartements à La Crau",
+  "resume": "Travaux terminés le 2026-10-15 : 45 appartements, dont 18 logements sociaux. Permis accordé le 2023-03-03 à Le Jardin Des Pourpres. Adresse du terrain : Rue Pepin. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "commune": "La Crau",
+  "lieu": "Rue Pepin",
+  "lat": 43.14864,
+  "lng": 6.06854,
+  "precision": "adresse",
+  "date_evenement": "2026-10-15",
+  "date_detection": "2026-12-31T04:08:18+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 45,
+  "nb_appartements": 45,
+  "nb_maisons": 0,
+  "nb_sociaux": 18
+ },
+ {
+  "id": "immo-permis-0130052600027",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 47 logements – Avenue De Verdun",
+  "titre": "Permis de construire – 47 logements à Aubagne",
+  "resume": "Permis de construire accordé le 2026-11-27 pour 47 logements (47 collectifs, 0 individuels). Demandeur : Snc Lnc Berenice. Adresse du terrain : Avenue De Verdun. Étape : permis accordé (source Sitadel).",
+  "commune": "Aubagne",
+  "lieu": "Avenue De Verdun",
+  "lat": 43.287891,
+  "lng": 5.579958,
+  "precision": "rue",
+  "date_evenement": "2026-11-27",
+  "date_detection": "2026-12-31",
+  "nb_logements": 47,
+  "nb_appartements": 47,
+  "nb_maisons": 0,
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0130072600028",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 9 logements – Place Charles Adrien",
+  "titre": "Permis de construire – 9 logements à Auriol",
+  "resume": "Permis de construire accordé le 2026-11-24 pour 9 logements (9 collectifs, 0 individuels). Demandeur : Sendai. Adresse du terrain : Place Charles Adrien. Étape : permis accordé (source Sitadel).",
+  "commune": "Auriol",
+  "lieu": "Place Charles Adrien",
+  "lat": 43.370792,
+  "lng": 5.634336,
+  "precision": "rue",
+  "date_evenement": "2026-11-24",
+  "date_detection": "2026-12-31",
+  "nb_logements": 9,
+  "nb_appartements": 9,
+  "nb_maisons": 0,
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830392600001",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 9 logements – Route De Barjols",
+  "titre": "Permis de construire – 9 logements à Châteauvert",
+  "resume": "Permis de construire accordé le 2026-11-23 pour 9 logements (9 collectifs, 0 individuels). Demandeur : Le Mas De Bagatelle. Adresse du terrain : Route De Barjols. Étape : permis accordé (source Sitadel).",
+  "commune": "Châteauvert",
+  "lieu": "Route De Barjols",
+  "lat": 43.502871,
+  "lng": 6.026945,
+  "precision": "rue",
+  "date_evenement": "2026-11-23",
+  "date_detection": "2026-12-31",
+  "nb_logements": 9,
+  "nb_appartements": 9,
+  "nb_maisons": 0,
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0830232600015",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 11 logements – Rue De La République",
+  "titre": "Permis de construire – 11 logements à Brignoles",
+  "resume": "Permis de construire accordé le 2026-11-16 pour 11 logements (11 collectifs, 0 individuels). Demandeur : Sccv Ecocity 2. Adresse du terrain : Rue De La République. Étape : permis accordé (source Sitadel).",
+  "commune": "Brignoles",
+  "lieu": "Rue De La République",
+  "lat": 43.406947,
+  "lng": 6.057658,
+  "precision": "rue",
+  "date_evenement": "2026-11-16",
+  "date_detection": "2026-12-31",
+  "nb_logements": 11,
+  "nb_appartements": 11,
+  "nb_maisons": 0,
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
+  "id": "immo-permis-0130282600042",
+  "agent": "immobilier",
+  "type": "permis",
+  "cible": "residence",
+  "cible_nom": "Permis 12 logements – Avenue De La Pétanque",
+  "titre": "Permis de construire – 12 logements à La Ciotat",
+  "resume": "Permis de construire accordé le 2026-11-06 pour 12 logements (12 collectifs, 0 individuels). Adresse du terrain : Avenue De La Pétanque. Étape : permis accordé (source Sitadel).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue De La Pétanque",
+  "lat": 43.175543,
+  "lng": 5.599989,
+  "precision": "rue",
+  "date_evenement": "2026-11-06",
+  "date_detection": "2026-12-31",
+  "nb_logements": 12,
+  "nb_appartements": 12,
+  "nb_maisons": 0,
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
   "id": "sec-2026-12-25-la-garde-agression-1",
   "agent": "securite",
   "type": "agression",

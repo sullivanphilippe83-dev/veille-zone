@@ -1,5 +1,23 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2026-12-31T05:10:06+01:00",
+  "nouveaux": 11,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence",
+   "France 3",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr Provence-Alpes-Côte d'Azur",
+   "Sitadel (permis officiels)"
+  ],
+  "sources_echec": [
+   "Var-Matin"
+  ],
+  "note": "6 livraisons Sitadel et 5 permis (Aubagne, Auriol, Châteauvert, Brignoles, La Ciotat) ajoutés ; aucun article de presse utile sur 7 jours."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-30T21:06:29+01:00",
   "nouveaux": 0,

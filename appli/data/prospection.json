@@ -1,6 +1,66 @@
 {
- "genere": "2026-12-30T18:06:03+01:00",
+ "genere": "2026-12-31T05:10:06+01:00",
  "secteurs": [
+  {
+   "commune": "La Ciotat",
+   "lieu": "Avenue Fernand Gassion",
+   "precis": true,
+   "lat": 43.18093,
+   "lng": 5.60502,
+   "segment": "résidentiel",
+   "score": 42.4,
+   "raisons": [
+    "« Livré 11/2026 – 26 appartements – Avenue Fernand Gassion » – livrée, 26 logements, livraison 03/11/2026",
+    "« Cap Méditerranée » – programme neuf, livraison 31/12/2026",
+    "« Livré 03/2026 – 14 appartements – Chemin du Puits de Brunet » – livrée, 14 logements, livraison 31/03/2026",
+    "« Permis 33 logements – 53 Av Ernest Subilia » – permis accordé, 33 logements",
+    "« Permis 12 logements – Avenue De La Pétanque » – permis accordé, 12 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-01302821B0011",
+    "immo-la-ciotat-cap-mediterranee",
+    "immo-livre-01302823B0074",
+    "immo-permis-01302824B0057",
+    "immo-permis-0130282600042"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 1,
+   "priorite": "haute"
+  },
+  {
+   "commune": "Brignoles",
+   "lieu": "Rue Paul Blanc",
+   "precis": true,
+   "lat": 43.40613,
+   "lng": 6.06456,
+   "segment": "résidentiel",
+   "score": 40.6,
+   "raisons": [
+    "« Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026",
+    "« Livré 03/2026 – 25 appartements – Rue Lice de Signon » – livrée, 25 logements, livraison 31/03/2026",
+    "« Livré 01/2026 – 32 appartements – Avenue du Souvenir Francai » – livrée, 32 logements, livraison 20/01/2026",
+    "« Permis 18 logements – Avenue Des Martyrs De La Resistance » – permis accordé, 18 logements",
+    "« Permis 11 logements – Rue De La République » – permis accordé, 11 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-08302322O0053",
+    "immo-livre-08302321O0179",
+    "immo-livre-08302321O0085",
+    "immo-permis-0830232600026",
+    "immo-permis-0830232600015"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 2,
+   "priorite": "haute"
+  },
   {
    "commune": "Toulon",
    "lieu": "Avenue Joseph Gasquet",
@@ -24,45 +84,41 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 1,
+   "rang": 3,
    "priorite": "haute"
   },
   {
-   "commune": "Brignoles",
-   "lieu": "Rue Paul Blanc",
+   "commune": "Aubagne",
+   "lieu": "Chemin des Passons",
    "precis": true,
-   "lat": 43.40601,
-   "lng": 6.06561,
+   "lat": 43.2903,
+   "lng": 5.58195,
    "segment": "résidentiel",
-   "score": 35.3,
+   "score": 30.2,
    "raisons": [
-    "« Livré 10/2026 – 19 appartements – Rue Paul Blanc » – livrée, 19 logements, livraison 15/10/2026",
-    "« Livré 03/2026 – 25 appartements – Rue Lice de Signon » – livrée, 25 logements, livraison 31/03/2026",
-    "« Livré 01/2026 – 32 appartements – Avenue du Souvenir Francai » – livrée, 32 logements, livraison 20/01/2026",
-    "« Permis 18 logements – Avenue Des Martyrs De La Resistance » – permis accordé, 18 logements"
+    "« Livré 11/2026 – 106 appartements – Chemin des Passons » – livrée, 106 logements, livraison 09/11/2026",
+    "« Permis 47 logements – Avenue De Verdun » – permis accordé, 47 logements"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-livre-08302322O0053",
-    "immo-livre-08302321O0179",
-    "immo-livre-08302321O0085",
-    "immo-permis-0830232600026"
+    "immo-livre-0130052100074",
+    "immo-permis-0130052600027"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 2,
+   "rang": 4,
    "priorite": "haute"
   },
   {
    "commune": "Hyères",
    "lieu": "Avenu Ambroise Thomas",
    "precis": true,
-   "lat": 43.11442,
-   "lng": 6.13288,
+   "lat": 43.1144,
+   "lng": 6.13289,
    "segment": "résidentiel",
-   "score": 29.8,
+   "score": 29.7,
    "raisons": [
     "1 incendie visant des logements (16/12)",
     "« Livré 10/2026 – 46 appartements – Avenu Ambroise Thomas » – livrée, 46 logements, livraison 16/10/2026",
@@ -84,7 +140,7 @@
      2,
      "Pharmacie Olbia",
      "pharmacy",
-     123
+     121
     ],
     [
      43.11559,
@@ -92,7 +148,7 @@
      5,
      "Le Logos Presse",
      "newsagent",
-     137
+     139
     ],
     [
      43.11559,
@@ -100,7 +156,7 @@
      0,
      "Aldi",
      "supermarket",
-     139
+     141
     ],
     [
      43.11368,
@@ -108,7 +164,7 @@
      4,
      "Renault Hyères",
      "car",
-     175
+     173
     ],
     [
      43.11507,
@@ -124,7 +180,7 @@
      2,
      "Pharmacie de la Médiathèque",
      "pharmacy",
-     206
+     208
     ],
     [
      43.11309,
@@ -132,15 +188,7 @@
      5,
      "L'imprévu",
      "tobacco",
-     231
-    ],
-    [
-     43.11523,
-     6.13337,
-     3,
-     "K Tiff",
-     "hairdresser",
-     98
+     229
     ],
     [
      43.11467,
@@ -151,12 +199,20 @@
      99
     ],
     [
+     43.11523,
+     6.13337,
+     3,
+     "K Tiff",
+     "hairdresser",
+     100
+    ],
+    [
      43.11529,
      6.13207,
      5,
      "Heimona",
      "florist",
-     117
+     119
     ],
     [
      43.11565,
@@ -164,7 +220,7 @@
      1,
      "Le Logos",
      "restaurant",
-     142
+     144
     ],
     [
      43.11571,
@@ -172,7 +228,7 @@
      5,
      "Maison Augier",
      "craft",
-     148
+     150
     ],
     [
      43.11573,
@@ -180,47 +236,7 @@
      0,
      "Le Jardin de Caseju",
      "pastry",
-     149
-    ],
-    [
-     43.11565,
-     6.13198,
-     1,
-     "Le Noailles",
-     "bar",
-     155
-    ],
-    [
-     43.11539,
-     6.13427,
-     0,
-     "Calico",
-     "deli",
-     156
-    ],
-    [
-     43.11539,
-     6.13427,
-     3,
-     "Liloushop",
-     "clothes",
-     156
-    ],
-    [
-     43.11539,
-     6.13427,
-     4,
-     "Pricaf",
-     "insurance",
-     156
-    ],
-    [
-     43.11539,
-     6.13427,
-     5,
-     "Kdc Nutrition Hyeres",
-     "gift",
-     156
+     151
     ],
     [
      43.11301,
@@ -228,6 +244,46 @@
      3,
      "Mademoiselle A Hair Stylist",
      "hairdresser",
+     155
+    ],
+    [
+     43.11565,
+     6.13198,
+     1,
+     "Le Noailles",
+     "bar",
+     157
+    ],
+    [
+     43.11539,
+     6.13427,
+     0,
+     "Calico",
+     "deli",
+     157
+    ],
+    [
+     43.11539,
+     6.13427,
+     3,
+     "Liloushop",
+     "clothes",
+     157
+    ],
+    [
+     43.11539,
+     6.13427,
+     4,
+     "Pricaf",
+     "insurance",
+     157
+    ],
+    [
+     43.11539,
+     6.13427,
+     5,
+     "Kdc Nutrition Hyeres",
+     "gift",
      157
     ],
     [
@@ -244,15 +300,7 @@
      1,
      "Okinawa Sushi",
      "restaurant",
-     242
-    ],
-    [
-     43.11661,
-     6.13242,
-     5,
-     "Crochet & associés",
-     "accountant",
-     246
+     239
     ],
     [
      43.11292,
@@ -260,6 +308,14 @@
      3,
      "Coiff&moi avec Style",
      "hairdresser",
+     246
+    ],
+    [
+     43.11661,
+     6.13242,
+     5,
+     "Crochet & associés",
+     "accountant",
      249
     ],
     [
@@ -268,15 +324,7 @@
      3,
      "Gianni Coiffure",
      "hairdresser",
-     254
-    ],
-    [
-     43.11392,
-     6.12961,
-     5,
-     "Warm Up Moto",
-     "motorcycle_repair",
-     271
+     253
     ],
     [
      43.11253,
@@ -284,6 +332,14 @@
      1,
      "Desbois F Bultet C Maillard V",
      "fast_food",
+     270
+    ],
+    [
+     43.11392,
+     6.12961,
+     5,
+     "Warm Up Moto",
+     "motorcycle_repair",
      272
     ],
     [
@@ -292,7 +348,7 @@
      3,
      "Derma Blend",
      "beauty",
-     287
+     289
     ],
     [
      43.11698,
@@ -300,37 +356,189 @@
      4,
      "Immoconseils",
      "estate_agent",
-     290
+     292
     ]
    ],
    "nb_commerces": 28,
-   "rang": 3,
+   "rang": 5,
    "priorite": "haute"
   },
   {
-   "commune": "La Ciotat",
-   "lieu": "avenue Fernand Gassion",
+   "commune": "La Crau",
+   "lieu": "Rue Pepin",
    "precis": true,
-   "lat": 43.18291,
-   "lng": 5.60572,
+   "lat": 43.14827,
+   "lng": 6.06876,
    "segment": "résidentiel",
-   "score": 22.6,
+   "score": 28.8,
    "raisons": [
-    "« Cap Méditerranée » – programme neuf, livraison 31/12/2026",
-    "« Livré 03/2026 – 14 appartements – Chemin du Puits de Brunet » – livrée, 14 logements, livraison 31/03/2026",
-    "« Permis 33 logements – 53 Av Ernest Subilia » – permis accordé, 33 logements"
+    "1 incendie visant des logements (12/12)",
+    "« Livré 10/2026 – 45 appartements – Rue Pepin » – livrée, 45 logements, livraison 15/10/2026",
+    "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
+   ],
+   "conseils": [
+    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents.",
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-08304722H0041",
+    "immo-livre-08304723H0016",
+    "sec-2026-12-12-la-crau-incendie-1"
+   ],
+   "commerces": [
+    [
+     43.14763,
+     6.07006,
+     4,
+     "BNP Paribas",
+     "bank",
+     127
+    ],
+    [
+     43.14807,
+     6.07108,
+     0,
+     "Boucherie Vignali",
+     "butcher",
+     190
+    ],
+    [
+     43.14892,
+     6.07208,
+     2,
+     "Pharmacie Martin",
+     "pharmacy",
+     279
+    ],
+    [
+     43.1476,
+     6.06867,
+     3,
+     "Tendance",
+     "hairdresser",
+     75
+    ],
+    [
+     43.14754,
+     6.06995,
+     3,
+     "Studio Avenue",
+     "hairdresser",
+     126
+    ],
+    [
+     43.14769,
+     6.07016,
+     4,
+     "Garage Sartori",
+     "car_repair",
+     131
+    ],
+    [
+     43.14712,
+     6.06817,
+     4,
+     "S'Thetique Car & Co 83",
+     "car_repair",
+     137
+    ],
+    [
+     43.14766,
+     6.07044,
+     1,
+     "Absolu",
+     "restaurant",
+     152
+    ],
+    [
+     43.1478,
+     6.07062,
+     5,
+     "L'Enseigne Varoise",
+     "hardware",
+     160
+    ],
+    [
+     43.14813,
+     6.07079,
+     4,
+     "Af Laveries",
+     "dry_cleaning",
+     165
+    ],
+    [
+     43.14641,
+     6.06764,
+     1,
+     "Pepou'Z",
+     "fast_food",
+     226
+    ],
+    [
+     43.14859,
+     6.07198,
+     1,
+     "Laure",
+     "restaurant",
+     264
+    ],
+    [
+     43.14862,
+     6.07202,
+     3,
+     "Jm Confection",
+     "clothes",
+     267
+    ],
+    [
+     43.14742,
+     6.07212,
+     4,
+     "Gj Auto",
+     "car_repair",
+     289
+    ],
+    [
+     43.14889,
+     6.0723,
+     5,
+     "L Atelier D Amandine",
+     "florist",
+     295
+    ]
+   ],
+   "nb_commerces": 15,
+   "rang": 6,
+   "priorite": "haute"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "Avenue du Brusc",
+   "precis": true,
+   "lat": 43.09481,
+   "lng": 5.82899,
+   "segment": "résidentiel",
+   "score": 28.6,
+   "raisons": [
+    "« Livré 11/2026 – 4 maisons – Avenue du Brusc » – livrée, 4 logements, livraison 23/11/2026",
+    "« Permis 80 logements – 451 Rocade Des Playes » – permis accordé, 80 logements",
+    "« Livré 02/2026 – 5 logements – Avenue du Brusc » – livrée, 5 logements, livraison 05/02/2026",
+    "« Permis 5 logements – 69 Rue République » – permis accordé, 5 logements",
+    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-la-ciotat-cap-mediterranee",
-    "immo-livre-01302823B0074",
-    "immo-permis-01302824B0057"
+    "immo-livre-0831292500007",
+    "immo-permis-0831292600039",
+    "immo-livre-0831292300091",
+    "immo-permis-0831292600047",
+    "immo-six-fours-terrasses-du-fort"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 4,
+   "rang": 7,
    "priorite": "haute"
   },
   {
@@ -354,8 +562,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 5,
-   "priorite": "haute"
+   "rang": 8,
+   "priorite": "moyenne"
   },
   {
    "commune": "Hyères",
@@ -364,7 +572,7 @@
    "lat": 43.08641,
    "lng": 6.15641,
    "segment": "résidentiel",
-   "score": 22.3,
+   "score": 22.2,
    "raisons": [
     "« Hélio Marin » – programme neuf, 80 logements, livraison 19/12/2026",
     "« Permis 29 logements – Boulevard De La Marine » – permis accordé, 29 logements"
@@ -378,7 +586,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 6,
+   "rang": 9,
    "priorite": "moyenne"
   },
   {
@@ -402,7 +610,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 7,
+   "rang": 10,
    "priorite": "moyenne"
   },
   {
@@ -410,7 +618,7 @@
    "lieu": "Avenue General de Gaulle",
    "precis": true,
    "lat": 43.09316,
-   "lng": 6.07888,
+   "lng": 6.07887,
    "segment": "résidentiel",
    "score": 20.8,
    "raisons": [
@@ -428,7 +636,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 8,
+   "rang": 11,
    "priorite": "moyenne"
   },
   {
@@ -452,7 +660,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 9,
+   "rang": 12,
    "priorite": "moyenne"
   },
   {
@@ -474,7 +682,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 10,
+   "rang": 13,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Hyères",
+   "lieu": "Impas des Pivoines",
+   "precis": true,
+   "lat": 43.11921,
+   "lng": 6.11538,
+   "segment": "résidentiel",
+   "score": 16.3,
+   "raisons": [
+    "« Livré 10/2026 – 41 appartements – Impas des Pivoines » – livrée, 41 logements, livraison 30/10/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-08306921Y0196"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 14,
    "priorite": "moyenne"
   },
   {
@@ -498,7 +728,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 11,
+   "rang": 15,
    "priorite": "moyenne"
   },
   {
@@ -522,7 +752,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 12,
+   "rang": 16,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Aubagne",
+   "lieu": "Avenue de la Couronne des Pins",
+   "precis": true,
+   "lat": 43.27692,
+   "lng": 5.55539,
+   "segment": "résidentiel",
+   "score": 15.5,
+   "raisons": [
+    "« Livré 11/2026 – 33 appartements – Avenue de la Couronne des Pins » – livrée, 33 logements, livraison 03/11/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-0130052100049"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 17,
    "priorite": "moyenne"
   },
   {
@@ -544,7 +796,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 13,
+   "rang": 18,
    "priorite": "moyenne"
   },
   {
@@ -566,7 +818,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 14,
+   "rang": 19,
    "priorite": "moyenne"
   },
   {
@@ -576,7 +828,7 @@
    "lat": 43.1456,
    "lng": 6.25013,
    "segment": "résidentiel",
-   "score": 13.4,
+   "score": 13.3,
    "raisons": [
     "« Livré 10/2026 – 25 appartements – La Cheilane » – livrée, 25 logements, livraison 14/10/2026"
    ],
@@ -588,7 +840,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 15,
+   "rang": 20,
    "priorite": "moyenne"
   },
   {
@@ -610,31 +862,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 16,
-   "priorite": "moyenne"
-  },
-  {
-   "commune": "Six-Fours-les-Plages",
-   "lieu": "Rocade Des Playes",
-   "precis": true,
-   "lat": 43.098,
-   "lng": 5.82691,
-   "segment": "résidentiel",
-   "score": 13.0,
-   "raisons": [
-    "« Permis 80 logements – 451 Rocade Des Playes » – permis accordé, 80 logements",
-    "« Livré 02/2026 – 5 logements – Avenue du Brusc » – livrée, 5 logements, livraison 05/02/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-permis-0831292600039",
-    "immo-livre-0831292300091"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 17,
+   "rang": 21,
    "priorite": "moyenne"
   },
   {
@@ -656,7 +884,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 18,
+   "rang": 22,
    "priorite": "moyenne"
   },
   {
@@ -666,7 +894,7 @@
    "lat": 43.12893,
    "lng": 5.79645,
    "segment": "résidentiel",
-   "score": 12.2,
+   "score": 12.1,
    "raisons": [
     "« Les Odyssées » – livrée, 38 logements, livraison 24/11/2026"
    ],
@@ -678,8 +906,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 19,
-   "priorite": "moyenne"
+   "rang": 23,
+   "priorite": "basse"
   },
   {
    "commune": "La Garde",
@@ -688,7 +916,7 @@
    "lat": 43.13513,
    "lng": 6.03968,
    "segment": "résidentiel",
-   "score": 12.0,
+   "score": 11.9,
    "raisons": [
     "« Livré 10/2026 – 19 appartements – Vieux Chemin de Sainte Mus » – livrée, 19 logements, livraison 06/10/2026"
    ],
@@ -700,8 +928,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 20,
-   "priorite": "moyenne"
+   "rang": 24,
+   "priorite": "basse"
   },
   {
    "commune": "Sainte-Maxime",
@@ -724,8 +952,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 21,
-   "priorite": "moyenne"
+   "rang": 25,
+   "priorite": "basse"
   },
   {
    "commune": "Toulon",
@@ -746,7 +974,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 22,
+   "rang": 26,
    "priorite": "basse"
   },
   {
@@ -768,7 +996,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 23,
+   "rang": 27,
    "priorite": "basse"
   },
   {
@@ -778,7 +1006,7 @@
    "lat": 43.0948,
    "lng": 6.0743,
    "segment": "résidentiel",
-   "score": 10.7,
+   "score": 10.6,
    "raisons": [
     "« La Trélette (Cogedim) » – programme neuf, 134 logements, livraison 22/12/2026"
    ],
@@ -790,31 +1018,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 24,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Six-Fours-les-Plages",
-   "lieu": "Impasse des Lilas",
-   "precis": true,
-   "lat": 43.09063,
-   "lng": 5.84169,
-   "segment": "résidentiel",
-   "score": 10.6,
-   "raisons": [
-    "« Livré 08/2026 – 6 maisons – Impasse des Lilas » – livrée, 6 logements, livraison 05/08/2026",
-    "« Permis 5 logements – 69 Rue République » – permis accordé, 5 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-0831292300152",
-    "immo-permis-0831292600047"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 25,
+   "rang": 28,
    "priorite": "basse"
   },
   {
@@ -836,7 +1040,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 26,
+   "rang": 29,
    "priorite": "basse"
   },
   {
@@ -858,29 +1062,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 27,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Solliès-Toucas",
-   "lieu": "Route Rd 554",
-   "precis": true,
-   "lat": 43.21454,
-   "lng": 6.02484,
-   "segment": "résidentiel",
-   "score": 9.6,
-   "raisons": [
-    "« Permis 135 logements – Route Rd 554 » – permis accordé, 135 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-permis-0831312500015"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 28,
+   "rang": 30,
    "priorite": "basse"
   },
   {
@@ -902,7 +1084,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 29,
+   "rang": 31,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Solliès-Toucas",
+   "lieu": "Route Rd 554",
+   "precis": true,
+   "lat": 43.21454,
+   "lng": 6.02484,
+   "segment": "résidentiel",
+   "score": 9.6,
+   "raisons": [
+    "« Permis 135 logements – Route Rd 554 » – permis accordé, 135 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0831312500015"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 32,
    "priorite": "basse"
   },
   {
@@ -924,7 +1128,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 30,
+   "rang": 33,
    "priorite": "basse"
   },
   {
@@ -946,7 +1150,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 31,
+   "rang": 34,
    "priorite": "basse"
   },
   {
@@ -956,7 +1160,7 @@
    "lat": 43.2924,
    "lng": 5.5695,
    "segment": "résidentiel",
-   "score": 9.4,
+   "score": 9.3,
    "raisons": [
     "« Livré 10/2026 – 46 appartements – Rd 396 » – livrée, 46 logements, livraison 06/10/2026"
    ],
@@ -968,7 +1172,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 32,
+   "rang": 35,
    "priorite": "basse"
   },
   {
@@ -990,7 +1194,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 33,
+   "rang": 36,
    "priorite": "basse"
   },
   {
@@ -1012,7 +1216,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 34,
+   "rang": 37,
    "priorite": "basse"
   },
   {
@@ -1034,161 +1238,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 35,
-   "priorite": "basse"
-  },
-  {
-   "commune": "La Crau",
-   "lieu": "Avenue de la Gare",
-   "precis": true,
-   "lat": 43.14734,
-   "lng": 6.06931,
-   "segment": "résidentiel",
-   "score": 8.2,
-   "raisons": [
-    "1 incendie visant des logements (12/12)",
-    "« Livré 01/2026 – 6 appartements – Avenue de la Gare » – livrée, 6 logements, livraison 12/01/2026"
-   ],
-   "conseils": [
-    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents.",
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-08304723H0016",
-    "sec-2026-12-12-la-crau-incendie-1"
-   ],
-   "commerces": [
-    [
-     43.14763,
-     6.07006,
-     4,
-     "BNP Paribas",
-     "bank",
-     69
-    ],
-    [
-     43.14807,
-     6.07108,
-     0,
-     "Boucherie Vignali",
-     "butcher",
-     165
-    ],
-    [
-     43.14841,
-     6.07246,
-     4,
-     "Caisse Regionale de Credit Agricole Mutuel Provence Cote d'A",
-     "bank",
-     282
-    ],
-    [
-     43.14892,
-     6.07208,
-     2,
-     "Pharmacie Martin",
-     "pharmacy",
-     285
-    ],
-    [
-     43.14754,
-     6.06995,
-     3,
-     "Studio Avenue",
-     "hairdresser",
-     56
-    ],
-    [
-     43.1476,
-     6.06867,
-     3,
-     "Tendance",
-     "hairdresser",
-     59
-    ],
-    [
-     43.14769,
-     6.07016,
-     4,
-     "Garage Sartori",
-     "car_repair",
-     79
-    ],
-    [
-     43.14712,
-     6.06817,
-     4,
-     "S'Thetique Car & Co 83",
-     "car_repair",
-     96
-    ],
-    [
-     43.14766,
-     6.07044,
-     1,
-     "Absolu",
-     "restaurant",
-     98
-    ],
-    [
-     43.1478,
-     6.07062,
-     5,
-     "L'Enseigne Varoise",
-     "hardware",
-     118
-    ],
-    [
-     43.14813,
-     6.07079,
-     4,
-     "Af Laveries",
-     "dry_cleaning",
-     149
-    ],
-    [
-     43.14641,
-     6.06764,
-     1,
-     "Pepou'Z",
-     "fast_food",
-     170
-    ],
-    [
-     43.14742,
-     6.07212,
-     4,
-     "Gj Auto",
-     "car_repair",
-     228
-    ],
-    [
-     43.14859,
-     6.07198,
-     1,
-     "Laure",
-     "restaurant",
-     257
-    ],
-    [
-     43.14862,
-     6.07202,
-     3,
-     "Jm Confection",
-     "clothes",
-     262
-    ],
-    [
-     43.14889,
-     6.0723,
-     5,
-     "L Atelier D Amandine",
-     "florist",
-     298
-    ]
-   ],
-   "nb_commerces": 16,
-   "rang": 36,
+   "rang": 38,
    "priorite": "basse"
   },
   {
@@ -1198,7 +1248,7 @@
    "lat": 43.24721,
    "lng": 6.0744,
    "segment": "résidentiel",
-   "score": 7.4,
+   "score": 7.3,
    "raisons": [
     "« Livré 08/2026 – 6 maisons – Chemin du Haut Pas Redon » – livrée, 6 logements, livraison 28/08/2026"
    ],
@@ -1210,7 +1260,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 37,
+   "rang": 39,
    "priorite": "basse"
   },
   {
@@ -1232,7 +1282,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 38,
+   "rang": 40,
    "priorite": "basse"
   },
   {
@@ -1254,7 +1304,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 39,
+   "rang": 41,
    "priorite": "basse"
   },
   {
@@ -1276,7 +1326,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 40,
+   "rang": 42,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "Impasse des Lilas",
+   "precis": true,
+   "lat": 43.08962,
+   "lng": 5.84264,
+   "segment": "résidentiel",
+   "score": 6.9,
+   "raisons": [
+    "« Livré 08/2026 – 6 maisons – Impasse des Lilas » – livrée, 6 logements, livraison 05/08/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-0831292300152"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 43,
    "priorite": "basse"
   },
   {
@@ -1286,7 +1358,7 @@
    "lat": 43.13674,
    "lng": 6.33536,
    "segment": "résidentiel",
-   "score": 6.2,
+   "score": 6.1,
    "raisons": [
     "« Livré 06/2026 – 6 appartements – Chemin des Vignerons » – livrée, 6 logements, livraison 09/06/2026"
    ],
@@ -1298,7 +1370,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 41,
+   "rang": 44,
    "priorite": "basse"
   },
   {
@@ -1320,7 +1392,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 42,
+   "rang": 45,
    "priorite": "basse"
   },
   {
@@ -1342,29 +1414,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 43,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Brignoles",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.4065,
-   "lng": 6.0614,
-   "segment": "résidentiel",
-   "score": 6.0,
-   "raisons": [
-    "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-brignoles-31-lots"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 44,
+   "rang": 46,
    "priorite": "basse"
   },
   {
@@ -1388,7 +1438,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 45,
+   "rang": 47,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Brignoles",
+   "lieu": "",
+   "precis": false,
+   "lat": 43.4065,
+   "lng": 6.0614,
+   "segment": "résidentiel",
+   "score": 5.9,
+   "raisons": [
+    "« Ensemble neuf de 31 logements » – lotissement, 31 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-brignoles-31-lots"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 48,
    "priorite": "basse"
   },
   {
@@ -1410,7 +1482,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 46,
+   "rang": 49,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Auriol",
+   "lieu": "Place Charles Adrien",
+   "precis": true,
+   "lat": 43.37079,
+   "lng": 5.63434,
+   "segment": "résidentiel",
+   "score": 5.1,
+   "raisons": [
+    "« Permis 9 logements – Place Charles Adrien » – permis accordé, 9 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0130072600028"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 50,
    "priorite": "basse"
   },
   {
@@ -1432,7 +1526,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 47,
+   "rang": 51,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Châteauvert",
+   "lieu": "Route De Barjols",
+   "precis": true,
+   "lat": 43.50287,
+   "lng": 6.02695,
+   "segment": "résidentiel",
+   "score": 5.1,
+   "raisons": [
+    "« Permis 9 logements – Route De Barjols » – permis accordé, 9 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-0830392600001"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 52,
    "priorite": "basse"
   },
   {
@@ -1454,7 +1570,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 48,
+   "rang": 53,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Le Beausset",
+   "lieu": "Rue Alphonse Daudet",
+   "precis": true,
+   "lat": 43.19782,
+   "lng": 5.79862,
+   "segment": "résidentiel",
+   "score": 4.6,
+   "raisons": [
+    "« Permis 14 logements – Rue Alphonse Daudet » – permis accordé, 14 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-permis-08301626T0022"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 54,
    "priorite": "basse"
   },
   {
@@ -1464,7 +1602,7 @@
    "lat": 43.11855,
    "lng": 6.0074,
    "segment": "résidentiel",
-   "score": 4.7,
+   "score": 4.4,
    "raisons": [
     "1 agression visant des logements (25/12)"
    ],
@@ -1557,29 +1695,7 @@
     ]
    ],
    "nb_commerces": 10,
-   "rang": 49,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Le Beausset",
-   "lieu": "Rue Alphonse Daudet",
-   "precis": true,
-   "lat": 43.19782,
-   "lng": 5.79862,
-   "segment": "résidentiel",
-   "score": 4.6,
-   "raisons": [
-    "« Permis 14 logements – Rue Alphonse Daudet » – permis accordé, 14 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-permis-08301626T0022"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 50,
+   "rang": 55,
    "priorite": "basse"
   },
   {
@@ -1589,7 +1705,7 @@
    "lat": 43.18878,
    "lng": 5.61606,
    "segment": "résidentiel",
-   "score": 4.2,
+   "score": 4.1,
    "raisons": [
     "« Permis 8 logements – 689 Avenue Emile Ripert » – permis accordé, 8 logements"
    ],
@@ -1601,7 +1717,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 51,
+   "rang": 56,
    "priorite": "basse"
   },
   {
@@ -1623,7 +1739,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 52,
+   "rang": 57,
    "priorite": "basse"
   },
   {
@@ -1645,7 +1761,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 53,
+   "rang": 58,
    "priorite": "basse"
   },
   {
@@ -1667,7 +1783,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 54,
+   "rang": 59,
    "priorite": "basse"
   },
   {
@@ -1689,29 +1805,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 55,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Six-Fours-les-Plages",
-   "lieu": "Avenue Laënnec",
-   "precis": true,
-   "lat": 43.08882,
-   "lng": 5.82842,
-   "segment": "résidentiel",
-   "score": 3.5,
-   "raisons": [
-    "« Les Terrasses du Fort » – programme neuf, livraison 30/06/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-six-fours-terrasses-du-fort"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 56,
+   "rang": 60,
    "priorite": "basse"
   },
   {
@@ -1733,7 +1827,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 57,
+   "rang": 61,
    "priorite": "basse"
   },
   {
@@ -1755,7 +1849,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 58,
+   "rang": 62,
    "priorite": "basse"
   },
   {
@@ -1777,7 +1871,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 59,
+   "rang": 63,
    "priorite": "basse"
   },
   {
@@ -1799,7 +1893,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 60,
+   "rang": 64,
    "priorite": "basse"
   },
   {
@@ -1821,7 +1915,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 61,
+   "rang": 65,
    "priorite": "basse"
   }
  ]
