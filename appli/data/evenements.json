@@ -1,5 +1,2077 @@
 [
  {
+  "id": "immo-copro-AJ9415910",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Boreales – 16 logements – Traverse des Rosiers",
+  "titre": "Résidence neuve – 16 logements à Saint-Maximin-la-Sainte-Baume",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Boreales », 16 logements, règlement de copropriété du 2026-07-17, immatriculée le 2026-10-21. Livrée récemment ou en cours de livraison.",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "lieu": "Traverse des Rosiers",
+  "lat": 43.44965,
+  "lng": 5.86086,
+  "precision": "adresse",
+  "date_evenement": "2026-10-21",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 16,
+  "rnic": "AJ9415910",
+  "nom_residence": "Les Boreales"
+ },
+ {
+  "id": "immo-copro-AJ8067456",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Tholien – 4 logements – Rue Jules Ferry",
+  "titre": "Résidence neuve – 4 logements à Flassans-sur-Issole",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Tholien », 4 logements, règlement de copropriété du 2026-07-02, immatriculée le 2026-07-02. Livrée récemment ou en cours de livraison.",
+  "commune": "Flassans-sur-Issole",
+  "lieu": "Rue Jules Ferry",
+  "lat": 43.36639,
+  "lng": 6.2138,
+  "precision": "adresse",
+  "date_evenement": "2026-07-02",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "rnic": "AJ8067456",
+  "nom_residence": "Le Tholien"
+ },
+ {
+  "id": "immo-copro-AJ9793282",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 3 logements – Chemin de Saint Antoine",
+  "titre": "Résidence neuve – 3 logements à Ceyreste",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2026-06-30, immatriculée le 2026-11-20. Livrée récemment ou en cours de livraison.",
+  "commune": "Ceyreste",
+  "lieu": "Chemin de Saint Antoine",
+  "lat": 43.21332,
+  "lng": 5.62657,
+  "precision": "adresse",
+  "date_evenement": "2026-11-20",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AJ9793282"
+ },
+ {
+  "id": "immo-copro-AJ7258874",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Plein Sud – 33 logements – Avenue Joseph Gasquet",
+  "titre": "Résidence neuve – 33 logements à Toulon",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Plein Sud », 33 logements, règlement de copropriété du 2026-04-14, immatriculée le 2026-04-27. Livrée récemment ou en cours de livraison.",
+  "commune": "Toulon",
+  "lieu": "Avenue Joseph Gasquet",
+  "lat": 43.1249,
+  "lng": 5.96268,
+  "precision": "adresse",
+  "date_evenement": "2026-04-27",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 33,
+  "rnic": "AJ7258874",
+  "nom_residence": "Le Plein Sud"
+ },
+ {
+  "id": "immo-copro-AJ9029810",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 4 logements – Avenue Emile Ripert",
+  "titre": "Résidence neuve – 4 logements à La Ciotat",
+  "resume": "Copropriété neuve (de 2013 à 2021) inscrite au registre national : « sans nom », 4 logements, règlement de copropriété du 2026-03-24, immatriculée le 2026-09-24. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Emile Ripert",
+  "lat": 43.18495,
+  "lng": 5.61405,
+  "precision": "adresse",
+  "date_evenement": "2026-09-24",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "rnic": "AJ9029810"
+ },
+ {
+  "id": "immo-copro-AJ6958094",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 8 logements – Place de la Libération",
+  "titre": "Résidence neuve – 8 logements à Solliès-Pont",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 8 logements, règlement de copropriété du 2026-03-23, immatriculée le 2026-04-02. Livrée récemment ou en cours de livraison.",
+  "commune": "Solliès-Pont",
+  "lieu": "Place de la Libération",
+  "lat": 43.19092,
+  "lng": 6.04585,
+  "precision": "adresse",
+  "date_evenement": "2026-04-02",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "rnic": "AJ6958094"
+ },
+ {
+  "id": "immo-copro-AJ5718515",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Residence Etoiles de Provence – 5 logements – Avenue des Granières",
+  "titre": "Résidence neuve – 5 logements à La Ciotat",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence Etoiles de Provence », 5 logements, règlement de copropriété du 2026-01-12, immatriculée le 2026-01-12. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Avenue des Granières",
+  "lat": 43.19823,
+  "lng": 5.60186,
+  "precision": "adresse",
+  "date_evenement": "2026-01-12",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AJ5718515",
+  "nom_residence": "Residence Etoiles de Provence"
+ },
+ {
+  "id": "immo-copro-AJ5810585",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "741 Roquefort – 4 logements – Route de Roquefort",
+  "titre": "Résidence neuve – 4 logements à Roquefort-la-Bédoule",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « 741 Roquefort », 4 logements, règlement de copropriété du 2025-12-19, immatriculée le 2026-01-16. Livrée récemment ou en cours de livraison.",
+  "commune": "Roquefort-la-Bédoule",
+  "lieu": "Route de Roquefort",
+  "lat": 43.24871,
+  "lng": 5.60587,
+  "precision": "adresse",
+  "date_evenement": "2026-01-16",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "rnic": "AJ5810585",
+  "nom_residence": "741 Roquefort"
+ },
+ {
+  "id": "immo-copro-AJ5184981",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Mistral de la Mer – 22 logements – Avenue de la Mer",
+  "titre": "Résidence neuve – 22 logements à Six-Fours-les-Plages",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Mistral de la Mer », 22 logements, règlement de copropriété du 2025-11-25, immatriculée le 2025-12-18. Livrée récemment ou en cours de livraison.",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Avenue de la Mer",
+  "lat": 43.10224,
+  "lng": 5.82179,
+  "precision": "adresse",
+  "date_evenement": "2025-12-18",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 22,
+  "rnic": "AJ5184981",
+  "nom_residence": "Mistral de la Mer"
+ },
+ {
+  "id": "immo-copro-AJ5184726",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "La Carmele – 49 logements – Avenue de la Marine",
+  "titre": "Résidence neuve – 49 logements à La Ciotat",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Carmele », 49 logements, règlement de copropriété du 2025-11-24, immatriculée le 2025-12-08. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Avenue de la Marine",
+  "lat": 43.18097,
+  "lng": 5.6026,
+  "precision": "adresse",
+  "date_evenement": "2025-12-08",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 49,
+  "rnic": "AJ5184726",
+  "nom_residence": "La Carmele"
+ },
+ {
+  "id": "immo-copro-AJ7154669",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 4 logements – Impasse de la Tuilière",
+  "titre": "Résidence neuve – 4 logements à Vidauban",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 4 logements, règlement de copropriété du 2025-11-05, immatriculée le 2026-04-17. Livrée récemment ou en cours de livraison.",
+  "commune": "Vidauban",
+  "lieu": "Impasse de la Tuilière",
+  "lat": 43.42693,
+  "lng": 6.42916,
+  "precision": "adresse",
+  "date_evenement": "2026-04-17",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "rnic": "AJ7154669"
+ },
+ {
+  "id": "immo-copro-AJ5152624",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Villas Indygo – 8 logements – Route Departementale 98a",
+  "titre": "Résidence neuve – 8 logements à Gassin",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Villas Indygo », 8 logements, règlement de copropriété du 2025-09-03, immatriculée le 2025-12-05. Livrée récemment ou en cours de livraison.",
+  "commune": "Gassin",
+  "lieu": "Route Departementale 98a",
+  "lat": 43.26402,
+  "lng": 6.61188,
+  "precision": "adresse",
+  "date_evenement": "2025-12-05",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "rnic": "AJ5152624",
+  "nom_residence": "Villas Indygo"
+ },
+ {
+  "id": "immo-copro-AJ2798775",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Residence Juliette – 40 logements – Avenue Cremazi",
+  "titre": "Résidence neuve – 40 logements à La Ciotat",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence Juliette », 4 logements, règlement de copropriété du 2025-07-01, immatriculée le 2025-07-01. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Rivage », 36 logements, règlement de copropriété du 2023-10-13.",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Cremazi",
+  "lat": 43.18303,
+  "lng": 5.6089,
+  "precision": "adresse",
+  "date_evenement": "2025-07-01",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 40,
+  "rnic": "AJ7205818",
+  "nom_residence": "Residence Juliette",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AJ2445252",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 7 logements – Vieux Chemin de Sainte Musse",
+  "titre": "Résidence neuve – 7 logements à La Garde",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « sans nom », 7 logements, règlement de copropriété du 2025-06-10, immatriculée le 2025-06-10. Livrée récemment ou en cours de livraison.",
+  "commune": "La Garde",
+  "lieu": "Vieux Chemin de Sainte Musse",
+  "lat": 43.1231,
+  "lng": 5.98539,
+  "precision": "adresse",
+  "date_evenement": "2025-06-10",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "rnic": "AJ2445252"
+ },
+ {
+  "id": "immo-copro-AJ2175883",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 3 logements – Rue Grammont",
+  "titre": "Résidence neuve – 3 logements à Collobrières",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2025-04-28, immatriculée le 2025-05-21. Livrée récemment ou en cours de livraison.",
+  "commune": "Collobrières",
+  "lieu": "Rue Grammont",
+  "lat": 43.23824,
+  "lng": 6.31107,
+  "precision": "adresse",
+  "date_evenement": "2025-05-21",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AJ2175883"
+ },
+ {
+  "id": "immo-copro-AJ0868273",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 3 logements – Avenue du General de Gaulle",
+  "titre": "Résidence neuve – 3 logements à Flassans-sur-Issole",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2025-02-21, immatriculée le 2025-02-26. Livrée récemment ou en cours de livraison.",
+  "commune": "Flassans-sur-Issole",
+  "lieu": "Avenue du General de Gaulle",
+  "lat": 43.37576,
+  "lng": 6.23089,
+  "precision": "adresse",
+  "date_evenement": "2025-02-26",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AJ0868273"
+ },
+ {
+  "id": "immo-copro-AJ0595769",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Rayol Bay – 25 logements – Avenue Etienne Gola",
+  "titre": "Résidence neuve – 25 logements à Rayol-Canadel-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Rayol Bay », 25 logements, règlement de copropriété du 2025-02-07, immatriculée le 2025-02-10. Livrée récemment ou en cours de livraison.",
+  "commune": "Rayol-Canadel-sur-Mer",
+  "lieu": "Avenue Etienne Gola",
+  "lat": 43.15979,
+  "lng": 6.47544,
+  "precision": "adresse",
+  "date_evenement": "2025-02-10",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "rnic": "AJ0595769",
+  "nom_residence": "Rayol Bay"
+ },
+ {
+  "id": "immo-copro-AJ0305516",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Bastides – 36 logements – Allée de la Scierie",
+  "titre": "Résidence neuve – 36 logements à Aubagne",
+  "resume": "Copropriété neuve (de 2006 à 2012) inscrite au registre national : « Les Bastides », 36 logements, règlement de copropriété du 2025-01-21, immatriculée le 2025-01-23. Livrée récemment ou en cours de livraison.",
+  "commune": "Aubagne",
+  "lieu": "Allée de la Scierie",
+  "lat": 43.28812,
+  "lng": 5.58218,
+  "precision": "adresse",
+  "date_evenement": "2025-01-23",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 36,
+  "rnic": "AJ0305516",
+  "nom_residence": "Les Bastides"
+ },
+ {
+  "id": "immo-copro-AJ1178383",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "La Presqu'Il Bat B&C – 155 logements – Montee du bois sacre",
+  "titre": "Résidence neuve – 155 logements à La Seyne-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Presqu'Il Bat B&C », 110 logements, règlement de copropriété du 2024-12-23, immatriculée le 2025-03-17. Livrée récemment ou en cours de livraison. Registre des copropriétés : « La Presqu'Ile Bat.A », 45 logements, règlement de copropriété du 2023-11-09.",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Montee du bois sacre",
+  "lat": 43.10124,
+  "lng": 5.902,
+  "precision": "adresse",
+  "date_evenement": "2025-03-17",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 155,
+  "rnic": "AI4474334",
+  "nom_residence": "La Presqu'Il Bat B&C",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AJ1389667",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Jean Rostand – 36 logements – Montee du camp laurent",
+  "titre": "Résidence neuve – 36 logements à La Seyne-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Jean Rostand », 36 logements, règlement de copropriété du 2024-12-23, immatriculée le 2025-03-28. Livrée récemment ou en cours de livraison.",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Montee du camp laurent",
+  "lat": 43.11919,
+  "lng": 5.86552,
+  "precision": "adresse",
+  "date_evenement": "2025-03-28",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 36,
+  "rnic": "AJ1389667",
+  "nom_residence": "Jean Rostand"
+ },
+ {
+  "id": "immo-copro-AI9813403",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Cap Mediterranee – 27 logements – Avenue Fernand Gassion",
+  "titre": "Résidence neuve – 27 logements à La Ciotat",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cap Mediterranee », 27 logements, règlement de copropriété du 2024-12-18, immatriculée le 2024-12-18. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Fernand Gassion",
+  "lat": 43.18492,
+  "lng": 5.607,
+  "precision": "adresse",
+  "date_evenement": "2024-12-18",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 27,
+  "rnic": "AI9813403",
+  "nom_residence": "Cap Mediterranee"
+ },
+ {
+  "id": "immo-copro-AJ7429087",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Couleur Provence – 76 logements – Chemin des Coustelines",
+  "titre": "Résidence neuve – 76 logements à Cogolin",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Couleur Provence », 76 logements, règlement de copropriété du 2024-12-16, immatriculée le 2026-05-12. Livrée récemment ou en cours de livraison.",
+  "commune": "Cogolin",
+  "lieu": "Chemin des Coustelines",
+  "lat": 43.24831,
+  "lng": 6.5225,
+  "precision": "adresse",
+  "date_evenement": "2026-05-12",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 76,
+  "rnic": "AJ7429087",
+  "nom_residence": "Couleur Provence"
+ },
+ {
+  "id": "immo-copro-AJ9375247",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Domaine des Violettes – 35 logements – Avenue des Combattants en AFN",
+  "titre": "Résidence neuve – 35 logements à Hyères",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Domaine des Violettes », 35 logements, règlement de copropriété du 2024-11-05, immatriculée le 2026-10-19. Livrée récemment ou en cours de livraison.",
+  "commune": "Hyères",
+  "lieu": "Avenue des Combattants en AFN",
+  "lat": 43.12372,
+  "lng": 6.10978,
+  "precision": "adresse",
+  "date_evenement": "2026-10-19",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 35,
+  "rnic": "AJ9375247",
+  "nom_residence": "Le Domaine des Violettes"
+ },
+ {
+  "id": "immo-copro-AI8793879",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "La Source Ii – 32 logements – Traverse de l’Eglise de Saint Pierre",
+  "titre": "Résidence neuve – 32 logements à Aubagne",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Source Ii », 32 logements, règlement de copropriété du 2024-10-09, immatriculée le 2024-10-14. Livrée récemment ou en cours de livraison.",
+  "commune": "Aubagne",
+  "lieu": "Traverse de l’Eglise de Saint Pierre",
+  "lat": 43.3165,
+  "lng": 5.59635,
+  "precision": "adresse",
+  "date_evenement": "2024-10-14",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "rnic": "AI8793879",
+  "nom_residence": "La Source Ii"
+ },
+ {
+  "id": "immo-copro-AJ1644830",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "La Source 2 – 32 logements – Traverse de l’Eglise de Saint Pierre",
+  "titre": "Résidence neuve – 32 logements à Aubagne",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Source 2 », 32 logements, règlement de copropriété du 2024-10-09, immatriculée le 2025-04-15. Livrée récemment ou en cours de livraison.",
+  "commune": "Aubagne",
+  "lieu": "Traverse de l’Eglise de Saint Pierre",
+  "lat": 43.31489,
+  "lng": 5.59563,
+  "precision": "adresse",
+  "date_evenement": "2025-04-15",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "rnic": "AJ1644830",
+  "nom_residence": "La Source 2"
+ },
+ {
+  "id": "immo-copro-BA0207688",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Six City Six Fours les Plages – 45 logements – Avenue Maréchal Juin",
+  "titre": "Résidence neuve – 45 logements à Six-Fours-les-Plages",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Six City Six Fours les Plages », 45 logements, règlement de copropriété du 2024-07-30, immatriculée le 2026-12-21. Livrée récemment ou en cours de livraison.",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Avenue Maréchal Juin",
+  "lat": 43.09484,
+  "lng": 5.84737,
+  "precision": "adresse",
+  "date_evenement": "2026-12-21",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 45,
+  "rnic": "BA0207688",
+  "nom_residence": "Six City Six Fours les Plages"
+ },
+ {
+  "id": "immo-copro-AJ2100394",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Residence Bugaty – 5 logements – Avenue Joseph Lautier",
+  "titre": "Résidence neuve – 5 logements à Sanary-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence Bugaty », 5 logements, règlement de copropriété du 2024-07-29, immatriculée le 2025-05-16. Livrée récemment ou en cours de livraison.",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Avenue Joseph Lautier",
+  "lat": 43.11929,
+  "lng": 5.80566,
+  "precision": "adresse",
+  "date_evenement": "2025-05-16",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AJ2100394",
+  "nom_residence": "Residence Bugaty"
+ },
+ {
+  "id": "immo-copro-AJ9881053",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Esprit Bastide – 92 logements – Chemin de Radasse",
+  "titre": "Résidence neuve – 92 logements à Cogolin",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Esprit Bastide », 92 logements, règlement de copropriété du 2024-07-25, immatriculée le 2026-11-26. Livrée récemment ou en cours de livraison.",
+  "commune": "Cogolin",
+  "lieu": "Chemin de Radasse",
+  "lat": 43.25421,
+  "lng": 6.52511,
+  "precision": "adresse",
+  "date_evenement": "2026-11-26",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 92,
+  "rnic": "AJ9881053",
+  "nom_residence": "Esprit Bastide"
+ },
+ {
+  "id": "immo-copro-AI8653867",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Malasa – 4 logements – Chemin de la Mistralade",
+  "titre": "Résidence neuve – 4 logements à Ollioules",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Le Malasa », 4 logements, règlement de copropriété du 2024-07-12, immatriculée le 2024-10-04. Livrée récemment ou en cours de livraison.",
+  "commune": "Ollioules",
+  "lieu": "Chemin de la Mistralade",
+  "lat": 43.12634,
+  "lng": 5.84925,
+  "precision": "adresse",
+  "date_evenement": "2024-10-04",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "rnic": "AI8653867",
+  "nom_residence": "Le Malasa"
+ },
+ {
+  "id": "immo-copro-AI8655011",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 92 logements – Chemin de la farlede (vc 118)",
+  "titre": "Résidence neuve – 92 logements à La Seyne-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 92 logements, règlement de copropriété du 2024-07-04, immatriculée le 2024-10-04. Livrée récemment ou en cours de livraison.",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Chemin de la farlede (vc 118)",
+  "lat": 43.1162,
+  "lng": 5.85116,
+  "precision": "adresse",
+  "date_evenement": "2024-10-04",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 92,
+  "rnic": "AI8655011"
+ },
+ {
+  "id": "immo-copro-AJ9811340",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Cosy Bay – 31 logements – Rue de la Baie",
+  "titre": "Résidence neuve – 31 logements à Cavalaire-sur-Mer",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cosy Bay », 31 logements, règlement de copropriété du 2024-06-20, immatriculée le 2026-11-22. Livrée récemment ou en cours de livraison.",
+  "commune": "Cavalaire-sur-Mer",
+  "lieu": "Rue de la Baie",
+  "lat": 43.16789,
+  "lng": 6.53153,
+  "precision": "adresse",
+  "date_evenement": "2026-11-22",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 31,
+  "rnic": "AJ9811340",
+  "nom_residence": "Cosy Bay"
+ },
+ {
+  "id": "immo-copro-AJ3229820",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Arancia & Lilia – 21 logements – Avenue Louis Sorel",
+  "titre": "Résidence neuve – 21 logements à Toulon",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Arancia & Lilia », 21 logements, règlement de copropriété du 2024-06-14, immatriculée le 2025-07-25. Livrée récemment ou en cours de livraison.",
+  "commune": "Toulon",
+  "lieu": "Avenue Louis Sorel",
+  "lat": 43.11079,
+  "lng": 5.95308,
+  "precision": "adresse",
+  "date_evenement": "2025-07-25",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 21,
+  "rnic": "AJ3229820",
+  "nom_residence": "Arancia & Lilia"
+ },
+ {
+  "id": "immo-copro-AJ2635746",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Cost'Bella – 9 logements – Chemin de la Grotte des Fées",
+  "titre": "Résidence neuve – 9 logements à Hyères",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Cost'Bella », 9 logements, règlement de copropriété du 2024-05-24, immatriculée le 2025-06-23. Livrée récemment ou en cours de livraison.",
+  "commune": "Hyères",
+  "lieu": "Chemin de la Grotte des Fées",
+  "lat": 43.10801,
+  "lng": 6.11915,
+  "precision": "adresse",
+  "date_evenement": "2025-06-23",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "rnic": "AJ2635746",
+  "nom_residence": "Cost'Bella"
+ },
+ {
+  "id": "immo-copro-AJ4274502",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Caudalies – 25 logements – Rue Bonaparte",
+  "titre": "Résidence neuve – 25 logements à La Londe-les-Maures",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Caudalies », 25 logements, règlement de copropriété du 2024-05-22, immatriculée le 2025-10-09. Livrée récemment ou en cours de livraison.",
+  "commune": "La Londe-les-Maures",
+  "lieu": "Rue Bonaparte",
+  "lat": 43.14318,
+  "lng": 6.24479,
+  "precision": "adresse",
+  "date_evenement": "2025-10-09",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "rnic": "AJ4274502",
+  "nom_residence": "Les Caudalies"
+ },
+ {
+  "id": "immo-copro-AJ4688354",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "So Beach – 49 logements – Avenue du President Wilson",
+  "titre": "Résidence neuve – 49 logements à La Ciotat",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « So Beach », 49 logements, règlement de copropriété du 2024-05-02, immatriculée le 2025-11-05. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Avenue du President Wilson",
+  "lat": 43.18183,
+  "lng": 5.61389,
+  "precision": "adresse",
+  "date_evenement": "2025-11-05",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 49,
+  "rnic": "AJ4688354",
+  "nom_residence": "So Beach"
+ },
+ {
+  "id": "immo-copro-AI7132632",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "La Seyne Vignelongue – 23 logements – Route departementale rd 559 denommee: route des anciens combattants francais d'indochine",
+  "titre": "Résidence neuve – 23 logements à La Seyne-sur-Mer",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « La Seyne Vignelongue », 23 logements, règlement de copropriété du 2024-04-30, immatriculée le 2024-06-21. Livrée récemment ou en cours de livraison.",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Route departementale rd 559 denommee: route des anciens combattants francais d'indochine",
+  "lat": 43.1053,
+  "lng": 5.85604,
+  "precision": "adresse",
+  "date_evenement": "2024-06-21",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 23,
+  "rnic": "AI7132632",
+  "nom_residence": "La Seyne Vignelongue"
+ },
+ {
+  "id": "immo-copro-AI6305338",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Villa M – 5 logements – Avenue Joseph Lautier",
+  "titre": "Résidence neuve – 5 logements à Sanary-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Villa M », 5 logements, règlement de copropriété du 2024-04-16, immatriculée le 2024-04-22. Livrée récemment ou en cours de livraison.",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Avenue Joseph Lautier",
+  "lat": 43.12073,
+  "lng": 5.80509,
+  "precision": "adresse",
+  "date_evenement": "2024-04-22",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AI6305338",
+  "nom_residence": "Villa M"
+ },
+ {
+  "id": "immo-copro-AI6892574",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Edeneo – 100 logements – Route de Puget-ville",
+  "titre": "Résidence neuve – 100 logements à Pierrefeu-du-Var",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Edeneo », 62 logements, règlement de copropriété du 2024-04-09, immatriculée le 2024-06-06. Livrée récemment ou en cours de livraison. Registre des copropriétés : « copropriété neuve », 38 logements, règlement de copropriété du 2023-01-25.",
+  "commune": "Pierrefeu-du-Var",
+  "lieu": "Route de Puget-ville",
+  "lat": 43.23227,
+  "lng": 6.14963,
+  "precision": "adresse",
+  "date_evenement": "2024-06-06",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 100,
+  "rnic": "AI1836246",
+  "nom_residence": "Edeneo",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AI6215990",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 4 logements – Chemin Raoul Coletta",
+  "titre": "Résidence neuve – 4 logements à Sanary-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 4 logements, règlement de copropriété du 2024-03-28, immatriculée le 2024-04-15. Livrée récemment ou en cours de livraison.",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Chemin Raoul Coletta",
+  "lat": 43.13621,
+  "lng": 5.81255,
+  "precision": "adresse",
+  "date_evenement": "2024-04-15",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "rnic": "AI6215990"
+ },
+ {
+  "id": "immo-copro-AI6277115",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Écrins – 11 logements – Chemin des Marguerites",
+  "titre": "Résidence neuve – 11 logements à Le Lavandou",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Écrins », 8 logements, règlement de copropriété du 2024-03-28, immatriculée le 2024-04-18. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Le Petit Pont », 3 logements, règlement de copropriété du 2023-02-08.",
+  "commune": "Le Lavandou",
+  "lieu": "Chemin des Marguerites",
+  "lat": 43.14863,
+  "lng": 6.39409,
+  "precision": "adresse",
+  "date_evenement": "2024-04-18",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "rnic": "AI5522081",
+  "nom_residence": "Les Écrins",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AI6151468",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Résidence La Gardi – 20 logements – Rue Saint-joseph",
+  "titre": "Résidence neuve – 20 logements à La Garde-Freinet",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Résidence La Gardi », 9 logements, règlement de copropriété du 2024-03-27, immatriculée le 2024-04-10. Livrée récemment ou en cours de livraison. Registre des copropriétés : « La Calade », 11 logements, règlement de copropriété du 2023-02-24.",
+  "commune": "La Garde-Freinet",
+  "lieu": "Rue Saint-joseph",
+  "lat": 43.31898,
+  "lng": 6.468,
+  "precision": "adresse",
+  "date_evenement": "2024-04-10",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 20,
+  "rnic": "AJ0228890",
+  "nom_residence": "Résidence La Gardi",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AI6557201",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Sollies Transvar – 40 logements – Les Basses Tourretes",
+  "titre": "Résidence neuve – 40 logements à Solliès-Toucas",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Sollies Transvar », 40 logements, règlement de copropriété du 2024-03-22, immatriculée le 2024-05-14. Livrée récemment ou en cours de livraison.",
+  "commune": "Solliès-Toucas",
+  "lieu": "Les Basses Tourretes",
+  "lat": 43.20531,
+  "lng": 6.02839,
+  "precision": "adresse",
+  "date_evenement": "2024-05-14",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 40,
+  "rnic": "AI6557201",
+  "nom_residence": "Sollies Transvar"
+ },
+ {
+  "id": "immo-copro-AI5417142",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 3 logements – Rue Antoine Vargiu",
+  "titre": "Résidence neuve – 3 logements à La Ciotat",
+  "resume": "Copropriété neuve (de 2006 à 2012) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2024-02-22, immatriculée le 2024-02-22. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Rue Antoine Vargiu",
+  "lat": 43.17187,
+  "lng": 5.60546,
+  "precision": "adresse",
+  "date_evenement": "2024-02-22",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AI5417142"
+ },
+ {
+  "id": "immo-copro-AJ5958434",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Azurea – 30 logements – Avenue de la Mer",
+  "titre": "Résidence neuve – 30 logements à Bormes-les-Mimosas",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Azurea », 30 logements, règlement de copropriété du 2024-02-21, immatriculée le 2026-01-26. Livrée récemment ou en cours de livraison.",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Avenue de la Mer",
+  "lat": 43.12325,
+  "lng": 6.35427,
+  "precision": "adresse",
+  "date_evenement": "2026-01-26",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "rnic": "AJ5958434",
+  "nom_residence": "Azurea"
+ },
+ {
+  "id": "immo-copro-AJ3436730",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Carre Victoria – 9 logements – Avenue des Iles d'Or",
+  "titre": "Résidence neuve – 9 logements à Hyères",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Carre Victoria », 9 logements, règlement de copropriété du 2024-01-11, immatriculée le 2025-08-12. Livrée récemment ou en cours de livraison.",
+  "commune": "Hyères",
+  "lieu": "Avenue des Iles d'Or",
+  "lat": 43.12018,
+  "lng": 6.128,
+  "precision": "adresse",
+  "date_evenement": "2025-08-12",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "rnic": "AJ3436730",
+  "nom_residence": "Carre Victoria"
+ },
+ {
+  "id": "immo-copro-AJ5035738",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Residence le Jardin des Songes – 42 logements – Rue Joseph Lambot",
+  "titre": "Résidence neuve – 42 logements à Brignoles",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence le Jardin des Songes », 42 logements, règlement de copropriété du 2023-12-18, immatriculée le 2025-11-28. Livrée récemment ou en cours de livraison.",
+  "commune": "Brignoles",
+  "lieu": "Rue Joseph Lambot",
+  "lat": 43.4051,
+  "lng": 6.06946,
+  "precision": "adresse",
+  "date_evenement": "2025-11-28",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 42,
+  "rnic": "AJ5035738",
+  "nom_residence": "Residence le Jardin des Songes"
+ },
+ {
+  "id": "immo-copro-AI5149505",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 5 logements – Chemin Saint Esprit",
+  "titre": "Résidence neuve – 5 logements à Lorgues",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 5 logements, règlement de copropriété du 2023-12-06, immatriculée le 2024-02-09. Livrée récemment ou en cours de livraison.",
+  "commune": "Lorgues",
+  "lieu": "Chemin Saint Esprit",
+  "lat": 43.49898,
+  "lng": 6.4209,
+  "precision": "adresse",
+  "date_evenement": "2024-02-09",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AI5149505"
+ },
+ {
+  "id": "immo-copro-AI4249298",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Residence l'Harmonie – 32 logements – Route de Toulon",
+  "titre": "Résidence neuve – 32 logements à Hyères",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence l'Harmonie », 32 logements, règlement de copropriété du 2023-11-30, immatriculée le 2023-12-05. Livrée récemment ou en cours de livraison.",
+  "commune": "Hyères",
+  "lieu": "Route de Toulon",
+  "lat": 43.12619,
+  "lng": 6.1064,
+  "precision": "adresse",
+  "date_evenement": "2023-12-05",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "rnic": "AI4249298",
+  "nom_residence": "Residence l'Harmonie"
+ },
+ {
+  "id": "immo-copro-AI4474177",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Green Life – 89 logements – Route Anc Combattants Indochine",
+  "titre": "Résidence neuve – 89 logements à La Seyne-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Green Life », 89 logements, règlement de copropriété du 2023-11-27, immatriculée le 2023-12-21. Livrée récemment ou en cours de livraison.",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Route Anc Combattants Indochine",
+  "lat": 43.10206,
+  "lng": 5.85482,
+  "precision": "adresse",
+  "date_evenement": "2023-12-21",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 89,
+  "rnic": "AI4474177",
+  "nom_residence": "Green Life"
+ },
+ {
+  "id": "immo-copro-AJ5640057",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "La Closerie des Oliviers – 32 logements – Chemin des Fourches",
+  "titre": "Résidence neuve – 32 logements à Cogolin",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Closerie des Oliviers », 32 logements, règlement de copropriété du 2023-11-21, immatriculée le 2026-01-06. Livrée récemment ou en cours de livraison.",
+  "commune": "Cogolin",
+  "lieu": "Chemin des Fourches",
+  "lat": 43.2472,
+  "lng": 6.52675,
+  "precision": "adresse",
+  "date_evenement": "2026-01-06",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "rnic": "AJ5640057",
+  "nom_residence": "La Closerie des Oliviers"
+ },
+ {
+  "id": "immo-copro-AJ9364431",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Ensoleilla Domaine Prive – 116 logements – Chemin de Radasse",
+  "titre": "Résidence neuve – 116 logements à Cogolin",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Ensoleilla Domaine Prive », 116 logements, règlement de copropriété du 2023-11-15, immatriculée le 2026-10-16. Livrée récemment ou en cours de livraison.",
+  "commune": "Cogolin",
+  "lieu": "Chemin de Radasse",
+  "lat": 43.25231,
+  "lng": 6.51947,
+  "precision": "adresse",
+  "date_evenement": "2026-10-16",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 116,
+  "rnic": "AJ9364431",
+  "nom_residence": "Ensoleilla Domaine Prive"
+ },
+ {
+  "id": "immo-copro-AI5988704",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Deux Ilots – 10 logements – Chemin des Poissonniers",
+  "titre": "Résidence neuve – 10 logements à La Ciotat",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Deux Ilots », 10 logements, règlement de copropriété du 2023-10-23, immatriculée le 2024-03-29. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Chemin des Poissonniers",
+  "lat": 43.20476,
+  "lng": 5.61665,
+  "precision": "adresse",
+  "date_evenement": "2024-03-29",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "rnic": "AI5988704",
+  "nom_residence": "Les Deux Ilots"
+ },
+ {
+  "id": "immo-copro-AI4413522",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Villa Helios – 19 logements – Avenue Charles Tournier",
+  "titre": "Résidence neuve – 19 logements à La Seyne-sur-Mer",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Villa Helios », 19 logements, règlement de copropriété du 2023-10-18, immatriculée le 2023-12-18. Livrée récemment ou en cours de livraison.",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Charles Tournier",
+  "lat": 43.10175,
+  "lng": 5.89886,
+  "precision": "adresse",
+  "date_evenement": "2023-12-18",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "rnic": "AI4413522",
+  "nom_residence": "Villa Helios"
+ },
+ {
+  "id": "immo-copro-AJ5243639",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 6 logements – Rue Magenta",
+  "titre": "Résidence neuve – 6 logements à Toulon",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2023-10-02, immatriculée le 2025-12-10. Livrée récemment ou en cours de livraison. Registre des copropriétés : « copropriété neuve », 3 logements, règlement de copropriété du 2023-10-02.",
+  "commune": "Toulon",
+  "lieu": "Rue Magenta",
+  "lat": 43.13197,
+  "lng": 5.90711,
+  "precision": "adresse",
+  "date_evenement": "2025-12-10",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "rnic": "AJ7901549",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AI4145322",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Stud'Avenue – 202 logements – Route départementale 98",
+  "titre": "Résidence neuve – 202 logements à La Valette-du-Var",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Stud'Avenue », 202 logements, règlement de copropriété du 2023-09-25, immatriculée le 2023-11-28. Livrée récemment ou en cours de livraison.",
+  "commune": "La Valette-du-Var",
+  "lieu": "Route départementale 98",
+  "lat": 43.13898,
+  "lng": 6.00822,
+  "precision": "adresse",
+  "date_evenement": "2023-11-28",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 202,
+  "rnic": "AI4145322",
+  "nom_residence": "Stud'Avenue"
+ },
+ {
+  "id": "immo-copro-AI3214970",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Rive et Sens – 132 logements – Avenue leon gambetta",
+  "titre": "Résidence neuve – 132 logements à Cavalaire-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Rive et Sens », 132 logements, règlement de copropriété du 2023-09-08, immatriculée le 2023-09-22. Livrée récemment ou en cours de livraison.",
+  "commune": "Cavalaire-sur-Mer",
+  "lieu": "Avenue leon gambetta",
+  "lat": 43.17359,
+  "lng": 6.525,
+  "precision": "adresse",
+  "date_evenement": "2023-09-22",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 132,
+  "rnic": "AI3214970",
+  "nom_residence": "Rive et Sens"
+ },
+ {
+  "id": "immo-copro-AJ4714259",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 43 logements – Allée des Pignons",
+  "titre": "Résidence neuve – 43 logements à Six-Fours-les-Plages",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 43 logements, règlement de copropriété du 2023-08-08, immatriculée le 2025-11-06. Livrée récemment ou en cours de livraison.",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Allée des Pignons",
+  "lat": 43.09181,
+  "lng": 5.82953,
+  "precision": "adresse",
+  "date_evenement": "2025-11-06",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 43,
+  "rnic": "AJ4714259"
+ },
+ {
+  "id": "immo-copro-AI3744547",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Alba Flora – 55 logements – Av des plantades",
+  "titre": "Résidence neuve – 55 logements à Solliès-Pont",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Alba Flora », 55 logements, règlement de copropriété du 2023-08-02, immatriculée le 2023-10-30. Livrée récemment ou en cours de livraison.",
+  "commune": "Solliès-Pont",
+  "lieu": "Av des plantades",
+  "lat": 43.20148,
+  "lng": 6.0457,
+  "precision": "adresse",
+  "date_evenement": "2023-10-30",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 55,
+  "rnic": "AI3744547",
+  "nom_residence": "Alba Flora"
+ },
+ {
+  "id": "immo-copro-AI8787368",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Jardin de Marius – 7 logements – Rue Bayle",
+  "titre": "Résidence neuve – 7 logements à Six-Fours-les-Plages",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Jardin de Marius », 7 logements, règlement de copropriété du 2023-07-28, immatriculée le 2024-10-14. Livrée récemment ou en cours de livraison.",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue Bayle",
+  "lat": 43.09195,
+  "lng": 5.84522,
+  "precision": "adresse",
+  "date_evenement": "2024-10-14",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "rnic": "AI8787368",
+  "nom_residence": "Le Jardin de Marius"
+ },
+ {
+  "id": "immo-copro-AI2513893",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Résidence CANTO RIGAOU – 36 logements – Louis cauvin",
+  "titre": "Résidence neuve – 36 logements à Garéoult",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Résidence CANTO RIGAOU », 36 logements, règlement de copropriété du 2023-07-25, immatriculée le 2023-07-26. Livrée récemment ou en cours de livraison.",
+  "commune": "Garéoult",
+  "lieu": "Louis cauvin",
+  "lat": 43.32923,
+  "lng": 6.04621,
+  "precision": "adresse",
+  "date_evenement": "2023-07-26",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 36,
+  "rnic": "AI2513893",
+  "nom_residence": "Résidence CANTO RIGAOU"
+ },
+ {
+  "id": "immo-copro-AI2525772",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 36 logements – Av frederic mistral",
+  "titre": "Résidence neuve – 36 logements à La Ciotat",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 36 logements, règlement de copropriété du 2023-07-05, immatriculée le 2023-07-26. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Av frederic mistral",
+  "lat": 43.17942,
+  "lng": 5.61101,
+  "precision": "adresse",
+  "date_evenement": "2023-07-26",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 36,
+  "rnic": "AI2525772"
+ },
+ {
+  "id": "immo-copro-AI9698572",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "villa Orane – 42 logements – Avenue Roger Salengro",
+  "titre": "Résidence neuve – 42 logements à Aubagne",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « villa Orane », 42 logements, règlement de copropriété du 2023-06-21, immatriculée le 2024-12-11. Livrée récemment ou en cours de livraison.",
+  "commune": "Aubagne",
+  "lieu": "Avenue Roger Salengro",
+  "lat": 43.29727,
+  "lng": 5.56906,
+  "precision": "adresse",
+  "date_evenement": "2024-12-11",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 42,
+  "rnic": "AI9698572",
+  "nom_residence": "villa Orane"
+ },
+ {
+  "id": "immo-copro-AI2169035",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Villa Lou Manescau – 5 logements – Av des poilus",
+  "titre": "Résidence neuve – 5 logements à Sanary-sur-Mer",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Villa Lou Manescau », 5 logements, règlement de copropriété du 2023-06-20, immatriculée le 2023-07-03. Livrée récemment ou en cours de livraison.",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Av des poilus",
+  "lat": 43.11841,
+  "lng": 5.8081,
+  "precision": "adresse",
+  "date_evenement": "2023-07-03",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AI2169035",
+  "nom_residence": "Villa Lou Manescau"
+ },
+ {
+  "id": "immo-copro-AI7491764",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "L'Ormeau – 12 logements – Rue de l'Ormeau",
+  "titre": "Résidence neuve – 12 logements à Taradeau",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « L'Ormeau », 12 logements, règlement de copropriété du 2023-06-09, immatriculée le 2024-07-11. Livrée récemment ou en cours de livraison.",
+  "commune": "Taradeau",
+  "lieu": "Rue de l'Ormeau",
+  "lat": 43.45359,
+  "lng": 6.42736,
+  "precision": "adresse",
+  "date_evenement": "2024-07-11",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "rnic": "AI7491764",
+  "nom_residence": "L'Ormeau"
+ },
+ {
+  "id": "immo-copro-AJ4551966",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Bastide des Lices – 7 logements – Avenue de la Résistance",
+  "titre": "Résidence neuve – 7 logements à Saint-Tropez",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Bastide des Lices », 7 logements, règlement de copropriété du 2023-06-02, immatriculée le 2025-10-28. Livrée récemment ou en cours de livraison.",
+  "commune": "Saint-Tropez",
+  "lieu": "Avenue de la Résistance",
+  "lat": 43.26852,
+  "lng": 6.64362,
+  "precision": "adresse",
+  "date_evenement": "2025-10-28",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "rnic": "AJ4551966",
+  "nom_residence": "Bastide des Lices"
+ },
+ {
+  "id": "immo-copro-AJ5308408",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Sainte Victoire – 45 logements – Chemin de la Gare",
+  "titre": "Résidence neuve – 45 logements à Saint-Maximin-la-Sainte-Baume",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Sainte Victoire », 45 logements, règlement de copropriété du 2023-05-31, immatriculée le 2025-12-15. Livrée récemment ou en cours de livraison.",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "lieu": "Chemin de la Gare",
+  "lat": 43.44765,
+  "lng": 5.86437,
+  "precision": "adresse",
+  "date_evenement": "2025-12-15",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 45,
+  "rnic": "AJ5308408",
+  "nom_residence": "Sainte Victoire"
+ },
+ {
+  "id": "immo-copro-AI1647643",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 3 logements – Av pacifique rovali",
+  "titre": "Résidence neuve – 3 logements à Roquefort-la-Bédoule",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2023-05-30, immatriculée le 2023-05-31. Livrée récemment ou en cours de livraison.",
+  "commune": "Roquefort-la-Bédoule",
+  "lieu": "Av pacifique rovali",
+  "lat": 43.24729,
+  "lng": 5.59194,
+  "precision": "adresse",
+  "date_evenement": "2023-05-31",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AI1647643"
+ },
+ {
+  "id": "immo-copro-AI3460078",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Premieres Loges – 12 logements – Ernest renan",
+  "titre": "Résidence neuve – 12 logements à La Ciotat",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Premieres Loges », 12 logements, règlement de copropriété du 2023-05-22, immatriculée le 2023-10-10. Livrée récemment ou en cours de livraison.",
+  "commune": "La Ciotat",
+  "lieu": "Ernest renan",
+  "lat": 43.17654,
+  "lng": 5.60857,
+  "precision": "adresse",
+  "date_evenement": "2023-10-10",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "rnic": "AI3460078",
+  "nom_residence": "Premieres Loges"
+ },
+ {
+  "id": "immo-copro-AI1400126",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Eleganza – 44 logements – Rue de la Chapelle",
+  "titre": "Résidence neuve – 44 logements à Le Lavandou",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Eleganza », 44 logements, règlement de copropriété du 2023-05-11, immatriculée le 2023-05-12. Livrée récemment ou en cours de livraison.",
+  "commune": "Le Lavandou",
+  "lieu": "Rue de la Chapelle",
+  "lat": 43.14125,
+  "lng": 6.36307,
+  "precision": "adresse",
+  "date_evenement": "2023-05-12",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 44,
+  "rnic": "AI1400126",
+  "nom_residence": "Eleganza"
+ },
+ {
+  "id": "immo-copro-AJ4252235",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Rose Garden – 5 logements – Route Jean Corona",
+  "titre": "Résidence neuve – 5 logements à Sainte-Maxime",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Rose Garden », 5 logements, règlement de copropriété du 2023-05-05, immatriculée le 2025-10-08. Livrée récemment ou en cours de livraison.",
+  "commune": "Sainte-Maxime",
+  "lieu": "Route Jean Corona",
+  "lat": 43.31576,
+  "lng": 6.63546,
+  "precision": "adresse",
+  "date_evenement": "2025-10-08",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AJ4252235",
+  "nom_residence": "Rose Garden"
+ },
+ {
+  "id": "immo-copro-AI7046923",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "186 Plaisance – 12 logements – Chemin de Plaisance",
+  "titre": "Résidence neuve – 12 logements à Toulon",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « 186 Plaisance », 12 logements, règlement de copropriété du 2023-04-13, immatriculée le 2024-06-17. Livrée récemment ou en cours de livraison.",
+  "commune": "Toulon",
+  "lieu": "Chemin de Plaisance",
+  "lat": 43.13113,
+  "lng": 5.91853,
+  "precision": "adresse",
+  "date_evenement": "2024-06-17",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "rnic": "AI7046923",
+  "nom_residence": "186 Plaisance"
+ },
+ {
+  "id": "immo-copro-AI1150143",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Villa Blanca – 16 logements – Boulevard Azan, rue des Poilus",
+  "titre": "Résidence neuve – 16 logements à La Londe-les-Maures",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Villa Blanca », 16 logements, règlement de copropriété du 2023-04-07, immatriculée le 2023-04-24. Livrée récemment ou en cours de livraison.",
+  "commune": "La Londe-les-Maures",
+  "lieu": "Boulevard Azan, rue des Poilus",
+  "lat": 43.13924,
+  "lng": 6.23491,
+  "precision": "adresse",
+  "date_evenement": "2023-04-24",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 16,
+  "rnic": "AI1150143",
+  "nom_residence": "Villa Blanca"
+ },
+ {
+  "id": "immo-copro-AI2855443",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Vaubelette – 21 logements – Rte de vaubelette",
+  "titre": "Résidence neuve – 21 logements à Grimaud",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01, immatriculée le 2023-08-28. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01.",
+  "commune": "Grimaud",
+  "lieu": "Rte de vaubelette",
+  "lat": 43.28022,
+  "lng": 6.49535,
+  "precision": "adresse",
+  "date_evenement": "2023-08-28",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 21,
+  "rnic": "AI5221106",
+  "nom_residence": "Vaubelette",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AJ2136869",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Petit Parc – 14 logements – Avenue des Myrtes",
+  "titre": "Résidence neuve – 14 logements à Cavalaire-sur-Mer",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Petit Parc », 14 logements, règlement de copropriété du 2023-03-14, immatriculée le 2025-05-19. Livrée récemment ou en cours de livraison.",
+  "commune": "Cavalaire-sur-Mer",
+  "lieu": "Avenue des Myrtes",
+  "lat": 43.18042,
+  "lng": 6.53094,
+  "precision": "adresse",
+  "date_evenement": "2025-05-19",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 14,
+  "rnic": "AJ2136869",
+  "nom_residence": "Le Petit Parc"
+ },
+ {
+  "id": "immo-copro-AI0412288",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les terres de Lucile – 19 logements",
+  "titre": "Résidence neuve – 19 logements à Brignoles",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Les terres de Lucile », 19 logements, règlement de copropriété du 2023-03-01, immatriculée le 2023-03-10. Livrée récemment ou en cours de livraison.",
+  "commune": "Brignoles",
+  "lieu": "",
+  "lat": 43.39952,
+  "lng": 6.05814,
+  "precision": "adresse",
+  "date_evenement": "2023-03-10",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "rnic": "AI0412288",
+  "nom_residence": "Les terres de Lucile"
+ },
+ {
+  "id": "immo-copro-AI0193722",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Copropriété neuve – 3 logements – Che de saint-roch",
+  "titre": "Résidence neuve – 3 logements à Sanary-sur-Mer",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 3 logements, règlement de copropriété du 2023-02-28, immatriculée le 2023-02-28. Livrée récemment ou en cours de livraison.",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Che de saint-roch",
+  "lat": 43.12465,
+  "lng": 5.81312,
+  "precision": "adresse",
+  "date_evenement": "2023-02-28",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AI0193722"
+ },
+ {
+  "id": "immo-copro-AI0376970",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Pins Parasols 1 – 34 logements",
+  "titre": "Résidence neuve – 34 logements à Bormes-les-Mimosas",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Les Pins Parasols 1 », 21 logements, règlement de copropriété du 2023-02-28, immatriculée le 2023-03-09. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Les Pins Parasols 2 », 13 logements, règlement de copropriété du 2023-02-28.",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "",
+  "lat": 43.14408,
+  "lng": 6.34279,
+  "precision": "adresse",
+  "date_evenement": "2023-03-09",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 34,
+  "rnic": "AI0377549",
+  "nom_residence": "Les Pins Parasols 1",
+  "maj": "2026-12-31T21:58:32+00:00"
+ },
+ {
+  "id": "immo-copro-AI2677169",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "San Emilio – 5 logements – Allée Edmond Rostand",
+  "titre": "Résidence neuve – 5 logements à Saint-Cyr-sur-Mer",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « San Emilio », 5 logements, règlement de copropriété du 2023-02-01, immatriculée le 2023-08-07. Livrée récemment ou en cours de livraison.",
+  "commune": "Saint-Cyr-sur-Mer",
+  "lieu": "Allée Edmond Rostand",
+  "lat": 43.17475,
+  "lng": 5.69457,
+  "precision": "adresse",
+  "date_evenement": "2023-08-07",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "rnic": "AI2677169",
+  "nom_residence": "San Emilio"
+ },
+ {
+  "id": "immo-copro-AH9622333",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Les Bastides du Réal Vieux – 9 logements – Le Réal Vieux",
+  "titre": "Résidence neuve – 9 logements à Saint-Maximin-la-Sainte-Baume",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Les Bastides du Réal Vieux », 9 logements, règlement de copropriété du 2023-01-25, immatriculée le 2023-01-25. Livrée récemment ou en cours de livraison.",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "lieu": "Le Réal Vieux",
+  "lat": 43.45486,
+  "lng": 5.8576,
+  "precision": "adresse",
+  "date_evenement": "2023-01-25",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "rnic": "AH9622333",
+  "nom_residence": "Les Bastides du Réal Vieux"
+ },
+ {
+  "id": "immo-copro-AI1498310",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Cap Negre Plage – 3 logements – Av du cap-negre",
+  "titre": "Résidence neuve – 3 logements à Le Lavandou",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Cap Negre Plage », 3 logements, règlement de copropriété du 2023-01-16, immatriculée le 2023-05-20. Livrée récemment ou en cours de livraison.",
+  "commune": "Le Lavandou",
+  "lieu": "Av du cap-negre",
+  "lat": 43.15156,
+  "lng": 6.43379,
+  "precision": "adresse",
+  "date_evenement": "2023-05-20",
+  "date_detection": "2026-12-31T21:58:32+00:00",
+  "sources": [
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "rnic": "AI1498310",
+  "nom_residence": "Cap Negre Plage"
+ },
+ {
   "id": "immo-chantier-08313725C0107",
   "agent": "immobilier",
   "type": "construction",
@@ -193,9 +2265,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 11/2026 – 96 logements – Rue des Anciens Combattant",
+  "cible_nom": "Les Residences du Parc – 96 logements – Rue des Anciens Combattant",
   "titre": "En construction – 96 logements à Six-Fours-les-Plages",
-  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Les Residences du Parc », 63 logements, règlement de copropriété du 2024-04-18. Registre des copropriétés : « Le Taurenton », 8 logements, règlement de copropriété du 2023-02-17.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Rue des Anciens Combattant",
   "lat": 43.08967,
@@ -207,13 +2279,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 96,
   "nb_appartements": 91,
   "nb_maisons": 5,
-  "nb_sociaux": 32
+  "nb_sociaux": 32,
+  "rnic": "AJ3712452",
+  "nom_residence": "Les Residences du Parc",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-0831262500056",
@@ -598,9 +2677,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 08/2026 – 6 appartements – Rue Marechal Joffre",
+  "cible_nom": "Résidence du Port – 6 appartements – Rue Marechal Joffre",
   "titre": "En construction – 6 appartements à La Ciotat",
-  "resume": "Chantier ouvert le 2026-08-04 : 6 appartements. Permis accordé le 2025-11-25 à Nathimmo. Adresse du terrain : Rue Marechal Joffre. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-08-04 : 6 appartements. Permis accordé le 2025-11-25 à Nathimmo. Adresse du terrain : Rue Marechal Joffre. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Résidence du Port », 6 logements, règlement de copropriété du 2024-06-24.",
   "commune": "La Ciotat",
   "lieu": "Rue Marechal Joffre",
   "lat": 43.17561,
@@ -612,13 +2691,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 6,
   "nb_appartements": 6,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI7217383",
+  "nom_residence": "Résidence du Port",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-01302825B0038",
@@ -787,9 +2873,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 07/2026 – 57 appartements – Impasse du Vivaldi",
+  "cible_nom": "La Farlede - Carnot – 57 appartements – Impasse du Vivaldi",
   "titre": "En construction – 57 appartements à La Farlède",
-  "resume": "Chantier ouvert le 2026-07-06 : 57 appartements, dont 29 logements sociaux. Permis accordé le 2025-01-27 à Sci Mediterranee. Adresse du terrain : Impasse du Vivaldi. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-07-06 : 57 appartements, dont 29 logements sociaux. Permis accordé le 2025-01-27 à Sci Mediterranee. Adresse du terrain : Impasse du Vivaldi. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « La Farlede - Carnot », 57 logements, règlement de copropriété du 2026-03-06.",
   "commune": "La Farlède",
   "lieu": "Impasse du Vivaldi",
   "lat": 43.16566,
@@ -801,22 +2887,29 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 57,
   "nb_appartements": 57,
   "nb_maisons": 0,
-  "nb_sociaux": 29
+  "nb_sociaux": 29,
+  "rnic": "AJ6725279",
+  "nom_residence": "La Farlede - Carnot",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-0830692500108",
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 07/2026 – 57 appartements – Avenue Jean Moulin",
+  "cible_nom": "Le Clos des Palmiers – 57 appartements – Avenue Jean Moulin",
   "titre": "En construction – 57 appartements à Hyères",
-  "resume": "Chantier ouvert le 2026-07-01 : 57 appartements, dont 18 logements sociaux. Permis accordé le 2025-10-21 à Sci Mediterranee. Adresse du terrain : Avenue Jean Moulin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-07-01 : 57 appartements, dont 18 logements sociaux. Permis accordé le 2025-10-21 à Sci Mediterranee. Adresse du terrain : Avenue Jean Moulin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Le Clos des Palmiers », 57 logements, règlement de copropriété du 2026-11-20.",
   "commune": "Hyères",
   "lieu": "Avenue Jean Moulin",
   "lat": 43.1121,
@@ -828,13 +2921,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 57,
   "nb_appartements": 57,
   "nb_maisons": 0,
-  "nb_sociaux": 18
+  "nb_sociaux": 18,
+  "rnic": "BA0208918",
+  "nom_residence": "Le Clos des Palmiers",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-0831292300093",
@@ -1086,7 +3186,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 06/2026 – 4 maisons – Impasse de la Grave",
   "titre": "En construction – 4 maisons à Saint-Maximin-la-Sainte-Baume",
-  "resume": "Chantier ouvert le 2026-06-15 : 4 maisons. Permis accordé le 2026-01-26. Adresse du terrain : Impasse de la Grave. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-06-15 : 4 maisons. Permis accordé le 2026-01-26. Adresse du terrain : Impasse de la Grave. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « copropriété neuve », 4 logements, règlement de copropriété du 2026-05-27.",
   "commune": "Saint-Maximin-la-Sainte-Baume",
   "lieu": "Impasse de la Grave",
   "lat": 43.45015,
@@ -1098,22 +3198,28 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 4,
   "nb_appartements": 0,
   "nb_maisons": 4,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ7594310",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08302322O0057",
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 06/2026 – 21 appartements – Rue Marbec",
+  "cible_nom": "L'Elegance – 21 appartements – Rue Marbec",
   "titre": "En construction – 21 appartements à Brignoles",
-  "resume": "Chantier ouvert le 2026-06-10 : 21 appartements. Permis accordé le 2022-12-26 à L'Elegance. Adresse du terrain : Rue Marbec. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-06-10 : 21 appartements. Permis accordé le 2022-12-26 à L'Elegance. Adresse du terrain : Rue Marbec. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « L'Elegance », 21 logements, règlement de copropriété du 2026-10-30.",
   "commune": "Brignoles",
   "lieu": "Rue Marbec",
   "lat": 43.40539,
@@ -1125,13 +3231,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 21,
   "nb_appartements": 21,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ9540816",
+  "nom_residence": "L'Elegance",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-0830672300004",
@@ -1327,9 +3440,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 04/2026 – 48 appartements – Rue Lamartine",
+  "cible_nom": "Residence Amigas – 48 appartements – Rue Lamartine",
   "titre": "En construction – 48 appartements à Toulon",
-  "resume": "Chantier ouvert le 2026-04-30 : 48 appartements, dont 15 logements sociaux. Permis accordé le 2024-08-07 à Nexity Ir Programmes Region Sud. Adresse du terrain : Rue Lamartine. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-04-30 : 48 appartements, dont 15 logements sociaux. Permis accordé le 2024-08-07 à Nexity Ir Programmes Region Sud. Adresse du terrain : Rue Lamartine. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Residence Amigas », 18 logements, règlement de copropriété du 2023-07-17.",
   "commune": "Toulon",
   "lieu": "Rue Lamartine",
   "lat": 43.12279,
@@ -1341,13 +3454,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 48,
   "nb_appartements": 48,
   "nb_maisons": 0,
-  "nb_sociaux": 15
+  "nb_sociaux": 15,
+  "rnic": "AI3153251",
+  "nom_residence": "Residence Amigas",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08312323O0074",
@@ -1435,9 +3555,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 04/2026 – 10 appartements – Chemin des Vignerons",
+  "cible_nom": "Le Parc du Content – 10 appartements – Chemin des Vignerons",
   "titre": "En construction – 10 appartements à Bormes-les-Mimosas",
-  "resume": "Chantier ouvert le 2026-04-08 : 10 appartements. Permis accordé le 2025-04-29 à Le Parc Du Content. Adresse du terrain : Chemin des Vignerons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-04-08 : 10 appartements. Permis accordé le 2025-04-29 à Le Parc Du Content. Adresse du terrain : Chemin des Vignerons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Le Parc du Content », 39 logements, règlement de copropriété du 2026-12-17.",
   "commune": "Bormes-les-Mimosas",
   "lieu": "Chemin des Vignerons",
   "lat": 43.13642,
@@ -1449,13 +3569,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 10,
   "nb_appartements": 10,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "BA0204123",
+  "nom_residence": "Le Parc du Content",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-0830422400018",
@@ -1545,7 +3672,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 03/2026 – 12 appartements – Avenue Palamede de Forbin",
   "titre": "En construction – 12 appartements à Toulon",
-  "resume": "Chantier ouvert le 2026-03-23 : 12 appartements. Permis accordé le 2025-05-12 à Scicv Green Park. Adresse du terrain : Avenue Palamede de Forbin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2026-03-23 : 12 appartements. Permis accordé le 2025-05-12 à Scicv Green Park. Adresse du terrain : Avenue Palamede de Forbin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « copropriété neuve », 12 logements, règlement de copropriété du 2026-10-26.",
   "commune": "Toulon",
   "lieu": "Avenue Palamede de Forbin",
   "lat": 43.12411,
@@ -1557,13 +3684,19 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 12,
   "nb_appartements": 12,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ9558800",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-0830682500073",
@@ -1786,9 +3919,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 12/2025 – 30 appartements – Rue Charles Lejeune",
+  "cible_nom": "Clos Lily – 30 appartements – Rue Charles Lejeune",
   "titre": "En construction – 30 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19.",
   "commune": "Toulon",
   "lieu": "Rue Charles Lejeune",
   "lat": 43.11968,
@@ -1800,13 +3933,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 30,
   "nb_appartements": 30,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ6871032",
+  "nom_residence": "Clos Lily",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08313724C0103",
@@ -1840,9 +3980,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 12/2025 – 23 appartements – Avenue Guillaume Dulac",
+  "cible_nom": "Baïa Azur – 23 appartements – Avenue Guillaume Dulac",
   "titre": "En construction – 23 appartements à La Ciotat",
-  "resume": "Chantier ouvert le 2025-12-10 : 23 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-16 à Cogedim Provence. Adresse du terrain : Avenue Guillaume Dulac. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-12-10 : 23 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-16 à Cogedim Provence. Adresse du terrain : Avenue Guillaume Dulac. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Baïa Azur », 23 logements, règlement de copropriété du 2025-12-22.",
   "commune": "La Ciotat",
   "lieu": "Avenue Guillaume Dulac",
   "lat": 43.19419,
@@ -1854,13 +3994,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 23,
   "nb_appartements": 23,
   "nb_maisons": 0,
-  "nb_sociaux": 12
+  "nb_sociaux": 12,
+  "rnic": "AJ6075493",
+  "nom_residence": "Baïa Azur",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08309022OC040",
@@ -2191,9 +4338,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 10/2025 – 6 appartements – Rue du Pensionnat",
+  "cible_nom": "Villa Panisse – 6 appartements – Rue du Pensionnat",
   "titre": "En construction – 6 appartements à Le Pradet",
-  "resume": "Chantier ouvert le 2025-10-24 : 6 appartements, dont 6 logements sociaux. Permis accordé le 2025-01-03 à Erilia. Adresse du terrain : Rue du Pensionnat. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-10-24 : 6 appartements, dont 6 logements sociaux. Permis accordé le 2025-01-03 à Erilia. Adresse du terrain : Rue du Pensionnat. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Villa Panisse », 20 logements, règlement de copropriété du 2024-12-17.",
   "commune": "Le Pradet",
   "lieu": "Rue du Pensionnat",
   "lat": 43.10612,
@@ -2205,13 +4352,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 6,
   "nb_appartements": 6,
   "nb_maisons": 0,
-  "nb_sociaux": 6
+  "nb_sociaux": 6,
+  "rnic": "AJ7695620",
+  "nom_residence": "Villa Panisse",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-01311924A0012",
@@ -2299,9 +4453,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 09/2025 – 93 appartements – Rue Henri Vienne",
+  "cible_nom": "L'Avant-Garde – 93 appartements – Rue Henri Vienne",
   "titre": "En construction – 93 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-09-29 : 93 appartements. Permis accordé le 2025-03-12 à Nove. Adresse du terrain : Rue Henri Vienne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-09-29 : 93 appartements. Permis accordé le 2025-03-12 à Nove. Adresse du terrain : Rue Henri Vienne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « L'Avant-Garde », 42 logements, règlement de copropriété du 2023-03-08.",
   "commune": "Toulon",
   "lieu": "Rue Henri Vienne",
   "lat": 43.12938,
@@ -2313,13 +4467,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 93,
   "nb_appartements": 93,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI0415091",
+  "nom_residence": "L'Avant-Garde",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08313723C0057",
@@ -2328,7 +4489,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 09/2025 – 51 appartements – Rue Roger Giraud - Avenue",
   "titre": "En construction – 51 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-09-10 : 51 appartements, dont 16 logements sociaux. Permis accordé le 2023-08-17 à Sci Mediterranee. Adresse du terrain : Rue Roger Giraud - Avenue. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-09-10 : 51 appartements, dont 16 logements sociaux. Permis accordé le 2023-08-17 à Sci Mediterranee. Adresse du terrain : Rue Roger Giraud - Avenue. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « copropriété neuve », 51 logements, règlement de copropriété du 2025-11-19.",
   "commune": "Toulon",
   "lieu": "Rue Roger Giraud - Avenue",
   "lat": 43.12676,
@@ -2340,13 +4501,19 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 51,
   "nb_appartements": 51,
   "nb_maisons": 0,
-  "nb_sociaux": 16
+  "nb_sociaux": 16,
+  "rnic": "AJ4877858",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08313724C0088",
@@ -3139,9 +5306,9 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 03/2025 – 78 appartements – Rue Paul Eluard",
+  "cible_nom": "Paul Eluard la Valette – 78 appartements – Rue Paul Eluard",
   "titre": "En construction – 78 appartements à La Valette-du-Var",
-  "resume": "Chantier ouvert le 2025-03-06 : 78 appartements, dont 26 logements sociaux. Permis accordé le 2024-08-07 à Splm. Adresse du terrain : Rue Paul Eluard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-03-06 : 78 appartements, dont 26 logements sociaux. Permis accordé le 2024-08-07 à Splm. Adresse du terrain : Rue Paul Eluard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Paul Eluard la Valette », 79 logements, règlement de copropriété du 2025-05-19.",
   "commune": "La Valette-du-Var",
   "lieu": "Rue Paul Eluard",
   "lat": 43.13486,
@@ -3153,13 +5320,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 78,
   "nb_appartements": 78,
   "nb_maisons": 0,
-  "nb_sociaux": 26
+  "nb_sociaux": 26,
+  "rnic": "AJ3443587",
+  "nom_residence": "Paul Eluard la Valette",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-chantier-08312321O0086",
@@ -3355,9 +5529,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 11/2026 – 106 appartements – Chemin des Passons",
+  "cible_nom": "Les Ecolines Batiments – 106 appartements – Chemin des Passons",
   "titre": "Livré – 106 appartements à Aubagne",
-  "resume": "Travaux terminés le 2026-11-09 : 106 appartements, dont 106 logements sociaux. Permis accordé le 2021-11-18 à Aubagne Les Passons. Adresse du terrain : Chemin des Passons. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-11-09 : 106 appartements, dont 106 logements sociaux. Permis accordé le 2021-11-18 à Aubagne Les Passons. Adresse du terrain : Chemin des Passons. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Ecolines Batiments », 62 logements, règlement de copropriété du 2023-12-28.",
   "commune": "Aubagne",
   "lieu": "Chemin des Passons",
   "lat": 43.29127,
@@ -3369,13 +5543,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 106,
   "nb_appartements": 106,
   "nb_maisons": 0,
-  "nb_sociaux": 106
+  "nb_sociaux": 106,
+  "rnic": "AJ5977657",
+  "nom_residence": "Les Ecolines Batiments",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-0130052100049",
@@ -3436,9 +5617,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 10/2026 – 41 appartements – Impas des Pivoines",
+  "cible_nom": "Clos Harmony – 41 appartements – Impas des Pivoines",
   "titre": "Livré – 41 appartements à Hyères",
-  "resume": "Travaux terminés le 2026-10-30 : 41 appartements. Permis accordé le 2022-01-27 à Societe Civile Immobiliere Verts Villages. Adresse du terrain : Impas des Pivoines. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-10-30 : 41 appartements. Permis accordé le 2022-01-27 à Societe Civile Immobiliere Verts Villages. Adresse du terrain : Impas des Pivoines. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Clos Harmony », 42 logements, règlement de copropriété du 2023-12-19.",
   "commune": "Hyères",
   "lieu": "Impas des Pivoines",
   "lat": 43.11921,
@@ -3450,22 +5631,29 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 41,
   "nb_appartements": 41,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI4605432",
+  "nom_residence": "Clos Harmony",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08304722H0041",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 10/2026 – 45 appartements – Rue Pepin",
+  "cible_nom": "Le Jardin des Pourpres – 45 appartements – Rue Pepin",
   "titre": "Livré – 45 appartements à La Crau",
-  "resume": "Travaux terminés le 2026-10-15 : 45 appartements, dont 18 logements sociaux. Permis accordé le 2023-03-03 à Le Jardin Des Pourpres. Adresse du terrain : Rue Pepin. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-10-15 : 45 appartements, dont 18 logements sociaux. Permis accordé le 2023-03-03 à Le Jardin Des Pourpres. Adresse du terrain : Rue Pepin. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin des Pourpres », 45 logements, règlement de copropriété du 2024-08-29.",
   "commune": "La Crau",
   "lieu": "Rue Pepin",
   "lat": 43.14864,
@@ -3477,13 +5665,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 45,
   "nb_appartements": 45,
   "nb_maisons": 0,
-  "nb_sociaux": 18
+  "nb_sociaux": 18,
+  "rnic": "AJ8300915",
+  "nom_residence": "Le Jardin des Pourpres",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-permis-0130052600027",
@@ -3955,9 +6150,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 08/2026 – 6 maisons – Impasse des Lilas",
+  "cible_nom": "Le Clos des Oliviers – 6 maisons – Impasse des Lilas",
   "titre": "Livré – 6 maisons à Six-Fours-les-Plages",
-  "resume": "Travaux terminés le 2026-08-05 : 6 maisons. Permis accordé le 2024-03-22 à Moderny. Adresse du terrain : Impasse des Lilas. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-08-05 : 6 maisons. Permis accordé le 2024-03-22 à Moderny. Adresse du terrain : Impasse des Lilas. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Clos des Oliviers », 6 logements, règlement de copropriété du 2025-11-07.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Impasse des Lilas",
   "lat": 43.08962,
@@ -3969,13 +6164,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 6,
   "nb_appartements": 0,
   "nb_maisons": 6,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ5228218",
+  "nom_residence": "Le Clos des Oliviers",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-0831152400059",
@@ -4009,9 +6211,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 07/2026 – 7 maisons – Impasse de la Pertuade",
+  "cible_nom": "Les Lilas – 7 maisons – Impasse de la Pertuade",
   "titre": "Livré – 7 maisons à Six-Fours-les-Plages",
-  "resume": "Travaux terminés le 2026-07-30 : 7 maisons. Permis accordé le 2022-07-04 à La Pertuade. Adresse du terrain : Impasse de la Pertuade. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-07-30 : 7 maisons. Permis accordé le 2022-07-04 à La Pertuade. Adresse du terrain : Impasse de la Pertuade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Lilas », 7 logements, règlement de copropriété du 2024-12-18.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Impasse de la Pertuade",
   "lat": 43.11008,
@@ -4023,13 +6225,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 7,
   "nb_appartements": 0,
   "nb_maisons": 7,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI9872300",
+  "nom_residence": "Les Lilas",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-01308516A0028",
@@ -4065,7 +6274,7 @@
   "cible": "residence",
   "cible_nom": "Campus Gasquet (93 logements étudiants)",
   "titre": "Résidence « Campus Gasquet » livrée – 93 logements",
-  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux). Résidence « Campus Gasquet » pour étudiants et jeunes actifs, inaugurée fin septembre 2026.",
+  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux). Résidence « Campus Gasquet » pour étudiants et jeunes actifs, inaugurée fin septembre 2026. Registre des copropriétés : « Green Lodge », 40 logements, règlement de copropriété du 2023-12-28.",
   "commune": "Toulon",
   "lieu": "Avenue Joseph Gasquet",
   "lat": 43.12205,
@@ -4081,6 +6290,10 @@
    {
     "nom": "Var Actu",
     "url": "https://www.varactu.fr/2-000-logements-etudiants-manqueraient-a-toulon-les-93-nouveaux-studios-deja-pris-dassaut/"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
@@ -4088,16 +6301,18 @@
   "nb_appartements": 93,
   "nb_maisons": 0,
   "nb_sociaux": 0,
-  "maj": "2026-12-21T22:02:27+00:00"
+  "maj": "2026-12-31T21:58:32+00:00",
+  "rnic": "AI5871132",
+  "nom_residence": "Green Lodge"
  },
  {
   "id": "immo-livre-0831302100055",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 07/2026 – 79 appartements – Place General de Gaulle",
+  "cible_nom": "Coeur Village – 79 appartements – Place General de Gaulle",
   "titre": "Livré – 79 appartements à Solliès-Pont",
-  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Coeur Village », 79 logements, règlement de copropriété du 2023-10-06.",
   "commune": "Solliès-Pont",
   "lieu": "Place General de Gaulle",
   "lat": 43.19069,
@@ -4109,13 +6324,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 79,
   "nb_appartements": 79,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI3556024",
+  "nom_residence": "Coeur Village",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08313723C0042",
@@ -4203,9 +6425,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 06/2026 – 9 appartements – Route de la Benoite",
+  "cible_nom": "La Corniche – 9 appartements – Route de la Benoite",
   "titre": "Livré – 9 appartements à Carqueiranne",
-  "resume": "Travaux terminés le 2026-06-08 : 9 appartements. Permis accordé le 2023-02-08 à Fontbrun. Adresse du terrain : Route de la Benoite. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-06-08 : 9 appartements. Permis accordé le 2023-02-08 à Fontbrun. Adresse du terrain : Route de la Benoite. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « La Corniche », 5 logements, règlement de copropriété du 2024-10-17.",
   "commune": "Carqueiranne",
   "lieu": "Route de la Benoite",
   "lat": 43.09863,
@@ -4217,13 +6439,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 9,
   "nb_appartements": 9,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ8470957",
+  "nom_residence": "La Corniche",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-0830572300024",
@@ -4257,9 +6486,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 06/2026 – 40 appartements – Boulevard Picon",
+  "cible_nom": "Jolidon – 40 appartements – Boulevard Picon",
   "titre": "Livré – 40 appartements à Toulon",
-  "resume": "Travaux terminés le 2026-06-05 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-11-07 à Sci Mediterranee. Adresse du terrain : Boulevard Picon. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-06-05 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-11-07 à Sci Mediterranee. Adresse du terrain : Boulevard Picon. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Jolidon », 40 logements, règlement de copropriété du 2024-10-31.",
   "commune": "Toulon",
   "lieu": "Boulevard Picon",
   "lat": 43.13333,
@@ -4271,22 +6500,29 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 40,
   "nb_appartements": 40,
   "nb_maisons": 0,
-  "nb_sociaux": 12
+  "nb_sociaux": 12,
+  "rnic": "AJ7379407",
+  "nom_residence": "Jolidon",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-0830632400001",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 05/2026 – 12 appartements – Boulevard de l'esplanade",
+  "cible_nom": "l'INTEMPORELLE – 12 appartements – Boulevard de l'esplanade",
   "titre": "Livré – 12 appartements à La Garde-Freinet",
-  "resume": "Travaux terminés le 2026-05-29 : 12 appartements. Permis accordé le 2024-03-11 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard de l'esplanade. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-05-29 : 12 appartements. Permis accordé le 2024-03-11 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard de l'esplanade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « l'INTEMPORELLE », 12 logements, règlement de copropriété du 2026-06-26.",
   "commune": "La Garde-Freinet",
   "lieu": "Boulevard de l'esplanade",
   "lat": 43.31604,
@@ -4298,13 +6534,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 12,
   "nb_appartements": 12,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ8545881",
+  "nom_residence": "l'INTEMPORELLE",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08307015H0054",
@@ -4527,9 +6770,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 04/2026 – 5 appartements – Avenu du Huit Mai",
+  "cible_nom": "Terrasses Gambetta – 5 appartements – Avenu du Huit Mai",
   "titre": "Livré – 5 appartements à Hyères",
-  "resume": "Travaux terminés le 2026-04-20 : 5 appartements. Permis accordé le 2021-12-15 à Rigal Immobilier. Adresse du terrain : Avenu du Huit Mai. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-04-20 : 5 appartements. Permis accordé le 2021-12-15 à Rigal Immobilier. Adresse du terrain : Avenu du Huit Mai. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Terrasses Gambetta », 7 logements, règlement de copropriété du 2024-07-12.",
   "commune": "Hyères",
   "lieu": "Avenu du Huit Mai",
   "lat": 43.11558,
@@ -4541,13 +6784,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 5,
   "nb_appartements": 5,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI7571797",
+  "nom_residence": "Terrasses Gambetta",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08301922B0075",
@@ -4608,9 +6858,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 04/2026 – 4 maisons – Chemin du Soleil",
+  "cible_nom": "Villa Maima – 4 maisons – Chemin du Soleil",
   "titre": "Livré – 4 maisons à Sainte-Maxime",
-  "resume": "Travaux terminés le 2026-04-09 : 4 maisons. Permis accordé le 2023-02-21 à Giordanengo Promotion. Adresse du terrain : Chemin du Soleil. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-04-09 : 4 maisons. Permis accordé le 2023-02-21 à Giordanengo Promotion. Adresse du terrain : Chemin du Soleil. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Villa Maima », 4 logements, règlement de copropriété du 2023-12-08.",
   "commune": "Sainte-Maxime",
   "lieu": "Chemin du Soleil",
   "lat": 43.3063,
@@ -4622,22 +6872,29 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 4,
   "nb_appartements": 0,
   "nb_maisons": 4,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ8330615",
+  "nom_residence": "Villa Maima",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08312621C0143",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 04/2026 – 95 appartements – Boulevard Jean Rostand",
+  "cible_nom": "Latitude 83 – 95 appartements – Boulevard Jean Rostand",
   "titre": "Livré – 95 appartements à La Seyne-sur-Mer",
-  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Latitude 83 », 96 logements, règlement de copropriété du 2023-11-30.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Boulevard Jean Rostand",
   "lat": 43.10965,
@@ -4649,22 +6906,29 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 95,
   "nb_appartements": 95,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AI4905402",
+  "nom_residence": "Latitude 83",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-01302823B0074",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 03/2026 – 14 appartements – Chemin du Puits de Brunet",
+  "cible_nom": "Les Arcades Cote Sud – 14 appartements – Chemin du Puits de Brunet",
   "titre": "Livré – 14 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14.",
   "commune": "La Ciotat",
   "lieu": "Chemin du Puits de Brunet",
   "lat": 43.18642,
@@ -4676,13 +6940,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 14,
   "nb_appartements": 14,
   "nb_maisons": 0,
-  "nb_sociaux": 8
+  "nb_sociaux": 8,
+  "rnic": "AJ6906028",
+  "nom_residence": "Les Arcades Cote Sud",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08302321O0179",
@@ -4799,7 +7070,7 @@
   "cible": "residence",
   "cible_nom": "Livré 02/2026 – 30 appartements – Boulevard de Marseille",
   "titre": "Livré – 30 appartements à Bandol",
-  "resume": "Travaux terminés le 2026-02-17 : 30 appartements, dont 15 logements sociaux. Permis accordé le 2020-03-11 à Sccv Le 115. Adresse du terrain : Boulevard de Marseille. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-02-17 : 30 appartements, dont 15 logements sociaux. Permis accordé le 2020-03-11 à Sccv Le 115. Adresse du terrain : Boulevard de Marseille. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « copropriété neuve », 30 logements, règlement de copropriété du 2024-01-22.",
   "commune": "Bandol",
   "lieu": "Boulevard de Marseille",
   "lat": 43.14203,
@@ -4811,22 +7082,28 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 30,
   "nb_appartements": 30,
   "nb_maisons": 0,
-  "nb_sociaux": 15
+  "nb_sociaux": 15,
+  "rnic": "AJ6820963",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08312614C0053",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 02/2026 – 352 logements – Corniche Philippe Giovanni",
+  "cible_nom": "La Presqu'Ile Bat. E – 352 logements – Corniche Philippe Giovanni",
   "titre": "Livré – 352 logements à La Seyne-sur-Mer",
-  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Corniche Philippe Giovanni",
   "lat": 43.10233,
@@ -4838,22 +7115,29 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 352,
   "nb_appartements": 344,
   "nb_maisons": 8,
-  "nb_sociaux": 87
+  "nb_sociaux": 87,
+  "rnic": "AJ6544001",
+  "nom_residence": "La Presqu'Ile Bat. E",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-0831292300091",
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 02/2026 – 5 logements – Avenue du Brusc",
+  "cible_nom": "Residence Nisa – 5 logements – Avenue du Brusc",
   "titre": "Livré – 5 logements à Six-Fours-les-Plages",
-  "resume": "Travaux terminés le 2026-02-05 : 4 appartements et 1 maison. Permis accordé le 2023-11-30. Adresse du terrain : Avenue du Brusc. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-02-05 : 4 appartements et 1 maison. Permis accordé le 2023-11-30. Adresse du terrain : Avenue du Brusc. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Residence Nisa », 8 logements, règlement de copropriété du 2025-11-20.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Avenue du Brusc",
   "lat": 43.09332,
@@ -4865,13 +7149,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 5,
   "nb_appartements": 4,
   "nb_maisons": 1,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ5649140",
+  "nom_residence": "Residence Nisa",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08312624P0647",
@@ -4905,9 +7196,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 01/2026 – 36 appartements – Avenue Boiteux",
+  "cible_nom": "Le Jardin d'Augusta – 36 appartements – Avenue Boiteux",
   "titre": "Livré – 36 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin d'Augusta », 36 logements, règlement de copropriété du 2023-12-15.",
   "commune": "La Ciotat",
   "lieu": "Avenue Boiteux",
   "lat": 43.20379,
@@ -4919,13 +7210,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 36,
   "nb_appartements": 36,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ4209847",
+  "nom_residence": "Le Jardin d'Augusta",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-0831292100085",
@@ -4959,9 +7257,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Livré 01/2026 – 32 appartements – Avenue du Souvenir Francai",
+  "cible_nom": "Rambla Liberte – 32 appartements – Avenue du Souvenir Francai",
   "titre": "Livré – 32 appartements à Brignoles",
-  "resume": "Travaux terminés le 2026-01-20 : 32 appartements. Permis accordé le 2021-11-17 à Sccv Rambla Liberte 3. Adresse du terrain : Avenue du Souvenir Francai. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-01-20 : 32 appartements. Permis accordé le 2021-11-17 à Sccv Rambla Liberte 3. Adresse du terrain : Avenue du Souvenir Francai. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Rambla Liberte », 64 logements, règlement de copropriété du 2023-12-22.",
   "commune": "Brignoles",
   "lieu": "Avenue du Souvenir Francai",
   "lat": 43.40332,
@@ -4973,13 +7271,20 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 32,
   "nb_appartements": 32,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "rnic": "AJ5536933",
+  "nom_residence": "Rambla Liberte",
+  "maj": "2026-12-31T21:58:32+00:00"
  },
  {
   "id": "immo-livre-08301920B0096",
@@ -5711,7 +8016,7 @@
   "cible": "residence",
   "cible_nom": "Les Terrasses du Fort",
   "titre": "Résidence « Les Terrasses du Fort »",
-  "resume": "Appartements T3 à T5 (dès ~290 000 €), promoteur Les Nouveaux Constructeurs, avenue Laënnec ; livraison annoncée entre septembre et 4e trimestre 2026 selon les sources.",
+  "resume": "Appartements T3 à T5 (dès ~290 000 €), promoteur Les Nouveaux Constructeurs, avenue Laënnec ; livraison annoncée entre septembre et 4e trimestre 2026 selon les sources. Registre des copropriétés : « Les terrasses du Fort », 49 logements, règlement de copropriété du 2024-05-22.",
   "commune": "Six-Fours-les-Plages",
   "lat": 43.08882,
   "lng": 5.828421,
@@ -5726,11 +8031,17 @@
    {
     "nom": "Plan Immobilier – Les Terrasses du Fort",
     "url": "https://www.plan-immobilier.fr/immobilier-neuf/six-fours-les-plages-83140/les-terrasses-du-fort-2/1023255"
+   },
+   {
+    "nom": "Registre national d'immatriculation des copropriétés (Anah)",
+    "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
    }
   ],
   "fiabilite": "probable",
   "lieu": "Avenue Laënnec",
-  "maj": "2026-12-22"
+  "maj": "2026-12-31T21:58:32+00:00",
+  "rnic": "AJ8216525",
+  "nom_residence": "Les terrasses du Fort"
  },
  {
   "id": "immo-sollies-pont-coeur-village",
