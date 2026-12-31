@@ -1,5 +1,36 @@
 [
  {
+  "agent": "securite",
+  "date": "2026-12-31T06:05:59+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "France 3 Toulon",
+   "France 3 Hyères",
+   "France 3 La Seyne",
+   "France 3 La Garde",
+   "France 3 Six-Fours",
+   "France 3 Brignoles",
+   "France 3 Saint-Tropez",
+   "France 3 Sainte-Maxime",
+   "France 3 La Ciotat",
+   "France 3 Aubagne",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [
+   "Var-Matin"
+  ],
+  "note": "Rien de nouveau : 9 articles du flux sans incident logement/commerce récent ; recherches Toulon, La Seyne, Hyères sans fait des 7 derniers jours."
+ },
+ {
   "agent": "immobilier",
   "date": "2026-12-31T05:10:06+01:00",
   "nouveaux": 11,
