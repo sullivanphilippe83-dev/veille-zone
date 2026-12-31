@@ -147,6 +147,10 @@ nav svg{width:25px;height:25px}
 .pin .b svg{width:18px;height:18px}
 .pin .l{margin-top:3px;font-size:12px;font-weight:700;color:var(--ink);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 3px var(--bg);white-space:nowrap;max-width:160px;overflow:hidden;text-overflow:ellipsis}
 .pin.sel .b{transform:scale(1.2)}
+.perio{display:inline-flex;align-items:center;gap:8px;margin:8px 0 2px;padding:6px 12px;border-radius:999px;font-weight:700;font-size:14px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink)}
+.perio i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.legp{display:flex;flex-wrap:wrap;gap:6px 14px;padding:4px 2px 2px;font-size:13px;color:var(--ink2,#8e8e93)}
+.legp span{display:inline-flex;align-items:center;gap:6px}.legp i{width:12px;height:12px;border-radius:50%;display:inline-block}
 .me{width:18px;height:18px;border-radius:50%;background:#0a84ff;border:3px solid #fff;box-shadow:0 0 0 7px rgba(10,132,255,.22),0 2px 6px rgba(0,0,0,.3)}
 .maplibregl-ctrl-attrib{font-size:10px}
 .maplibregl-ctrl-bottom-right{bottom:var(--attr,0px)}
@@ -308,6 +312,17 @@ const cibleTxt=e=>{const c=CIBLES[e.cible];if(!c)return e.lieu||e.commune;return
 const quand=x=>{x=String(x||'');if(!x)return NaN;return new Date(x.length===10?x+'T12:00:00':x).getTime()};
 const duJour=e=>{const t=quand(e.date_detection||e.date_evenement);return !isNaN(t)&&Date.now()-t<24*3600e3&&t-Date.now()<3600e3};
 const tInfo=t=>TYPES[t]||[t,'#ccc','securite'];
+// Couleur selon l'ancienneté (ou l'échéance) de la date : moins de 3 mois rouge, 6 orange, 9 jaune, 12 gris
+const PERIODES=[[3,'#ff3b30','moins de 3 mois'],[6,'#ff9500','3 à 6 mois'],[9,'#ffcc00','6 à 9 mois'],[12,'#8e8e93','9 à 12 mois']];
+const PLUS12='#2c2c2e';
+function periode(e){
+  const d=e&&e.date_evenement;if(!d)return null;const x=new Date(d.slice(0,10)+'T12:00:00');if(isNaN(x))return null;
+  const j=(x-Date.now())/864e5,m=Math.abs(j)/30.44,p=PERIODES.find(p=>m<p[0]);
+  const n=Math.max(1,Math.round(m)),q=m<1?(Math.round(Math.abs(j))+' jour'+(Math.round(Math.abs(j))>1?'s':'')):(n+' mois');
+  const verbe={livraison:'Livrée',construction:'Chantier ouvert',permis:'Permis accordé','mise-en-vente':'Mise en vente',lotissement:'Lotissement signalé',residence:'Signalée','programme-neuf':j>0?'Livraison prévue':'Livraison prévue'}[e.type]||'Date';
+  return {col:p?p[1]:PLUS12,txt:verbe+(j>0?' dans '+q:' il y a '+q),futur:j>0};
+}
+const colEv=e=>{const t=tInfo(e.type);if(t[2]!=='immobilier')return t[1];const p=periode(e);return p?p.col:PLUS12};
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
 
 // Navigation par onglets
@@ -530,7 +545,7 @@ function renderSheet(){
   else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
   else{body.innerHTML=aleHTML();lierAle()}
 }
-const ligneEv=e=>{const [nom,col]=tInfo(e.type);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),2.2)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
+const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),2.2)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
 const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
 
 function cbilHTML(){
@@ -590,8 +605,10 @@ function resHTML(){
   const n=t=>IM.filter(e=>e.type===t).length,V=IM.filter(e=>immoVis(e.type));
   return sub+veilleHTML('immobilier')
     +'<div class="pills"><button class="pill" data-ia="tout">Tout afficher</button><button class="pill" data-ia="rien">Tout masquer</button></div>'
+    +'<div class="sec-t">Couleur des points : date de l’info</div><div class="legp">'+PERIODES.map(p=>'<span><i style="background:'+p[1]+'"></i>'+p[2]+'</span>').join('')+'<span><i style="background:'+PLUS12+'"></i>plus d’un an</span></div>'
+    +'<p class="note">Résidence livrée : date de livraison. En construction : ouverture du chantier. Programme neuf : livraison prévue. Permis : date d’accord.</p>'
     +'<div class="sec-t">'+V.length+' sur '+IM.length+' affiché'+(V.length>1?'s':'')+' sur la carte</div><div class="group">'
-    +TYPES_IMMO().map(t=>{const [nom,col]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:'+col+'">'+svgG(glyphEv({type:t}),2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
+    +TYPES_IMMO().map(t=>{const [nom]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:#636366">'+svgG(glyphEv({type:t}),2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
     +(V.length?'<div class="sec-t">Programmes affichés</div><div class="group">'+V.map(ligneEv).join('')+'</div>':'')
     +'<p class="note">'+COM.length+' communes, point rouge sur la mairie. Les points cerclés de jaune sont vos ajouts. Astuce : un appui long sur la carte ajoute un lieu à cet endroit.</p>';
 }
@@ -698,8 +715,9 @@ function ficheHTML(){
       +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
       +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>'+(p.s?'Source : répertoire officiel des entreprises (SIRENE)'+(p.cr?' · créé le '+esc(new Date(p.cr+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})):''):'Source : OpenStreetMap')+'</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
   }
-  const e=fiche.e,[nom,col]=tInfo(e.type),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi';
+  const e=fiche.e,[nom]=tInfo(e.type),col=colEv(e),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi',per=immo&&periode(e);
   return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
+    +(per?'<div class="perio" style="--c:'+per.col+'"><i></i>'+esc(per.txt)+'</div>':'')
     +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+(immo?'<button data-modif>'+svgG('crayon')+'Modifier</button>':'')+'</div>'
     +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':immo?glyphEv(e):'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
     +(immo?compoHTML(e):'')
@@ -775,7 +793,7 @@ function majMarqueurs(){
   });
 }
 function marqueur(e,lbl){
-  const [,col]=tInfo(e.type),d=document.createElement('div');
+  const col=colEv(e),d=document.createElement('div');
   d.className='pin'+(e.agent==='moi'?' moi':'');d.innerHTML='<div class="b" style="background:'+col+'">'+svgG(glyphEv(e),2.4)+'</div>'+(lbl?'<div class="l">'+esc(cibleTxt(e))+'</div>':'');
   d.onclick=ev=>{ev.stopPropagation();ouvrirEv(e)};
   return new maplibregl.Marker({element:d,anchor:'top',offset:[0,-17]}).setLngLat([e.lng,e.lat]);

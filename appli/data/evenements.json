@@ -1,5 +1,3329 @@
 [
  {
+  "id": "immo-chantier-08313725C0107",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 22 appartements – Avenue Aristide Briand",
+  "titre": "En construction – 22 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-11-26 : 22 appartements, dont 10 logements sociaux. Permis accordé le 2026-03-09 à Latitude 43. Adresse du terrain : Avenue Aristide Briand. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue Aristide Briand",
+  "lat": 43.1204,
+  "lng": 5.9325,
+  "precision": "commune",
+  "date_evenement": "2026-11-26",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 22,
+  "nb_appartements": 22,
+  "nb_maisons": 0,
+  "nb_sociaux": 10
+ },
+ {
+  "id": "immo-chantier-08301924B0054",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 42 logements – Chemin du Content",
+  "titre": "En construction – 42 logements à Bormes-les-Mimosas",
+  "resume": "Chantier ouvert le 2026-11-19 : 40 appartements et 2 maisons. Permis accordé le 2025-04-28 à Le Parc Du Content. Adresse du terrain : Chemin du Content. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Chemin du Content",
+  "lat": 43.1383,
+  "lng": 6.33216,
+  "precision": "rue",
+  "date_evenement": "2026-11-19",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 42,
+  "nb_appartements": 40,
+  "nb_maisons": 2,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830622410029",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 10 maisons – Rue Marcel Pagnol",
+  "titre": "En construction – 10 maisons à La Garde",
+  "resume": "Chantier ouvert le 2026-11-18 : 10 maisons. Permis accordé le 2024-08-28 à Font De Garach. Adresse du terrain : Rue Marcel Pagnol. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Garde",
+  "lieu": "Rue Marcel Pagnol",
+  "lat": 43.12087,
+  "lng": 5.99135,
+  "precision": "rue",
+  "date_evenement": "2026-11-18",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "nb_appartements": 0,
+  "nb_maisons": 10,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831432500023",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 8 logements – Rue de la Paix",
+  "titre": "En construction – 8 logements à Le Val",
+  "resume": "Chantier ouvert le 2026-11-17 : 7 appartements et 1 maison, dont 8 logements sociaux. Permis accordé le 2026-02-26. Adresse du terrain : Rue de la Paix. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Le Val",
+  "lieu": "Rue de la Paix",
+  "lat": 43.43984,
+  "lng": 6.07434,
+  "precision": "adresse",
+  "date_evenement": "2026-11-17",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "nb_appartements": 7,
+  "nb_maisons": 1,
+  "nb_sociaux": 8
+ },
+ {
+  "id": "immo-chantier-01302821B0074",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 28 appartements – Chemin de Roumagoua",
+  "titre": "En construction – 28 appartements à La Ciotat",
+  "resume": "Chantier ouvert le 2026-11-16 : 28 appartements, dont 7 logements sociaux. Permis accordé le 2021-10-15 à 154 Roumagoua. Adresse du terrain : Chemin de Roumagoua. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Ciotat",
+  "lieu": "Chemin de Roumagoua",
+  "lat": 43.19584,
+  "lng": 5.61056,
+  "precision": "adresse",
+  "date_evenement": "2026-11-16",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 28,
+  "nb_appartements": 28,
+  "nb_maisons": 0,
+  "nb_sociaux": 7
+ },
+ {
+  "id": "immo-chantier-0830342500020",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 10 appartements – Rue Pierre Victor Peyron",
+  "titre": "En construction – 10 appartements à Carqueiranne",
+  "resume": "Chantier ouvert le 2026-11-12 : 10 appartements. Permis accordé le 2025-05-07 à Initia Promotion. Adresse du terrain : Rue Pierre Victor Peyron. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Carqueiranne",
+  "lieu": "Rue Pierre Victor Peyron",
+  "lat": 43.09502,
+  "lng": 6.07545,
+  "precision": "adresse",
+  "date_evenement": "2026-11-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "nb_appartements": 10,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08311223O0047",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 53 appartements – Chemin du Sauvet",
+  "titre": "En construction – 53 appartements à Saint-Cyr-sur-Mer",
+  "resume": "Chantier ouvert le 2026-11-09 : 53 appartements. Permis accordé le 2024-01-26 à Foci. Adresse du terrain : Chemin du Sauvet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Cyr-sur-Mer",
+  "lieu": "Chemin du Sauvet",
+  "lat": 43.18577,
+  "lng": 5.71571,
+  "precision": "adresse",
+  "date_evenement": "2026-11-09",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 53,
+  "nb_appartements": 53,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831292300038",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2026 – 96 logements – Rue des Anciens Combattant",
+  "titre": "En construction – 96 logements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue des Anciens Combattant",
+  "lat": 43.08967,
+  "lng": 5.83528,
+  "precision": "rue",
+  "date_evenement": "2026-11-02",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 96,
+  "nb_appartements": 91,
+  "nb_maisons": 5,
+  "nb_sociaux": 32
+ },
+ {
+  "id": "immo-chantier-0831262500056",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 25 appartements – Avenue Jean-baptiste Ivaldi (rd 18)",
+  "titre": "En construction – 25 appartements à La Seyne-sur-Mer",
+  "resume": "Chantier ouvert le 2026-10-28 : 25 appartements, dont 25 logements sociaux. Permis accordé le 2026-02-05 à Erilia. Adresse du terrain : Avenue Jean-baptiste Ivaldi (rd 18). Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Jean-baptiste Ivaldi (rd 18)",
+  "lat": 43.09195,
+  "lng": 5.88072,
+  "precision": "rue",
+  "date_evenement": "2026-10-28",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "nb_appartements": 25,
+  "nb_maisons": 0,
+  "nb_sociaux": 25
+ },
+ {
+  "id": "immo-chantier-0130852600010",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 5 appartements – Avenue Lt Andreis Bathelemy",
+  "titre": "En construction – 5 appartements à Roquefort-la-Bédoule",
+  "resume": "Chantier ouvert le 2026-10-19 : 5 appartements. Permis accordé le 2026-06-08 à Duza 2. Adresse du terrain : Avenue Lt Andreis Bathelemy. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Roquefort-la-Bédoule",
+  "lieu": "Avenue Lt Andreis Bathelemy",
+  "lat": 43.24702,
+  "lng": 5.58831,
+  "precision": "adresse",
+  "date_evenement": "2026-10-19",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-01302821B0109",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 3 maisons – Avenue du Peymian",
+  "titre": "En construction – 3 maisons à La Ciotat",
+  "resume": "Chantier ouvert le 2026-10-12 : 3 maisons. Permis accordé le 2021-11-03 à Plum. Adresse du terrain : Avenue du Peymian. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue du Peymian",
+  "lat": 43.19349,
+  "lng": 5.62312,
+  "precision": "adresse",
+  "date_evenement": "2026-10-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831202600001",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 10 appartements – Avenue du 8 Mai 1945",
+  "titre": "En construction – 10 appartements à Saint-Zacharie",
+  "resume": "Chantier ouvert le 2026-10-12 : 10 appartements, dont 10 logements sociaux. Permis accordé le 2026-04-09 à France Immo. Adresse du terrain : Avenue du 8 Mai 1945. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Zacharie",
+  "lieu": "Avenue du 8 Mai 1945",
+  "lat": 43.38508,
+  "lng": 5.70497,
+  "precision": "rue",
+  "date_evenement": "2026-10-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "nb_appartements": 10,
+  "nb_maisons": 0,
+  "nb_sociaux": 10
+ },
+ {
+  "id": "immo-chantier-0830532500004",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 87 logements – Route d'evenos",
+  "titre": "En construction – 87 logements à Évenos",
+  "resume": "Chantier ouvert le 2026-10-07 : 85 appartements et 2 maisons, dont 13 logements sociaux. Permis accordé le 2025-10-16 à Splm. Adresse du terrain : Route d'evenos. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Évenos",
+  "lieu": "Route d'evenos",
+  "lat": 43.17239,
+  "lng": 5.83195,
+  "precision": "adresse",
+  "date_evenement": "2026-10-07",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 87,
+  "nb_appartements": 85,
+  "nb_maisons": 2,
+  "nb_sociaux": 13
+ },
+ {
+  "id": "immo-chantier-08313721C0074",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 8 appartements – Avenue de la Resistance",
+  "titre": "En construction – 8 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-10-02 : 8 appartements. Permis accordé le 2021-10-11 à Cms Construction (Conseil Methode Services Et Construction). Adresse du terrain : Avenue de la Resistance. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue de la Resistance",
+  "lat": 43.11054,
+  "lng": 5.97243,
+  "precision": "adresse",
+  "date_evenement": "2026-10-02",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "nb_appartements": 8,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08314824K0046",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2026 – 4 maisons – Boulevard des Vallons",
+  "titre": "En construction – 4 maisons à Vidauban",
+  "resume": "Chantier ouvert le 2026-10-01 : 4 maisons. Permis accordé le 2024-11-07. Adresse du terrain : Boulevard des Vallons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Vidauban",
+  "lieu": "Boulevard des Vallons",
+  "lat": 43.42536,
+  "lng": 6.4474,
+  "precision": "adresse",
+  "date_evenement": "2026-10-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830352500020",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2026 – 34 appartements – Route des Garrigues",
+  "titre": "En construction – 34 appartements à Le Castellet",
+  "resume": "Chantier ouvert le 2026-09-28 : 34 appartements, dont 19 logements sociaux. Permis accordé le 2025-10-20 à Societe Francaise Des Habitations Economiques - Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Route des Garrigues. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Le Castellet",
+  "lieu": "Route des Garrigues",
+  "lat": 43.25696,
+  "lng": 5.75055,
+  "precision": "adresse",
+  "date_evenement": "2026-09-28",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 34,
+  "nb_appartements": 34,
+  "nb_maisons": 0,
+  "nb_sociaux": 19
+ },
+ {
+  "id": "immo-chantier-08301922B0064",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2026 – 18 appartements – Chemin du Pont",
+  "titre": "En construction – 18 appartements à Bormes-les-Mimosas",
+  "resume": "Chantier ouvert le 2026-09-16 : 18 appartements. Permis accordé le 2022-11-22 à Grand Delta Habitat. Adresse du terrain : Chemin du Pont. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Chemin du Pont",
+  "lat": 43.14063,
+  "lng": 6.3433,
+  "precision": "rue",
+  "date_evenement": "2026-09-16",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 18,
+  "nb_appartements": 18,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831232500003",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2026 – 3 appartements – Rue Lauzet Aine",
+  "titre": "En construction – 3 appartements à Sanary-sur-Mer",
+  "resume": "Chantier ouvert le 2026-09-16 : 3 appartements. Permis accordé le 2025-07-15 à Sanary Signature. Adresse du terrain : Rue Lauzet Aine. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Rue Lauzet Aine",
+  "lat": 43.11716,
+  "lng": 5.79999,
+  "precision": "adresse",
+  "date_evenement": "2026-09-16",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 3,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0130052600023",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2026 – 4 appartements – Rue Jean-jacques Rousseau",
+  "titre": "En construction – 4 appartements à Aubagne",
+  "resume": "Chantier ouvert le 2026-09-09 : 4 appartements. Permis accordé le 2026-07-03 à Sauvegarde 13. Adresse du terrain : Rue Jean-jacques Rousseau. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Aubagne",
+  "lieu": "Rue Jean-jacques Rousseau",
+  "lat": 43.29247,
+  "lng": 5.57099,
+  "precision": "adresse",
+  "date_evenement": "2026-09-09",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831432500024",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2026 – 35 appartements – Boulevard Daniel Toscan",
+  "titre": "En construction – 35 appartements à Le Val",
+  "resume": "Chantier ouvert le 2026-09-07 : 35 appartements, dont 35 logements sociaux. Permis accordé le 2026-03-10. Adresse du terrain : Boulevard Daniel Toscan. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Le Val",
+  "lieu": "Boulevard Daniel Toscan",
+  "lat": 43.43931,
+  "lng": 6.07149,
+  "precision": "rue",
+  "date_evenement": "2026-09-07",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 35,
+  "nb_appartements": 35,
+  "nb_maisons": 0,
+  "nb_sociaux": 35
+ },
+ {
+  "id": "immo-chantier-08311223O0056",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2026 – 119 appartements – Chemin des Bastidons",
+  "titre": "En construction – 119 appartements à Saint-Cyr-sur-Mer",
+  "resume": "Chantier ouvert le 2026-09-01 : 119 appartements. Permis accordé le 2024-02-02 à Terres D'Azur. Adresse du terrain : Chemin des Bastidons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Cyr-sur-Mer",
+  "lieu": "Chemin des Bastidons",
+  "lat": 43.18693,
+  "lng": 5.70952,
+  "precision": "rue",
+  "date_evenement": "2026-09-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 119,
+  "nb_appartements": 119,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08310023T0018",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 08/2026 – 4 maisons – Mas de Brun",
+  "titre": "En construction – 4 maisons à Puget-Ville",
+  "resume": "Chantier ouvert le 2026-08-11 : 4 maisons. Permis accordé le 2024-01-18. Adresse du terrain : Mas de Brun. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Puget-Ville",
+  "lieu": "Mas de Brun",
+  "lat": 43.28398,
+  "lng": 6.13542,
+  "precision": "rue",
+  "date_evenement": "2026-08-11",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-01302825B0059",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 08/2026 – 6 appartements – Rue Marechal Joffre",
+  "titre": "En construction – 6 appartements à La Ciotat",
+  "resume": "Chantier ouvert le 2026-08-04 : 6 appartements. Permis accordé le 2025-11-25 à Nathimmo. Adresse du terrain : Rue Marechal Joffre. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Ciotat",
+  "lieu": "Rue Marechal Joffre",
+  "lat": 43.17561,
+  "lng": 5.60644,
+  "precision": "adresse",
+  "date_evenement": "2026-08-04",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 6,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-01302825B0038",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 22 appartements – Avenue du Baguier",
+  "titre": "En construction – 22 appartements à La Ciotat",
+  "resume": "Chantier ouvert le 2026-07-30 : 22 appartements, dont 10 logements sociaux. Permis accordé le 2025-09-11 à Cepages Paca. Adresse du terrain : Avenue du Baguier. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue du Baguier",
+  "lat": 43.1944,
+  "lng": 5.64623,
+  "precision": "adresse",
+  "date_evenement": "2026-07-30",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 22,
+  "nb_appartements": 22,
+  "nb_maisons": 0,
+  "nb_sociaux": 10
+ },
+ {
+  "id": "immo-chantier-08313724C0119",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 48 appartements – Rue Bonfante",
+  "titre": "En construction – 48 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-07-23 : 48 appartements. Permis accordé le 2025-06-10 à Urbat Grand Sud. Adresse du terrain : Rue Bonfante. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue Bonfante",
+  "lat": 43.14054,
+  "lng": 5.88935,
+  "precision": "adresse",
+  "date_evenement": "2026-07-23",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 48,
+  "nb_appartements": 48,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0130052300074",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 59 logements – Le Grand Canedel",
+  "titre": "En construction – 59 logements à Aubagne",
+  "resume": "Chantier ouvert le 2026-07-20 : 51 appartements et 8 maisons. Permis accordé le 2023-12-27 à Groupe A&A - Novelis. Adresse du terrain : Le Grand Canedel. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Aubagne",
+  "lieu": "Le Grand Canedel",
+  "lat": 43.2872,
+  "lng": 5.56081,
+  "precision": "rue",
+  "date_evenement": "2026-07-20",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 59,
+  "nb_appartements": 51,
+  "nb_maisons": 8,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831152500031",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 107 appartements – Route de Charlie",
+  "titre": "En construction – 107 appartements à Sainte-Maxime",
+  "resume": "Chantier ouvert le 2026-07-17 : 107 appartements, dont 30 logements sociaux. Permis accordé le 2025-09-11 à Sainte Maxime Les Moulins. Adresse du terrain : Route de Charlie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Route de Charlie",
+  "lat": 43.32828,
+  "lng": 6.60777,
+  "precision": "rue",
+  "date_evenement": "2026-07-17",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 107,
+  "nb_appartements": 107,
+  "nb_maisons": 0,
+  "nb_sociaux": 30
+ },
+ {
+  "id": "immo-chantier-08312623C0054",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 28 appartements – Avenue Pierre Mendes Franc",
+  "titre": "En construction – 28 appartements à La Seyne-sur-Mer",
+  "resume": "Chantier ouvert le 2026-07-15 : 28 appartements, dont 7 logements sociaux. Permis accordé le 2025-08-05 à Aic Mfrance. Adresse du terrain : Avenue Pierre Mendes Franc. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Pierre Mendes Franc",
+  "lat": 43.11092,
+  "lng": 5.87467,
+  "precision": "adresse",
+  "date_evenement": "2026-07-15",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 28,
+  "nb_appartements": 28,
+  "nb_maisons": 0,
+  "nb_sociaux": 7
+ },
+ {
+  "id": "immo-chantier-08313724C0021",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 32 appartements – Impasse Mathieu",
+  "titre": "En construction – 32 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-07-13 : 32 appartements, dont 10 logements sociaux. Permis accordé le 2024-06-24 à Snc Ip1R. Adresse du terrain : Impasse Mathieu. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Impasse Mathieu",
+  "lat": 43.12922,
+  "lng": 5.90348,
+  "precision": "rue",
+  "date_evenement": "2026-07-13",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "nb_appartements": 32,
+  "nb_maisons": 0,
+  "nb_sociaux": 10
+ },
+ {
+  "id": "immo-chantier-08305424O0015",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 57 appartements – Impasse du Vivaldi",
+  "titre": "En construction – 57 appartements à La Farlède",
+  "resume": "Chantier ouvert le 2026-07-06 : 57 appartements, dont 29 logements sociaux. Permis accordé le 2025-01-27 à Sci Mediterranee. Adresse du terrain : Impasse du Vivaldi. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Farlède",
+  "lieu": "Impasse du Vivaldi",
+  "lat": 43.16566,
+  "lng": 6.04452,
+  "precision": "rue",
+  "date_evenement": "2026-07-06",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 57,
+  "nb_appartements": 57,
+  "nb_maisons": 0,
+  "nb_sociaux": 29
+ },
+ {
+  "id": "immo-chantier-0830692500108",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 57 appartements – Avenue Jean Moulin",
+  "titre": "En construction – 57 appartements à Hyères",
+  "resume": "Chantier ouvert le 2026-07-01 : 57 appartements, dont 18 logements sociaux. Permis accordé le 2025-10-21 à Sci Mediterranee. Adresse du terrain : Avenue Jean Moulin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Hyères",
+  "lieu": "Avenue Jean Moulin",
+  "lat": 43.1121,
+  "lng": 6.13032,
+  "precision": "rue",
+  "date_evenement": "2026-07-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 57,
+  "nb_appartements": 57,
+  "nb_maisons": 0,
+  "nb_sociaux": 18
+ },
+ {
+  "id": "immo-chantier-0831292300093",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 8 appartements – Rue Severin Saurin",
+  "titre": "En construction – 8 appartements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2026-07-01 : 8 appartements, dont 8 logements sociaux. Permis accordé le 2023-11-17. Adresse du terrain : Rue Severin Saurin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue Severin Saurin",
+  "lat": 43.0908,
+  "lng": 5.83801,
+  "precision": "adresse",
+  "date_evenement": "2026-07-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "nb_appartements": 8,
+  "nb_maisons": 0,
+  "nb_sociaux": 8
+ },
+ {
+  "id": "immo-chantier-08313725P1026",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2026 – 71 appartements – Place Daãâãâarmes",
+  "titre": "En construction – 71 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-07-01 : 71 appartements, dont 71 logements sociaux. Permis accordé le 2026-02-24 à Cdc Habitat Social Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Place Daãâãâarmes. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Place Daãâãâarmes",
+  "lat": 43.12382,
+  "lng": 5.92971,
+  "precision": "adresse",
+  "date_evenement": "2026-07-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 71,
+  "nb_appartements": 71,
+  "nb_maisons": 0,
+  "nb_sociaux": 71
+ },
+ {
+  "id": "immo-chantier-08302324O0111",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 43 appartements – Rue Lice de Signon",
+  "titre": "En construction – 43 appartements à Brignoles",
+  "resume": "Chantier ouvert le 2026-06-29 : 43 appartements. Permis accordé le 2025-06-04 à Marignan Provence. Adresse du terrain : Rue Lice de Signon. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Rue Lice de Signon",
+  "lat": 43.40773,
+  "lng": 6.062,
+  "precision": "rue",
+  "date_evenement": "2026-06-29",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 43,
+  "nb_appartements": 43,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08307121O0042",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 55 appartements – Rue de Verdun",
+  "titre": "En construction – 55 appartements à La Londe-les-Maures",
+  "resume": "Chantier ouvert le 2026-06-23 : 55 appartements, dont 11 logements sociaux. Permis accordé le 2022-05-16 à Cite Des Arenas Vitrolles. Adresse du terrain : Rue de Verdun. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Londe-les-Maures",
+  "lieu": "Rue de Verdun",
+  "lat": 43.13664,
+  "lng": 6.23699,
+  "precision": "adresse",
+  "date_evenement": "2026-06-23",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 55,
+  "nb_appartements": 55,
+  "nb_maisons": 0,
+  "nb_sociaux": 11
+ },
+ {
+  "id": "immo-chantier-08313725C0039",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 90 appartements – Avenue Gasquet",
+  "titre": "En construction – 90 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-06-22 : 90 appartements. Permis accordé le 2025-08-06 à Vinci Immobilier Mediterranee. Adresse du terrain : Avenue Gasquet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue Gasquet",
+  "lat": 43.11979,
+  "lng": 5.97731,
+  "precision": "adresse",
+  "date_evenement": "2026-06-22",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 90,
+  "nb_appartements": 90,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0130052400103",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 41 appartements – Avenue de Verdun",
+  "titre": "En construction – 41 appartements à Aubagne",
+  "resume": "Chantier ouvert le 2026-06-18 : 41 appartements, dont 12 logements sociaux. Permis accordé le 2025-03-07 à A.I.C. Provence. Adresse du terrain : Avenue de Verdun. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Aubagne",
+  "lieu": "Avenue de Verdun",
+  "lat": 43.28769,
+  "lng": 5.57954,
+  "precision": "adresse",
+  "date_evenement": "2026-06-18",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 41,
+  "nb_appartements": 41,
+  "nb_maisons": 0,
+  "nb_sociaux": 12
+ },
+ {
+  "id": "immo-chantier-0830682500020",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 33 appartements – Rd 244",
+  "titre": "En construction – 33 appartements à Grimaud",
+  "resume": "Chantier ouvert le 2026-06-16 : 33 appartements, dont 33 logements sociaux. Permis accordé le 2025-07-29 à 3F Residences. Adresse du terrain : Rd 244. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Grimaud",
+  "lieu": "Rd 244",
+  "lat": 43.28228,
+  "lng": 6.54503,
+  "precision": "rue",
+  "date_evenement": "2026-06-16",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 33,
+  "nb_appartements": 33,
+  "nb_maisons": 0,
+  "nb_sociaux": 33
+ },
+ {
+  "id": "immo-chantier-08302323O0015",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 4 appartements – Place Jean Raynaud",
+  "titre": "En construction – 4 appartements à Brignoles",
+  "resume": "Chantier ouvert le 2026-06-15 : 4 appartements, dont 4 logements sociaux. Permis accordé le 2023-10-20 à Galea. Adresse du terrain : Place Jean Raynaud. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Place Jean Raynaud",
+  "lat": 43.40514,
+  "lng": 6.06052,
+  "precision": "adresse",
+  "date_evenement": "2026-06-15",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 4
+ },
+ {
+  "id": "immo-chantier-0830652600003",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 20 appartements – Moulin d'eau",
+  "titre": "En construction – 20 appartements à Gassin",
+  "resume": "Chantier ouvert le 2026-06-15 : 20 appartements. Permis accordé le 2026-06-12 à Shmc Holding. Adresse du terrain : Moulin d'eau. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Gassin",
+  "lieu": "Moulin d'eau",
+  "lat": 43.22268,
+  "lng": 6.57046,
+  "precision": "rue",
+  "date_evenement": "2026-06-15",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 20,
+  "nb_appartements": 20,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831162500054",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 4 maisons – Impasse de la Grave",
+  "titre": "En construction – 4 maisons à Saint-Maximin-la-Sainte-Baume",
+  "resume": "Chantier ouvert le 2026-06-15 : 4 maisons. Permis accordé le 2026-01-26. Adresse du terrain : Impasse de la Grave. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "lieu": "Impasse de la Grave",
+  "lat": 43.45015,
+  "lng": 5.86303,
+  "precision": "adresse",
+  "date_evenement": "2026-06-15",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08302322O0057",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 21 appartements – Rue Marbec",
+  "titre": "En construction – 21 appartements à Brignoles",
+  "resume": "Chantier ouvert le 2026-06-10 : 21 appartements. Permis accordé le 2022-12-26 à L'Elegance. Adresse du terrain : Rue Marbec. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Rue Marbec",
+  "lat": 43.40539,
+  "lng": 6.06674,
+  "precision": "adresse",
+  "date_evenement": "2026-06-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 21,
+  "nb_appartements": 21,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830672300004",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 69 appartements – Le Village",
+  "titre": "En construction – 69 appartements à Gonfaron",
+  "resume": "Chantier ouvert le 2026-06-08 : 69 appartements. Permis accordé le 2023-06-12 à Clemenceau. Adresse du terrain : Le Village. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Gonfaron",
+  "lieu": "Le Village",
+  "lat": 43.32081,
+  "lng": 6.28758,
+  "precision": "rue",
+  "date_evenement": "2026-06-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 69,
+  "nb_appartements": 69,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831202500008",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 5 appartements – Rd 560",
+  "titre": "En construction – 5 appartements à Saint-Zacharie",
+  "resume": "Chantier ouvert le 2026-06-08 : 5 appartements, dont 5 logements sociaux. Permis accordé le 2025-09-15 à Dorik Investissement. Adresse du terrain : Rd 560. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Zacharie",
+  "lieu": "Rd 560",
+  "lat": 43.37763,
+  "lng": 5.6942,
+  "precision": "rue",
+  "date_evenement": "2026-06-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 5
+ },
+ {
+  "id": "immo-chantier-0830492500038",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 3 maisons – Chemin des Veys",
+  "titre": "En construction – 3 maisons à Cuers",
+  "resume": "Chantier ouvert le 2026-06-04 : 3 maisons. Permis accordé le 2026-01-16 à Moderny. Adresse du terrain : Chemin des Veys. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Cuers",
+  "lieu": "Chemin des Veys",
+  "lat": 43.24269,
+  "lng": 6.06085,
+  "precision": "adresse",
+  "date_evenement": "2026-06-04",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08308824N0015",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2026 – 3 maisons – Chemin de la Verrerie",
+  "titre": "En construction – 3 maisons à Néoules",
+  "resume": "Chantier ouvert le 2026-06-01 : 3 maisons. Permis accordé le 2024-10-02. Adresse du terrain : Chemin de la Verrerie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Néoules",
+  "lieu": "Chemin de la Verrerie",
+  "lat": 43.30493,
+  "lng": 6.017,
+  "precision": "adresse",
+  "date_evenement": "2026-06-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831262500050",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 05/2026 – 5 appartements – Route de Janas",
+  "titre": "En construction – 5 appartements à La Seyne-sur-Mer",
+  "resume": "Chantier ouvert le 2026-05-25 : 5 appartements. Permis accordé le 2025-10-21. Adresse du terrain : Route de Janas. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Route de Janas",
+  "lat": 43.08245,
+  "lng": 5.8573,
+  "precision": "adresse",
+  "date_evenement": "2026-05-25",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831292300048",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 05/2026 – 8 appartements – Rocade Font de Fillol",
+  "titre": "En construction – 8 appartements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2026-05-12 : 8 appartements, dont 8 logements sociaux. Permis accordé le 2023-12-21. Adresse du terrain : Rocade Font de Fillol. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rocade Font de Fillol",
+  "lat": 43.09851,
+  "lng": 5.82237,
+  "precision": "adresse",
+  "date_evenement": "2026-05-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "nb_appartements": 8,
+  "nb_maisons": 0,
+  "nb_sociaux": 8
+ },
+ {
+  "id": "immo-chantier-0831162500111",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 3 maisons – Chemin de la Teyssonniere",
+  "titre": "En construction – 3 maisons à Saint-Maximin-la-Sainte-Baume",
+  "resume": "Chantier ouvert le 2026-04-30 : 3 maisons. Permis accordé le 2026-03-05. Adresse du terrain : Chemin de la Teyssonniere. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Maximin-la-Sainte-Baume",
+  "lieu": "Chemin de la Teyssonniere",
+  "lat": 43.44632,
+  "lng": 5.87033,
+  "precision": "adresse",
+  "date_evenement": "2026-04-30",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313724C0026",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 48 appartements – Rue Lamartine",
+  "titre": "En construction – 48 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-04-30 : 48 appartements, dont 15 logements sociaux. Permis accordé le 2024-08-07 à Nexity Ir Programmes Region Sud. Adresse du terrain : Rue Lamartine. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue Lamartine",
+  "lat": 43.12279,
+  "lng": 5.94418,
+  "precision": "rue",
+  "date_evenement": "2026-04-30",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 48,
+  "nb_appartements": 48,
+  "nb_maisons": 0,
+  "nb_sociaux": 15
+ },
+ {
+  "id": "immo-chantier-08312323O0074",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 5 appartements – Quai Wilson",
+  "titre": "En construction – 5 appartements à Sanary-sur-Mer",
+  "resume": "Chantier ouvert le 2026-04-28 : 5 appartements. Permis accordé le 2024-04-03 à K.F Invest. Adresse du terrain : Quai Wilson. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Quai Wilson",
+  "lat": 43.11538,
+  "lng": 5.79894,
+  "precision": "adresse",
+  "date_evenement": "2026-04-28",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08304221C0047",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 14 appartements – Rue Beausoleil",
+  "titre": "En construction – 14 appartements à Cogolin",
+  "resume": "Chantier ouvert le 2026-04-23 : 14 appartements. Permis accordé le 2022-05-11 à Societe Civile Immobiliere Castel Lorenzo. Adresse du terrain : Rue Beausoleil. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Cogolin",
+  "lieu": "Rue Beausoleil",
+  "lat": 43.2491,
+  "lng": 6.53116,
+  "precision": "adresse",
+  "date_evenement": "2026-04-23",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 14,
+  "nb_appartements": 14,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830232500004",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 10 appartements – Avenue de Lattre de Tassig",
+  "titre": "En construction – 10 appartements à Brignoles",
+  "resume": "Chantier ouvert le 2026-04-20 : 10 appartements. Permis accordé le 2025-03-18 à Ca De La Provence Verte. Adresse du terrain : Avenue de Lattre de Tassig. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Avenue de Lattre de Tassig",
+  "lat": 43.40369,
+  "lng": 6.07402,
+  "precision": "rue",
+  "date_evenement": "2026-04-20",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "nb_appartements": 10,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08301924B0055",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 10 appartements – Chemin des Vignerons",
+  "titre": "En construction – 10 appartements à Bormes-les-Mimosas",
+  "resume": "Chantier ouvert le 2026-04-08 : 10 appartements. Permis accordé le 2025-04-29 à Le Parc Du Content. Adresse du terrain : Chemin des Vignerons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Chemin des Vignerons",
+  "lat": 43.13642,
+  "lng": 6.3361,
+  "precision": "rue",
+  "date_evenement": "2026-04-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "nb_appartements": 10,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830422400018",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2026 – 39 appartements – Avenue de la Giscle",
+  "titre": "En construction – 39 appartements à Cogolin",
+  "resume": "Chantier ouvert le 2026-04-03 : 39 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-04 à Sccv Giscles Promotion. Adresse du terrain : Avenue de la Giscle. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Cogolin",
+  "lieu": "Avenue de la Giscle",
+  "lat": 43.25304,
+  "lng": 6.53909,
+  "precision": "rue",
+  "date_evenement": "2026-04-03",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 39,
+  "nb_appartements": 39,
+  "nb_maisons": 0,
+  "nb_sociaux": 12
+ },
+ {
+  "id": "immo-chantier-0830272400012",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2026 – 6 maisons – Chemin du Pas d'antuni",
+  "titre": "En construction – 6 maisons à La Cadière-d'Azur",
+  "resume": "Chantier ouvert le 2026-03-30 : 6 maisons, dont 6 logements sociaux. Permis accordé le 2024-11-15 à Icf Sud-Est Mediterranee Sa D'Hlm. Adresse du terrain : Chemin du Pas d'antuni. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Cadière-d'Azur",
+  "lieu": "Chemin du Pas d'antuni",
+  "lat": 43.19069,
+  "lng": 5.74355,
+  "precision": "rue",
+  "date_evenement": "2026-03-30",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 0,
+  "nb_maisons": 6,
+  "nb_sociaux": 6
+ },
+ {
+  "id": "immo-chantier-0831292200043",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2026 – 9 appartements – Traverse des Galets",
+  "titre": "En construction – 9 appartements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2026-03-27 : 9 appartements. Permis accordé le 2022-08-10. Adresse du terrain : Traverse des Galets. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Traverse des Galets",
+  "lat": 43.11257,
+  "lng": 5.81431,
+  "precision": "adresse",
+  "date_evenement": "2026-03-27",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "nb_appartements": 9,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313724C0118",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2026 – 12 appartements – Avenue Palamede de Forbin",
+  "titre": "En construction – 12 appartements à Toulon",
+  "resume": "Chantier ouvert le 2026-03-23 : 12 appartements. Permis accordé le 2025-05-12 à Scicv Green Park. Adresse du terrain : Avenue Palamede de Forbin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue Palamede de Forbin",
+  "lat": 43.12411,
+  "lng": 5.96676,
+  "precision": "adresse",
+  "date_evenement": "2026-03-23",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "nb_appartements": 12,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830682500073",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2026 – 3 maisons – Chemin de la Vicairie",
+  "titre": "En construction – 3 maisons à Grimaud",
+  "resume": "Chantier ouvert le 2026-03-09 : 3 maisons. Permis accordé le 2025-10-17 à Bmg Patrimoine. Adresse du terrain : Chemin de la Vicairie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Grimaud",
+  "lieu": "Chemin de la Vicairie",
+  "lat": 43.26972,
+  "lng": 6.52006,
+  "precision": "rue",
+  "date_evenement": "2026-03-09",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830422200035",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 02/2026 – 3 appartements – Rue Jean Jaures",
+  "titre": "En construction – 3 appartements à Cogolin",
+  "resume": "Chantier ouvert le 2026-02-16 : 3 appartements. Permis accordé le 2023-04-04. Adresse du terrain : Rue Jean Jaures. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Cogolin",
+  "lieu": "Rue Jean Jaures",
+  "lat": 43.25127,
+  "lng": 6.5337,
+  "precision": "adresse",
+  "date_evenement": "2026-02-16",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 3,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830462500010",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2026 – 3 appartements – Place de la Mairie",
+  "titre": "En construction – 3 appartements à Cotignac",
+  "resume": "Chantier ouvert le 2026-01-22 : 3 appartements. Permis accordé le 2025-09-30 à Commune De Cotignac. Adresse du terrain : Place de la Mairie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Cotignac",
+  "lieu": "Place de la Mairie",
+  "lat": 43.52904,
+  "lng": 6.14904,
+  "precision": "rue",
+  "date_evenement": "2026-01-22",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 3,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08312624C0067",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2026 – 26 appartements – Rue Louis Martin Bidoure",
+  "titre": "En construction – 26 appartements à La Seyne-sur-Mer",
+  "resume": "Chantier ouvert le 2026-01-19 : 26 appartements, dont 26 logements sociaux. Permis accordé le 2025-02-20. Adresse du terrain : Rue Louis Martin Bidoure. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Rue Louis Martin Bidoure",
+  "lat": 43.08537,
+  "lng": 5.88239,
+  "precision": "adresse",
+  "date_evenement": "2026-01-19",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 26,
+  "nb_appartements": 26,
+  "nb_maisons": 0,
+  "nb_sociaux": 26
+ },
+ {
+  "id": "immo-chantier-0831192500052",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2026 – 15 appartements – Avenue Augustin Grangeon",
+  "titre": "En construction – 15 appartements à Saint-Tropez",
+  "resume": "Chantier ouvert le 2026-01-12 : 15 appartements. Permis accordé le 2025-09-04. Adresse du terrain : Avenue Augustin Grangeon. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Tropez",
+  "lieu": "Avenue Augustin Grangeon",
+  "lat": 43.26926,
+  "lng": 6.64081,
+  "precision": "adresse",
+  "date_evenement": "2026-01-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 15,
+  "nb_appartements": 15,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830342500021",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2026 – 7 appartements – Rue de la Collinette",
+  "titre": "En construction – 7 appartements à Carqueiranne",
+  "resume": "Chantier ouvert le 2026-01-05 : 7 appartements. Permis accordé le 2025-05-15 à La Collinette. Adresse du terrain : Rue de la Collinette. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Carqueiranne",
+  "lieu": "Rue de la Collinette",
+  "lat": 43.09558,
+  "lng": 6.07433,
+  "precision": "adresse",
+  "date_evenement": "2026-01-05",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "nb_appartements": 7,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08312324O0045",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2026 – 23 appartements – Chemin de la Morvenede",
+  "titre": "En construction – 23 appartements à Sanary-sur-Mer",
+  "resume": "Chantier ouvert le 2026-01-02 : 23 appartements, dont 7 logements sociaux. Permis accordé le 2024-12-10 à La Maison Familiale De Provence. Adresse du terrain : Chemin de la Morvenede. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Chemin de la Morvenede",
+  "lat": 43.13423,
+  "lng": 5.78358,
+  "precision": "rue",
+  "date_evenement": "2026-01-02",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 23,
+  "nb_appartements": 23,
+  "nb_maisons": 0,
+  "nb_sociaux": 7
+ },
+ {
+  "id": "immo-chantier-08313725C0031",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 46 appartements – Avenue de la Roseraie",
+  "titre": "En construction – 46 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-12-22 : 46 appartements, dont 30 logements sociaux. Permis accordé le 2025-09-09 à Bouygues Immobilier. Adresse du terrain : Avenue de la Roseraie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue de la Roseraie",
+  "lat": 43.12353,
+  "lng": 5.95629,
+  "precision": "rue",
+  "date_evenement": "2025-12-22",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 46,
+  "nb_appartements": 46,
+  "nb_maisons": 0,
+  "nb_sociaux": 30
+ },
+ {
+  "id": "immo-chantier-08313724C0071",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 30 appartements – Rue Charles Lejeune",
+  "titre": "En construction – 30 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue Charles Lejeune",
+  "lat": 43.11968,
+  "lng": 5.98047,
+  "precision": "rue",
+  "date_evenement": "2025-12-18",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "nb_appartements": 30,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313724C0103",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 51 logements – Avenue Gasquet",
+  "titre": "En construction – 51 logements à Toulon",
+  "resume": "Chantier ouvert le 2025-12-17 : 41 appartements et 10 maisons, dont 16 logements sociaux. Permis accordé le 2025-04-03 à Sccv Campion. Adresse du terrain : Avenue Gasquet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue Gasquet",
+  "lat": 43.12349,
+  "lng": 5.97044,
+  "precision": "adresse",
+  "date_evenement": "2025-12-17",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 51,
+  "nb_appartements": 41,
+  "nb_maisons": 10,
+  "nb_sociaux": 16
+ },
+ {
+  "id": "immo-chantier-01302824B0067",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 23 appartements – Avenue Guillaume Dulac",
+  "titre": "En construction – 23 appartements à La Ciotat",
+  "resume": "Chantier ouvert le 2025-12-10 : 23 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-16 à Cogedim Provence. Adresse du terrain : Avenue Guillaume Dulac. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Guillaume Dulac",
+  "lat": 43.19419,
+  "lng": 5.61069,
+  "precision": "adresse",
+  "date_evenement": "2025-12-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 23,
+  "nb_appartements": 23,
+  "nb_maisons": 0,
+  "nb_sociaux": 12
+ },
+ {
+  "id": "immo-chantier-08309022OC040",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 30 logements – Chemin de la Castellane",
+  "titre": "En construction – 30 logements à Ollioules",
+  "resume": "Chantier ouvert le 2025-12-09 : 15 appartements et 15 maisons, dont 30 logements sociaux. Permis accordé le 2023-02-23. Adresse du terrain : Chemin de la Castellane. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Ollioules",
+  "lieu": "Chemin de la Castellane",
+  "lat": 43.13021,
+  "lng": 5.85216,
+  "precision": "rue",
+  "date_evenement": "2025-12-09",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "nb_appartements": 15,
+  "nb_maisons": 15,
+  "nb_sociaux": 30
+ },
+ {
+  "id": "immo-chantier-08314424C0027",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 259 appartements – Avenue Anatole France",
+  "titre": "En construction – 259 appartements à La Valette-du-Var",
+  "resume": "Chantier ouvert le 2025-12-08 : 259 appartements, dont 78 logements sociaux. Permis accordé le 2024-12-05 à Splm. Adresse du terrain : Avenue Anatole France. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Valette-du-Var",
+  "lieu": "Avenue Anatole France",
+  "lat": 43.13658,
+  "lng": 5.97935,
+  "precision": "adresse",
+  "date_evenement": "2025-12-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 259,
+  "nb_appartements": 259,
+  "nb_maisons": 0,
+  "nb_sociaux": 78
+ },
+ {
+  "id": "immo-chantier-08303223O0019",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 11 appartements – .",
+  "titre": "En construction – 11 appartements à Carcès",
+  "resume": "Chantier ouvert le 2025-12-01 : 11 appartements. Permis accordé le 2023-12-04 à Les Bastides Ensoleillees. Adresse du terrain : .. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Carcès",
+  "lieu": ".",
+  "lat": 43.4764,
+  "lng": 6.182,
+  "precision": "commune",
+  "date_evenement": "2025-12-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "nb_appartements": 11,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830692500084",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 3 maisons – Rue de la Rascasse",
+  "titre": "En construction – 3 maisons à Hyères",
+  "resume": "Chantier ouvert le 2025-12-01 : 3 maisons. Permis accordé le 2025-06-12 à Pavoise. Adresse du terrain : Rue de la Rascasse. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Hyères",
+  "lieu": "Rue de la Rascasse",
+  "lat": 43.11741,
+  "lng": 6.20104,
+  "precision": "rue",
+  "date_evenement": "2025-12-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831152400071",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 12/2025 – 4 appartements – Chemin de Veirane",
+  "titre": "En construction – 4 appartements à Sainte-Maxime",
+  "resume": "Chantier ouvert le 2025-12-01 : 4 appartements. Permis accordé le 2024-09-05 à Sainte Maxime 4. Adresse du terrain : Chemin de Veirane. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Chemin de Veirane",
+  "lat": 43.30381,
+  "lng": 6.6241,
+  "precision": "rue",
+  "date_evenement": "2025-12-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830352300040",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 12 appartements – Chemin du Cas",
+  "titre": "En construction – 12 appartements à Le Castellet",
+  "resume": "Chantier ouvert le 2025-11-24 : 12 appartements, dont 7 logements sociaux. Permis accordé le 2024-05-23 à Erilia. Adresse du terrain : Chemin du Cas. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Le Castellet",
+  "lieu": "Chemin du Cas",
+  "lat": 43.18497,
+  "lng": 5.78193,
+  "precision": "adresse",
+  "date_evenement": "2025-11-24",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "nb_appartements": 12,
+  "nb_maisons": 0,
+  "nb_sociaux": 7
+ },
+ {
+  "id": "immo-chantier-0830682500052",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 8 maisons – Route du Littoral",
+  "titre": "En construction – 8 maisons à Grimaud",
+  "resume": "Chantier ouvert le 2025-11-24 : 8 maisons. Permis accordé le 2025-06-12 à La Gabelle. Adresse du terrain : Route du Littoral. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Grimaud",
+  "lieu": "Route du Littoral",
+  "lat": 43.28222,
+  "lng": 6.58603,
+  "precision": "adresse",
+  "date_evenement": "2025-11-24",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "nb_appartements": 0,
+  "nb_maisons": 8,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831102500001",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 3 appartements – Lotissement les Restanques",
+  "titre": "En construction – 3 appartements à Rougiers",
+  "resume": "Chantier ouvert le 2025-11-24 : 3 appartements, dont 3 logements sociaux. Permis accordé le 2025-03-28 à La Pouresse. Adresse du terrain : Lotissement les Restanques. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Rougiers",
+  "lieu": "Lotissement les Restanques",
+  "lat": 43.38914,
+  "lng": 5.85066,
+  "precision": "rue",
+  "date_evenement": "2025-11-24",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 3,
+  "nb_maisons": 0,
+  "nb_sociaux": 3
+ },
+ {
+  "id": "immo-chantier-0831232500006",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 4 maisons – Avenue Claire Hermitte",
+  "titre": "En construction – 4 maisons à Sanary-sur-Mer",
+  "resume": "Chantier ouvert le 2025-11-24 : 4 maisons. Permis accordé le 2025-09-25. Adresse du terrain : Avenue Claire Hermitte. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Avenue Claire Hermitte",
+  "lat": 43.1258,
+  "lng": 5.79199,
+  "precision": "adresse",
+  "date_evenement": "2025-11-24",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831292300153",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 25 appartements – Rue Republique",
+  "titre": "En construction – 25 appartements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2025-11-17 : 25 appartements, dont 25 logements sociaux. Permis accordé le 2024-06-19 à Cdc Habitat Social Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Rue Republique. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue Republique",
+  "lat": 43.09311,
+  "lng": 5.83902,
+  "precision": "rue",
+  "date_evenement": "2025-11-17",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "nb_appartements": 25,
+  "nb_maisons": 0,
+  "nb_sociaux": 25
+ },
+ {
+  "id": "immo-chantier-08312623C0116",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 70 appartements – Voie du Lotissement \"\"rozzi",
+  "titre": "En construction – 70 appartements à La Seyne-sur-Mer",
+  "resume": "Chantier ouvert le 2025-11-15 : 70 appartements, dont 21 logements sociaux. Permis accordé le 2024-10-17 à Societe D'Etude Et De Gestion De Programmes Immobiliers. Adresse du terrain : Voie du Lotissement \"\"rozzi. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Voie du Lotissement \"\"rozzi",
+  "lat": 43.09927,
+  "lng": 5.90315,
+  "precision": "rue",
+  "date_evenement": "2025-11-15",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 70,
+  "nb_appartements": 70,
+  "nb_maisons": 0,
+  "nb_sociaux": 21
+ },
+ {
+  "id": "immo-chantier-0831292400064",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 11/2025 – 6 logements – Rue Gabirel",
+  "titre": "En construction – 6 logements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2025-11-06 : 5 appartements et 1 maison. Permis accordé le 2024-10-30 à 75 Gabriel. Adresse du terrain : Rue Gabirel. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue Gabirel",
+  "lat": 43.10551,
+  "lng": 5.82776,
+  "precision": "adresse",
+  "date_evenement": "2025-11-06",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 5,
+  "nb_maisons": 1,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830982400028",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2025 – 6 appartements – Rue du Pensionnat",
+  "titre": "En construction – 6 appartements à Le Pradet",
+  "resume": "Chantier ouvert le 2025-10-24 : 6 appartements, dont 6 logements sociaux. Permis accordé le 2025-01-03 à Erilia. Adresse du terrain : Rue du Pensionnat. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Le Pradet",
+  "lieu": "Rue du Pensionnat",
+  "lat": 43.10612,
+  "lng": 6.02116,
+  "precision": "rue",
+  "date_evenement": "2025-10-24",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_appartements": 6,
+  "nb_maisons": 0,
+  "nb_sociaux": 6
+ },
+ {
+  "id": "immo-chantier-01311924A0012",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2025 – 12 logements – Avenue Marechal Lyautey",
+  "titre": "En construction – 12 logements à Carnoux-en-Provence",
+  "resume": "Chantier ouvert le 2025-10-06 : 6 appartements et 6 maisons, dont 6 logements sociaux. Permis accordé le 2025-04-15 à Mellimmo. Adresse du terrain : Avenue Marechal Lyautey. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Carnoux-en-Provence",
+  "lieu": "Avenue Marechal Lyautey",
+  "lat": 43.2574,
+  "lng": 5.56825,
+  "precision": "adresse",
+  "date_evenement": "2025-10-06",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "nb_appartements": 6,
+  "nb_maisons": 6,
+  "nb_sociaux": 6
+ },
+ {
+  "id": "immo-chantier-08313724C0047",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 10/2025 – 3 maisons – Avenue des Fils Marescot",
+  "titre": "En construction – 3 maisons à Toulon",
+  "resume": "Chantier ouvert le 2025-10-01 : 3 maisons. Permis accordé le 2024-09-16 à France Promotion. Adresse du terrain : Avenue des Fils Marescot. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue des Fils Marescot",
+  "lat": 43.14804,
+  "lng": 5.90249,
+  "precision": "adresse",
+  "date_evenement": "2025-10-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831192400075",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 3 maisons – Chemin du Sablas",
+  "titre": "En construction – 3 maisons à Saint-Tropez",
+  "resume": "Chantier ouvert le 2025-09-29 : 3 maisons. Permis accordé le 2025-01-27. Adresse du terrain : Chemin du Sablas. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Saint-Tropez",
+  "lieu": "Chemin du Sablas",
+  "lat": 43.26246,
+  "lng": 6.62802,
+  "precision": "adresse",
+  "date_evenement": "2025-09-29",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313724C0124",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 93 appartements – Rue Henri Vienne",
+  "titre": "En construction – 93 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-09-29 : 93 appartements. Permis accordé le 2025-03-12 à Nove. Adresse du terrain : Rue Henri Vienne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue Henri Vienne",
+  "lat": 43.12938,
+  "lng": 5.92216,
+  "precision": "rue",
+  "date_evenement": "2025-09-29",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 93,
+  "nb_appartements": 93,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313723C0057",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 51 appartements – Rue Roger Giraud - Avenue",
+  "titre": "En construction – 51 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-09-10 : 51 appartements, dont 16 logements sociaux. Permis accordé le 2023-08-17 à Sci Mediterranee. Adresse du terrain : Rue Roger Giraud - Avenue. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue Roger Giraud - Avenue",
+  "lat": 43.12676,
+  "lng": 5.96204,
+  "precision": "rue",
+  "date_evenement": "2025-09-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 51,
+  "nb_appartements": 51,
+  "nb_maisons": 0,
+  "nb_sociaux": 16
+ },
+ {
+  "id": "immo-chantier-08313724C0088",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 37 appartements – Avenue Colonel Picot",
+  "titre": "En construction – 37 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-09-10 : 37 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-02 à Cogedim Provence. Adresse du terrain : Avenue Colonel Picot. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue Colonel Picot",
+  "lat": 43.12935,
+  "lng": 5.96765,
+  "precision": "rue",
+  "date_evenement": "2025-09-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 37,
+  "nb_appartements": 37,
+  "nb_maisons": 0,
+  "nb_sociaux": 12
+ },
+ {
+  "id": "immo-chantier-08309024OC014",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 18 maisons – Chemin de la Bouyere",
+  "titre": "En construction – 18 maisons à Ollioules",
+  "resume": "Chantier ouvert le 2025-09-08 : 18 maisons, dont 6 logements sociaux. Permis accordé le 2024-05-23 à Jenzi. Adresse du terrain : Chemin de la Bouyere. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Ollioules",
+  "lieu": "Chemin de la Bouyere",
+  "lat": 43.12263,
+  "lng": 5.87352,
+  "precision": "rue",
+  "date_evenement": "2025-09-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 18,
+  "nb_appartements": 0,
+  "nb_maisons": 18,
+  "nb_sociaux": 6
+ },
+ {
+  "id": "immo-chantier-08313723C0070",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 30 appartements – Rue des Freres Bonifay",
+  "titre": "En construction – 30 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-09-08 : 30 appartements, dont 16 logements sociaux. Permis accordé le 2023-10-16 à Snc Ip1R. Adresse du terrain : Rue des Freres Bonifay. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue des Freres Bonifay",
+  "lat": 43.12166,
+  "lng": 5.93332,
+  "precision": "rue",
+  "date_evenement": "2025-09-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 30,
+  "nb_appartements": 30,
+  "nb_maisons": 0,
+  "nb_sociaux": 16
+ },
+ {
+  "id": "immo-chantier-08302323O0122",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 4 maisons – Chemin du Petit Nice - le",
+  "titre": "En construction – 4 maisons à Brignoles",
+  "resume": "Chantier ouvert le 2025-09-02 : 4 maisons. Permis accordé le 2024-06-24 à Bocaya. Adresse du terrain : Chemin du Petit Nice - le. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Chemin du Petit Nice - le",
+  "lat": 43.40847,
+  "lng": 6.09029,
+  "precision": "adresse",
+  "date_evenement": "2025-09-02",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08303424C0009",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 4 appartements – Avenue du General de Gaull",
+  "titre": "En construction – 4 appartements à Carqueiranne",
+  "resume": "Chantier ouvert le 2025-09-02 : 4 appartements. Permis accordé le 2024-04-04 à Mbv Invest. Adresse du terrain : Avenue du General de Gaull. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Carqueiranne",
+  "lieu": "Avenue du General de Gaull",
+  "lat": 43.08922,
+  "lng": 6.07714,
+  "precision": "adresse",
+  "date_evenement": "2025-09-02",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08301921B0109",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 44 appartements – Avenue Lou Mistraou",
+  "titre": "En construction – 44 appartements à Bormes-les-Mimosas",
+  "resume": "Chantier ouvert le 2025-09-01 : 44 appartements, dont 9 logements sociaux. Permis accordé le 2022-03-15 à Soleiade. Adresse du terrain : Avenue Lou Mistraou. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Avenue Lou Mistraou",
+  "lat": 43.14453,
+  "lng": 6.33351,
+  "precision": "rue",
+  "date_evenement": "2025-09-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 44,
+  "nb_appartements": 44,
+  "nb_maisons": 0,
+  "nb_sociaux": 9
+ },
+ {
+  "id": "immo-chantier-08309024C0048",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 09/2025 – 8 maisons – Chemin de la Bouyere",
+  "titre": "En construction – 8 maisons à Ollioules",
+  "resume": "Chantier ouvert le 2025-09-01 : 8 maisons, dont 3 logements sociaux. Permis accordé le 2024-12-05 à Jenzi. Adresse du terrain : Chemin de la Bouyere. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Ollioules",
+  "lieu": "Chemin de la Bouyere",
+  "lat": 43.12263,
+  "lng": 5.87352,
+  "precision": "rue",
+  "date_evenement": "2025-09-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "nb_appartements": 0,
+  "nb_maisons": 8,
+  "nb_sociaux": 3
+ },
+ {
+  "id": "immo-chantier-0830672500007",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 08/2025 – 11 maisons – Les Houerts",
+  "titre": "En construction – 11 maisons à Gonfaron",
+  "resume": "Chantier ouvert le 2025-08-28 : 11 maisons. Permis accordé le 2025-06-19. Adresse du terrain : Les Houerts. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Gonfaron",
+  "lieu": "Les Houerts",
+  "lat": 43.31623,
+  "lng": 6.28285,
+  "precision": "rue",
+  "date_evenement": "2025-08-28",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "nb_appartements": 0,
+  "nb_maisons": 11,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313724C0082",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 08/2025 – 22 appartements – Rue Telon",
+  "titre": "En construction – 22 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-08-08 : 22 appartements, dont 7 logements sociaux. Permis accordé le 2024-12-23 à Fdi Mediterranee Est. Adresse du terrain : Rue Telon. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Rue Telon",
+  "lat": 43.1318,
+  "lng": 5.9356,
+  "precision": "adresse",
+  "date_evenement": "2025-08-08",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 22,
+  "nb_appartements": 22,
+  "nb_maisons": 0,
+  "nb_sociaux": 7
+ },
+ {
+  "id": "immo-chantier-0830622210045",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 08/2025 – 25 appartements – Rue Alfonse Daudet",
+  "titre": "En construction – 25 appartements à La Garde",
+  "resume": "Chantier ouvert le 2025-08-01 : 25 appartements. Permis accordé le 2023-01-27 à Edmp-Paca. Adresse du terrain : Rue Alfonse Daudet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Garde",
+  "lieu": "Rue Alfonse Daudet",
+  "lat": 43.12199,
+  "lng": 6.00394,
+  "precision": "rue",
+  "date_evenement": "2025-08-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 25,
+  "nb_appartements": 25,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830422400032",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 07/2025 – 29 appartements – Chemin de Tremouries",
+  "titre": "En construction – 29 appartements à Cogolin",
+  "resume": "Chantier ouvert le 2025-07-30 : 29 appartements. Permis accordé le 2025-01-22 à Cogolin Tremouries. Adresse du terrain : Chemin de Tremouries. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Cogolin",
+  "lieu": "Chemin de Tremouries",
+  "lat": 43.24249,
+  "lng": 6.52922,
+  "precision": "adresse",
+  "date_evenement": "2025-07-30",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 29,
+  "nb_appartements": 29,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313721C0088",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 32 logements – Avenue de la Resistance",
+  "titre": "En construction – 32 logements à Toulon",
+  "resume": "Chantier ouvert le 2025-06-27 : 29 appartements et 3 maisons. Permis accordé le 2022-01-10 à Cerim. Adresse du terrain : Avenue de la Resistance. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Avenue de la Resistance",
+  "lat": 43.11059,
+  "lng": 5.9712,
+  "precision": "adresse",
+  "date_evenement": "2025-06-27",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "nb_appartements": 29,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08313722C0158",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 9 appartements – Impasse Abbe Edmond Eude",
+  "titre": "En construction – 9 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-06-26 : 9 appartements. Permis accordé le 2022-12-20 à Icf Sud-Est Mediterranee Sa D'Hlm. Adresse du terrain : Impasse Abbe Edmond Eude. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Toulon",
+  "lieu": "Impasse Abbe Edmond Eude",
+  "lat": 43.12226,
+  "lng": 5.97509,
+  "precision": "rue",
+  "date_evenement": "2025-06-26",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "nb_appartements": 9,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831152200025",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 31 logements – Avenue Girard",
+  "titre": "En construction – 31 logements à Sainte-Maxime",
+  "resume": "Chantier ouvert le 2025-06-23 : 18 appartements et 13 maisons, dont 13 logements sociaux. Permis accordé le 2022-08-01 à Grand Delta Habitat. Adresse du terrain : Avenue Girard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Avenue Girard",
+  "lat": 43.34145,
+  "lng": 6.6764,
+  "precision": "adresse",
+  "date_evenement": "2025-06-23",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 31,
+  "nb_appartements": 18,
+  "nb_maisons": 13,
+  "nb_sociaux": 13
+ },
+ {
+  "id": "immo-chantier-08314424C0035",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 19 appartements – Avenue du Docteur Schweitz",
+  "titre": "En construction – 19 appartements à La Valette-du-Var",
+  "resume": "Chantier ouvert le 2025-06-23 : 19 appartements, dont 19 logements sociaux. Permis accordé le 2024-12-16. Adresse du terrain : Avenue du Docteur Schweitz. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Valette-du-Var",
+  "lieu": "Avenue du Docteur Schweitz",
+  "lat": 43.13698,
+  "lng": 5.98991,
+  "precision": "rue",
+  "date_evenement": "2025-06-23",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "nb_appartements": 19,
+  "nb_maisons": 0,
+  "nb_sociaux": 19
+ },
+ {
+  "id": "immo-chantier-08302322O0048",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 4 appartements – Quartier Tivoly",
+  "titre": "En construction – 4 appartements à Brignoles",
+  "resume": "Chantier ouvert le 2025-06-16 : 4 appartements. Permis accordé le 2022-09-15. Adresse du terrain : Quartier Tivoly. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Quartier Tivoly",
+  "lat": 43.39585,
+  "lng": 6.06022,
+  "precision": "rue",
+  "date_evenement": "2025-06-16",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08301923B0028",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 17 appartements – Boulevard de la Plage",
+  "titre": "En construction – 17 appartements à Bormes-les-Mimosas",
+  "resume": "Chantier ouvert le 2025-06-06 : 17 appartements. Permis accordé le 2023-07-25 à Bleu Evasion. Adresse du terrain : Boulevard de la Plage. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Boulevard de la Plage",
+  "lat": 43.12588,
+  "lng": 6.35642,
+  "precision": "adresse",
+  "date_evenement": "2025-06-06",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 17,
+  "nb_appartements": 17,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830682300096",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 4 maisons – Boulevard de Manoir Clare",
+  "titre": "En construction – 4 maisons à Grimaud",
+  "resume": "Chantier ouvert le 2025-06-06 : 4 maisons. Permis accordé le 2023-08-10 à Beci. Adresse du terrain : Boulevard de Manoir Clare. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Grimaud",
+  "lieu": "Boulevard de Manoir Clare",
+  "lat": 43.29853,
+  "lng": 6.60859,
+  "precision": "rue",
+  "date_evenement": "2025-06-06",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08312323O0014",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 06/2025 – 37 logements – Chemin de la Morvenede",
+  "titre": "En construction – 37 logements à Sanary-sur-Mer",
+  "resume": "Chantier ouvert le 2025-06-05 : 22 appartements et 15 maisons, dont 22 logements sociaux. Permis accordé le 2023-07-25 à La Maison Familiale De Provence. Adresse du terrain : Chemin de la Morvenede. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Chemin de la Morvenede",
+  "lat": 43.13423,
+  "lng": 5.78358,
+  "precision": "rue",
+  "date_evenement": "2025-06-05",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 37,
+  "nb_appartements": 22,
+  "nb_maisons": 15,
+  "nb_sociaux": 22
+ },
+ {
+  "id": "immo-chantier-0130052200165",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 05/2025 – 3 maisons – Chemin de la Perrussonne",
+  "titre": "En construction – 3 maisons à Aubagne",
+  "resume": "Chantier ouvert le 2025-05-28 : 3 maisons. Permis accordé le 2023-05-12 à Societe De Promotion Et D' Investissement Du Domaine D'Eoures. Adresse du terrain : Chemin de la Perrussonne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Aubagne",
+  "lieu": "Chemin de la Perrussonne",
+  "lat": 43.28066,
+  "lng": 5.5435,
+  "precision": "rue",
+  "date_evenement": "2025-05-28",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08303421C0049",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 05/2025 – 20 appartements – Chemin de la Crotade",
+  "titre": "En construction – 20 appartements à Carqueiranne",
+  "resume": "Chantier ouvert le 2025-05-22 : 10 appartements. Permis accordé le 2021-12-09 à 5 La Crotade. Adresse du terrain : Chemin de la Crotade. Pas encore déclaré achevé. Un 2e permis voisin (10 appartements) a ouvert son chantier le même jour : 20 logements au total. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Carqueiranne",
+  "lieu": "Chemin de la Crotade",
+  "lat": 43.09327,
+  "lng": 6.06945,
+  "precision": "adresse",
+  "date_evenement": "2025-05-22",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 20,
+  "nb_appartements": 20,
+  "nb_maisons": 0,
+  "nb_sociaux": 0,
+  "fusionne": [
+   "immo-chantier-08303421C0102"
+  ]
+ },
+ {
+  "id": "immo-chantier-0831292400058",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 05/2025 – 4 appartements – Boulevard des Ecoles",
+  "titre": "En construction – 4 appartements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2025-05-12 : 4 appartements. Permis accordé le 2025-01-14 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard des Ecoles. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Boulevard des Ecoles",
+  "lat": 43.1152,
+  "lng": 5.81029,
+  "precision": "adresse",
+  "date_evenement": "2025-05-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0130052300037",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2025 – 47 logements – Chemin de Saint Michel",
+  "titre": "En construction – 47 logements à Aubagne",
+  "resume": "Chantier ouvert le 2025-04-14 : 38 appartements et 9 maisons. Permis accordé le 2023-10-13 à Sci Mediterranee. Adresse du terrain : Chemin de Saint Michel. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Aubagne",
+  "lieu": "Chemin de Saint Michel",
+  "lat": 43.29095,
+  "lng": 5.58058,
+  "precision": "adresse",
+  "date_evenement": "2025-04-14",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 47,
+  "nb_appartements": 38,
+  "nb_maisons": 9,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831152400113",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2025 – 3 maisons – Avenue Ayrton Senna",
+  "titre": "En construction – 3 maisons à Sainte-Maxime",
+  "resume": "Chantier ouvert le 2025-04-10 : 3 maisons. Permis accordé le 2025-02-07 à Horizon Bleu. Adresse du terrain : Avenue Ayrton Senna. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Avenue Ayrton Senna",
+  "lat": 43.32809,
+  "lng": 6.62061,
+  "precision": "adresse",
+  "date_evenement": "2025-04-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 0,
+  "nb_maisons": 3,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-01302823B0106",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2025 – 11 appartements – Rue Albert et Georges Arnoux",
+  "titre": "En construction – 11 appartements à La Ciotat",
+  "resume": "Chantier ouvert le 2025-04-07 : 11 appartements, dont 11 logements sociaux. Permis accordé le 2024-03-01 à Societe Locale D'Equipement Et D'Amenagement De L'Aire Metropolitaine (Aix-Marseille-Provence). Adresse du terrain : Rue Albert et Georges Arnoux. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Ciotat",
+  "lieu": "Rue Albert et Georges Arnoux",
+  "lat": 43.17523,
+  "lng": 5.60786,
+  "precision": "adresse",
+  "date_evenement": "2025-04-07",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "nb_appartements": 11,
+  "nb_maisons": 0,
+  "nb_sociaux": 11
+ },
+ {
+  "id": "immo-chantier-0831152400018",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 04/2025 – 4 appartements – Route du Plan de la Tour",
+  "titre": "En construction – 4 appartements à Sainte-Maxime",
+  "resume": "Chantier ouvert le 2025-04-01 : 4 appartements. Permis accordé le 2024-04-18. Adresse du terrain : Route du Plan de la Tour. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sainte-Maxime",
+  "lieu": "Route du Plan de la Tour",
+  "lat": 43.32272,
+  "lng": 6.62633,
+  "precision": "adresse",
+  "date_evenement": "2025-04-01",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 4,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08300924T0016",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2025 – 37 appartements – Chemin de Saint Marc",
+  "titre": "En construction – 37 appartements à Bandol",
+  "resume": "Chantier ouvert le 2025-03-17 : 37 appartements, dont 20 logements sociaux. Permis accordé le 2024-07-09. Adresse du terrain : Chemin de Saint Marc. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Bandol",
+  "lieu": "Chemin de Saint Marc",
+  "lat": 43.13931,
+  "lng": 5.75001,
+  "precision": "adresse",
+  "date_evenement": "2025-03-17",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 37,
+  "nb_appartements": 37,
+  "nb_maisons": 0,
+  "nb_sociaux": 20
+ },
+ {
+  "id": "immo-chantier-0830692300051",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2025 – 7 appartements – Rue Jean Natte",
+  "titre": "En construction – 7 appartements à Hyères",
+  "resume": "Chantier ouvert le 2025-03-17 : 7 appartements. Permis accordé le 2023-05-03 à Sccv Terrasses D'Azur. Adresse du terrain : Rue Jean Natte. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Hyères",
+  "lieu": "Rue Jean Natte",
+  "lat": 43.11789,
+  "lng": 6.11893,
+  "precision": "rue",
+  "date_evenement": "2025-03-17",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "nb_appartements": 7,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0831012100092",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2025 – 10 appartements – Route des Marres",
+  "titre": "En construction – 10 appartements à Ramatuelle",
+  "resume": "Chantier ouvert le 2025-03-10 : 10 appartements. Permis accordé le 2022-04-04 à Gestim. Adresse du terrain : Route des Marres. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Ramatuelle",
+  "lieu": "Route des Marres",
+  "lat": 43.24221,
+  "lng": 6.63907,
+  "precision": "rue",
+  "date_evenement": "2025-03-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "nb_appartements": 10,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08314424C0025",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 03/2025 – 78 appartements – Rue Paul Eluard",
+  "titre": "En construction – 78 appartements à La Valette-du-Var",
+  "resume": "Chantier ouvert le 2025-03-06 : 78 appartements, dont 26 logements sociaux. Permis accordé le 2024-08-07 à Splm. Adresse du terrain : Rue Paul Eluard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Valette-du-Var",
+  "lieu": "Rue Paul Eluard",
+  "lat": 43.13486,
+  "lng": 5.99001,
+  "precision": "rue",
+  "date_evenement": "2025-03-06",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 78,
+  "nb_appartements": 78,
+  "nb_maisons": 0,
+  "nb_sociaux": 26
+ },
+ {
+  "id": "immo-chantier-08312321O0086",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 02/2025 – 5 appartements – Montee du Serpolet",
+  "titre": "En construction – 5 appartements à Sanary-sur-Mer",
+  "resume": "Chantier ouvert le 2025-02-12 : 5 appartements. Permis accordé le 2022-03-23. Adresse du terrain : Montee du Serpolet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Montee du Serpolet",
+  "lat": 43.13163,
+  "lng": 5.81637,
+  "precision": "adresse",
+  "date_evenement": "2025-02-12",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_appartements": 5,
+  "nb_maisons": 0,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-08305423O0015",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 02/2025 – 117 appartements – Guibaude",
+  "titre": "En construction – 117 appartements à La Farlède",
+  "resume": "Chantier ouvert le 2025-02-03 : 117 appartements, dont 42 logements sociaux. Permis accordé le 2023-10-31 à Jenzi. Adresse du terrain : Guibaude. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Farlède",
+  "lieu": "Guibaude",
+  "lat": 43.165,
+  "lng": 6.04916,
+  "precision": "rue",
+  "date_evenement": "2025-02-03",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 117,
+  "nb_appartements": 117,
+  "nb_maisons": 0,
+  "nb_sociaux": 42
+ },
+ {
+  "id": "immo-chantier-0830272000013",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2025 – 50 logements – Chemin Saint Marc Bas",
+  "titre": "En construction – 50 logements à La Cadière-d'Azur",
+  "resume": "Chantier ouvert le 2025-01-30 : 49 appartements et 1 maison, dont 25 logements sociaux. Permis accordé le 2020-06-11. Adresse du terrain : Chemin Saint Marc Bas. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Cadière-d'Azur",
+  "lieu": "Chemin Saint Marc Bas",
+  "lat": 43.19103,
+  "lng": 5.74112,
+  "precision": "rue",
+  "date_evenement": "2025-01-30",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 50,
+  "nb_appartements": 49,
+  "nb_maisons": 1,
+  "nb_sociaux": 25
+ },
+ {
+  "id": "immo-chantier-08302324O0025",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2025 – 4 maisons – Chemin du Luc",
+  "titre": "En construction – 4 maisons à Brignoles",
+  "resume": "Chantier ouvert le 2025-01-27 : 4 maisons. Permis accordé le 2024-08-26. Adresse du terrain : Chemin du Luc. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Brignoles",
+  "lieu": "Chemin du Luc",
+  "lat": 43.4065,
+  "lng": 6.0614,
+  "precision": "commune",
+  "date_evenement": "2025-01-27",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "nb_appartements": 0,
+  "nb_maisons": 4,
+  "nb_sociaux": 0
+ },
+ {
+  "id": "immo-chantier-0830982110037",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2025 – 38 appartements – Avenue de la Premiere Dfl",
+  "titre": "En construction – 38 appartements à Le Pradet",
+  "resume": "Chantier ouvert le 2025-01-10 : 38 appartements, dont 19 logements sociaux. Permis accordé le 2022-05-16 à La Maison Familiale De Provence. Adresse du terrain : Avenue de la Premiere Dfl. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "Le Pradet",
+  "lieu": "Avenue de la Premiere Dfl",
+  "lat": 43.10683,
+  "lng": 6.01695,
+  "precision": "adresse",
+  "date_evenement": "2025-01-10",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 38,
+  "nb_appartements": 38,
+  "nb_maisons": 0,
+  "nb_sociaux": 19
+ },
+ {
+  "id": "immo-chantier-0830272100051",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Chantier 01/2025 – 11 appartements – Avenue du Moulin",
+  "titre": "En construction – 11 appartements à La Cadière-d'Azur",
+  "resume": "Chantier ouvert le 2025-01-02 : 11 appartements, dont 11 logements sociaux. Permis accordé le 2022-03-08 à Sa Hlm Logis Familial Varois. Adresse du terrain : Avenue du Moulin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "commune": "La Cadière-d'Azur",
+  "lieu": "Avenue du Moulin",
+  "lat": 43.1953,
+  "lng": 5.75759,
+  "precision": "adresse",
+  "date_evenement": "2025-01-02",
+  "date_detection": "2026-12-31T21:52:17+00:00",
+  "sources": [
+   {
+    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
+    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "nb_appartements": 11,
+  "nb_maisons": 0,
+  "nb_sociaux": 11
+ },
+ {
   "id": "immo-livre-0831292500007",
   "agent": "immobilier",
   "type": "livraison",
@@ -1814,17 +5138,17 @@
  {
   "id": "immo-permis-0830692600084",
   "agent": "immobilier",
-  "type": "permis",
+  "type": "construction",
   "cible": "residence",
-  "cible_nom": "Permis 29 logements – Boulevard De La Marine",
-  "titre": "Permis de construire – 29 logements à Hyères",
-  "resume": "Permis de construire accordé le 2026-10-21 pour 29 logements (29 collectifs, 0 individuels). Demandeur : Ingeprim Location. Adresse du terrain : Boulevard De La Marine. Étape : permis accordé (source Sitadel).",
+  "cible_nom": "Permis 29 logements – 47 appartements – Boulevard De La Marine",
+  "titre": "En construction – 47 appartements à Hyères",
+  "resume": "Chantier ouvert le 2026-11-02 : 29 appartements. Permis accordé le 2026-10-21. Adresse du terrain : Boulevard de la Marine. Pas encore déclaré achevé. Même site qu'un 2e permis (18 appartements, chantier ouvert le même jour) : 47 logements au total, programme Hélio Marin. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Hyères",
   "lieu": "Boulevard De La Marine",
   "lat": 43.08747,
   "lng": 6.15688,
   "precision": "rue",
-  "date_evenement": "2026-10-21",
+  "date_evenement": "2026-11-02",
   "date_detection": "2026-12-17",
   "sources": [
    {
@@ -1832,7 +5156,15 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2026-12-31T21:52:17+00:00",
+  "nb_logements": 47,
+  "nb_appartements": 47,
+  "nb_maisons": 0,
+  "nb_sociaux": 0,
+  "fusionne": [
+   "immo-chantier-0830692400201"
+  ]
  },
  {
   "id": "immo-permis-0130052600049",
