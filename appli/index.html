@@ -325,6 +325,7 @@ function periode(e){
   return {col:p?p[1]:PLUS12,txt:verbe+(j>0?' dans '+q:' il y a '+q),futur:j>0};
 }
 const colEv=e=>{const t=tInfo(e.type);if(t[2]!=='immobilier')return t[1];const p=periode(e);return p?p.col:PLUS12};
+const fmtDA=d=>{if(!d)return'';const x=new Date(d.slice(0,10)+'T12:00:00');return isNaN(x)?d:x.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})};
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
 
 // Navigation par onglets
@@ -547,7 +548,7 @@ function renderSheet(){
   else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
   else{body.innerHTML=aleHTML();lierAle()}
 }
-const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),1.7)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
+const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),1.7)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+(tInfo(e.type)[2]==='immobilier'&&e.date_evenement?' · '+esc(new Date(e.date_evenement.slice(0,10)+'T12:00:00').toLocaleDateString('fr-FR',{month:'short',year:'numeric'})):'')+'</span></span><span class="chev">›</span></button>'};
 const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
 
 function cbilHTML(){
@@ -721,8 +722,8 @@ function ficheHTML(){
       +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),1.7)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>'+(p.s?'Source : répertoire officiel des entreprises (SIRENE)'+(p.cr?' · créé le '+esc(new Date(p.cr+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})):''):'Source : OpenStreetMap')+'</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
   }
   const e=fiche.e,[nom]=tInfo(e.type),col=colEv(e),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi',per=immo&&periode(e);
-  return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
-    +(per?'<div class="perio" style="--c:'+per.col+'"><i></i>'+esc(per.txt)+'</div>':'')
+  return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(immo?fmtDA(e.date_evenement):fmtD(e.date_evenement))+'</div>'
+    +(per?'<div class="perio" style="--c:'+per.col+'"><i></i>'+esc(per.txt)+' · '+esc(fmtDA(e.date_evenement))+'</div>':'')
     +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+(immo?'<button data-modif>'+svgG('crayon')+'Modifier</button>':'')+'</div>'
     +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':immo?glyphEv(e):'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
     +(immo?compoHTML(e):'')
