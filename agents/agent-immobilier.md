@@ -47,7 +47,17 @@ La zone = les 94 communes listées dans `appli/data/zone.json` (champ `communes`
 1. Permis de construire : base Sitadel / « Liste des autorisations d'urbanisme créant des logements » (SDES, data.gouv.fr, mise à jour mensuelle) ; registres et affichages publiés par les mairies ; délibérations de conseil municipal.
 2. Promoteurs et bailleurs : pages programmes publiques (Nexity, Bouygues Immobilier, Kaufman & Broad, Cogedim, Vinci Immobilier, Icade, Pitch Immo, Edelis, Marignan, Sagec, Les Nouveaux Constructeurs, Quartus, Var Habitat, Toulon Habitat Méditerranée, Erilia, Unicil…).
 3. Presse locale : Var-Matin, La Provence, actu.fr, bulletins municipaux, sites des métropoles (TPM, Aix-Marseille-Provence) et des communautés d'agglo.
-4. Ventes enregistrées : DVF (data.gouv.fr) – publiée avec plusieurs mois de retard, sert à confirmer qu'un programme est bien vendu/livré.
+4. Ventes enregistrées : DVF (data.gouv.fr) – script `ventes_plan.py` (ventes sur plan), publiée 2 fois par an.
+5. Registre national des copropriétés (Anah) – script `coproprietes.py` (noms des résidences neuves), mis à jour chaque jour.
+
+### Tour des sources web (rotation, 4 par passage)
+Objectif : ne rater AUCUNE résidence qu'un autre outil de terrain connaîtrait. À chaque passage, prends les **4 sources de la liste ci-dessous vues il y a le plus longtemps** (note la date dans la mémoire, rubrique « Tour des sources ») et cherche-y les programmes de la zone (WebSearch « <source> <commune> programme neuf / livraison / première pierre / pose de la première pierre / inauguration résidence »). Tout programme trouvé : comparer à evenements.json (nom, adresse, promoteur) puis créer ou compléter.
+- **Promoteurs nationaux** : Nexity, Bouygues Immobilier, Cogedim (Altarea), Kaufman & Broad, Vinci Immobilier, Icade, Pitch Immobilier, Ogic, Marignan, Edouard Denis, Promogim, Les Nouveaux Constructeurs, Eiffage Immobilier, Quartus, BNP Paribas Immobilier, Sagec, Edelis, Urbat.
+- **Promoteurs régionaux** : Ingeprim, Constructa, Groupe Gambetta, Daprom, et tout promoteur repéré dans Sitadel (champ demandeur) ou dans la presse : l'ajouter à cette liste dans la mémoire.
+- **Bailleurs sociaux** (livraisons, « mise en service », « inauguration », « remise des clés ») : Var Habitat, Toulon Habitat Méditerranée, Logis Familial Varois, Erilia, Logirem, 13 Habitat, Unicil, Grand Delta Habitat, CDC Habitat, ICF Habitat Sud-Est Méditerranée, Promologis, Vilogia, Famille & Provence.
+- **Collectivités** : comptes rendus et délibérations de conseils municipaux (les **garanties d'emprunt** accordées aux bailleurs citent le nom et le nombre de logements du programme), bulletins municipaux, métropole TPM, Aix-Marseille-Provence, agglos (Dracénie, Provence Verte, Golfe de Saint-Tropez, Sud Sainte-Baume), préfecture du Var (enquêtes publiques, logements sociaux SRU).
+- **Presse et BTP** : Var Actu, France 3, ici Provence, Var-Matin (flux), Le Moniteur, Batiactu, Made in Marseille, Gomet'.
+- **Portails d'annonces neuves** (SeLoger Neuf, Bien'ici, Logic-Immo) : seulement via la recherche web, pour trouver le nom ou le promoteur d'un programme ; jamais comme source unique ni en collecte automatique.
 
 Interdit : collecte automatique de sites d'annonces qui l'interdisent (Leboncoin, SeLoger…), connexion à un compte, contournement de paywall.
 

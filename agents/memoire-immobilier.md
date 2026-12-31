@@ -29,6 +29,9 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 
 - Carqueiranne La Trélette (Cogedim, ~134 logts dont 35 sociaux) : ajouté 24/12 en mairie, adresse/chemin à trouver (géocodage « chemin de la Trélette » sans résultat). 26/12 : sources discordantes (info.fr parle de « La Trenette », 171 logts, permis préfet juin 2026 ; Cogedim a une page « chemin de la Grillonne » 76 logts, autre programme ?) : non tranché, ne pas modifier sans source officielle. 27/12 : 2 sources (Var-Matin + Var Actu) = 134 logts/35 sociaux, permis modificatif signé par le préfet (SRU) → passé « confirmé » ; adresse toujours à trouver.
 
+## Tour des sources (date de dernière visite, la plus ancienne en premier)
+- (aucune visitée pour l'instant : commencer par Var Habitat, Toulon Habitat Méditerranée, Nexity, Bouygues Immobilier)
+
 ## Sites à faire autoriser
 - (aucun pour l'instant)
 
