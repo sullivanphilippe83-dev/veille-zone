@@ -30,12 +30,21 @@ Publie avec `bash scripts/publier.sh "Bilan du JJ/MM" appli/data/bilans.json app
 ## Tournée conseillée (section obligatoire du bilan, juste après « À retenir »)
 Lance `python3 scripts/prospection.py` puis lis `appli/data/prospection.json`. Ajoute la section `{ "titre": "Tournée conseillée", "points": [...] }` avec les **3 premiers secteurs** (champ `rang`), un point par secteur, au format : « <Commune – lieu> (<résidentiel / professionnel / résidentiel + pro>) : <raison principale> → <conseil> ». S'il y a un secteur professionnel dans le top 10, garde-en au moins un dans les 3. Publie aussi `appli/data/prospection.json` avec le bilan. N'écris jamais qu'il faut démarcher la victime elle-même : on vise le quartier et les commerces voisins.
 
+## Résidentiel : toutes les sources (section « Immobilier », obligatoire)
+Compte les éléments immobiliers ajoutés ou mis à jour depuis le bilan précédent (`date_detection` ou `maj`) et cite-les **par source**, avec commune, nom de la résidence (`nom_residence` s'il existe), nombre de logements et date :
+- **Résidences livrées** : `immo-livre-…` (Sitadel, fin de travaux), `immo-dpe-…` (DPE des logements neufs, Ademe : livraison très récente), `immo-copro-…` (registre des copropriétés : résidence neuve et son nom) ;
+- **En construction** : `immo-chantier-…` (chantier ouvert, Sitadel), `immo-vefa-…` (ventes sur plan, DVF) ;
+- **Passés en « livré »** : éléments dont le `type` est devenu `livraison` (chantier ou permis désormais livré) : ce sont les meilleurs prospects du moment, mets-les en premier ;
+- **Programmes, mises en vente, lotissements** trouvés par l'agent sur les sites des promoteurs, bailleurs sociaux, mairies et dans la presse ;
+- **Relevés terrain** du propriétaire intégrés (`immo-terrain-…`).
+Dans « Chiffres », ajoute « résidences livrées » et « chantiers en cours » (nombre total dans evenements.json) et le nombre de nouveautés immobilières. Rien de nouveau : un seul point « Aucune nouvelle résidence depuis hier (sources consultées : Sitadel, DPE Ademe, copropriétés, ventes DVF, sites promoteurs et bailleurs) ».
+
 ## Commerces (le lundi, ou quand une mise à jour a eu lieu depuis le dernier bilan)
 Lis `appli/data/commerces-bilan.json` (mis à jour chaque dimanche soir à partir du répertoire officiel des entreprises SIRENE). Si sa `date` est postérieure au bilan précédent, ajoute une section `{ "titre": "Commerces de la semaine", "points": [...] }` : nombre de commerces ajoutés et fermés, total, communes qui gagnent le plus de commerces (`par_commune`), et les 5 commerces ouverts le plus récemment (`nouveaux_ouverts` : nom, type, commune, date d'ouverture) — ce sont des prospects professionnels à visiter tôt. S'il manque des pages (`ATTENTION` dans le journal), dis-le.
 
 ## Fiabilité de la veille (section obligatoire du bilan)
 Ajoute à chaque bilan une dernière section `{ "titre": "Fiabilité de la veille", "points": [...] }`, construite à partir de faits vérifiables :
-1. `appli/data/journal.json` : nombre de passages de l'agent sécurité sur les dernières 24 h (6 attendus : 6 h, 9 h, 12 h, 15 h, 18 h, 21 h) et de l'agent immobilier (1 attendu, vers 5 h). Signale tout passage manquant.
+1. `appli/data/journal.json` : nombre de passages de l'agent sécurité sur les dernières 24 h (6 attendus : 6 h, 9 h, 12 h, 15 h, 18 h, 21 h) et de l'agent immobilier (1 attendu, vers 5 h). Signale tout passage manquant. Pour l'agent immobilier, vérifie aussi dans le journal que ses scripts de sources ont tourné (livraisons.py, dpe_neufs.py, coproprietes.py, et ventes_plan.py le lundi) : cite toute source en échec.
 2. Sources en échec plusieurs passages de suite (champ `sources_echec` du journal) : cite chaque source en échec sur 2 passages ou plus, même si la veille est par ailleurs complète.
 3. `python3 scripts/verifier.py` : nombre d'erreurs (doit être 0) et principaux points d'attention (alertes encore « probable », positions à la mairie).
 4. Rubrique « Sites à faire autoriser » de `agents/memoire-securite.md` et `agents/memoire-immobilier.md` : liste-les pour que le propriétaire les ajoute.

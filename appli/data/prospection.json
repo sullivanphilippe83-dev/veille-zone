@@ -1,14 +1,60 @@
 {
- "genere": "2026-12-31T23:00:40+01:00",
+ "genere": "2026-12-31T23:03:36+01:00",
  "secteurs": [
+  {
+   "commune": "Cogolin",
+   "lieu": "Chemin de Radasse",
+   "precis": true,
+   "lat": 43.25191,
+   "lng": 6.52607,
+   "segment": "résidentiel",
+   "score": 129.9,
+   "raisons": [
+    "« Esprit Bastide – 92 logements – Chemin de Radasse » – livrée, 92 logements, livraison 26/11/2026",
+    "« Ensoleilla Domaine Prive – 116 logements – Chemin de Radasse » – livrée, 116 logements, livraison 16/10/2026",
+    "« Livré 09/2026 – 109 appartements – Rue Carnot » – livrée, 109 logements, livraison 03/09/2026",
+    "« Couleur Provence – 76 logements – Chemin des Coustelines » – livrée, 76 logements, livraison 12/05/2026",
+    "« Livré 05/2026 – 36 appartements – Rue du Peyron » – livrée, 36 logements, livraison 06/05/2026",
+    "« Livré 09/2026 – 13 appartements – Rue Marcel Pagnol » – livrée, 13 logements, livraison 04/09/2026",
+    "« Livré 03/2026 – 35 appartements – Notre Dame des Anges » – livrée, 35 logements, livraison 27/03/2026",
+    "« La Closerie des Oliviers – 32 logements – Chemin des Fourches » – livrée, 32 logements, livraison 06/01/2026",
+    "« Chantier 04/2026 – 14 appartements – Rue Beausoleil » – construction, 14 logements",
+    "« Vendu sur plan – 26 logements – Chemin des Coustelines » – construction, 26 logements",
+    "« Vendu sur plan – 11 logements – Radasse » – construction, 11 logements",
+    "« Chantier 02/2026 – 3 appartements – Rue Jean Jaures » – construction, 3 logements",
+    "« Vendu sur plan – 3 logements – Notre Dame des Anges » – construction, 3 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-copro-AJ9881053",
+    "immo-copro-AJ9364431",
+    "immo-dpe-83042_0060_00067",
+    "immo-copro-AJ7429087",
+    "immo-livre-0830422200031",
+    "immo-dpe-83042_0322",
+    "immo-livre-08304220C0026",
+    "immo-copro-AJ5640057",
+    "immo-chantier-08304221C0047",
+    "immo-vefa-83042000AD0079",
+    "immo-vefa-83042000AD0460",
+    "immo-chantier-0830422200035",
+    "immo-vefa-83042000AL0032"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 1,
+   "priorite": "haute"
+  },
   {
    "commune": "La Ciotat",
    "lieu": "Avenue Fernand Gassion",
    "precis": true,
-   "lat": 43.18077,
-   "lng": 5.60742,
+   "lat": 43.18087,
+   "lng": 5.60747,
    "segment": "résidentiel",
-   "score": 113.2,
+   "score": 116.5,
    "raisons": [
     "« Livré 11/2026 – 26 appartements – Avenue Fernand Gassion » – livrée, 26 logements, livraison 03/11/2026",
     "« La Carmele – 49 logements – Avenue de la Marine » – livrée, 49 logements, livraison 08/12/2025",
@@ -18,12 +64,12 @@
     "« Copropriété neuve – 36 logements – Av frederic mistral » – livrée, 36 logements, livraison 26/07/2023",
     "« Cap Mediterranee – 27 logements – Avenue Fernand Gassion » – livrée, 27 logements, livraison 18/12/2024",
     "« Les Arcades Cote Sud – 14 appartements – Chemin du Puits de Brunet » – livrée, 14 logements, livraison 31/03/2026",
+    "« Vendu sur plan – 13 logements – Avenue Ernest Subilia » – livrée, 13 logements, livraison 03/04/2026",
     "« Copropriété neuve – 4 logements – Avenue Emile Ripert » – livrée, 4 logements, livraison 24/09/2026",
     "« Permis 33 logements – 53 Av Ernest Subilia » – permis accordé, 33 logements",
     "« Premieres Loges – 12 logements – Ernest renan » – livrée, 12 logements, livraison 10/10/2023",
     "« Permis 12 logements – Avenue De La Pétanque » – permis accordé, 12 logements",
     "« Résidence du Port – 6 appartements – Rue Marechal Joffre » – construction, 6 logements",
-    "« Vendu sur plan – 13 logements – Avenue Ernest Subilia » – construction, 13 logements",
     "« Chantier 04/2025 – 11 appartements – Rue Albert et Georges Arnoux » – construction, 11 logements",
     "« Copropriété neuve – 3 logements – Rue Antoine Vargiu » – livrée, 3 logements, livraison 22/02/2024"
    ],
@@ -39,56 +85,14 @@
     "immo-copro-AI2525772",
     "immo-copro-AI9813403",
     "immo-livre-01302823B0074",
+    "immo-vefa-13028000AV0003",
     "immo-copro-AJ9029810",
     "immo-permis-01302824B0057",
     "immo-copro-AI3460078",
     "immo-permis-0130282600042",
     "immo-chantier-01302825B0059",
-    "immo-vefa-13028000AV0003",
     "immo-chantier-01302823B0106",
     "immo-copro-AI5417142"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 1,
-   "priorite": "haute"
-  },
-  {
-   "commune": "Cogolin",
-   "lieu": "Chemin de Radasse",
-   "precis": true,
-   "lat": 43.25161,
-   "lng": 6.52488,
-   "segment": "résidentiel",
-   "score": 102.6,
-   "raisons": [
-    "« Esprit Bastide – 92 logements – Chemin de Radasse » – livrée, 92 logements, livraison 26/11/2026",
-    "« Ensoleilla Domaine Prive – 116 logements – Chemin de Radasse » – livrée, 116 logements, livraison 16/10/2026",
-    "« Couleur Provence – 76 logements – Chemin des Coustelines » – livrée, 76 logements, livraison 12/05/2026",
-    "« Livré 05/2026 – 36 appartements – Rue du Peyron » – livrée, 36 logements, livraison 06/05/2026",
-    "« Livré 03/2026 – 35 appartements – Notre Dame des Anges » – livrée, 35 logements, livraison 27/03/2026",
-    "« La Closerie des Oliviers – 32 logements – Chemin des Fourches » – livrée, 32 logements, livraison 06/01/2026",
-    "« Chantier 04/2026 – 14 appartements – Rue Beausoleil » – construction, 14 logements",
-    "« Vendu sur plan – 26 logements – Chemin des Coustelines » – construction, 26 logements",
-    "« Vendu sur plan – 11 logements – Radasse » – construction, 11 logements",
-    "« Chantier 02/2026 – 3 appartements – Rue Jean Jaures » – construction, 3 logements",
-    "« Vendu sur plan – 3 logements – Notre Dame des Anges » – construction, 3 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-copro-AJ9881053",
-    "immo-copro-AJ9364431",
-    "immo-copro-AJ7429087",
-    "immo-livre-0830422200031",
-    "immo-livre-08304220C0026",
-    "immo-copro-AJ5640057",
-    "immo-chantier-08304221C0047",
-    "immo-vefa-83042000AD0079",
-    "immo-vefa-83042000AD0460",
-    "immo-chantier-0830422200035",
-    "immo-vefa-83042000AL0032"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -99,13 +103,14 @@
    "commune": "Toulon",
    "lieu": "Avenue Joseph Gasquet",
    "precis": true,
-   "lat": 43.12268,
-   "lng": 5.97151,
+   "lat": 43.12265,
+   "lng": 5.97178,
    "segment": "résidentiel",
-   "score": 88.4,
+   "score": 95.5,
    "raisons": [
     "« Campus Gasquet (93 logements étudiants) » – livrée, 93 logements, livraison 23/07/2026",
     "« Livré 06/2026 – 40 appartements – Rue Charles Lejeune » – livrée, 40 logements, livraison 17/06/2026",
+    "« Chantier 06/2025 – 9 appartements – Impasse Abbe Edmond Eude » – livrée, 9 logements, livraison 12/11/2026",
     "« Livré 04/2026 – 40 appartements – Avenue Joseph Gasquet » – livrée, 40 logements, livraison 30/04/2026",
     "« Le Plein Sud – 33 logements – Avenue Joseph Gasquet » – livrée, 33 logements, livraison 27/04/2026",
     "« Chantier 06/2026 – 90 appartements – Avenue Gasquet » – construction, 90 logements",
@@ -113,8 +118,7 @@
     "« Chantier 09/2025 – 51 appartements – Rue Roger Giraud - Avenue » – construction, 51 logements",
     "« Chantier 09/2025 – 37 appartements – Avenue Colonel Picot » – construction, 37 logements",
     "« Clos Lily – 30 appartements – Rue Charles Lejeune » – construction, 30 logements",
-    "« Chantier 03/2026 – 12 appartements – Avenue Palamede de Forbin » – construction, 12 logements",
-    "« Chantier 06/2025 – 9 appartements – Impasse Abbe Edmond Eude » – construction, 9 logements"
+    "« Chantier 03/2026 – 12 appartements – Avenue Palamede de Forbin » – construction, 12 logements"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
@@ -122,6 +126,7 @@
    "evenements": [
     "immo-livre-08313723C0063",
     "immo-livre-08313723C0042",
+    "immo-chantier-08313722C0158",
     "immo-livre-08313721C0185",
     "immo-copro-AJ7258874",
     "immo-chantier-08313725C0039",
@@ -129,8 +134,7 @@
     "immo-chantier-08313723C0057",
     "immo-chantier-08313724C0088",
     "immo-chantier-08313724C0071",
-    "immo-chantier-08313724C0118",
-    "immo-chantier-08313722C0158"
+    "immo-chantier-08313724C0118"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -553,12 +557,13 @@
    "commune": "Six-Fours-les-Plages",
    "lieu": "Avenue Maréchal Juin",
    "precis": true,
-   "lat": 43.09343,
-   "lng": 5.84461,
+   "lat": 43.09444,
+   "lng": 5.84564,
    "segment": "résidentiel",
-   "score": 50.4,
+   "score": 58.5,
    "raisons": [
     "« Six City Six Fours les Plages – 45 logements – Avenue Maréchal Juin » – livrée, 45 logements, livraison 21/12/2026",
+    "« Livré 10/2026 – 5 maisons – Impasse Guigou La Seyne sur Mer » – livrée, 5 logements, livraison 22/10/2026",
     "« Le Clos des Oliviers – 6 maisons – Impasse des Lilas » – livrée, 6 logements, livraison 05/08/2026",
     "« Chantier 11/2025 – 25 appartements – Rue Republique » – construction, 25 logements",
     "« Livré 01/2026 – 6 appartements – Avenue Marechal Juin » – livrée, 6 logements, livraison 23/01/2026",
@@ -571,6 +576,7 @@
    ],
    "evenements": [
     "immo-copro-BA0207688",
+    "immo-dpe-83129_mwb91l",
     "immo-livre-0831292300152",
     "immo-chantier-0831292300153",
     "immo-livre-0831292100085",
@@ -581,6 +587,68 @@
    "commerces": [],
    "nb_commerces": 0,
    "rang": 7,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "La Valette-du-Var",
+   "lieu": "Avenue Pablo Picasso",
+   "precis": true,
+   "lat": 43.13581,
+   "lng": 5.98991,
+   "segment": "résidentiel",
+   "score": 55.0,
+   "raisons": [
+    "« Livré 11/2026 – 60 appartements – Avenue Pablo Picasso » – livrée, 60 logements, livraison 23/11/2026",
+    "« Le Clos Monin » – livrée, 19 logements, livraison 06/11/2026",
+    "« Chantier 06/2025 – 19 appartements – Avenue du Docteur Schweitz » – livrée, 19 logements, livraison 22/09/2026",
+    "« Paul Eluard la Valette – 78 appartements – Rue Paul Eluard » – construction, 78 logements",
+    "« Livré 01/2026 – 3 appartements – Chemin de Sainte-cécile » – livrée, 3 logements, livraison 22/01/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-dpe-83144_0671_00165",
+    "immo-la-valette-clos-monin",
+    "immo-chantier-08314424C0035",
+    "immo-chantier-08314424C0025",
+    "immo-dpe-83144_0860"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 8,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Six-Fours-les-Plages",
+   "lieu": "Rue des Anciens Combattant",
+   "precis": true,
+   "lat": 43.09159,
+   "lng": 5.83086,
+   "segment": "résidentiel",
+   "score": 52.3,
+   "raisons": [
+    "« Les Residences du Parc – 96 logements – Rue des Anciens Combattant » – livrée, 96 logements, livraison 03/06/2026",
+    "« Vendu sur plan – 13 logements – Curet Haut » – livrée, 13 logements, livraison 23/09/2026",
+    "« Copropriété neuve – 43 logements – Allée des Pignons » – livrée, 43 logements, livraison 06/11/2025",
+    "« Livré 11/2026 – 4 maisons – Avenue du Brusc » – livrée, 4 logements, livraison 23/11/2026",
+    "« Les Terrasses du Fort » – programme neuf, 49 logements, livraison 30/06/2026",
+    "« Residence Nisa – 5 logements – Avenue du Brusc » – livrée, 5 logements, livraison 05/02/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-chantier-0831292300038",
+    "immo-vefa-83129000AK1129",
+    "immo-copro-AJ4714259",
+    "immo-livre-0831292500007",
+    "immo-six-fours-terrasses-du-fort",
+    "immo-livre-0831292300091"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 9,
    "priorite": "moyenne"
   },
   {
@@ -610,39 +678,35 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 8,
+   "rang": 10,
    "priorite": "moyenne"
   },
   {
-   "commune": "Six-Fours-les-Plages",
-   "lieu": "Rue des Anciens Combattant",
+   "commune": "Solliès-Pont",
+   "lieu": "Place General de Gaulle",
    "precis": true,
-   "lat": 43.09137,
-   "lng": 5.83072,
+   "lat": 43.19141,
+   "lng": 6.04705,
    "segment": "résidentiel",
-   "score": 45.7,
+   "score": 44.6,
    "raisons": [
-    "« Les Residences du Parc – 96 logements – Rue des Anciens Combattant » – construction, 96 logements",
-    "« Copropriété neuve – 43 logements – Allée des Pignons » – livrée, 43 logements, livraison 06/11/2025",
-    "« Livré 11/2026 – 4 maisons – Avenue du Brusc » – livrée, 4 logements, livraison 23/11/2026",
-    "« Les Terrasses du Fort » – programme neuf, 49 logements, livraison 30/06/2026",
-    "« Residence Nisa – 5 logements – Avenue du Brusc » – livrée, 5 logements, livraison 05/02/2026",
-    "« Vendu sur plan – 13 logements – Curet Haut » – construction, 13 logements"
+    "« Coeur Village – 79 appartements – Place General de Gaulle » – livrée, 79 logements, livraison 06/07/2026",
+    "« Livré 03/2026 – 89 appartements – rue Marguerite Yourcenar » – livrée, 89 logements, livraison 27/03/2026",
+    "« Livré 02/2026 – 90 appartements – Chemin des Laugiers » – livrée, 90 logements, livraison 24/02/2026",
+    "« Copropriété neuve – 8 logements – Place de la Libération » – livrée, 8 logements, livraison 02/04/2026"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-chantier-0831292300038",
-    "immo-copro-AJ4714259",
-    "immo-livre-0831292500007",
-    "immo-six-fours-terrasses-du-fort",
-    "immo-livre-0831292300091",
-    "immo-vefa-83129000AK1129"
+    "immo-livre-0831302100055",
+    "immo-dpe-83130_0264_00043",
+    "immo-dpe-83130_0327",
+    "immo-copro-AJ6958094"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 9,
+   "rang": 11,
    "priorite": "moyenne"
   },
   {
@@ -676,7 +740,37 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 10,
+   "rang": 12,
+   "priorite": "moyenne"
+  },
+  {
+   "commune": "Bormes-les-Mimosas",
+   "lieu": "Route de Bénat",
+   "precis": true,
+   "lat": 43.12469,
+   "lng": 6.35406,
+   "segment": "résidentiel",
+   "score": 41.9,
+   "raisons": [
+    "« Livré 05/2026 – 32 appartements – Route de Bénat » – livrée, 32 logements, livraison 26/05/2026",
+    "« Livré 04/2026 – 30 appartements – Avenue de la Mer » – livrée, 30 logements, livraison 15/04/2026",
+    "« Livré 01/2026 – 40 appartements – Avenue des Mimosas » – livrée, 40 logements, livraison 12/01/2026",
+    "« Azurea – 30 logements – Avenue de la Mer » – livrée, 30 logements, livraison 26/01/2026",
+    "« Chantier 06/2025 – 17 appartements – Boulevard de la Plage » – construction, 17 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-dpe-83019_0077",
+    "immo-livre-08301922B0075",
+    "immo-livre-08301920B0096",
+    "immo-copro-AJ5958434",
+    "immo-chantier-08301923B0028"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 13,
    "priorite": "moyenne"
   },
   {
@@ -708,7 +802,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 11,
+   "rang": 14,
    "priorite": "moyenne"
   },
   {
@@ -742,8 +836,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 12,
-   "priorite": "moyenne"
+   "rang": 15,
+   "priorite": "basse"
   },
   {
    "commune": "Toulon",
@@ -774,8 +868,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 13,
-   "priorite": "moyenne"
+   "rang": 16,
+   "priorite": "basse"
   },
   {
    "commune": "La Seyne-sur-Mer",
@@ -804,8 +898,8 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 14,
-   "priorite": "moyenne"
+   "rang": 17,
+   "priorite": "basse"
   },
   {
    "commune": "Hyères",
@@ -832,35 +926,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 15,
-   "priorite": "moyenne"
-  },
-  {
-   "commune": "La Valette-du-Var",
-   "lieu": "Avenue Du Docteur Schweitzer",
-   "precis": true,
-   "lat": 43.13645,
-   "lng": 5.98698,
-   "segment": "résidentiel",
-   "score": 33.7,
-   "raisons": [
-    "« Le Clos Monin » – livrée, 19 logements, livraison 06/11/2026",
-    "« Chantier 12/2025 – 259 appartements – Avenue Anatole France » – construction, 259 logements",
-    "« Paul Eluard la Valette – 78 appartements – Rue Paul Eluard » – construction, 78 logements",
-    "« Chantier 06/2025 – 19 appartements – Avenue du Docteur Schweitz » – construction, 19 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-la-valette-clos-monin",
-    "immo-chantier-08314424C0027",
-    "immo-chantier-08314424C0025",
-    "immo-chantier-08314424C0035"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 16,
+   "rang": 18,
    "priorite": "basse"
   },
   {
@@ -888,35 +954,33 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 17,
+   "rang": 19,
    "priorite": "basse"
   },
   {
-   "commune": "Bormes-les-Mimosas",
-   "lieu": "Avenue de la Mer",
+   "commune": "La Londe-les-Maures",
+   "lieu": "Rue de la Forge",
    "precis": true,
-   "lat": 43.12437,
-   "lng": 6.35505,
+   "lat": 43.14003,
+   "lng": 6.23274,
    "segment": "résidentiel",
-   "score": 31.6,
+   "score": 31.4,
    "raisons": [
-    "« Livré 04/2026 – 30 appartements – Avenue de la Mer » – livrée, 30 logements, livraison 15/04/2026",
-    "« Livré 01/2026 – 40 appartements – Avenue des Mimosas » – livrée, 40 logements, livraison 12/01/2026",
-    "« Azurea – 30 logements – Avenue de la Mer » – livrée, 30 logements, livraison 26/01/2026",
-    "« Chantier 06/2025 – 17 appartements – Boulevard de la Plage » – construction, 17 logements"
+    "« Livré 09/2026 – 70 appartements – Rue de la Forge » – livrée, 70 logements, livraison 25/09/2026",
+    "« Chantier 06/2026 – 55 appartements – Rue de Verdun » – construction, 55 logements",
+    "« Villa Blanca – 16 logements – Boulevard Azan, rue des Poilus » – livrée, 16 logements, livraison 24/04/2023"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-livre-08301922B0075",
-    "immo-livre-08301920B0096",
-    "immo-copro-AJ5958434",
-    "immo-chantier-08301923B0028"
+    "immo-dpe-83071_0171",
+    "immo-chantier-08307121O0042",
+    "immo-copro-AI1150143"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 18,
+   "rang": 20,
    "priorite": "basse"
   },
   {
@@ -946,7 +1010,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 19,
+   "rang": 21,
    "priorite": "basse"
   },
   {
@@ -978,7 +1042,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 20,
+   "rang": 22,
    "priorite": "basse"
   },
   {
@@ -1126,7 +1190,287 @@
     ]
    ],
    "nb_commerces": 15,
-   "rang": 21,
+   "rang": 23,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Garde",
+   "lieu": "Avenue de la Paix",
+   "precis": true,
+   "lat": 43.12389,
+   "lng": 6.00516,
+   "segment": "résidentiel",
+   "score": 28.6,
+   "raisons": [
+    "1 agression visant des logements (25/12)",
+    "« Livré 06/2026 – 65 appartements – Avenue de la Paix » – livrée, 65 logements, livraison 03/06/2026",
+    "« Chantier 08/2025 – 25 appartements – Rue Alfonse Daudet » – construction, 25 logements"
+   ],
+   "conseils": [
+    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents.",
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-dpe-83062_2331_00325",
+    "immo-chantier-0830622210045",
+    "sec-2026-12-25-la-garde-agression-1"
+   ],
+   "commerces": [
+    [
+     43.12317,
+     6.00468,
+     4,
+     "Am Motors",
+     "car",
+     89
+    ],
+    [
+     43.12371,
+     6.00626,
+     5,
+     "Mistral",
+     "tobacco",
+     91
+    ],
+    [
+     43.1243,
+     6.00344,
+     0,
+     "Le Marche de Manon",
+     "convenience",
+     147
+    ],
+    [
+     43.12431,
+     6.00756,
+     2,
+     "Lunettes et Cie",
+     "optician",
+     200
+    ],
+    [
+     43.12468,
+     6.00759,
+     0,
+     "Vival",
+     "convenience",
+     216
+    ],
+    [
+     43.12585,
+     6.00633,
+     4,
+     "Good Car 83",
+     "car",
+     238
+    ],
+    [
+     43.12435,
+     6.00834,
+     4,
+     "LCL",
+     "bank",
+     263
+    ],
+    [
+     43.1248,
+     6.00857,
+     4,
+     "Rf Moto",
+     "motorcycle",
+     295
+    ],
+    [
+     43.12379,
+     6.00616,
+     4,
+     "Meca Doc",
+     "car_repair",
+     82
+    ],
+    [
+     43.12464,
+     6.00554,
+     4,
+     "5Asec",
+     "dry_cleaning",
+     89
+    ],
+    [
+     43.1243,
+     6.00344,
+     3,
+     "Hair Dress By Krystel",
+     "hairdresser",
+     147
+    ],
+    [
+     43.12404,
+     6.00702,
+     1,
+     "Pizza Vesuvio",
+     "fast_food",
+     152
+    ],
+    [
+     43.12407,
+     6.00713,
+     1,
+     "Ici & Là-bas",
+     "restaurant",
+     161
+    ],
+    [
+     43.12272,
+     6.00383,
+     1,
+     "Pizza et Pasta",
+     "fast_food",
+     169
+    ],
+    [
+     43.12272,
+     6.00383,
+     3,
+     "Hair Family",
+     "hairdresser",
+     169
+    ],
+    [
+     43.1241,
+     6.00725,
+     3,
+     "Reverie Coiffure",
+     "hairdresser",
+     171
+    ],
+    [
+     43.12467,
+     6.00704,
+     4,
+     "Pont de Suve Immobilier",
+     "estate_agent",
+     176
+    ],
+    [
+     43.12268,
+     6.00353,
+     4,
+     "Meca Nico",
+     "car_repair",
+     189
+    ],
+    [
+     43.12435,
+     6.00769,
+     3,
+     "Le Dressing de 2 Mains",
+     "clothes",
+     212
+    ],
+    [
+     43.12585,
+     6.00633,
+     3,
+     "Elle et Lui",
+     "hairdresser",
+     238
+    ],
+    [
+     43.12419,
+     6.00821,
+     1,
+     "Dragon Sushis",
+     "fast_food",
+     250
+    ],
+    [
+     43.12552,
+     6.00303,
+     3,
+     "Les Stars de Mary",
+     "hairdresser",
+     250
+    ],
+    [
+     43.12439,
+     6.00816,
+     5,
+     "Soleil & Fleurs",
+     "florist",
+     250
+    ],
+    [
+     43.12163,
+     6.00434,
+     1,
+     "Un Truck de Fou",
+     "fast_food",
+     260
+    ],
+    [
+     43.12594,
+     6.00736,
+     1,
+     "Lou Gardo",
+     "fast_food",
+     290
+    ],
+    [
+     43.12655,
+     6.00496,
+     4,
+     "Immobilier Foncier Patrimoine",
+     "estate_agent",
+     296
+    ],
+    [
+     43.12449,
+     6.00873,
+     5,
+     "Le Vermicelier",
+     "pasta",
+     297
+    ],
+    [
+     43.12461,
+     6.00871,
+     3,
+     "",
+     "hairdresser",
+     299
+    ]
+   ],
+   "nb_commerces": 28,
+   "rang": 24,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Sanary-sur-Mer",
+   "lieu": "Ancien Chemin De Toulon",
+   "precis": true,
+   "lat": 43.13061,
+   "lng": 5.79517,
+   "segment": "résidentiel",
+   "score": 27.8,
+   "raisons": [
+    "« Les Odyssées » – livrée, 38 logements, livraison 24/11/2026",
+    "« Vendu sur plan – 11 logements – la Vernette » – livrée, 11 logements, livraison 15/09/2026",
+    "« Vendu sur plan – 8 logements – Rue Charlie de Liam » – construction, 8 logements",
+    "« Chantier 11/2025 – 4 maisons – Avenue Claire Hermitte » – construction, 4 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-sanary-les-odyssees",
+    "immo-vefa-83123000AL2218",
+    "immo-vefa-83123000AL3183",
+    "immo-chantier-0831232500006"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 25,
    "priorite": "basse"
   },
   {
@@ -1150,7 +1494,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 22,
+   "rang": 26,
    "priorite": "basse"
   },
   {
@@ -1180,7 +1524,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 23,
+   "rang": 27,
    "priorite": "basse"
   },
   {
@@ -1208,7 +1552,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 24,
+   "rang": 28,
    "priorite": "basse"
   },
   {
@@ -1236,7 +1580,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 25,
+   "rang": 29,
    "priorite": "basse"
   },
   {
@@ -1260,7 +1604,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 26,
+   "rang": 30,
    "priorite": "basse"
   },
   {
@@ -1288,35 +1632,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 27,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Sanary-sur-Mer",
-   "lieu": "Ancien Chemin De Toulon",
-   "precis": true,
-   "lat": 43.13017,
-   "lng": 5.79472,
-   "segment": "résidentiel",
-   "score": 23.1,
-   "raisons": [
-    "« Les Odyssées » – livrée, 38 logements, livraison 24/11/2026",
-    "« Vendu sur plan – 11 logements – la Vernette » – construction, 11 logements",
-    "« Vendu sur plan – 8 logements – Rue Charlie de Liam » – construction, 8 logements",
-    "« Chantier 11/2025 – 4 maisons – Avenue Claire Hermitte » – construction, 4 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-sanary-les-odyssees",
-    "immo-vefa-83123000AL2218",
-    "immo-vefa-83123000AL3183",
-    "immo-chantier-0831232500006"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 28,
+   "rang": 31,
    "priorite": "basse"
   },
   {
@@ -1344,7 +1660,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 29,
+   "rang": 32,
    "priorite": "basse"
   },
   {
@@ -1370,7 +1686,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 30,
+   "rang": 33,
    "priorite": "basse"
   },
   {
@@ -1394,7 +1710,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 31,
+   "rang": 34,
    "priorite": "basse"
   },
   {
@@ -1418,31 +1734,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 32,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Solliès-Pont",
-   "lieu": "Place General de Gaulle",
-   "precis": true,
-   "lat": 43.19076,
-   "lng": 6.04228,
-   "segment": "résidentiel",
-   "score": 20.2,
-   "raisons": [
-    "« Coeur Village – 79 appartements – Place General de Gaulle » – livrée, 79 logements, livraison 06/07/2026",
-    "« Copropriété neuve – 8 logements – Place de la Libération » – livrée, 8 logements, livraison 02/04/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-0831302100055",
-    "immo-copro-AJ6958094"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 33,
+   "rang": 35,
    "priorite": "basse"
   },
   {
@@ -1466,7 +1758,31 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 34,
+   "rang": 36,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Pierrefeu-du-Var",
+   "lieu": "Route de Puget-ville",
+   "precis": true,
+   "lat": 43.23341,
+   "lng": 6.15508,
+   "segment": "résidentiel",
+   "score": 19.7,
+   "raisons": [
+    "« Edeneo – 100 logements – Route de Puget-ville » – livrée, 100 logements, livraison 06/06/2024",
+    "« Livré 12/2026 – 5 maisons – Impasse des Grenadiers » – livrée, 5 logements, livraison 01/12/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-copro-AI6892574",
+    "immo-dpe-83091_0159"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 37,
    "priorite": "basse"
   },
   {
@@ -1492,7 +1808,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 35,
+   "rang": 38,
    "priorite": "basse"
   },
   {
@@ -1514,7 +1830,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 36,
+   "rang": 39,
    "priorite": "basse"
   },
   {
@@ -1540,7 +1856,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 37,
+   "rang": 40,
    "priorite": "basse"
   },
   {
@@ -1566,7 +1882,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 38,
+   "rang": 41,
    "priorite": "basse"
   },
   {
@@ -1592,7 +1908,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 39,
+   "rang": 42,
    "priorite": "basse"
   },
   {
@@ -1616,7 +1932,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 40,
+   "rang": 43,
    "priorite": "basse"
   },
   {
@@ -1638,7 +1954,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 41,
+   "rang": 44,
    "priorite": "basse"
   },
   {
@@ -1662,31 +1978,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 42,
-   "priorite": "basse"
-  },
-  {
-   "commune": "La Londe-les-Maures",
-   "lieu": "Rue de Verdun",
-   "precis": true,
-   "lat": 43.13774,
-   "lng": 6.23611,
-   "segment": "résidentiel",
-   "score": 14.5,
-   "raisons": [
-    "« Chantier 06/2026 – 55 appartements – Rue de Verdun » – construction, 55 logements",
-    "« Villa Blanca – 16 logements – Boulevard Azan, rue des Poilus » – livrée, 16 logements, livraison 24/04/2023"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-chantier-08307121O0042",
-    "immo-copro-AI1150143"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 43,
+   "rang": 45,
    "priorite": "basse"
   },
   {
@@ -1708,7 +2000,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 44,
+   "rang": 46,
    "priorite": "basse"
   },
   {
@@ -1732,7 +2024,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 45,
+   "rang": 47,
    "priorite": "basse"
   },
   {
@@ -1756,7 +2048,31 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 46,
+   "rang": 48,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Cuers",
+   "lieu": "Chemin du Haut Pas Redon",
+   "precis": true,
+   "lat": 43.24621,
+   "lng": 6.07492,
+   "segment": "résidentiel",
+   "score": 13.6,
+   "raisons": [
+    "« Livré 08/2026 – 6 maisons – Chemin du Haut Pas Redon » – livrée, 6 logements, livraison 28/08/2026",
+    "« Livré 07/2026 – 5 maisons – Chemin du Pas Redon » – livrée, 5 logements, livraison 19/07/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-08304924C0029",
+    "immo-dpe-83049_0385"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 49,
    "priorite": "basse"
   },
   {
@@ -1782,7 +2098,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 47,
+   "rang": 50,
    "priorite": "basse"
   },
   {
@@ -1808,7 +2124,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 48,
+   "rang": 51,
    "priorite": "basse"
   },
   {
@@ -1832,7 +2148,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 49,
+   "rang": 52,
    "priorite": "basse"
   },
   {
@@ -1854,129 +2170,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 50,
-   "priorite": "basse"
-  },
-  {
-   "commune": "La Garde",
-   "lieu": "Rue Alfonse Daudet",
-   "precis": true,
-   "lat": 43.12036,
-   "lng": 6.00558,
-   "segment": "résidentiel",
-   "score": 12.2,
-   "raisons": [
-    "1 agression visant des logements (25/12)",
-    "« Chantier 08/2025 – 25 appartements – Rue Alfonse Daudet » – construction, 25 logements"
-   ],
-   "conseils": [
-    "Porte-à-porte dans le quartier : les habitants ont entendu parler des faits récents.",
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-chantier-0830622210045",
-    "sec-2026-12-25-la-garde-agression-1"
-   ],
-   "commerces": [
-    [
-     43.11874,
-     6.00533,
-     0,
-     "Intermarché",
-     "supermarket",
-     181
-    ],
-    [
-     43.11854,
-     6.00524,
-     2,
-     "Chaillot",
-     "pharmacy",
-     204
-    ],
-    [
-     43.11872,
-     6.00822,
-     4,
-     "Dz Auto",
-     "car",
-     281
-    ],
-    [
-     43.12062,
-     6.0064,
-     4,
-     "L'Agence Sud",
-     "estate_agent",
-     73
-    ],
-    [
-     43.12163,
-     6.00434,
-     1,
-     "Un Truck de Fou",
-     "fast_food",
-     173
-    ],
-    [
-     43.11876,
-     6.00515,
-     4,
-     "",
-     "laundry",
-     181
-    ],
-    [
-     43.12171,
-     6.00769,
-     0,
-     "Elobakery",
-     "pastry",
-     228
-    ],
-    [
-     43.12085,
-     6.00278,
-     1,
-     "Evenement Ciel",
-     "restaurant",
-     234
-    ],
-    [
-     43.12043,
-     6.00235,
-     1,
-     "Biere Truck Toulon",
-     "bar",
-     262
-    ],
-    [
-     43.11793,
-     6.00658,
-     4,
-     "Autoradios",
-     "car_parts",
-     282
-    ],
-    [
-     43.12272,
-     6.00383,
-     1,
-     "Pizza et Pasta",
-     "fast_food",
-     298
-    ],
-    [
-     43.12272,
-     6.00383,
-     3,
-     "Hair Family",
-     "hairdresser",
-     298
-    ]
-   ],
-   "nb_commerces": 12,
-   "rang": 51,
+   "rang": 53,
    "priorite": "basse"
   },
   {
@@ -1998,7 +2192,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 52,
+   "rang": 54,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Toulon",
+   "lieu": "Boulevard de Bazeilles",
+   "precis": true,
+   "lat": 43.11217,
+   "lng": 5.93645,
+   "segment": "résidentiel",
+   "score": 12.1,
+   "raisons": [
+    "« Livré 05/2026 – 63 appartements – Boulevard de Bazeilles » – livrée, 63 logements, livraison 11/05/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-dpe-83137_0710_00340"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 55,
    "priorite": "basse"
   },
   {
@@ -2020,7 +2236,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 53,
+   "rang": 56,
    "priorite": "basse"
   },
   {
@@ -2044,7 +2260,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 54,
+   "rang": 57,
    "priorite": "basse"
   },
   {
@@ -2068,7 +2284,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 55,
+   "rang": 58,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Cogolin",
+   "lieu": "Avenue de la Giscle",
+   "precis": true,
+   "lat": 43.25304,
+   "lng": 6.53909,
+   "segment": "résidentiel",
+   "score": 11.6,
+   "raisons": [
+    "« Chantier 04/2026 – 39 appartements – Avenue de la Giscle » – livrée, 39 logements, livraison 30/06/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-chantier-0830422400018"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 59,
    "priorite": "basse"
   },
   {
@@ -2092,7 +2330,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 56,
+   "rang": 60,
    "priorite": "basse"
   },
   {
@@ -2116,7 +2354,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 57,
+   "rang": 61,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Hyères",
+   "lieu": "Allée de la Palmeraie",
+   "precis": true,
+   "lat": 43.0884,
+   "lng": 6.12678,
+   "segment": "résidentiel",
+   "score": 10.7,
+   "raisons": [
+    "« Livré 11/2026 – 9 maisons – Allée de la Palmeraie » – livrée, 9 logements, livraison 17/11/2026"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-dpe-83069_0065"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 62,
    "priorite": "basse"
   },
   {
@@ -2140,7 +2400,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 58,
+   "rang": 63,
    "priorite": "basse"
   },
   {
@@ -2162,7 +2422,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 59,
+   "rang": 64,
    "priorite": "basse"
   },
   {
@@ -2184,7 +2444,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 60,
+   "rang": 65,
    "priorite": "basse"
   },
   {
@@ -2206,29 +2466,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 61,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Pierrefeu-du-Var",
-   "lieu": "Route de Puget-ville",
-   "precis": true,
-   "lat": 43.23227,
-   "lng": 6.14963,
-   "segment": "résidentiel",
-   "score": 10.3,
-   "raisons": [
-    "« Edeneo – 100 logements – Route de Puget-ville » – livrée, 100 logements, livraison 06/06/2024"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-copro-AI6892574"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 62,
+   "rang": 66,
    "priorite": "basse"
   },
   {
@@ -2250,7 +2488,31 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 63,
+   "rang": 67,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Grimaud",
+   "lieu": "Montée Saint Joseph",
+   "precis": true,
+   "lat": 43.2726,
+   "lng": 6.52361,
+   "segment": "résidentiel",
+   "score": 10.0,
+   "raisons": [
+    "« Vendu sur plan – 16 logements – Montée Saint Joseph » – livrée, 16 logements, livraison 22/01/2026",
+    "« Chantier 03/2026 – 3 maisons – Chemin de la Vicairie » – construction, 3 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-vefa-83068000AB0143",
+    "immo-chantier-0830682500073"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 68,
    "priorite": "basse"
   },
   {
@@ -2272,7 +2534,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 64,
+   "rang": 69,
    "priorite": "basse"
   },
   {
@@ -2294,7 +2556,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 65,
+   "rang": 70,
    "priorite": "basse"
   },
   {
@@ -2318,7 +2580,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 66,
+   "rang": 71,
    "priorite": "basse"
   },
   {
@@ -2342,7 +2604,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 67,
+   "rang": 72,
+   "priorite": "basse"
+  },
+  {
+   "commune": "La Valette-du-Var",
+   "lieu": "Avenue Anatole France",
+   "precis": true,
+   "lat": 43.13658,
+   "lng": 5.97935,
+   "segment": "résidentiel",
+   "score": 9.4,
+   "raisons": [
+    "« Chantier 12/2025 – 259 appartements – Avenue Anatole France » – construction, 259 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-chantier-08314424C0027"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 73,
    "priorite": "basse"
   },
   {
@@ -2364,7 +2648,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 68,
+   "rang": 74,
    "priorite": "basse"
   },
   {
@@ -2386,7 +2670,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 69,
+   "rang": 75,
    "priorite": "basse"
   },
   {
@@ -2408,7 +2692,31 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 70,
+   "rang": 76,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Gémenos",
+   "lieu": "Chemin des Craux",
+   "precis": true,
+   "lat": 43.30157,
+   "lng": 5.6147,
+   "segment": "résidentiel",
+   "score": 8.6,
+   "raisons": [
+    "« Livré 07/2026 – 5 maisons – Chemin des Craux » – livrée, 5 logements, livraison 08/07/2026",
+    "« Vendu sur plan – 3 logements – les Craux Pres » – construction, 3 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-dpe-13042_0110",
+    "immo-vefa-13042000AH0300"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 77,
    "priorite": "basse"
   },
   {
@@ -2432,7 +2740,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 71,
+   "rang": 78,
    "priorite": "basse"
   },
   {
@@ -2454,7 +2762,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 72,
+   "rang": 79,
    "priorite": "basse"
   },
   {
@@ -2478,7 +2786,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 73,
+   "rang": 80,
    "priorite": "basse"
   },
   {
@@ -2500,7 +2808,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 74,
+   "rang": 81,
    "priorite": "basse"
   },
   {
@@ -2524,7 +2832,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 75,
+   "rang": 82,
    "priorite": "basse"
   },
   {
@@ -2546,7 +2854,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 76,
+   "rang": 83,
    "priorite": "basse"
   },
   {
@@ -2568,7 +2876,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 77,
+   "rang": 84,
    "priorite": "basse"
   },
   {
@@ -2592,7 +2900,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 78,
+   "rang": 85,
    "priorite": "basse"
   },
   {
@@ -2614,7 +2922,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 79,
+   "rang": 86,
    "priorite": "basse"
   },
   {
@@ -2638,7 +2946,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 80,
+   "rang": 87,
    "priorite": "basse"
   },
   {
@@ -2660,7 +2968,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 81,
+   "rang": 88,
    "priorite": "basse"
   },
   {
@@ -2682,7 +2990,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 82,
+   "rang": 89,
    "priorite": "basse"
   },
   {
@@ -2706,29 +3014,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 83,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Cuers",
-   "lieu": "Chemin du Haut Pas Redon",
-   "precis": true,
-   "lat": 43.24721,
-   "lng": 6.0744,
-   "segment": "résidentiel",
-   "score": 7.3,
-   "raisons": [
-    "« Livré 08/2026 – 6 maisons – Chemin du Haut Pas Redon » – livrée, 6 logements, livraison 28/08/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-08304924C0029"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 84,
+   "rang": 90,
    "priorite": "basse"
   },
   {
@@ -2752,7 +3038,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 85,
+   "rang": 91,
    "priorite": "basse"
   },
   {
@@ -2774,31 +3060,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 86,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Grimaud",
-   "lieu": "Montée Saint Joseph",
-   "precis": true,
-   "lat": 43.27211,
-   "lng": 6.52301,
-   "segment": "résidentiel",
-   "score": 7.1,
-   "raisons": [
-    "« Vendu sur plan – 16 logements – Montée Saint Joseph » – construction, 16 logements",
-    "« Chantier 03/2026 – 3 maisons – Chemin de la Vicairie » – construction, 3 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-vefa-83068000AB0143",
-    "immo-chantier-0830682500073"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 87,
+   "rang": 92,
    "priorite": "basse"
   },
   {
@@ -2820,7 +3082,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 88,
+   "rang": 93,
    "priorite": "basse"
   },
   {
@@ -2842,7 +3104,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 89,
+   "rang": 94,
    "priorite": "basse"
   },
   {
@@ -2864,7 +3126,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 90,
+   "rang": 95,
    "priorite": "basse"
   },
   {
@@ -2888,7 +3150,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 91,
+   "rang": 96,
    "priorite": "basse"
   },
   {
@@ -2912,7 +3174,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 92,
+   "rang": 97,
    "priorite": "basse"
   },
   {
@@ -2934,29 +3196,29 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 93,
+   "rang": 98,
    "priorite": "basse"
   },
   {
-   "commune": "Cogolin",
-   "lieu": "Avenue de la Giscle",
+   "commune": "Toulon",
+   "lieu": "Rue Calliope",
    "precis": true,
-   "lat": 43.25304,
-   "lng": 6.53909,
+   "lat": 43.12505,
+   "lng": 5.98438,
    "segment": "résidentiel",
-   "score": 6.7,
+   "score": 6.6,
    "raisons": [
-    "« Chantier 04/2026 – 39 appartements – Avenue de la Giscle » – construction, 39 logements"
+    "« Livré 07/2026 – 6 maisons – Rue Calliope » – livrée, 6 logements, livraison 16/07/2026"
    ],
    "conseils": [
     "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
    ],
    "evenements": [
-    "immo-chantier-0830422400018"
+    "immo-dpe-83137_1138_00050"
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 94,
+   "rang": 99,
    "priorite": "basse"
   },
   {
@@ -2978,7 +3240,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 95,
+   "rang": 100,
    "priorite": "basse"
   },
   {
@@ -3000,7 +3262,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 96,
+   "rang": 101,
    "priorite": "basse"
   },
   {
@@ -3022,7 +3284,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 97,
+   "rang": 102,
    "priorite": "basse"
   },
   {
@@ -3046,7 +3308,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 98,
+   "rang": 103,
    "priorite": "basse"
   },
   {
@@ -3068,7 +3330,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 99,
+   "rang": 104,
    "priorite": "basse"
   },
   {
@@ -3090,7 +3352,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 100,
+   "rang": 105,
    "priorite": "basse"
   },
   {
@@ -3112,7 +3374,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 101,
+   "rang": 106,
    "priorite": "basse"
   },
   {
@@ -3136,7 +3398,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 102,
+   "rang": 107,
    "priorite": "basse"
   },
   {
@@ -3158,7 +3420,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 103,
+   "rang": 108,
    "priorite": "basse"
   },
   {
@@ -3180,7 +3442,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 104,
+   "rang": 109,
    "priorite": "basse"
   },
   {
@@ -3202,7 +3464,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 105,
+   "rang": 110,
    "priorite": "basse"
   },
   {
@@ -3224,7 +3486,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 106,
+   "rang": 111,
    "priorite": "basse"
   },
   {
@@ -3246,7 +3508,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 107,
+   "rang": 112,
    "priorite": "basse"
   },
   {
@@ -3268,7 +3530,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 108,
+   "rang": 113,
    "priorite": "basse"
   },
   {
@@ -3292,7 +3554,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 109,
+   "rang": 114,
    "priorite": "basse"
   },
   {
@@ -3314,7 +3576,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 110,
+   "rang": 115,
    "priorite": "basse"
   },
   {
@@ -3336,7 +3598,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 111,
+   "rang": 116,
    "priorite": "basse"
   },
   {
@@ -3358,7 +3620,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 112,
+   "rang": 117,
    "priorite": "basse"
   },
   {
@@ -3380,7 +3642,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 113,
+   "rang": 118,
    "priorite": "basse"
   },
   {
@@ -3402,7 +3664,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 114,
+   "rang": 119,
    "priorite": "basse"
   },
   {
@@ -3424,7 +3686,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 115,
+   "rang": 120,
    "priorite": "basse"
   },
   {
@@ -3446,7 +3708,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 116,
+   "rang": 121,
    "priorite": "basse"
   },
   {
@@ -3468,7 +3730,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 117,
+   "rang": 122,
    "priorite": "basse"
   },
   {
@@ -3490,7 +3752,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 118,
+   "rang": 123,
    "priorite": "basse"
   },
   {
@@ -3512,7 +3774,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 119,
+   "rang": 124,
    "priorite": "basse"
   },
   {
@@ -3534,7 +3796,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 120,
+   "rang": 125,
    "priorite": "basse"
   },
   {
@@ -3556,7 +3818,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 121,
+   "rang": 126,
    "priorite": "basse"
   },
   {
@@ -3578,7 +3840,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 122,
+   "rang": 127,
    "priorite": "basse"
   },
   {
@@ -3600,7 +3862,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 123,
+   "rang": 128,
    "priorite": "basse"
   },
   {
@@ -3622,7 +3884,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 124,
+   "rang": 129,
    "priorite": "basse"
   },
   {
@@ -3644,7 +3906,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 125,
+   "rang": 130,
    "priorite": "basse"
   },
   {
@@ -3666,7 +3928,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 126,
+   "rang": 131,
    "priorite": "basse"
   },
   {
@@ -3688,7 +3950,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 127,
+   "rang": 132,
    "priorite": "basse"
   },
   {
@@ -3710,7 +3972,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 128,
+   "rang": 133,
    "priorite": "basse"
   },
   {
@@ -3732,7 +3994,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 129,
+   "rang": 134,
    "priorite": "basse"
   },
   {
@@ -3754,7 +4016,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 130,
+   "rang": 135,
    "priorite": "basse"
   },
   {
@@ -3776,7 +4038,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 131,
+   "rang": 136,
    "priorite": "basse"
   },
   {
@@ -3798,7 +4060,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 132,
+   "rang": 137,
    "priorite": "basse"
   },
   {
@@ -3820,7 +4082,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 133,
+   "rang": 138,
    "priorite": "basse"
   },
   {
@@ -3842,7 +4104,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 134,
+   "rang": 139,
    "priorite": "basse"
   },
   {
@@ -3864,7 +4126,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 135,
+   "rang": 140,
    "priorite": "basse"
   },
   {
@@ -3886,7 +4148,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 136,
+   "rang": 141,
    "priorite": "basse"
   },
   {
@@ -3908,7 +4170,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 137,
+   "rang": 142,
    "priorite": "basse"
   },
   {
@@ -3930,7 +4192,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 138,
+   "rang": 143,
    "priorite": "basse"
   },
   {
@@ -3952,7 +4214,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 139,
+   "rang": 144,
    "priorite": "basse"
   },
   {
@@ -3974,7 +4236,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 140,
+   "rang": 145,
    "priorite": "basse"
   },
   {
@@ -3996,7 +4258,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 141,
+   "rang": 146,
    "priorite": "basse"
   },
   {
@@ -4018,7 +4280,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 142,
+   "rang": 147,
    "priorite": "basse"
   },
   {
@@ -4040,7 +4302,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 143,
+   "rang": 148,
    "priorite": "basse"
   },
   {
@@ -4062,7 +4324,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 144,
+   "rang": 149,
    "priorite": "basse"
   },
   {
@@ -4084,7 +4346,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 145,
+   "rang": 150,
    "priorite": "basse"
   },
   {
@@ -4106,7 +4368,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 146,
+   "rang": 151,
    "priorite": "basse"
   },
   {
@@ -4128,7 +4390,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 147,
+   "rang": 152,
    "priorite": "basse"
   },
   {
@@ -4150,7 +4412,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 148,
+   "rang": 153,
    "priorite": "basse"
   },
   {
@@ -4172,7 +4434,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 149,
+   "rang": 154,
    "priorite": "basse"
   },
   {
@@ -4194,7 +4456,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 150,
+   "rang": 155,
    "priorite": "basse"
   },
   {
@@ -4216,7 +4478,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 151,
+   "rang": 156,
    "priorite": "basse"
   },
   {
@@ -4238,29 +4500,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 152,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Gémenos",
-   "lieu": "les Craux Pres",
-   "precis": true,
-   "lat": 43.30078,
-   "lng": 5.61667,
-   "segment": "résidentiel",
-   "score": 2.5,
-   "raisons": [
-    "« Vendu sur plan – 3 logements – les Craux Pres » – construction, 3 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-vefa-13042000AH0300"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 153,
+   "rang": 157,
    "priorite": "basse"
   },
   {
@@ -4282,7 +4522,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 154,
+   "rang": 158,
    "priorite": "basse"
   },
   {
@@ -4304,7 +4544,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 155,
+   "rang": 159,
    "priorite": "basse"
   },
   {
@@ -4326,7 +4566,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 156,
+   "rang": 160,
    "priorite": "basse"
   }
  ]

@@ -16,7 +16,7 @@ FIAB = {"confirmé", "probable"}
 # Sources officielles : une seule suffit pour « confirmé »
 OFFICIEL = re.compile(r"(\.gouv\.fr$|sdis\d*\.fr$|gendarmerie|police|marinspompiers|"
                       r"statistiques\.developpement-durable|toulon\.fr$|hyeres\.fr$|la-seyne\.fr$|laciotat\.com$|"
-                      r"aubagne\.fr$|metropoletpm\.fr$|ampmetropole\.fr$|mairie|ville-)")
+                      r"aubagne\.fr$|metropoletpm\.fr$|ampmetropole\.fr$|ademe\.fr$|anah\.fr$|mairie|ville-)")
 # Pages officielles de promoteurs/bailleurs : valent « confirmé » pour l'immobilier
 PROMOTEURS = re.compile(r"(bouygues-immobilier|cogedim|nexity|kaufmanbroad|vinci-immobilier|icade|marignan|lnc\.fr|"
                         r"quartus|erilia|unicil|varhabitat|toulon-habitat|pitch|edelis|sagec)")

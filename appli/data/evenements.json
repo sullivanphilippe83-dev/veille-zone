@@ -1,5 +1,474 @@
 [
  {
+  "id": "immo-dpe-83042_0060_00067",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 09/2026 – 109 appartements – Rue Carnot",
+  "titre": "Livré – 109 appartements neufs à Cogolin",
+  "resume": "109 DPE de appartements neufs établis entre le 2026-09-03 et le 2026-09-03 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Cogolin",
+  "lieu": "Rue Carnot",
+  "lat": 43.25438,
+  "lng": 6.53427,
+  "precision": "adresse",
+  "date_evenement": "2026-09-03",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 109,
+  "nb_appartements": 109,
+  "dpe_neufs": 109,
+  "dpe": [
+   "83042_0060_00067"
+  ]
+ },
+ {
+  "id": "immo-dpe-83130_0327",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 02/2026 – 90 appartements – Chemin des Laugiers",
+  "titre": "Livré – 90 appartements neufs à Solliès-Pont",
+  "resume": "90 DPE de appartements neufs établis entre le 2026-02-24 et le 2026-02-24 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Solliès-Pont",
+  "lieu": "Chemin des Laugiers",
+  "lat": 43.19317,
+  "lng": 6.05101,
+  "precision": "adresse",
+  "date_evenement": "2026-02-24",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 90,
+  "nb_appartements": 90,
+  "dpe_neufs": 90,
+  "dpe": [
+   "83130_0327"
+  ]
+ },
+ {
+  "id": "immo-dpe-83130_0264_00043",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 03/2026 – 89 appartements – rue Marguerite Yourcenar",
+  "titre": "Livré – 89 appartements neufs à Solliès-Pont",
+  "resume": "89 DPE de appartements neufs établis entre le 2026-01-08 et le 2026-03-27 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Solliès-Pont",
+  "lieu": "rue Marguerite Yourcenar",
+  "lat": 43.19078,
+  "lng": 6.05103,
+  "precision": "adresse",
+  "date_evenement": "2026-03-27",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 89,
+  "nb_appartements": 89,
+  "dpe_neufs": 89,
+  "dpe": [
+   "83130_0264_00043",
+   "83130_0657"
+  ]
+ },
+ {
+  "id": "immo-dpe-83071_0171",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 09/2026 – 70 appartements – Rue de la Forge",
+  "titre": "Livré – 70 appartements neufs à La Londe-les-Maures",
+  "resume": "70 DPE de appartements neufs établis entre le 2026-09-25 et le 2026-09-25 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "La Londe-les-Maures",
+  "lieu": "Rue de la Forge",
+  "lat": 43.14201,
+  "lng": 6.22983,
+  "precision": "adresse",
+  "date_evenement": "2026-09-25",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 70,
+  "nb_appartements": 70,
+  "dpe_neufs": 70,
+  "dpe": [
+   "83071_0171"
+  ]
+ },
+ {
+  "id": "immo-dpe-83062_2331_00325",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 06/2026 – 65 appartements – Avenue de la Paix",
+  "titre": "Livré – 65 appartements neufs à La Garde",
+  "resume": "65 DPE de appartements neufs établis entre le 2026-06-03 et le 2026-06-03 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "La Garde",
+  "lieu": "Avenue de la Paix",
+  "lat": 43.1265,
+  "lng": 6.00484,
+  "precision": "adresse",
+  "date_evenement": "2026-06-03",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 65,
+  "nb_appartements": 65,
+  "dpe_neufs": 65,
+  "dpe": [
+   "83062_2331_00325"
+  ]
+ },
+ {
+  "id": "immo-dpe-83137_0710_00340",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 05/2026 – 63 appartements – Boulevard de Bazeilles",
+  "titre": "Livré – 63 appartements neufs à Toulon",
+  "resume": "63 DPE de appartements neufs établis entre le 2026-05-11 et le 2026-05-11 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Toulon",
+  "lieu": "Boulevard de Bazeilles",
+  "lat": 43.11217,
+  "lng": 5.93645,
+  "precision": "adresse",
+  "date_evenement": "2026-05-11",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 63,
+  "nb_appartements": 63,
+  "dpe_neufs": 63,
+  "dpe": [
+   "83137_0710_00340"
+  ]
+ },
+ {
+  "id": "immo-dpe-83144_0671_00165",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 11/2026 – 60 appartements – Avenue Pablo Picasso",
+  "titre": "Livré – 60 appartements neufs à La Valette-du-Var",
+  "resume": "60 DPE de appartements neufs établis entre le 2026-11-23 et le 2026-11-23 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "La Valette-du-Var",
+  "lieu": "Avenue Pablo Picasso",
+  "lat": 43.13369,
+  "lng": 5.99131,
+  "precision": "adresse",
+  "date_evenement": "2026-11-23",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 60,
+  "nb_appartements": 60,
+  "dpe_neufs": 60,
+  "dpe": [
+   "83144_0671_00165"
+  ]
+ },
+ {
+  "id": "immo-dpe-83019_0077",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 05/2026 – 32 appartements – Route de Bénat",
+  "titre": "Livré – 32 appartements neufs à Bormes-les-Mimosas",
+  "resume": "32 DPE de appartements neufs établis entre le 2026-04-17 et le 2026-05-26 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Route de Bénat",
+  "lat": 43.12567,
+  "lng": 6.35099,
+  "precision": "adresse",
+  "date_evenement": "2026-05-26",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 32,
+  "nb_appartements": 32,
+  "dpe_neufs": 32,
+  "dpe": [
+   "83019_0077"
+  ]
+ },
+ {
+  "id": "immo-dpe-83042_0322",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 09/2026 – 13 appartements – Rue Marcel Pagnol",
+  "titre": "Livré – 13 appartements neufs à Cogolin",
+  "resume": "13 DPE de appartements neufs établis entre le 2026-09-03 et le 2026-09-04 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Cogolin",
+  "lieu": "Rue Marcel Pagnol",
+  "lat": 43.2505,
+  "lng": 6.52375,
+  "precision": "adresse",
+  "date_evenement": "2026-09-04",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 13,
+  "nb_appartements": 13,
+  "dpe_neufs": 13,
+  "dpe": [
+   "83042_0322"
+  ]
+ },
+ {
+  "id": "immo-dpe-83069_0065",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 11/2026 – 9 maisons – Allée de la Palmeraie",
+  "titre": "Livré – 9 maisons neufs à Hyères",
+  "resume": "9 DPE de maisons neufs établis entre le 2026-11-09 et le 2026-11-17 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Hyères",
+  "lieu": "Allée de la Palmeraie",
+  "lat": 43.0884,
+  "lng": 6.12678,
+  "precision": "rue",
+  "date_evenement": "2026-11-17",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "nb_maisons": 9,
+  "dpe_neufs": 9,
+  "dpe": [
+   "83069_0065",
+   "83069_1843_00043"
+  ]
+ },
+ {
+  "id": "immo-dpe-83137_1138_00050",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 6 maisons – Rue Calliope",
+  "titre": "Livré – 6 maisons neufs à Toulon",
+  "resume": "6 DPE de maisons neufs établis entre le 2026-04-26 et le 2026-07-16 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Toulon",
+  "lieu": "Rue Calliope",
+  "lat": 43.12505,
+  "lng": 5.98438,
+  "precision": "rue",
+  "date_evenement": "2026-07-16",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "nb_maisons": 6,
+  "dpe_neufs": 6,
+  "dpe": [
+   "83137_1138_00050",
+   "83137_1636_00101_b"
+  ]
+ },
+ {
+  "id": "immo-dpe-13042_0110",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 5 maisons – Chemin des Craux",
+  "titre": "Livré – 5 maisons neufs à Gémenos",
+  "resume": "5 DPE de maisons neufs établis entre le 2026-02-10 et le 2026-07-08 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Gémenos",
+  "lieu": "Chemin des Craux",
+  "lat": 43.30189,
+  "lng": 5.61391,
+  "precision": "rue",
+  "date_evenement": "2026-07-08",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_maisons": 5,
+  "dpe_neufs": 5,
+  "dpe": [
+   "13042_0110"
+  ]
+ },
+ {
+  "id": "immo-dpe-83091_0159",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 12/2026 – 5 maisons – Impasse des Grenadiers",
+  "titre": "Livré – 5 maisons neufs à Pierrefeu-du-Var",
+  "resume": "5 DPE de maisons neufs établis entre le 2026-04-20 et le 2026-12-01 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Pierrefeu-du-Var",
+  "lieu": "Impasse des Grenadiers",
+  "lat": 43.23466,
+  "lng": 6.1611,
+  "precision": "rue",
+  "date_evenement": "2026-12-01",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_maisons": 5,
+  "dpe_neufs": 5,
+  "dpe": [
+   "83091_0159",
+   "83091_0306",
+   "83091_94pekd_00165"
+  ]
+ },
+ {
+  "id": "immo-dpe-83049_0385",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 07/2026 – 5 maisons – Chemin du Pas Redon",
+  "titre": "Livré – 5 maisons neufs à Cuers",
+  "resume": "5 DPE de maisons neufs établis entre le 2026-07-19 et le 2026-07-19 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Cuers",
+  "lieu": "Chemin du Pas Redon",
+  "lat": 43.24505,
+  "lng": 6.07552,
+  "precision": "rue",
+  "date_evenement": "2026-07-19",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_maisons": 5,
+  "dpe_neufs": 5,
+  "dpe": [
+   "83049_0385"
+  ]
+ },
+ {
+  "id": "immo-dpe-83129_mwb91l",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 10/2026 – 5 maisons – Impasse Guigou La Seyne sur Mer",
+  "titre": "Livré – 5 maisons neufs à Six-Fours-les-Plages",
+  "resume": "5 DPE de maisons neufs établis entre le 2026-10-08 et le 2026-10-22 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Impasse Guigou La Seyne sur Mer",
+  "lat": 43.10069,
+  "lng": 5.85197,
+  "precision": "rue",
+  "date_evenement": "2026-10-22",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "nb_maisons": 5,
+  "dpe_neufs": 5,
+  "dpe": [
+   "83129_mwb91l"
+  ]
+ },
+ {
+  "id": "immo-dpe-83144_0860",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Livré 01/2026 – 3 appartements – Chemin de Sainte-cécile",
+  "titre": "Livré – 3 appartements neufs à La Valette-du-Var",
+  "resume": "3 DPE de appartements neufs établis entre le 2026-01-22 et le 2026-01-22 : logements neufs achevés, résidence livrée récemment. Nombre de logements = nombre de DPE publiés (peut être inférieur au total réel).",
+  "commune": "La Valette-du-Var",
+  "lieu": "Chemin de Sainte-cécile",
+  "lat": 43.14033,
+  "lng": 5.98319,
+  "precision": "adresse",
+  "date_evenement": "2026-01-22",
+  "date_detection": "2026-12-31T22:03:18+00:00",
+  "sources": [
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "nb_appartements": 3,
+  "dpe_neufs": 3,
+  "dpe": [
+   "83144_0860"
+  ]
+ },
+ {
   "id": "immo-vefa-83042000AD0079",
   "agent": "immobilier",
   "type": "construction",
@@ -198,22 +667,26 @@
  {
   "id": "immo-vefa-83068000AB0143",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Vendu sur plan – 16 logements – Montée Saint Joseph",
-  "titre": "Résidence vendue sur plan – 16 logements à Grimaud",
-  "resume": "16 ventes sur plan (vefa) enregistrées entre le 2025-01-30 et le 2026-03-19 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "titre": "Résidence livrée – 16 logements à Grimaud",
+  "resume": "16 ventes sur plan (vefa) enregistrées entre le 2025-01-30 et le 2026-03-19 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées). Diagnostics énergie : 22 DPE de appartements neufs établis entre le 2026-01-22 et le 2026-01-22.",
   "commune": "Grimaud",
   "lieu": "Montée Saint Joseph",
   "lat": 43.27379,
   "lng": 6.52508,
   "precision": "rue",
-  "date_evenement": "2025-01-30",
+  "date_evenement": "2026-01-22",
   "date_detection": "2026-12-31T22:00:21+00:00",
   "sources": [
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -221,7 +694,12 @@
   "ventes_plan": 16,
   "vefa": [
    "83068000AB0143"
-  ]
+  ],
+  "dpe": [
+   "83068_0131_00003"
+  ],
+  "dpe_neufs": 22,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-vefa-13023000AO0049",
@@ -282,22 +760,26 @@
  {
   "id": "immo-vefa-13028000AV0003",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Vendu sur plan – 13 logements – Avenue Ernest Subilia",
-  "titre": "Résidence vendue sur plan – 13 logements à La Ciotat",
-  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-04-09 et le 2026-05-12 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "titre": "Résidence livrée – 13 logements à La Ciotat",
+  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-04-09 et le 2026-05-12 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées). Diagnostics énergie : 38 DPE de appartements neufs établis entre le 2026-04-03 et le 2026-04-03.",
   "commune": "La Ciotat",
   "lieu": "Avenue Ernest Subilia",
   "lat": 43.18437,
   "lng": 5.60913,
   "precision": "rue",
-  "date_evenement": "2025-04-09",
+  "date_evenement": "2026-04-03",
   "date_detection": "2026-12-31T22:00:21+00:00",
   "sources": [
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -305,27 +787,36 @@
   "ventes_plan": 13,
   "vefa": [
    "13028000AV0003"
-  ]
+  ],
+  "dpe": [
+   "13028_0576"
+  ],
+  "dpe_neufs": 38,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-vefa-83129000AK1129",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Vendu sur plan – 13 logements – Curet Haut",
-  "titre": "Résidence vendue sur plan – 13 logements à Six-Fours-les-Plages",
-  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-01-09 et le 2026-05-13 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "titre": "Résidence livrée – 13 logements à Six-Fours-les-Plages",
+  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-01-09 et le 2026-05-13 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées). Diagnostics énergie : 49 DPE de appartements neufs établis entre le 2026-09-23 et le 2026-09-23.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Curet Haut",
   "lat": 43.09328,
   "lng": 5.83171,
   "precision": "rue",
-  "date_evenement": "2025-01-09",
+  "date_evenement": "2026-09-23",
   "date_detection": "2026-12-31T22:00:21+00:00",
   "sources": [
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -333,7 +824,12 @@
   "ventes_plan": 13,
   "vefa": [
    "83129000AK1129"
-  ]
+  ],
+  "dpe": [
+   "83129_1025_00204"
+  ],
+  "dpe_neufs": 49,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-vefa-83126000AZ0519",
@@ -450,22 +946,26 @@
  {
   "id": "immo-vefa-83123000AL2218",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Vendu sur plan – 11 logements – la Vernette",
-  "titre": "Résidence vendue sur plan – 11 logements à Sanary-sur-Mer",
-  "resume": "11 ventes sur plan (vefa) enregistrées entre le 2026-04-30 et le 2026-06-22 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "titre": "Résidence livrée – 11 logements à Sanary-sur-Mer",
+  "resume": "11 ventes sur plan (vefa) enregistrées entre le 2026-04-30 et le 2026-06-22 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées). Diagnostics énergie : 7 DPE de appartements neufs établis entre le 2026-09-15 et le 2026-09-15.",
   "commune": "Sanary-sur-Mer",
   "lieu": "la Vernette",
   "lat": 43.13276,
   "lng": 5.79739,
   "precision": "rue",
-  "date_evenement": "2026-04-30",
+  "date_evenement": "2026-09-15",
   "date_detection": "2026-12-31T22:00:21+00:00",
   "sources": [
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -473,7 +973,12 @@
   "ventes_plan": 11,
   "vefa": [
    "83123000AL2218"
-  ]
+  ],
+  "dpe": [
+   "83123_1219"
+  ],
+  "dpe_neufs": 7,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-vefa-83062000AT0696",
@@ -1450,7 +1955,7 @@
   "cible": "residence",
   "cible_nom": "Le Plein Sud – 33 logements – Avenue Joseph Gasquet",
   "titre": "Résidence neuve – 33 logements à Toulon",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Plein Sud », 33 logements, règlement de copropriété du 2026-04-14, immatriculée le 2026-04-27. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Plein Sud », 33 logements, règlement de copropriété du 2026-04-14, immatriculée le 2026-04-27. Livrée récemment ou en cours de livraison. Diagnostics énergie : 40 DPE de appartements neufs établis entre le 2026-03-27 et le 2026-03-27.",
   "commune": "Toulon",
   "lieu": "Avenue Joseph Gasquet",
   "lat": 43.1249,
@@ -1462,12 +1967,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 33,
   "rnic": "AJ7258874",
-  "nom_residence": "Le Plein Sud"
+  "nom_residence": "Le Plein Sud",
+  "dpe": [
+   "83137_4030_00599"
+  ],
+  "dpe_neufs": 40,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-copro-AJ9029810",
@@ -1912,7 +2426,7 @@
   "cible": "residence",
   "cible_nom": "Cap Mediterranee – 27 logements – Avenue Fernand Gassion",
   "titre": "Résidence neuve – 27 logements à La Ciotat",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cap Mediterranee », 27 logements, règlement de copropriété du 2024-12-18, immatriculée le 2024-12-18. Livrée récemment ou en cours de livraison. Ventes DVF : 11 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-05-28.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cap Mediterranee », 27 logements, règlement de copropriété du 2024-12-18, immatriculée le 2024-12-18. Livrée récemment ou en cours de livraison. Ventes DVF : 11 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-05-28. Diagnostics énergie : 28 DPE de appartements neufs établis entre le 2026-10-15 et le 2026-10-15.",
   "commune": "La Ciotat",
   "lieu": "Avenue Fernand Gassion",
   "lat": 43.18492,
@@ -1928,6 +2442,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -1938,7 +2456,11 @@
    "13028000AW0023"
   ],
   "ventes_plan": 11,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "13028_0590_00951"
+  ],
+  "dpe_neufs": 28
  },
  {
   "id": "immo-copro-AJ7429087",
@@ -1973,7 +2495,7 @@
   "cible": "residence",
   "cible_nom": "Le Domaine des Violettes – 35 logements – Avenue des Combattants en AFN",
   "titre": "Résidence neuve – 35 logements à Hyères",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Domaine des Violettes », 35 logements, règlement de copropriété du 2024-11-05, immatriculée le 2026-10-19. Livrée récemment ou en cours de livraison. Ventes DVF : 10 ventes sur plan (VEFA) enregistrées entre le 2025-02-07 et le 2026-06-09.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Domaine des Violettes », 35 logements, règlement de copropriété du 2024-11-05, immatriculée le 2026-10-19. Livrée récemment ou en cours de livraison. Ventes DVF : 10 ventes sur plan (VEFA) enregistrées entre le 2025-02-07 et le 2026-06-09. Diagnostics énergie : 40 DPE de appartements neufs établis entre le 2026-11-23 et le 2026-11-23.",
   "commune": "Hyères",
   "lieu": "Avenue des Combattants en AFN",
   "lat": 43.12372,
@@ -1989,6 +2511,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -1999,7 +2525,11 @@
    "83069000AW0207"
   ],
   "ventes_plan": 10,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83069_0574"
+  ],
+  "dpe_neufs": 40
  },
  {
   "id": "immo-copro-AI8793879",
@@ -2008,7 +2538,7 @@
   "cible": "residence",
   "cible_nom": "La Source Ii – 32 logements – Traverse de l’Eglise de Saint Pierre",
   "titre": "Résidence neuve – 32 logements à Aubagne",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Source Ii », 32 logements, règlement de copropriété du 2024-10-09, immatriculée le 2024-10-14. Livrée récemment ou en cours de livraison. Ventes DVF : 18 ventes sur plan (VEFA) enregistrées entre le 2025-02-03 et le 2026-05-21.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Source Ii », 32 logements, règlement de copropriété du 2024-10-09, immatriculée le 2024-10-14. Livrée récemment ou en cours de livraison. Ventes DVF : 18 ventes sur plan (VEFA) enregistrées entre le 2025-02-03 et le 2026-05-21. Diagnostics énergie : 34 DPE de appartements neufs établis entre le 2026-07-02 et le 2026-07-02.",
   "commune": "Aubagne",
   "lieu": "Traverse de l’Eglise de Saint Pierre",
   "lat": 43.3165,
@@ -2024,6 +2554,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -2035,7 +2569,11 @@
    "13005000CP1368"
   ],
   "ventes_plan": 18,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "13005_0571_00382"
+  ],
+  "dpe_neufs": 34
  },
  {
   "id": "immo-copro-AJ1644830",
@@ -2070,7 +2608,7 @@
   "cible": "residence",
   "cible_nom": "Six City Six Fours les Plages – 45 logements – Avenue Maréchal Juin",
   "titre": "Résidence neuve – 45 logements à Six-Fours-les-Plages",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Six City Six Fours les Plages », 45 logements, règlement de copropriété du 2024-07-30, immatriculée le 2026-12-21. Livrée récemment ou en cours de livraison. Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2026-03-20 et le 2026-06-26.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Six City Six Fours les Plages », 45 logements, règlement de copropriété du 2024-07-30, immatriculée le 2026-12-21. Livrée récemment ou en cours de livraison. Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2026-03-20 et le 2026-06-26. Diagnostics énergie : 45 DPE de appartements neufs établis entre le 2026-09-09 et le 2026-09-09.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Avenue Maréchal Juin",
   "lat": 43.09484,
@@ -2086,6 +2624,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -2096,7 +2638,11 @@
    "83129000AE0211"
   ],
   "ventes_plan": 3,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83129_1095_00248"
+  ],
+  "dpe_neufs": 45
  },
  {
   "id": "immo-copro-AJ2100394",
@@ -2131,7 +2677,7 @@
   "cible": "residence",
   "cible_nom": "Esprit Bastide – 92 logements – Chemin de Radasse",
   "titre": "Résidence neuve – 92 logements à Cogolin",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Esprit Bastide », 92 logements, règlement de copropriété du 2024-07-25, immatriculée le 2026-11-26. Livrée récemment ou en cours de livraison. Ventes DVF : 27 ventes sur plan (VEFA) enregistrées entre le 2025-01-23 et le 2026-02-27.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Esprit Bastide », 92 logements, règlement de copropriété du 2024-07-25, immatriculée le 2026-11-26. Livrée récemment ou en cours de livraison. Ventes DVF : 27 ventes sur plan (VEFA) enregistrées entre le 2025-01-23 et le 2026-02-27. Diagnostics énergie : 93 DPE de appartements neufs établis entre le 2026-10-14 et le 2026-10-14.",
   "commune": "Cogolin",
   "lieu": "Chemin de Radasse",
   "lat": 43.25421,
@@ -2147,6 +2693,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -2158,7 +2708,11 @@
    "83042000AL0418"
   ],
   "ventes_plan": 27,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83042_0551_00421"
+  ],
+  "dpe_neufs": 93
  },
  {
   "id": "immo-copro-AI8653867",
@@ -2218,7 +2772,7 @@
   "cible": "residence",
   "cible_nom": "Cosy Bay – 31 logements – Rue de la Baie",
   "titre": "Résidence neuve – 31 logements à Cavalaire-sur-Mer",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cosy Bay », 31 logements, règlement de copropriété du 2024-06-20, immatriculée le 2026-11-22. Livrée récemment ou en cours de livraison. Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-05-02 et le 2026-05-22.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cosy Bay », 31 logements, règlement de copropriété du 2024-06-20, immatriculée le 2026-11-22. Livrée récemment ou en cours de livraison. Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-05-02 et le 2026-05-22. Diagnostics énergie : 31 DPE de appartements neufs établis entre le 2026-11-12 et le 2026-11-12.",
   "commune": "Cavalaire-sur-Mer",
   "lieu": "Rue de la Baie",
   "lat": 43.16789,
@@ -2234,6 +2788,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -2245,7 +2803,11 @@
    "83036000BW0021"
   ],
   "ventes_plan": 7,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83036_0067_00178"
+  ],
+  "dpe_neufs": 31
  },
  {
   "id": "immo-copro-AJ3229820",
@@ -3173,7 +3735,7 @@
   "cible": "residence",
   "cible_nom": "villa Orane – 42 logements – Avenue Roger Salengro",
   "titre": "Résidence neuve – 42 logements à Aubagne",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « villa Orane », 42 logements, règlement de copropriété du 2023-06-21, immatriculée le 2024-12-11. Livrée récemment ou en cours de livraison. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-08 et le 2026-06-12.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « villa Orane », 42 logements, règlement de copropriété du 2023-06-21, immatriculée le 2024-12-11. Livrée récemment ou en cours de livraison. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-08 et le 2026-06-12. Diagnostics énergie : 43 DPE de appartements neufs établis entre le 2026-11-19 et le 2026-11-19.",
   "commune": "Aubagne",
   "lieu": "Avenue Roger Salengro",
   "lat": 43.29727,
@@ -3189,6 +3751,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -3199,7 +3765,11 @@
    "13005000AM0088"
   ],
   "ventes_plan": 9,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "13005_1770_00016"
+  ],
+  "dpe_neufs": 43
  },
  {
   "id": "immo-copro-AI2169035",
@@ -3890,17 +4460,17 @@
  {
   "id": "immo-chantier-0831292300038",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Les Residences du Parc – 96 logements – Rue des Anciens Combattant",
-  "titre": "En construction – 96 logements à Six-Fours-les-Plages",
-  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Les Residences du Parc », 63 logements, règlement de copropriété du 2024-04-18. Registre des copropriétés : « Le Taurenton », 8 logements, règlement de copropriété du 2023-02-17. Ventes DVF : 19 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-04-27.",
+  "titre": "Livré – 96 logements à Six-Fours-les-Plages",
+  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Les Residences du Parc », 63 logements, règlement de copropriété du 2024-04-18. Registre des copropriétés : « Le Taurenton », 8 logements, règlement de copropriété du 2023-02-17. Ventes DVF : 19 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-04-27. Diagnostics énergie : 93 DPE de appartements neufs établis entre le 2026-06-03 et le 2026-06-03.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Rue des Anciens Combattant",
   "lat": 43.08967,
   "lng": 5.83528,
   "precision": "rue",
-  "date_evenement": "2026-11-02",
+  "date_evenement": "2026-06-03",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
    {
@@ -3914,6 +4484,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -3923,7 +4497,7 @@
   "nb_sociaux": 32,
   "rnic": "AJ3712452",
   "nom_residence": "Les Residences du Parc",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2026-12-31T22:03:18+00:00",
   "vefa": [
    "83129000AK0840",
    "83129000AK1282",
@@ -3935,7 +4509,11 @@
    "83129000AK1298",
    "83129000AK1299"
   ],
-  "ventes_plan": 19
+  "ventes_plan": 19,
+  "dpe": [
+   "83129_a2s2b4_00128"
+  ],
+  "dpe_neufs": 93
  },
  {
   "id": "immo-chantier-0831262500056",
@@ -5230,29 +5808,38 @@
  {
   "id": "immo-chantier-0830422400018",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Chantier 04/2026 – 39 appartements – Avenue de la Giscle",
-  "titre": "En construction – 39 appartements à Cogolin",
-  "resume": "Chantier ouvert le 2026-04-03 : 39 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-04 à Sccv Giscles Promotion. Adresse du terrain : Avenue de la Giscle. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "titre": "Livré – 39 appartements à Cogolin",
+  "resume": "Chantier ouvert le 2026-04-03 : 39 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-04 à Sccv Giscles Promotion. Adresse du terrain : Avenue de la Giscle. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Diagnostics énergie : 51 DPE de appartements neufs établis entre le 2026-06-30 et le 2026-06-30.",
   "commune": "Cogolin",
   "lieu": "Avenue de la Giscle",
   "lat": 43.25304,
   "lng": 6.53909,
   "precision": "rue",
-  "date_evenement": "2026-04-03",
+  "date_evenement": "2026-06-30",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 39,
   "nb_appartements": 39,
   "nb_maisons": 0,
-  "nb_sociaux": 12
+  "nb_sociaux": 12,
+  "dpe": [
+   "83042_0170"
+  ],
+  "dpe_neufs": 51,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-chantier-0830272400012",
@@ -6580,29 +7167,38 @@
  {
   "id": "immo-chantier-08313722C0158",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Chantier 06/2025 – 9 appartements – Impasse Abbe Edmond Eude",
-  "titre": "En construction – 9 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-06-26 : 9 appartements. Permis accordé le 2022-12-20 à Icf Sud-Est Mediterranee Sa D'Hlm. Adresse du terrain : Impasse Abbe Edmond Eude. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "titre": "Livré – 9 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-06-26 : 9 appartements. Permis accordé le 2022-12-20 à Icf Sud-Est Mediterranee Sa D'Hlm. Adresse du terrain : Impasse Abbe Edmond Eude. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Diagnostics énergie : 9 DPE de appartements neufs établis entre le 2026-11-12 et le 2026-11-12.",
   "commune": "Toulon",
   "lieu": "Impasse Abbe Edmond Eude",
   "lat": 43.12226,
   "lng": 5.97509,
   "precision": "rue",
-  "date_evenement": "2025-06-26",
+  "date_evenement": "2026-11-12",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 9,
   "nb_appartements": 9,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "dpe": [
+   "83137_0008_00169"
+  ],
+  "dpe_neufs": 9,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-chantier-0831152200025",
@@ -6643,29 +7239,38 @@
  {
   "id": "immo-chantier-08314424C0035",
   "agent": "immobilier",
-  "type": "construction",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Chantier 06/2025 – 19 appartements – Avenue du Docteur Schweitz",
-  "titre": "En construction – 19 appartements à La Valette-du-Var",
-  "resume": "Chantier ouvert le 2025-06-23 : 19 appartements, dont 19 logements sociaux. Permis accordé le 2024-12-16. Adresse du terrain : Avenue du Docteur Schweitz. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "titre": "Livré – 19 appartements à La Valette-du-Var",
+  "resume": "Chantier ouvert le 2025-06-23 : 19 appartements, dont 19 logements sociaux. Permis accordé le 2024-12-16. Adresse du terrain : Avenue du Docteur Schweitz. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Diagnostics énergie : 20 DPE de appartements neufs établis entre le 2026-09-21 et le 2026-09-22.",
   "commune": "La Valette-du-Var",
   "lieu": "Avenue du Docteur Schweitz",
   "lat": 43.13698,
   "lng": 5.98991,
   "precision": "rue",
-  "date_evenement": "2025-06-23",
+  "date_evenement": "2026-09-22",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 19,
   "nb_appartements": 19,
   "nb_maisons": 0,
-  "nb_sociaux": 19
+  "nb_sociaux": 19,
+  "dpe": [
+   "83144_0249"
+  ],
+  "dpe_neufs": 20,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-chantier-08302322O0048",
@@ -7801,7 +8406,7 @@
   "cible": "residence",
   "cible_nom": "Livré 10/2026 – 19 appartements – Rue Paul Blanc",
   "titre": "Livré – 19 appartements à Brignoles",
-  "resume": "Travaux terminés le 2026-10-15 : 19 appartements. Permis accordé le 2023-01-24 à Blanc Prestige. Adresse du terrain : Rue Paul Blanc. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 10 ventes sur plan (VEFA) enregistrées entre le 2025-08-02 et le 2025-12-23.",
+  "resume": "Travaux terminés le 2026-10-15 : 19 appartements. Permis accordé le 2023-01-24 à Blanc Prestige. Adresse du terrain : Rue Paul Blanc. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 10 ventes sur plan (VEFA) enregistrées entre le 2025-08-02 et le 2025-12-23. Diagnostics énergie : 19 DPE de appartements neufs établis entre le 2026-11-20 et le 2026-11-20.",
   "commune": "Brignoles",
   "lieu": "Rue Paul Blanc",
   "lat": 43.4039,
@@ -7817,6 +8422,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -7828,7 +8437,11 @@
    "83023000AS0012"
   ],
   "ventes_plan": 10,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83023_0722_00027"
+  ],
+  "dpe_neufs": 19
  },
  {
   "id": "immo-livre-08307121O0037",
@@ -8033,7 +8646,7 @@
   "cible": "residence",
   "cible_nom": "Les Lilas – 7 maisons – Impasse de la Pertuade",
   "titre": "Livré – 7 maisons à Six-Fours-les-Plages",
-  "resume": "Travaux terminés le 2026-07-30 : 7 maisons. Permis accordé le 2022-07-04 à La Pertuade. Adresse du terrain : Impasse de la Pertuade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Lilas », 7 logements, règlement de copropriété du 2024-12-18.",
+  "resume": "Travaux terminés le 2026-07-30 : 7 maisons. Permis accordé le 2022-07-04 à La Pertuade. Adresse du terrain : Impasse de la Pertuade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Lilas », 7 logements, règlement de copropriété du 2024-12-18. Diagnostics énergie : 7 DPE de maisons neufs établis entre le 2026-07-27 et le 2026-07-27.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Impasse de la Pertuade",
   "lat": 43.11008,
@@ -8049,6 +8662,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8058,7 +8675,11 @@
   "nb_sociaux": 0,
   "rnic": "AI9872300",
   "nom_residence": "Les Lilas",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83129_1336_00263"
+  ],
+  "dpe_neufs": 7
  },
  {
   "id": "immo-livre-01308516A0028",
@@ -8067,7 +8688,7 @@
   "cible": "residence",
   "cible_nom": "Livré 07/2026 – 27 appartements – Boulevard Theodore Aubanel",
   "titre": "Livré – 27 appartements à Roquefort-la-Bédoule",
-  "resume": "Travaux terminés le 2026-07-28 : 27 appartements, dont 27 logements sociaux. Permis accordé le 2017-01-23. Adresse du terrain : Boulevard Theodore Aubanel. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-07-28 : 27 appartements, dont 27 logements sociaux. Permis accordé le 2017-01-23. Adresse du terrain : Boulevard Theodore Aubanel. Source : Sitadel (déclaration d'achèvement des travaux). Diagnostics énergie : 29 DPE de appartements neufs établis entre le 2026-07-28 et le 2026-07-29.",
   "commune": "Roquefort-la-Bédoule",
   "lieu": "Boulevard Theodore Aubanel",
   "lat": 43.25129,
@@ -8079,13 +8700,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 27,
   "nb_appartements": 27,
   "nb_maisons": 0,
-  "nb_sociaux": 27
+  "nb_sociaux": 27,
+  "dpe": [
+   "13085_0311"
+  ],
+  "dpe_neufs": 29,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-livre-08313723C0063",
@@ -8094,7 +8724,7 @@
   "cible": "residence",
   "cible_nom": "Campus Gasquet (93 logements étudiants)",
   "titre": "Résidence « Campus Gasquet » livrée – 93 logements",
-  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux). Résidence « Campus Gasquet » pour étudiants et jeunes actifs, inaugurée fin septembre 2026. Registre des copropriétés : « Green Lodge », 40 logements, règlement de copropriété du 2023-12-28.",
+  "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux). Résidence « Campus Gasquet » pour étudiants et jeunes actifs, inaugurée fin septembre 2026. Registre des copropriétés : « Green Lodge », 40 logements, règlement de copropriété du 2023-12-28. Diagnostics énergie : 94 DPE de appartements neufs établis entre le 2026-07-01 et le 2026-07-01.",
   "commune": "Toulon",
   "lieu": "Avenue Joseph Gasquet",
   "lat": 43.12205,
@@ -8114,6 +8744,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8121,9 +8755,13 @@
   "nb_appartements": 93,
   "nb_maisons": 0,
   "nb_sociaux": 0,
-  "maj": "2026-12-31T21:58:32+00:00",
+  "maj": "2026-12-31T22:03:18+00:00",
   "rnic": "AI5871132",
-  "nom_residence": "Green Lodge"
+  "nom_residence": "Green Lodge",
+  "dpe": [
+   "83137_4030"
+  ],
+  "dpe_neufs": 94
  },
  {
   "id": "immo-livre-0831302100055",
@@ -8132,7 +8770,7 @@
   "cible": "residence",
   "cible_nom": "Coeur Village – 79 appartements – Place General de Gaulle",
   "titre": "Livré – 79 appartements à Solliès-Pont",
-  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Coeur Village », 79 logements, règlement de copropriété du 2023-10-06. Ventes DVF : 24 ventes sur plan (VEFA) enregistrées entre le 2025-02-13 et le 2026-06-29.",
+  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Coeur Village », 79 logements, règlement de copropriété du 2023-10-06. Ventes DVF : 24 ventes sur plan (VEFA) enregistrées entre le 2025-02-13 et le 2026-06-29. Diagnostics énergie : 59 DPE de appartements neufs établis entre le 2026-01-14 et le 2026-01-14. Diagnostics énergie : 20 DPE de appartements neufs établis entre le 2026-01-14 et le 2026-01-14.",
   "commune": "Solliès-Pont",
   "lieu": "Place General de Gaulle",
   "lat": 43.19069,
@@ -8152,6 +8790,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8161,11 +8803,18 @@
   "nb_sociaux": 0,
   "rnic": "AI3556024",
   "nom_residence": "Coeur Village",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2026-12-31T22:03:18+00:00",
   "vefa": [
    "83130000AT0041"
   ],
-  "ventes_plan": 24
+  "ventes_plan": 24,
+  "dpe": [
+   "83130_0020_00082",
+   "83130_0020_00106",
+   "83130_0346_00123",
+   "83130_up5jug_00039"
+  ],
+  "dpe_neufs": 79
  },
  {
   "id": "immo-livre-08313723C0042",
@@ -8201,7 +8850,7 @@
   "cible": "residence",
   "cible_nom": "Livré 06/2026 – 30 appartements – Avenue Alphonse Daudet",
   "titre": "Livré – 30 appartements à Cassis",
-  "resume": "Travaux terminés le 2026-06-12 : 30 appartements, dont 30 logements sociaux. Permis accordé le 2019-01-18 à Sa Hlm Le Nouveau Logis Provencal. Adresse du terrain : Avenue Alphonse Daudet. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-06-12 : 30 appartements, dont 30 logements sociaux. Permis accordé le 2019-01-18 à Sa Hlm Le Nouveau Logis Provencal. Adresse du terrain : Avenue Alphonse Daudet. Source : Sitadel (déclaration d'achèvement des travaux). Diagnostics énergie : 3 DPE de appartements neufs établis entre le 2026-04-15 et le 2026-04-15.",
   "commune": "Cassis",
   "lieu": "Avenue Alphonse Daudet",
   "lat": 43.21828,
@@ -8213,13 +8862,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 30,
   "nb_appartements": 30,
   "nb_maisons": 0,
-  "nb_sociaux": 30
+  "nb_sociaux": 30,
+  "dpe": [
+   "13022_0052_00007_bis"
+  ],
+  "dpe_neufs": 3,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-livre-0830192500050",
@@ -8316,7 +8974,7 @@
   "cible": "residence",
   "cible_nom": "Jolidon – 40 appartements – Boulevard Picon",
   "titre": "Livré – 40 appartements à Toulon",
-  "resume": "Travaux terminés le 2026-06-05 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-11-07 à Sci Mediterranee. Adresse du terrain : Boulevard Picon. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Jolidon », 40 logements, règlement de copropriété du 2024-10-31.",
+  "resume": "Travaux terminés le 2026-06-05 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-11-07 à Sci Mediterranee. Adresse du terrain : Boulevard Picon. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Jolidon », 40 logements, règlement de copropriété du 2024-10-31. Diagnostics énergie : 40 DPE de appartements neufs établis entre le 2026-02-23 et le 2026-02-23.",
   "commune": "Toulon",
   "lieu": "Boulevard Picon",
   "lat": 43.13333,
@@ -8332,6 +8990,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8341,7 +9003,11 @@
   "nb_sociaux": 12,
   "rnic": "AJ7379407",
   "nom_residence": "Jolidon",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83137_4665_00338"
+  ],
+  "dpe_neufs": 40
  },
  {
   "id": "immo-livre-0830632400001",
@@ -8350,7 +9016,7 @@
   "cible": "residence",
   "cible_nom": "l'INTEMPORELLE – 12 appartements – Boulevard de l'esplanade",
   "titre": "Livré – 12 appartements à La Garde-Freinet",
-  "resume": "Travaux terminés le 2026-05-29 : 12 appartements. Permis accordé le 2024-03-11 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard de l'esplanade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « l'INTEMPORELLE », 12 logements, règlement de copropriété du 2026-06-26.",
+  "resume": "Travaux terminés le 2026-05-29 : 12 appartements. Permis accordé le 2024-03-11 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard de l'esplanade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « l'INTEMPORELLE », 12 logements, règlement de copropriété du 2026-06-26. Diagnostics énergie : 13 DPE de appartements neufs établis entre le 2026-06-09 et le 2026-06-09.",
   "commune": "La Garde-Freinet",
   "lieu": "Boulevard de l'esplanade",
   "lat": 43.31604,
@@ -8366,6 +9032,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8375,7 +9045,11 @@
   "nb_sociaux": 0,
   "rnic": "AJ8545881",
   "nom_residence": "l'INTEMPORELLE",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83063_0309"
+  ],
+  "dpe_neufs": 13
  },
  {
   "id": "immo-livre-08307015H0054",
@@ -8411,7 +9085,7 @@
   "cible": "residence",
   "cible_nom": "Livré 05/2026 – 36 appartements – Rue du Peyron",
   "titre": "Livré – 36 appartements à Cogolin",
-  "resume": "Travaux terminés le 2026-05-06 : 36 appartements, dont 4 logements sociaux. Permis accordé le 2022-10-21 à Cogolin Peyron 2. Adresse du terrain : Rue du Peyron. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-04-18 et le 2026-02-19.",
+  "resume": "Travaux terminés le 2026-05-06 : 36 appartements, dont 4 logements sociaux. Permis accordé le 2022-10-21 à Cogolin Peyron 2. Adresse du terrain : Rue du Peyron. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-04-18 et le 2026-02-19. Diagnostics énergie : 36 DPE de appartements neufs établis entre le 2026-05-19 et le 2026-05-19.",
   "commune": "Cogolin",
   "lieu": "Rue du Peyron",
   "lat": 43.25336,
@@ -8427,6 +9101,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8438,7 +9116,11 @@
    "83042000AS0004"
   ],
   "ventes_plan": 7,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83042_0500_00017"
+  ],
+  "dpe_neufs": 36
  },
  {
   "id": "immo-livre-01308522A0004",
@@ -8740,7 +9422,7 @@
   "cible": "residence",
   "cible_nom": "Latitude 83 – 95 appartements – Boulevard Jean Rostand",
   "titre": "Livré – 95 appartements à La Seyne-sur-Mer",
-  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Latitude 83 », 96 logements, règlement de copropriété du 2023-11-30. Ventes DVF : 21 ventes sur plan (VEFA) enregistrées entre le 2025-02-04 et le 2026-06-15.",
+  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Latitude 83 », 96 logements, règlement de copropriété du 2023-11-30. Ventes DVF : 21 ventes sur plan (VEFA) enregistrées entre le 2025-02-04 et le 2026-06-15. Diagnostics énergie : 56 DPE de appartements neufs établis entre le 2026-04-14 et le 2026-04-14. Diagnostics énergie : 34 DPE de appartements neufs établis entre le 2026-04-14 et le 2026-04-14.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Boulevard Jean Rostand",
   "lat": 43.10965,
@@ -8760,6 +9442,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8769,11 +9455,16 @@
   "nb_sociaux": 0,
   "rnic": "AI4905402",
   "nom_residence": "Latitude 83",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2026-12-31T22:03:18+00:00",
   "vefa": [
    "83126000AH0516"
   ],
-  "ventes_plan": 21
+  "ventes_plan": 21,
+  "dpe": [
+   "83126_1032",
+   "83126_1436"
+  ],
+  "dpe_neufs": 90
  },
  {
   "id": "immo-livre-01302823B0074",
@@ -8782,7 +9473,7 @@
   "cible": "residence",
   "cible_nom": "Les Arcades Cote Sud – 14 appartements – Chemin du Puits de Brunet",
   "titre": "Livré – 14 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11.",
+  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11. Diagnostics énergie : 15 DPE de appartements neufs établis entre le 2026-04-01 et le 2026-04-29.",
   "commune": "La Ciotat",
   "lieu": "Chemin du Puits de Brunet",
   "lat": 43.18642,
@@ -8802,6 +9493,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8811,12 +9506,17 @@
   "nb_sociaux": 8,
   "rnic": "AJ6906028",
   "nom_residence": "Les Arcades Cote Sud",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2026-12-31T22:03:18+00:00",
   "vefa": [
    "13028000CM1289",
    "13028000CM1290"
   ],
-  "ventes_plan": 12
+  "ventes_plan": 12,
+  "dpe": [
+   "13028_0403_00041",
+   "13028_1461_00427"
+  ],
+  "dpe_neufs": 15
  },
  {
   "id": "immo-livre-08302321O0179",
@@ -8879,7 +9579,7 @@
   "cible": "residence",
   "cible_nom": "Livré 03/2026 – 180 logements – Chemin du Pont de Joux",
   "titre": "Livré – 180 logements à Auriol",
-  "resume": "Travaux terminés le 2026-03-13 : 174 appartements et 6 maisons, dont 90 logements sociaux. Permis accordé le 2019-03-04 à Sam Immobilier. Adresse du terrain : Chemin du Pont de Joux. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-03-13 : 174 appartements et 6 maisons, dont 90 logements sociaux. Permis accordé le 2019-03-04 à Sam Immobilier. Adresse du terrain : Chemin du Pont de Joux. Source : Sitadel (déclaration d'achèvement des travaux). Diagnostics énergie : 16 DPE de maisons neufs établis entre le 2026-06-02 et le 2026-06-02.",
   "commune": "Auriol",
   "lieu": "Chemin du Pont de Joux",
   "lat": 43.36653,
@@ -8891,13 +9591,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 180,
   "nb_appartements": 174,
   "nb_maisons": 6,
-  "nb_sociaux": 90
+  "nb_sociaux": 90,
+  "dpe": [
+   "13007_1qtjkn"
+  ],
+  "dpe_neufs": 16,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-livre-0130052200168",
@@ -8933,7 +9642,7 @@
   "cible": "residence",
   "cible_nom": "Livré 02/2026 – 30 appartements – Boulevard de Marseille",
   "titre": "Livré – 30 appartements à Bandol",
-  "resume": "Travaux terminés le 2026-02-17 : 30 appartements, dont 15 logements sociaux. Permis accordé le 2020-03-11 à Sccv Le 115. Adresse du terrain : Boulevard de Marseille. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « copropriété neuve », 30 logements, règlement de copropriété du 2024-01-22.",
+  "resume": "Travaux terminés le 2026-02-17 : 30 appartements, dont 15 logements sociaux. Permis accordé le 2020-03-11 à Sccv Le 115. Adresse du terrain : Boulevard de Marseille. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « copropriété neuve », 30 logements, règlement de copropriété du 2024-01-22. Diagnostics énergie : 31 DPE de appartements neufs établis entre le 2026-02-18 et le 2026-02-18.",
   "commune": "Bandol",
   "lieu": "Boulevard de Marseille",
   "lat": 43.14203,
@@ -8949,6 +9658,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -8957,7 +9670,11 @@
   "nb_maisons": 0,
   "nb_sociaux": 15,
   "rnic": "AJ6820963",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:03:18+00:00",
+  "dpe": [
+   "83009_0235_00115"
+  ],
+  "dpe_neufs": 31
  },
  {
   "id": "immo-livre-08312614C0053",
@@ -9061,7 +9778,7 @@
   "cible": "residence",
   "cible_nom": "Le Jardin d'Augusta – 36 appartements – Avenue Boiteux",
   "titre": "Livré – 36 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin d'Augusta », 36 logements, règlement de copropriété du 2023-12-15. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-31 et le 2026-06-16.",
+  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin d'Augusta », 36 logements, règlement de copropriété du 2023-12-15. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-31 et le 2026-06-16. Diagnostics énergie : 36 DPE de appartements neufs établis entre le 2026-01-15 et le 2026-01-15.",
   "commune": "La Ciotat",
   "lieu": "Avenue Boiteux",
   "lat": 43.20379,
@@ -9081,6 +9798,10 @@
    {
     "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
     "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
@@ -9090,11 +9811,15 @@
   "nb_sociaux": 0,
   "rnic": "AJ4209847",
   "nom_residence": "Le Jardin d'Augusta",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2026-12-31T22:03:18+00:00",
   "vefa": [
    "13028000CD3339"
   ],
-  "ventes_plan": 9
+  "ventes_plan": 9,
+  "dpe": [
+   "13028_0153_00130"
+  ],
+  "dpe_neufs": 36
  },
  {
   "id": "immo-livre-0831292100085",
@@ -9103,7 +9828,7 @@
   "cible": "residence",
   "cible_nom": "Livré 01/2026 – 6 appartements – Avenue Marechal Juin",
   "titre": "Livré – 6 appartements à Six-Fours-les-Plages",
-  "resume": "Travaux terminés le 2026-01-23 : 6 appartements. Permis accordé le 2022-05-06 à Louena Invest. Adresse du terrain : Avenue Marechal Juin. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-01-23 : 6 appartements. Permis accordé le 2022-05-06 à Louena Invest. Adresse du terrain : Avenue Marechal Juin. Source : Sitadel (déclaration d'achèvement des travaux). Diagnostics énergie : 6 DPE de appartements neufs établis entre le 2026-02-23 et le 2026-02-23.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Avenue Marechal Juin",
   "lat": 43.09773,
@@ -9115,13 +9840,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "DPE des logements neufs (Ademe)",
+    "url": "https://data.ademe.fr/datasets/dpe02neuf"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 6,
   "nb_appartements": 6,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "dpe": [
+   "83129_1095_00697"
+  ],
+  "dpe_neufs": 6,
+  "maj": "2026-12-31T22:03:18+00:00"
  },
  {
   "id": "immo-livre-08302321O0085",
