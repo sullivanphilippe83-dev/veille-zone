@@ -29,7 +29,6 @@ FLUX = {
     "France 3 Aubagne": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/aubagne/rss",
     "Var Actu": "https://www.varactu.fr/feed/",
     "Presse Agence": "https://presseagence.fr/feed/",
-    "Var-Matin": "https://www.nicematin.com/var/rss",
     "actu.fr Provence-Alpes-Côte d'Azur": "https://actu.fr/provence-alpes-cote-d-azur/rss.xml",
 }
 MOTS = {

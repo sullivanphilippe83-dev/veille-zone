@@ -12,6 +12,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 
 - 2026-12-21 : ajout dans flux.py des flux France 3 par commune (Toulon, Hyères, La Seyne, La Garde, Six-Fours, Brignoles, Saint-Tropez, Sainte-Maxime, La Ciotat, Aubagne) : environ 20 articles locaux de plus que le flux Var seul. Les flux faits-divers d'ici, de La Provence et d'actu.fr par commune n'existent pas (404).
 
+- 2026-12-31 : Var-Matin retiré de flux.py (échecs sur 7 passages de suite, ALERTE). À réessayer seulement si le site change.
+
 ## Périmètre et faux positifs
 - 2026-12-16 : un incendie de bateaux (port Saint-Pierre, Hyères, 15/12) n'est pas une alerte : ni logement ni commerce.
 - 2026-12-16 : les conventions de sécurité, bilans de délinquance et arrestations pour des faits anciens (> 7 jours) ne sont pas des alertes.
