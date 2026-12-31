@@ -372,7 +372,7 @@ const G={
   crayon:'M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4',
   viseur:'M12 5a7 7 0 1 0 0 14 7 7 0 1 0 0-14M12 2v4M12 18v4M2 12h4M18 12h4'
 };
-const svgG=(k,w=2)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[k]+'"/></svg>';
+const svgG=(k,w=1.7)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[k]+'"/></svg>';
 
 // Pictogramme de chaque type de commerce (sinon celui de son groupe)
 const TG={restaurant:'fourchette',fast_food:'burger',cafe:'tasse',coffee:'tasse',tea:'tasse',bar:'verre',pub:'verre',alcohol:'verre',wine:'verre',beverages:'verre',ice_cream:'glace',bakery:'pain',pastry:'pain',supermarket:'caddie',convenience:'caddie',grocery:'caddie',variety_store:'caddie',mall:'caddie',department_store:'caddie',pharmacy:'croix',chemist:'croix',medical_supply:'croix',hearing_aids:'croix',optician:'lunettes',clothes:'tshirt',shoes:'tshirt',boutique:'tshirt',fashion_accessories:'tshirt',second_hand:'tshirt',hairdresser:'ciseaux',beauty:'ciseaux',cosmetics:'ciseaux',perfumery:'ciseaux',tattoo:'ciseaux',massage:'ciseaux',jewelry:'diamant',watches:'diamant',gold_buyer:'diamant',car:'voiture',car_repair:'voiture',car_parts:'voiture',tyres:'voiture',motorcycle:'voiture',motorcycle_repair:'voiture',bank:'banque',insurance:'banque',pawnbroker:'banque',estate_agent:'maison',laundry:'goutte',dry_cleaning:'goutte',gas:'pompe',books:'livre',newsagent:'livre',stationery:'livre',tobacco:'livre',kiosk:'livre',florist:'fleur',garden_centre:'fleur',doityourself:'cle',hardware:'cle',paint:'cle',tiles:'cle',locksmith:'cle',repair:'cle',electrical:'cle',building_materials:'cle',bicycle:'velo'};
@@ -382,8 +382,8 @@ const glyphOf=(g,t)=>TG[String(t).split(';')[0]]||CATS[g][2];
 const glyphEv=e=>({incendie:'flamme',cambriolage:'cadenas',tentative:'cadenas',agression:'personne','home-jacking':'voiture',squat:'maison',livraison:'maison',construction:'grue',lotissement:'cone','programme-neuf':'etoile','mise-en-vente':'euro',residence:'immeuble',permis:'document'})[e.type]||(tInfo(e.type)[2]==='immobilier'?'maison':'alerte');
 
 // Pastille ronde colorée + pictogramme blanc, dessinée en image pour la carte
-const icone=(col,glyph)=>new Promise(res=>{
-  const s='<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.6" fill="'+col+'" stroke="#fff" stroke-width="1.6"/><g transform="translate(6.5 6.5) scale(.625)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[glyph]+'"/></g></svg>';
+const icone=(col,glyph,anneau)=>new Promise(res=>{
+  const s='<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.6" fill="'+col+'" stroke="'+(anneau?'#ffd60a':'#fff')+'" stroke-width="'+(anneau?2.4:1.3)+'"/><g transform="translate(6.5 6.5) scale(.625)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+G[glyph]+'"/></g></svg>';
   const im=new Image();
   im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=68;const x=c.getContext('2d');x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=5;x.shadowOffsetY=1.5;x.drawImage(im,6,5);res(x.getImageData(0,0,68,68))};
   im.onerror=()=>res(null);
@@ -435,7 +435,7 @@ function majEV(){
 }
 const nbLog=e=>{if(e.nb_logements)return +e.nb_logements;if(e.nb_maisons||e.nb_appartements)return (+e.nb_maisons||0)+(+e.nb_appartements||0);const m=/(\d+)\s*(logements|appartements|lots|villas|maisons)/i.exec((e.titre||'')+' '+(e.resume||''));return m?+m[1]:null};
 function sauverMes(){store.set('mesAjouts',MES);store.set('mesModifs',MODIFS);const old=EV.map(e=>e.id);majEV();
-  old.forEach(id=>{if(mkRes[id]){mkRes[id].remove();delete mkRes[id]}});majMarqueurs()}
+  majMarqueurs()}
 let mode=store.get('mode','com');if(!['com','res','ale'].includes(mode))mode='com';
 let fond=store.get('fond2','plan');
 let det=store.get('det','min');
@@ -446,7 +446,7 @@ const immoVis=t=>!immoCache.has(t);
 const cache=new Set(store.get('comCaches',[]));
 let COM=[],SHOPS=[],JOUR=[],B=null,shopsFC=null,typN=new Map(),grpT=[],counts=[];
 const IMG={};let imgPret=null;
-const mkRes={},mkAle={};
+let listeTout=false;
 let moi=null;
 
 // ---------- Feuille en bas (portrait) / panneau flottant (paysage) ----------
@@ -502,7 +502,7 @@ let JOURNAL=[],PROS={secteurs:[]},pFiltre=store.get('pFiltre','tout');
 // ---------- Prospection : secteurs classés par scripts/prospection.py ----------
 // Pictos des types de faits d'un secteur (cambriolage, incendie, programme neuf…), comme sur la carte
 const icoTypes=s=>{const vus=new Set();return '<span class="ticos">'+(s.evenements||[]).map(id=>EV.find(e=>e.id===id)).filter(e=>e&&!vus.has(e.type)&&vus.add(e.type))
-  .map(e=>{const [nom,col]=tInfo(e.type);return '<span class="tico" style="background:'+col+'" title="'+esc(nom)+'" aria-label="'+esc(nom)+'">'+svgG(glyphEv(e),2.2)+'</span>'}).join('')+'</span>'};
+  .map(e=>{const [nom,col]=tInfo(e.type);return '<span class="tico" style="background:'+col+'" title="'+esc(nom)+'" aria-label="'+esc(nom)+'">'+svgG(glyphEv(e),1.7)+'</span>'}).join('')+'</span>'};
 const NOMSEG={'résidentiel':'Résidentiel','professionnel':'Professionnel','mixte':'Résidentiel + pro'};
 function renderProspect(){
   const L=$('#pList');if(!L)return;
@@ -547,20 +547,20 @@ function renderSheet(){
   else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
   else{body.innerHTML=aleHTML();lierAle()}
 }
-const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),2.2)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
+const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),1.7)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+'</span></span><span class="chev">›</span></button>'};
 const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
 
 function cbilHTML(){
   if(!CBIL)return '';const N=(CBIL.nouveaux_ouverts||[]).slice(0,30),d=new Date(CBIL.date+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
   return '<details class="cbil"><summary class="sec-t">Mise à jour du '+esc(d)+' · +'+CBIL.ajoutes+' commerce'+(CBIL.ajoutes>1?'s':'')+(CBIL.fermes?' · −'+CBIL.fermes+' fermé'+(CBIL.fermes>1?'s':''):'')+(N.length?' · '+CBIL.nouveaux_ouverts.length+' ouvert'+(CBIL.nouveaux_ouverts.length>1?'s':'')+' ces 2 derniers mois':'')+'</summary>'
-    +(N.length?'<div class="group">'+N.map((a,i)=>'<button class="rowi" data-nv="'+i+'"><span class="ico" style="background:#ffd60a;color:#000">'+svgG('etoile',2.2)+'</span><span class="tx"><b>'+esc(a.nom)+'</b><span>'+esc(typeFR(a.type))+' · '+esc(a.commune)+' · ouvert le '+esc(new Date(a.creation+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+'</span></span><span class="chev">›</span></button>').join('')+'</div>':'')
+    +(N.length?'<div class="group">'+N.map((a,i)=>'<button class="rowi" data-nv="'+i+'"><span class="ico" style="background:#ffd60a;color:#000">'+svgG('etoile',1.7)+'</span><span class="tx"><b>'+esc(a.nom)+'</b><span>'+esc(typeFR(a.type))+' · '+esc(a.commune)+' · ouvert le '+esc(new Date(a.creation+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+'</span></span><span class="chev">›</span></button>').join('')+'</div>':'')
     +'<p class="note">Vérification chaque semaine avec le répertoire officiel des entreprises (SIRENE) : ajout des nouveaux commerces, retrait de ceux qui ont fermé. Les commerces ouverts récemment sont de bons prospects.</p></details>';
 }
 function comHTML(){
   return cbilHTML()+'<div class="search">'+svgG('loupe')+'<input type="search" class="qtype" placeholder="Chercher un type (boulangerie, banque…)"></div>'
     +'<div class="pills"><button class="pill" data-a="tout">Tout afficher</button><button class="pill" data-a="rien">Tout masquer</button></div>'
     +'<div class="sec-t" id="nVis"></div><div class="group">'
-    +CATS.map(([n,c,gl],i)=>'<div class="gwrap" data-g="'+i+'"><div class="rowi"><span class="ico" style="background:'+c+'">'+svgG(gl,2.2)+'</span><span class="tx"><b>'+n+'</b><span class="gn"></span></span><input type="checkbox" class="sw" data-g="'+i+'" aria-label="Afficher '+n+'"><span class="chev">›</span></div><div class="tys" hidden>'
+    +CATS.map(([n,c,gl],i)=>'<div class="gwrap" data-g="'+i+'"><div class="rowi"><span class="ico" style="background:'+c+'">'+svgG(gl,1.7)+'</span><span class="tx"><b>'+n+'</b><span class="gn"></span></span><input type="checkbox" class="sw" data-g="'+i+'" aria-label="Afficher '+n+'"><span class="chev">›</span></div><div class="tys" hidden>'
       +grpT[i].map(k=>{const t=typeFR(k.split('|')[1]);return '<label class="ty" data-s="'+esc(sansAcc(t))+'"><input type="checkbox" class="ck" data-k="'+esc(k)+'">'+esc(t)+'<b>'+typN.get(k).toLocaleString('fr-FR')+'</b></label>'}).join('')+'</div></div>').join('')
     +'</div><p class="note">De loin, chaque commerce est un point ; en zoomant apparaissent les pictogrammes, puis les noms. Touchez un commerce pour sa fiche.</p>';
 }
@@ -611,8 +611,9 @@ function resHTML(){
     +'<div class="sec-t">En construction : ancienneté du chantier</div><div class="legp">'+PERIODES_CH.map(p=>'<span><i style="background:'+p[1]+'"></i>'+p[2]+'</span>').join('')+'</div>'
     +'<p class="note">Résidence livrée : date de livraison (rouge = livrée il y a moins de 3 mois). En construction : ouverture du chantier ou premières ventes sur plan (rouge = chantier ancien, livraison proche). Programme neuf : livraison prévue. Permis : date d’accord.</p>'
     +'<div class="sec-t">'+V.length+' sur '+IM.length+' affiché'+(V.length>1?'s':'')+' sur la carte</div><div class="group">'
-    +TYPES_IMMO().map(t=>{const [nom]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:#636366">'+svgG(glyphEv({type:t}),2.2)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
-    +(V.length?'<div class="sec-t">Programmes affichés</div><div class="group">'+V.map(ligneEv).join('')+'</div>':'')
+    +TYPES_IMMO().map(t=>{const [nom]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:#636366">'+svgG(glyphEv({type:t}),1.7)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
+    +(V.length?'<div class="sec-t">Programmes affichés'+(V.length>60&&!listeTout?' · les 60 plus récents':'')+'</div><div class="group">'+(listeTout?V:V.slice(0,60)).map(ligneEv).join('')+'</div>'
+      +(V.length>60&&!listeTout?'<button class="pill" id="bTout" style="width:100%;margin-top:10px">Afficher les '+V.length+'</button>':''):'')
     +'<p class="note">'+COM.length+' communes, point sur la mairie. Les points cerclés de jaune sont vos ajouts. Astuce : un appui long sur la carte ajoute un lieu à cet endroit.</p>';
 }
 function lierRes(){
@@ -625,6 +626,7 @@ function lierRes(){
       const ids=new Set(MES.map(e=>e.id));(d.ajouts||[]).forEach(e=>{if(e&&e.id&&!ids.has(e.id))MES.push(e)});Object.assign(MODIFS,d.modifs||{});sauverMes();renderSheet();alert('Import terminé.')}catch(e){alert('Fichier illisible.')}};f.click()};
     lierLignes();return}
   const maj=()=>{store.set('immoCaches',[...immoCache]);majMarqueurs();const y=body.scrollTop;renderSheet();body.scrollTop=y};
+  const bt=$('#bTout');if(bt)bt.onclick=()=>{listeTout=true;const y=body.scrollTop;renderSheet();body.scrollTop=y};
   body.querySelectorAll('[data-ia]').forEach(b=>b.onclick=()=>{if(b.dataset.ia==='tout')immoCache.clear();else TYPES_IMMO().forEach(t=>immoCache.add(t));maj()});
   body.querySelectorAll('input[data-it]').forEach(cb=>cb.onchange=()=>{cb.checked?immoCache.delete(cb.dataset.it):immoCache.add(cb.dataset.it);maj()});
   lierLignes();
@@ -680,7 +682,7 @@ function lierForm(){
       if(Object.keys(m).length)MODIFS[e.id]=m;else delete MODIFS[e.id];
       sauverMes();ouvrirEv(EV.find(y=>y.id===e.id));
     }};
-  const del=$('#fDel');if(del)del.onclick=()=>{if(!confirm('Supprimer cet ajout ?'))return;MES=MES.filter(m=>m.id!==e.id);if(mkRes[e.id]){mkRes[e.id].remove();delete mkRes[e.id]}sauverMes();fermerFiche()};
+  const del=$('#fDel');if(del)del.onclick=()=>{if(!confirm('Supprimer cet ajout ?'))return;MES=MES.filter(m=>m.id!==e.id);sauverMes();fermerFiche()};
   const rs=$('#fReset');if(rs)rs.onclick=()=>{delete MODIFS[e.id];sauverMes();ouvrirEv(EV.find(y=>y.id===e.id))};
 }
 function compoHTML(e){
@@ -710,13 +712,13 @@ function ficheHTML(){
       +'<ul class="raisons">'+s.raisons.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>'+(s.conseils||[]).map(c=>'<p>→ '+esc(c)+'</p>').join('')
       +(s.evenements||[]).map(id=>EV.find(e=>e.id===id)).filter(Boolean).map(e=>'<div class="group">'+ligneEv(e)+'</div>').join('')
       +(s.commerces&&s.commerces.length?'<div class="sec-t">Commerces à visiter'+(s.nb_commerces>s.commerces.length?' · les '+s.commerces.length+' premiers sur '+s.nb_commerces:'')+'</div><div class="group">'
-        +s.commerces.map((c,i)=>'<button class="rowi" data-c="'+i+'"><span class="ico" style="background:'+CATS[c[2]][1]+'">'+svgG(glyphOf(c[2],c[4]),2.2)+'</span><span class="tx"><b>'+esc(c[3]||typeFR(c[4]))+'</b><span>'+esc(typeFR(c[4]))+' · '+c[5]+' m</span></span></button>').join('')+'</div>':'')
+        +s.commerces.map((c,i)=>'<button class="rowi" data-c="'+i+'"><span class="ico" style="background:'+CATS[c[2]][1]+'">'+svgG(glyphOf(c[2],c[4]),1.7)+'</span><span class="tx"><b>'+esc(c[3]||typeFR(c[4]))+'</b><span>'+esc(typeFR(c[4]))+' · '+c[5]+' m</span></span></button>').join('')+'</div>':'')
       +'</div>';
   }
   if(fiche.kind==='shop'){const p=fiche.p,[lng,lat]=fiche.ll;
     return '<div class="place">'+x+'<h2>'+esc(p.n||'Commerce sans nom')+'</h2><div class="st">'+esc(typeFR(p.t))+' · près de '+esc(prochCommune(lat,lng))+'</div>'
       +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
-      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),2.2)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>'+(p.s?'Source : répertoire officiel des entreprises (SIRENE)'+(p.cr?' · créé le '+esc(new Date(p.cr+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})):''):'Source : OpenStreetMap')+'</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
+      +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),1.7)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>'+(p.s?'Source : répertoire officiel des entreprises (SIRENE)'+(p.cr?' · créé le '+esc(new Date(p.cr+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})):''):'Source : OpenStreetMap')+'</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
   }
   const e=fiche.e,[nom]=tInfo(e.type),col=colEv(e),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi',per=immo&&periode(e);
   return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(fmtD(e.date_evenement))+'</div>'
@@ -757,8 +759,7 @@ function ouvrirEv(e){
   if(sec&&!JOUR.includes(e))extra=e;
   if(!sec&&immoCache.has(e.type)){immoCache.delete(e.type);store.set('immoCaches',[...immoCache])}
   majMarqueurs();
-  fiche={kind:'ev',e};selection(null);
-  const m=(sec?mkAle:mkRes)[e.id];if(m)m.getElement().classList.add('sel');
+  fiche={kind:'ev',e};selection(e.lat!=null?[e.lng,e.lat]:null);
   renderSheet();ouvrirFeuille();
   if(e.lat!=null)setTimeout(()=>voir([e.lng,e.lat],14),40);
 }
@@ -772,7 +773,7 @@ function setMode(m,garder){
 function appliquerMode(){
   if(!map||!map.getLayer('com-dot'))return;
   const com=mode==='com',ale=mode==='ale';
-  ['shops-dot','shops-ico','sel-ring'].forEach(l=>map.setLayoutProperty(l,'visibility',com?'visible':'none'));
+  ['shops-dot','shops-ico'].forEach(l=>map.setLayoutProperty(l,'visibility',com?'visible':'none'));
   // Points des communes façon Plans : petit point blanc cerclé de gris (sombre : gris foncé cerclé de clair),
   // tous de la même taille. Onglet Alertes : rouge (seules les communes touchées sont affichées).
   const sombreOn=theme()==='sombre';
@@ -787,24 +788,24 @@ function appliquerMode(){
   map.setLayerZoomRange('com-lbl',com?11:0,24);
   majMarqueurs();
 }
-function majMarqueurs(){
-  if(!map)return;
+// Résidences et alertes dessinées directement par la carte (WebGL) : fluide même avec des centaines de points
+let evSeq=0;
+async function majMarqueurs(){
+  if(!map||!map.getSource('ev'))return;
+  const seq=++evSeq,feats=[],besoin=new Map();
   EV.forEach(e=>{
     if(e.lat==null)return;
     const sec=tInfo(e.type)[2]==='securite';
     const onA=mode==='ale'&&sec&&(JOUR.includes(e)||extra===e);
     const onR=mode==='res'&&!sec&&immoVis(e.type);
-    if(onA&&!mkAle[e.id])mkAle[e.id]=marqueur(e,true);
-    if(onR&&!mkRes[e.id])mkRes[e.id]=marqueur(e,false);
-    if(mkAle[e.id])onA?mkAle[e.id].addTo(map):mkAle[e.id].remove();
-    if(mkRes[e.id])onR?mkRes[e.id].addTo(map):mkRes[e.id].remove();
+    if(!onA&&!onR)return;
+    const col=colEv(e),gl=glyphEv(e),moi=e.agent==='moi',ic='e'+col+'-'+gl+(moi?'-m':'');
+    if(!map.hasImage(ic)&&!besoin.has(ic))besoin.set(ic,icone(col,gl,moi));
+    feats.push({type:'Feature',properties:{id:e.id,ic,l:onA?cibleTxt(e):'',z:moi?0:1},geometry:{type:'Point',coordinates:[e.lng,e.lat]}});
   });
-}
-function marqueur(e,lbl){
-  const col=colEv(e),d=document.createElement('div');
-  d.className='pin'+(e.agent==='moi'?' moi':'');d.innerHTML='<div class="b" style="background:'+col+'">'+svgG(glyphEv(e),2.4)+'</div>'+(lbl?'<div class="l">'+esc(cibleTxt(e))+'</div>':'');
-  d.onclick=ev=>{ev.stopPropagation();ouvrirEv(e)};
-  return new maplibregl.Marker({element:d,anchor:'top',offset:[0,-17]}).setLngLat([e.lng,e.lat]);
+  if(besoin.size){const r=await Promise.all([...besoin].map(async([k,p])=>[k,await p]));if(seq!==evSeq||!map.getSource('ev'))return;
+    r.forEach(([k,im])=>{if(im&&!map.hasImage(k))map.addImage(k,im,{pixelRatio:2})})}
+  map.getSource('ev').setData({type:'FeatureCollection',features:feats});
 }
 
 // ---------- Couches ajoutées par l'appli (à refaire à chaque changement de fond) ----------
@@ -817,7 +818,7 @@ async function couches(){
   for(const [id,im] of Object.entries(IMG))if(im&&!map.hasImage(id))map.addImage(id,im,{pixelRatio:2});
   map.addSource('sat',{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19,attribution:'Imagerie © Esri'});
   map.addLayer({id:'sat',type:'raster',source:'sat',layout:{visibility:'none'},
-    paint:sombreOn?{'raster-brightness-max':.6,'raster-saturation':-.25,'raster-contrast':.08}:{'raster-brightness-min':.04,'raster-saturation':.08}},sym&&sym.id);
+    paint:Object.assign({'raster-fade-duration':120,'raster-resampling':'linear'},sombreOn?{'raster-brightness-max':.6,'raster-saturation':-.25,'raster-contrast':.08}:{'raster-brightness-min':.04,'raster-saturation':.08})},sym&&sym.id);
   // Masque hors zone + contour rouge
   const rings=ZONE.rings.map(r=>r.map(([la,ln])=>[ln,la]));
   map.addSource('masque',{type:'geojson',data:{type:'Feature',geometry:{type:'Polygon',coordinates:[[[-179,-85],[179,-85],[179,85],[-179,85],[-179,-85]],...rings]}}});
@@ -843,7 +844,7 @@ async function couches(){
     'text-field':['step',['zoom'],'',15.4,['get','n']],'text-font':FB,'text-size':11.5,'text-anchor':'top','text-offset':[0,1.2],
     'text-optional':true,'text-max-width':8},
     paint:{'text-color':['get','c'],'text-halo-color':sombreOn?'#000':'#fff','text-halo-width':1.4,'icon-opacity':['interpolate',['linear'],['zoom'],13,0,13.5,1],'text-opacity':['interpolate',['linear'],['zoom'],15.4,0,15.8,1]}});
-  // Communes : point façon Plans sur la mairie, nom en zoomant
+  // Communes : point façon Plans sur la mairie, nom en zoomant (la couche des résidences/alertes est ajoutée après)
   map.addSource('communes',{type:'geojson',data:{type:'FeatureCollection',features:COM.map(([n,la,ln])=>({type:'Feature',properties:{n,big:GRANDES.has(n)},geometry:{type:'Point',coordinates:[ln,la]}}))}});
   map.addLayer({id:'com-dot',type:'circle',source:'communes',paint:{'circle-color':'#ffffff','circle-radius':3,'circle-stroke-color':'#6e6e73','circle-stroke-width':1.2,'circle-pitch-alignment':'map'}});
   map.addLayer({id:'com-lbl',type:'symbol',source:'communes',minzoom:11,layout:{'text-field':['get','n'],'text-font':['literal',['Noto Sans Regular']],
@@ -851,6 +852,11 @@ async function couches(){
     'text-variable-anchor':['left','right','top','bottom'],'text-radial-offset':.65,'text-justify':'auto','text-padding':6,
     'symbol-sort-key':['case',['get','big'],0,1],'text-max-width':9},
     paint:{'text-color':sombreOn?['case',['get','big'],'#fff','#d1d1d6']:['case',['get','big'],'#1c1c1e','#3a3a3c'],'text-halo-color':sombreOn?'rgba(0,0,0,.85)':'rgba(255,255,255,.95)','text-halo-width':1.6}});
+  map.addSource('ev',{type:'geojson',data:{type:'FeatureCollection',features:[]}});
+  map.addLayer({id:'ev-ico',type:'symbol',source:'ev',layout:{'icon-image':['get','ic'],'icon-size':['interpolate',['linear'],['zoom'],8,.82,13,1],
+    'icon-allow-overlap':true,'icon-ignore-placement':true,'symbol-sort-key':['get','z'],
+    'text-field':['get','l'],'text-font':['Noto Sans Bold'],'text-size':12,'text-anchor':'top','text-offset':[0,1.25],'text-optional':true,'text-max-width':10},
+    paint:{'text-color':sombreOn?'#fff':'#1c1c1e','text-halo-color':sombreOn?'rgba(0,0,0,.85)':'rgba(255,255,255,.95)','text-halo-width':1.6}});
   appliquerFond();appliquerFiltre();appliquerMode();
   if(fiche&&fiche.kind==='shop')selection(fiche.ll);
 }
@@ -858,6 +864,8 @@ function appliquerFond(){
   if(!map.getLayer('sat'))return;
   const s=fond==='sat';
   map.setLayoutProperty('sat','visibility',s?'visible':'none');
+  // Satellite : on ne zoome pas au-delà de la meilleure image disponible (sinon image étirée et floue)
+  map.setMaxZoom(s?19:22);
   (map.__baseIds||[]).forEach(id=>map.getLayer(id)&&map.setLayoutProperty(id,'visibility',s?'none':'visible'));
   $('#bFond').classList.toggle('act',s);
 }
@@ -883,7 +891,7 @@ let ZONE=null;
   renderProspect();
   // Alertes des dernières 24 h, recalculées régulièrement (une alerte disparaît de l'onglet 24 h après sa détection)
   const majJour=()=>{const n=EV.filter(e=>duJour(e)&&tInfo(e.type)[2]==='securite');const ch=n.length!==JOUR.length||n.some((e,i)=>e!==JOUR[i]);JOUR=n;$('#nJour').textContent=JOUR.length||'';
-    if(ch&&map){Object.values(mkAle).forEach(m=>m.remove());appliquerMode();if(mode==='ale'&&!fiche)renderSheet()}};
+    if(ch&&map){appliquerMode();if(mode==='ale'&&!fiche)renderSheet()}};
   majJour();setInterval(majJour,60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)majJour()});
   // Carte
   const pts=Z.rings.flat();
@@ -898,6 +906,11 @@ let ZONE=null;
   map.setMaxBounds([[B.getWest()-dx,B.getSouth()-dy],[B.getEast()+dx,B.getNorth()+dy]]);
   const majMin=()=>{const c=map.cameraForBounds(B,{padding:marges()});if(c)map.setMinZoom(Math.max(0,c.zoom-.6))};
   map.on('style.load',()=>{couches()});
+  // Carte nette après rotation, retour d'arrière-plan ou changement de taille (évite une carte étirée/floue)
+  const recaler=()=>requestAnimationFrame(()=>map.resize());
+  addEventListener('orientationchange',()=>setTimeout(recaler,250));
+  if(window.visualViewport)visualViewport.addEventListener('resize',recaler);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(recaler,100)});
   map.once('load',majMin);
   // Appui long sur la carte (Résidentiel) : ajouter un lieu à cet endroit
   {let t=null,p0=null;const stop=()=>{clearTimeout(t);t=null};
@@ -909,6 +922,8 @@ let ZONE=null;
   // Toucher un commerce → sa fiche
   const tap=e=>{const f=e.features&&e.features[0];if(f)ouvrirShop(f)};
   map.on('click','shops-ico',tap);
+  map.on('click','ev-ico',ev=>{const f=ev.features&&ev.features[0];if(f)ouvrirEv(EV.find(x=>x.id===f.properties.id))});
+  map.on('mouseenter','ev-ico',()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave','ev-ico',()=>map.getCanvas().style.cursor='');
   map.on('click',e=>{if(mode!=='com'||map.getZoom()<12)return;const r=12,fs=map.queryRenderedFeatures([[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],{layers:['shops-dot']});if(fs.length&&!map.queryRenderedFeatures(e.point,{layers:['shops-ico']}).length)ouvrirShop(fs[0])});
   ['shops-ico'].forEach(l=>{map.on('mouseenter',l,()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave',l,()=>map.getCanvas().style.cursor='')});
   // Boussole
