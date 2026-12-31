@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-31",
+  "periode": "Du 30 décembre 7 h au 31 décembre 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage ou incident de sécurité"
+   },
+   {
+    "valeur": "6",
+    "label": "livraisons de logements repérées"
+   },
+   {
+    "valeur": "5",
+    "label": "permis de construire repérés"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident de sécurité (cambriolage, incendie, braquage) détecté sur la période.",
+     "11 nouveaux dossiers immobiliers : 6 livraisons (dont 106 logements à Aubagne, chemin des Passons, et 45 à La Crau, rue Pepin) et 5 permis (dont 47 logements à Aubagne, avenue de Verdun)."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "La Ciotat – Avenue Fernand Gassion (résidentiel) : « Livré 11/2026 – 26 appartements » livrée le 03/11/2026 et programme « Cap Méditerranée » (livraison 31/12/2026) → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Brignoles – Rue Paul Blanc (résidentiel) : « Livré 10/2026 – 19 appartements » livrée le 15/10/2026, plus 25 appartements rue Lice de Signon → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Toulon – Avenue Joseph Gasquet (résidentiel) : « Campus Gasquet » (93 logements étudiants) livré le 23/07/2026 → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Aubagne – 106 appartements livrés, chemin des Passons ; 33 appartements livrés, avenue de la Couronne des Pins ; permis de 47 logements, avenue de Verdun.",
+     "La Ciotat – 26 appartements livrés, avenue Fernand Gassion ; permis de 12 logements, avenue de la Pétanque.",
+     "Hyères – 41 appartements livrés, impasse des Pivoines.",
+     "La Crau – 45 appartements livrés, rue Pepin.",
+     "Six-Fours-les-Plages – 4 maisons livrées, avenue du Brusc.",
+     "Permis : 9 logements à Auriol (place Charles Adrien), 9 à Châteauvert (route de Barjols), 11 à Brignoles (rue de la République) (source Sitadel)."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "Aubagne : 139 logements livrés et un permis de 47 logements en une détection.",
+     "La Ciotat : livraison récente, nouveau permis et programme « Cap Méditerranée » (livraison fin 2026).",
+     "La Crau et Hyères : livraisons récentes dans des communes ayant connu un incendie d'habitation en décembre.",
+     "La Garde : agression par arme à feu du 25/12, cité Romain-Rolland (signalée le 29/12)."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité, 1 passage immobilier (5 h), aucun passage manquant.",
+     "Source en échec sur plusieurs passages de suite : Var-Matin (en échec à chaque passage depuis le 30/12 à 12 h, soit 6 passages) ; les autres sources du flux restent lues.",
+     "Contrôle qualité : 0 erreur, 20 points d'attention (alertes immobilières encore « probable » et positions à la mairie à préciser). Aucun site à faire autoriser."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "periode": "Du 29 décembre 7 h au 30 décembre 7 h",
   "chiffres": [

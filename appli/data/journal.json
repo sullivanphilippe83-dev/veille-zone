@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2026-12-31T07:07:22+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 31/12 : aucun incident de sécurité, 11 dossiers immobiliers (6 livraisons, 5 permis) ; Var-Matin en échec 6 passages de suite."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-31T06:05:59+01:00",
   "nouveaux": 0,
