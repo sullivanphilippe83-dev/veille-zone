@@ -1,5 +1,1372 @@
 [
  {
+  "id": "immo-vefa-83042000AD0079",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 26 logements – Chemin des Coustelines",
+  "titre": "Résidence vendue sur plan – 26 logements à Cogolin",
+  "resume": "26 ventes sur plan (vefa) enregistrées entre le 2025-01-17 et le 2026-05-26 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cogolin",
+  "lieu": "Chemin des Coustelines",
+  "lat": 43.24673,
+  "lng": 6.52087,
+  "precision": "rue",
+  "date_evenement": "2025-01-17",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 26,
+  "ventes_plan": 26,
+  "vefa": [
+   "83042000AD0079"
+  ]
+ },
+ {
+  "id": "immo-vefa-83152000AO0095",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 22 logements – Avenue Etienne Gola",
+  "titre": "Résidence vendue sur plan – 22 logements à Rayol-Canadel-sur-Mer",
+  "resume": "22 ventes sur plan (vefa) enregistrées entre le 2025-02-20 et le 2026-02-26 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Rayol-Canadel-sur-Mer",
+  "lieu": "Avenue Etienne Gola",
+  "lat": 43.15868,
+  "lng": 6.48407,
+  "precision": "rue",
+  "date_evenement": "2025-02-20",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 22,
+  "ventes_plan": 22,
+  "vefa": [
+   "83152000AO0095"
+  ]
+ },
+ {
+  "id": "immo-vefa-83126000BT1320",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 22 logements – Avenue Jules Renard",
+  "titre": "Résidence vendue sur plan – 22 logements à La Seyne-sur-Mer",
+  "resume": "22 ventes sur plan (vefa) enregistrées entre le 2025-07-18 et le 2026-04-24 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Jules Renard",
+  "lat": 43.11103,
+  "lng": 5.87111,
+  "precision": "rue",
+  "date_evenement": "2025-07-18",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 22,
+  "ventes_plan": 22,
+  "vefa": [
+   "83126000BT1320"
+  ]
+ },
+ {
+  "id": "immo-vefa-13022000AC0065",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 20 logements – Lieu-dit les Gorguettes",
+  "titre": "Résidence vendue sur plan – 20 logements à Cassis",
+  "resume": "20 ventes sur plan (vefa) enregistrées entre le 2025-01-09 et le 2026-05-28 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cassis",
+  "lieu": "Lieu-dit les Gorguettes",
+  "lat": 43.23078,
+  "lng": 5.5354,
+  "precision": "rue",
+  "date_evenement": "2025-01-09",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 20,
+  "ventes_plan": 20,
+  "vefa": [
+   "13022000AC0065"
+  ]
+ },
+ {
+  "id": "immo-vefa-83019000AN0273",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 20 logements – Chemin des Kakis",
+  "titre": "Résidence vendue sur plan – 20 logements à Bormes-les-Mimosas",
+  "resume": "20 ventes sur plan (vefa) enregistrées entre le 2025-10-06 et le 2026-01-16 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Chemin des Kakis",
+  "lat": 43.14274,
+  "lng": 6.34144,
+  "precision": "rue",
+  "date_evenement": "2025-10-06",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 20,
+  "ventes_plan": 20,
+  "vefa": [
+   "83019000AN0273"
+  ]
+ },
+ {
+  "id": "immo-vefa-83054000AH0119",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 19 logements – la Verdillonne",
+  "titre": "Résidence vendue sur plan – 19 logements à La Farlède",
+  "resume": "19 ventes sur plan (vefa) enregistrées entre le 2025-01-02 et le 2026-03-23 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Farlède",
+  "lieu": "la Verdillonne",
+  "lat": 43.17063,
+  "lng": 6.04234,
+  "precision": "rue",
+  "date_evenement": "2025-01-02",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 19,
+  "ventes_plan": 19,
+  "vefa": [
+   "83054000AH0119"
+  ]
+ },
+ {
+  "id": "immo-vefa-83069000BX0336",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 18 logements – Rue du Soldat Ferrari",
+  "titre": "Résidence vendue sur plan – 18 logements à Hyères",
+  "resume": "18 ventes sur plan (vefa) enregistrées entre le 2025-02-06 et le 2026-02-25 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Hyères",
+  "lieu": "Rue du Soldat Ferrari",
+  "lat": 43.11869,
+  "lng": 6.13446,
+  "precision": "rue",
+  "date_evenement": "2025-02-06",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 18,
+  "ventes_plan": 18,
+  "vefa": [
+   "83069000BX0336"
+  ]
+ },
+ {
+  "id": "immo-vefa-83068000AB0143",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 16 logements – Montée Saint Joseph",
+  "titre": "Résidence vendue sur plan – 16 logements à Grimaud",
+  "resume": "16 ventes sur plan (vefa) enregistrées entre le 2025-01-30 et le 2026-03-19 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Grimaud",
+  "lieu": "Montée Saint Joseph",
+  "lat": 43.27379,
+  "lng": 6.52508,
+  "precision": "rue",
+  "date_evenement": "2025-01-30",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 16,
+  "ventes_plan": 16,
+  "vefa": [
+   "83068000AB0143"
+  ]
+ },
+ {
+  "id": "immo-vefa-13023000AO0049",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 14 logements – Chemin de Valtendre",
+  "titre": "Résidence vendue sur plan – 14 logements à Ceyreste",
+  "resume": "14 ventes sur plan (vefa) enregistrées entre le 2025-09-16 et le 2025-12-04 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Ceyreste",
+  "lieu": "Chemin de Valtendre",
+  "lat": 43.21208,
+  "lng": 5.61977,
+  "precision": "rue",
+  "date_evenement": "2025-09-16",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 14,
+  "ventes_plan": 14,
+  "vefa": [
+   "13023000AO0049"
+  ]
+ },
+ {
+  "id": "immo-vefa-83126000BT0343",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 14 logements – Avenue Gerard Philippe",
+  "titre": "Résidence vendue sur plan – 14 logements à La Seyne-sur-Mer",
+  "resume": "14 ventes sur plan (vefa) enregistrées entre le 2025-12-22 et le 2026-06-29 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Avenue Gerard Philippe",
+  "lat": 43.11331,
+  "lng": 5.87127,
+  "precision": "rue",
+  "date_evenement": "2025-12-22",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 14,
+  "ventes_plan": 14,
+  "vefa": [
+   "83126000BT0343"
+  ]
+ },
+ {
+  "id": "immo-vefa-13028000AV0003",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 13 logements – Avenue Ernest Subilia",
+  "titre": "Résidence vendue sur plan – 13 logements à La Ciotat",
+  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-04-09 et le 2026-05-12 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Ciotat",
+  "lieu": "Avenue Ernest Subilia",
+  "lat": 43.18437,
+  "lng": 5.60913,
+  "precision": "rue",
+  "date_evenement": "2025-04-09",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 13,
+  "ventes_plan": 13,
+  "vefa": [
+   "13028000AV0003"
+  ]
+ },
+ {
+  "id": "immo-vefa-83129000AK1129",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 13 logements – Curet Haut",
+  "titre": "Résidence vendue sur plan – 13 logements à Six-Fours-les-Plages",
+  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-01-09 et le 2026-05-13 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Curet Haut",
+  "lat": 43.09328,
+  "lng": 5.83171,
+  "precision": "rue",
+  "date_evenement": "2025-01-09",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 13,
+  "ventes_plan": 13,
+  "vefa": [
+   "83129000AK1129"
+  ]
+ },
+ {
+  "id": "immo-vefa-83126000AZ0519",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 13 logements – les Plaines",
+  "titre": "Résidence vendue sur plan – 13 logements à La Seyne-sur-Mer",
+  "resume": "13 ventes sur plan (vefa) enregistrées entre le 2025-12-30 et le 2026-05-22 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "les Plaines",
+  "lat": 43.08263,
+  "lng": 5.88275,
+  "precision": "rue",
+  "date_evenement": "2025-12-30",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 13,
+  "ventes_plan": 13,
+  "vefa": [
+   "83126000AZ0519"
+  ]
+ },
+ {
+  "id": "immo-vefa-13005000AP0656",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 12 logements – Chemin des Passons",
+  "titre": "Résidence vendue sur plan – 12 logements à Aubagne",
+  "resume": "12 ventes sur plan (vefa) enregistrées entre le 2025-01-10 et le 2026-06-03 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Aubagne",
+  "lieu": "Chemin des Passons",
+  "lat": 43.2957,
+  "lng": 5.58225,
+  "precision": "rue",
+  "date_evenement": "2025-01-10",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "ventes_plan": 12,
+  "vefa": [
+   "13005000AP0656"
+  ]
+ },
+ {
+  "id": "immo-vefa-13028000BZ0875",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 12 logements – Chemin des Poissonniers",
+  "titre": "Résidence vendue sur plan – 12 logements à La Ciotat",
+  "resume": "12 ventes sur plan (vefa) enregistrées entre le 2026-01-16 et le 2026-06-05 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Ciotat",
+  "lieu": "Chemin des Poissonniers",
+  "lat": 43.20832,
+  "lng": 5.62723,
+  "precision": "rue",
+  "date_evenement": "2026-01-16",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 12,
+  "ventes_plan": 12,
+  "vefa": [
+   "13028000BZ0875"
+  ]
+ },
+ {
+  "id": "immo-vefa-83042000AD0460",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 11 logements – Radasse",
+  "titre": "Résidence vendue sur plan – 11 logements à Cogolin",
+  "resume": "11 ventes sur plan (vefa) enregistrées entre le 2025-09-16 et le 2026-06-02 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cogolin",
+  "lieu": "Radasse",
+  "lat": 43.25028,
+  "lng": 6.5197,
+  "precision": "rue",
+  "date_evenement": "2025-09-16",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "ventes_plan": 11,
+  "vefa": [
+   "83042000AD0460"
+  ]
+ },
+ {
+  "id": "immo-vefa-83123000AL2218",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 11 logements – la Vernette",
+  "titre": "Résidence vendue sur plan – 11 logements à Sanary-sur-Mer",
+  "resume": "11 ventes sur plan (vefa) enregistrées entre le 2026-04-30 et le 2026-06-22 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "la Vernette",
+  "lat": 43.13276,
+  "lng": 5.79739,
+  "precision": "rue",
+  "date_evenement": "2026-04-30",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 11,
+  "ventes_plan": 11,
+  "vefa": [
+   "83123000AL2218"
+  ]
+ },
+ {
+  "id": "immo-vefa-83062000AT0696",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 10 logements – Rue des Oliviers",
+  "titre": "Résidence vendue sur plan – 10 logements à La Garde",
+  "resume": "10 ventes sur plan (vefa) enregistrées entre le 2025-01-09 et le 2025-09-15 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Garde",
+  "lieu": "Rue des Oliviers",
+  "lat": 43.11315,
+  "lng": 5.99753,
+  "precision": "rue",
+  "date_evenement": "2025-01-09",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 10,
+  "ventes_plan": 10,
+  "vefa": [
+   "83062000AT0696"
+  ]
+ },
+ {
+  "id": "immo-vefa-83137000AM0068",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 9 logements – Boulevard Amiral Vence",
+  "titre": "Résidence vendue sur plan – 9 logements à Toulon",
+  "resume": "9 ventes sur plan (vefa) enregistrées entre le 2025-12-12 et le 2026-06-02 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Toulon",
+  "lieu": "Boulevard Amiral Vence",
+  "lat": 43.13747,
+  "lng": 5.93347,
+  "precision": "rue",
+  "date_evenement": "2025-12-12",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 9,
+  "ventes_plan": 9,
+  "vefa": [
+   "83137000AM0068"
+  ]
+ },
+ {
+  "id": "immo-vefa-83047000AP0040",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 8 logements – les Bernards",
+  "titre": "Résidence vendue sur plan – 8 logements à La Crau",
+  "resume": "8 ventes sur plan (vefa) enregistrées entre le 2025-01-30 et le 2026-06-08 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Crau",
+  "lieu": "les Bernards",
+  "lat": 43.12796,
+  "lng": 6.08007,
+  "precision": "rue",
+  "date_evenement": "2025-01-30",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "ventes_plan": 8,
+  "vefa": [
+   "83047000AP0040"
+  ]
+ },
+ {
+  "id": "immo-vefa-83054000AN0219",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 8 logements – Impasse de la Garrigue",
+  "titre": "Résidence vendue sur plan – 8 logements à La Farlède",
+  "resume": "8 ventes sur plan (vefa) enregistrées entre le 2025-04-08 et le 2025-11-26 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Farlède",
+  "lieu": "Impasse de la Garrigue",
+  "lat": 43.15905,
+  "lng": 6.04852,
+  "precision": "rue",
+  "date_evenement": "2025-04-08",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "ventes_plan": 8,
+  "vefa": [
+   "83054000AN0219"
+  ]
+ },
+ {
+  "id": "immo-vefa-83069000BV0096",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 8 logements – Rue Jean Aicard",
+  "titre": "Résidence vendue sur plan – 8 logements à Hyères",
+  "resume": "8 ventes sur plan (vefa) enregistrées entre le 2025-05-28 et le 2026-04-02 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Hyères",
+  "lieu": "Rue Jean Aicard",
+  "lat": 43.11744,
+  "lng": 6.12938,
+  "precision": "rue",
+  "date_evenement": "2025-05-28",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "ventes_plan": 8,
+  "vefa": [
+   "83069000BV0096"
+  ]
+ },
+ {
+  "id": "immo-vefa-83123000AL3183",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 8 logements – Rue Charlie de Liam",
+  "titre": "Résidence vendue sur plan – 8 logements à Sanary-sur-Mer",
+  "resume": "8 ventes sur plan (vefa) enregistrées entre le 2025-06-16 et le 2026-05-26 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Rue Charlie de Liam",
+  "lat": 43.13476,
+  "lng": 5.78711,
+  "precision": "rue",
+  "date_evenement": "2025-06-16",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 8,
+  "ventes_plan": 8,
+  "vefa": [
+   "83123000AL3183",
+   "83123000AL3212",
+   "83123000AL3226",
+   "83123000AL3225",
+   "83123000AL3216"
+  ]
+ },
+ {
+  "id": "immo-vefa-13005000CR0091",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 7 logements – le Gast",
+  "titre": "Résidence vendue sur plan – 7 logements à Aubagne",
+  "resume": "7 ventes sur plan (vefa) enregistrées entre le 2025-01-17 et le 2026-01-27 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Aubagne",
+  "lieu": "le Gast",
+  "lat": 43.30944,
+  "lng": 5.5777,
+  "precision": "rue",
+  "date_evenement": "2025-01-17",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "ventes_plan": 7,
+  "vefa": [
+   "13005000CR0091"
+  ]
+ },
+ {
+  "id": "immo-vefa-83069000CL0303",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 7 logements – Avenue de la Crestade",
+  "titre": "Résidence vendue sur plan – 7 logements à Hyères",
+  "resume": "7 ventes sur plan (vefa) enregistrées entre le 2025-01-13 et le 2025-09-05 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées). Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2025-03-26 et le 2025-05-23.",
+  "commune": "Hyères",
+  "lieu": "Avenue de la Crestade",
+  "lat": 43.11649,
+  "lng": 6.11536,
+  "precision": "rue",
+  "date_evenement": "2025-01-13",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "ventes_plan": 10,
+  "vefa": [
+   "83069000CL0303",
+   "83069000CL0307"
+  ],
+  "maj": "2026-12-31T22:00:21+00:00"
+ },
+ {
+  "id": "immo-vefa-83129000CH0140",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 7 logements – Rue d'Esteve Haut",
+  "titre": "Résidence vendue sur plan – 7 logements à Six-Fours-les-Plages",
+  "resume": "7 ventes sur plan (vefa) enregistrées entre le 2025-02-24 et le 2025-08-01 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Rue d'Esteve Haut",
+  "lat": 43.11351,
+  "lng": 5.82629,
+  "precision": "rue",
+  "date_evenement": "2025-02-24",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "ventes_plan": 7,
+  "vefa": [
+   "83129000CH0140"
+  ]
+ },
+ {
+  "id": "immo-vefa-83153000AB0059",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 7 logements – Allée des Oliviers",
+  "titre": "Résidence vendue sur plan – 7 logements à Saint-Mandrier-sur-Mer",
+  "resume": "7 ventes sur plan (vefa) enregistrées entre le 2025-04-07 et le 2026-03-23 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Saint-Mandrier-sur-Mer",
+  "lieu": "Allée des Oliviers",
+  "lat": 43.07652,
+  "lng": 5.90891,
+  "precision": "rue",
+  "date_evenement": "2025-04-07",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 7,
+  "ventes_plan": 7,
+  "vefa": [
+   "83153000AB0059"
+  ]
+ },
+ {
+  "id": "immo-vefa-83119000AK0048",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 6 logements – Chemin de Sainte Anne",
+  "titre": "Résidence vendue sur plan – 6 logements à Saint-Tropez",
+  "resume": "6 ventes sur plan (vefa) enregistrées entre le 2025-01-15 et le 2025-12-23 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Saint-Tropez",
+  "lieu": "Chemin de Sainte Anne",
+  "lat": 43.26579,
+  "lng": 6.64163,
+  "precision": "rue",
+  "date_evenement": "2025-01-15",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "ventes_plan": 6,
+  "vefa": [
+   "83119000AK0048"
+  ]
+ },
+ {
+  "id": "immo-vefa-83126000AK0931",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 6 logements – Jaumen",
+  "titre": "Résidence vendue sur plan – 6 logements à La Seyne-sur-Mer",
+  "resume": "6 ventes sur plan (vefa) enregistrées entre le 2025-01-21 et le 2026-01-20 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Jaumen",
+  "lat": 43.10539,
+  "lng": 5.86234,
+  "precision": "rue",
+  "date_evenement": "2025-01-21",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "ventes_plan": 6,
+  "vefa": [
+   "83126000AK0931"
+  ]
+ },
+ {
+  "id": "immo-vefa-83090000CN0273",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 6 logements – Avenue Barthelemy Dagnan",
+  "titre": "Résidence vendue sur plan – 6 logements à Ollioules",
+  "resume": "6 ventes sur plan (vefa) enregistrées entre le 2025-03-03 et le 2025-07-18 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Ollioules",
+  "lieu": "Avenue Barthelemy Dagnan",
+  "lat": 43.14076,
+  "lng": 5.84823,
+  "precision": "rue",
+  "date_evenement": "2025-03-03",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "ventes_plan": 6,
+  "vefa": [
+   "83090000CN0273"
+  ]
+ },
+ {
+  "id": "immo-vefa-83126000AK0044",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 6 logements – Chemin du Vieux Reynier Vc 119",
+  "titre": "Résidence vendue sur plan – 6 logements à La Seyne-sur-Mer",
+  "resume": "6 ventes sur plan (vefa) enregistrées entre le 2025-04-22 et le 2025-09-25 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Seyne-sur-Mer",
+  "lieu": "Chemin du Vieux Reynier Vc 119",
+  "lat": 43.10658,
+  "lng": 5.86098,
+  "precision": "rue",
+  "date_evenement": "2025-04-22",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "ventes_plan": 6,
+  "vefa": [
+   "83126000AK0044"
+  ]
+ },
+ {
+  "id": "immo-vefa-13007000KD0250",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 6 logements – les Artauds",
+  "titre": "Résidence vendue sur plan – 6 logements à Auriol",
+  "resume": "6 ventes sur plan (vefa) enregistrées entre le 2025-02-10 et le 2026-04-28 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Auriol",
+  "lieu": "les Artauds",
+  "lat": 43.36827,
+  "lng": 5.646,
+  "precision": "rue",
+  "date_evenement": "2025-02-10",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 6,
+  "ventes_plan": 6,
+  "vefa": [
+   "13007000KD0250",
+   "13007000KD0259",
+   "13007000KD0251",
+   "13007000KD0260",
+   "13007000KD0246",
+   "13007000KD0252",
+   "13007000KD0249",
+   "13007000KD0258",
+   "13007000KD0277"
+  ]
+ },
+ {
+  "id": "immo-vefa-83036000BO0060",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 5 logements – Rue des Flots Bleus",
+  "titre": "Résidence vendue sur plan – 5 logements à Cavalaire-sur-Mer",
+  "resume": "5 ventes sur plan (vefa) enregistrées entre le 2025-01-07 et le 2026-05-28 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cavalaire-sur-Mer",
+  "lieu": "Rue des Flots Bleus",
+  "lat": 43.17497,
+  "lng": 6.53302,
+  "precision": "rue",
+  "date_evenement": "2025-01-07",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "ventes_plan": 5,
+  "vefa": [
+   "83036000BO0060"
+  ]
+ },
+ {
+  "id": "immo-vefa-83019000AN0410",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 5 logements – Boulevard du Levant",
+  "titre": "Résidence vendue sur plan – 5 logements à Bormes-les-Mimosas",
+  "resume": "5 ventes sur plan (vefa) enregistrées entre le 2025-02-11 et le 2026-01-29 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Bormes-les-Mimosas",
+  "lieu": "Boulevard du Levant",
+  "lat": 43.14451,
+  "lng": 6.33921,
+  "precision": "rue",
+  "date_evenement": "2025-02-11",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "ventes_plan": 5,
+  "vefa": [
+   "83019000AN0410"
+  ]
+ },
+ {
+  "id": "immo-vefa-83137000DT0526",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 5 logements – Rue des Freres Bonifay",
+  "titre": "Résidence vendue sur plan – 5 logements à Toulon",
+  "resume": "5 ventes sur plan (vefa) enregistrées entre le 2025-09-05 et le 2026-06-05 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Toulon",
+  "lieu": "Rue des Freres Bonifay",
+  "lat": 43.14159,
+  "lng": 5.89401,
+  "precision": "rue",
+  "date_evenement": "2025-09-05",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "ventes_plan": 5,
+  "vefa": [
+   "83137000DT0526"
+  ]
+ },
+ {
+  "id": "immo-vefa-83069000DH0078",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 5 logements – Avenue General Eisenhower",
+  "titre": "Résidence vendue sur plan – 5 logements à Hyères",
+  "resume": "5 ventes sur plan (vefa) enregistrées entre le 2026-01-06 et le 2026-06-09 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Hyères",
+  "lieu": "Avenue General Eisenhower",
+  "lat": 43.11893,
+  "lng": 6.14184,
+  "precision": "rue",
+  "date_evenement": "2026-01-06",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 5,
+  "ventes_plan": 5,
+  "vefa": [
+   "83069000DH0078"
+  ]
+ },
+ {
+  "id": "immo-vefa-83137000CK0110",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 4 logements",
+  "titre": "Résidence vendue sur plan – 4 logements à Toulon",
+  "resume": "4 ventes sur plan (vefa) enregistrées entre le 2025-03-14 et le 2025-07-17 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Toulon",
+  "lieu": "",
+  "lat": 43.12515,
+  "lng": 5.93572,
+  "precision": "rue",
+  "date_evenement": "2025-03-14",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "ventes_plan": 4,
+  "vefa": [
+   "83137000CK0110"
+  ]
+ },
+ {
+  "id": "immo-vefa-83054000AA0366",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 4 logements – le Village",
+  "titre": "Résidence vendue sur plan – 4 logements à La Farlède",
+  "resume": "4 ventes sur plan (vefa) enregistrées entre le 2025-10-03 et le 2026-06-30 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Farlède",
+  "lieu": "le Village",
+  "lat": 43.16698,
+  "lng": 6.04202,
+  "precision": "rue",
+  "date_evenement": "2025-10-03",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 4,
+  "ventes_plan": 4,
+  "vefa": [
+   "83054000AA0366"
+  ]
+ },
+ {
+  "id": "immo-vefa-83042000AL0032",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Notre Dame des Anges",
+  "titre": "Résidence vendue sur plan – 3 logements à Cogolin",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-04-18 et le 2025-07-22 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cogolin",
+  "lieu": "Notre Dame des Anges",
+  "lat": 43.25461,
+  "lng": 6.52752,
+  "precision": "rue",
+  "date_evenement": "2025-04-18",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83042000AL0032"
+  ]
+ },
+ {
+  "id": "immo-vefa-83036000BO0220",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Avenue Gabriel Peri",
+  "titre": "Résidence vendue sur plan – 3 logements à Cavalaire-sur-Mer",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-06-23 et le 2025-12-17 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cavalaire-sur-Mer",
+  "lieu": "Avenue Gabriel Peri",
+  "lat": 43.17319,
+  "lng": 6.53042,
+  "precision": "rue",
+  "date_evenement": "2025-06-23",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83036000BO0220"
+  ]
+ },
+ {
+  "id": "immo-vefa-83069000DB0136",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Allée de la Plaine",
+  "titre": "Résidence vendue sur plan – 3 logements à Hyères",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-01-20 et le 2025-03-28 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Hyères",
+  "lieu": "Allée de la Plaine",
+  "lat": 43.11027,
+  "lng": 6.13106,
+  "precision": "rue",
+  "date_evenement": "2025-01-20",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83069000DB0136"
+  ]
+ },
+ {
+  "id": "immo-vefa-83137000CX0584",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Boulevard de Paris",
+  "titre": "Résidence vendue sur plan – 3 logements à Toulon",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-01-20 et le 2025-05-23 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Toulon",
+  "lieu": "Boulevard de Paris",
+  "lat": 43.13059,
+  "lng": 5.91151,
+  "precision": "rue",
+  "date_evenement": "2025-01-20",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83137000CX0584"
+  ]
+ },
+ {
+  "id": "immo-vefa-83129000AB1473",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Chemin des Negadoux",
+  "titre": "Résidence vendue sur plan – 3 logements à Six-Fours-les-Plages",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-01-29 et le 2025-06-30 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Six-Fours-les-Plages",
+  "lieu": "Chemin des Negadoux",
+  "lat": 43.10894,
+  "lng": 5.84357,
+  "precision": "rue",
+  "date_evenement": "2025-01-29",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83129000AB1473"
+  ]
+ },
+ {
+  "id": "immo-vefa-83123000AI0887",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Pierredon",
+  "titre": "Résidence vendue sur plan – 3 logements à Sanary-sur-Mer",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-06-04 et le 2025-12-19 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Pierredon",
+  "lat": 43.12769,
+  "lng": 5.82031,
+  "precision": "rue",
+  "date_evenement": "2025-06-04",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83123000AI0887"
+  ]
+ },
+ {
+  "id": "immo-vefa-13028000CI0040",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Mentauri",
+  "titre": "Résidence vendue sur plan – 3 logements à La Ciotat",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2026-06-23 et le 2026-06-30 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "La Ciotat",
+  "lieu": "Mentauri",
+  "lat": 43.20302,
+  "lng": 5.59021,
+  "precision": "rue",
+  "date_evenement": "2026-06-23",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "13028000CI0040"
+  ]
+ },
+ {
+  "id": "immo-vefa-83042000AV0490",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – Notre Dame des Salles",
+  "titre": "Résidence vendue sur plan – 3 logements à Cogolin",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2026-03-02 et le 2026-04-27 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Cogolin",
+  "lieu": "Notre Dame des Salles",
+  "lat": 43.24406,
+  "lng": 6.5294,
+  "precision": "rue",
+  "date_evenement": "2026-03-02",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83042000AV0490"
+  ]
+ },
+ {
+  "id": "immo-vefa-83023000AY1698",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – la Tour",
+  "titre": "Résidence vendue sur plan – 3 logements à Brignoles",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-01-31 et le 2025-07-22 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Brignoles",
+  "lieu": "la Tour",
+  "lat": 43.41271,
+  "lng": 6.05222,
+  "precision": "rue",
+  "date_evenement": "2025-01-31",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "83023000AY1698",
+   "83023000AY1684"
+  ]
+ },
+ {
+  "id": "immo-vefa-13042000AH0300",
+  "agent": "immobilier",
+  "type": "construction",
+  "cible": "residence",
+  "cible_nom": "Vendu sur plan – 3 logements – les Craux Pres",
+  "titre": "Résidence vendue sur plan – 3 logements à Gémenos",
+  "resume": "3 ventes sur plan (vefa) enregistrées entre le 2025-02-26 et le 2026-02-19 sur cette parcelle : résidence neuve en construction ou livrée depuis peu. Le nombre réel de logements peut être plus élevé (ventes non encore publiées).",
+  "commune": "Gémenos",
+  "lieu": "les Craux Pres",
+  "lat": 43.30078,
+  "lng": 5.61667,
+  "precision": "rue",
+  "date_evenement": "2025-02-26",
+  "date_detection": "2026-12-31T22:00:21+00:00",
+  "sources": [
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+   }
+  ],
+  "fiabilite": "confirmé",
+  "nb_logements": 3,
+  "ventes_plan": 3,
+  "vefa": [
+   "13042000AH0300",
+   "13042000AH0302",
+   "13042000AH0306",
+   "13042000AH0308",
+   "13042000AH0309",
+   "13042000AH0312",
+   "13042000AH0313",
+   "13042000AH0319",
+   "13042000AH0321"
+  ]
+ },
+ {
   "id": "immo-copro-AJ9415910",
   "agent": "immobilier",
   "type": "livraison",
@@ -237,7 +1604,7 @@
   "cible": "residence",
   "cible_nom": "La Carmele – 49 logements – Avenue de la Marine",
   "titre": "Résidence neuve – 49 logements à La Ciotat",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Carmele », 49 logements, règlement de copropriété du 2025-11-24, immatriculée le 2025-12-08. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Carmele », 49 logements, règlement de copropriété du 2025-11-24, immatriculée le 2025-12-08. Livrée récemment ou en cours de livraison. Ventes DVF : 41 ventes sur plan (VEFA) enregistrées entre le 2025-12-10 et le 2026-04-24.",
   "commune": "La Ciotat",
   "lieu": "Avenue de la Marine",
   "lat": 43.18097,
@@ -249,12 +1616,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 49,
   "rnic": "AJ5184726",
-  "nom_residence": "La Carmele"
+  "nom_residence": "La Carmele",
+  "vefa": [
+   "13028000AR0139"
+  ],
+  "ventes_plan": 41,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ7154669",
@@ -468,7 +1844,7 @@
   "cible": "residence",
   "cible_nom": "La Presqu'Il Bat B&C – 155 logements – Montee du bois sacre",
   "titre": "Résidence neuve – 155 logements à La Seyne-sur-Mer",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Presqu'Il Bat B&C », 110 logements, règlement de copropriété du 2024-12-23, immatriculée le 2025-03-17. Livrée récemment ou en cours de livraison. Registre des copropriétés : « La Presqu'Ile Bat.A », 45 logements, règlement de copropriété du 2023-11-09.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Presqu'Il Bat B&C », 110 logements, règlement de copropriété du 2024-12-23, immatriculée le 2025-03-17. Livrée récemment ou en cours de livraison. Registre des copropriétés : « La Presqu'Ile Bat.A », 45 logements, règlement de copropriété du 2023-11-09. Ventes DVF : 22 ventes sur plan (VEFA) enregistrées entre le 2025-01-10 et le 2026-06-23. Ventes DVF : 21 ventes sur plan (VEFA) enregistrées entre le 2025-01-02 et le 2026-05-22.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Montee du bois sacre",
   "lat": 43.10124,
@@ -480,13 +1856,28 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 155,
   "rnic": "AI4474334",
   "nom_residence": "La Presqu'Il Bat B&C",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83126000AR1558",
+   "83126000AR1559",
+   "83126000AR1560",
+   "83126000AR1572",
+   "83126000AR1573",
+   "83126000AR1576",
+   "83126000AR1602",
+   "83126000AR1603"
+  ],
+  "ventes_plan": 43
  },
  {
   "id": "immo-copro-AJ1389667",
@@ -521,7 +1912,7 @@
   "cible": "residence",
   "cible_nom": "Cap Mediterranee – 27 logements – Avenue Fernand Gassion",
   "titre": "Résidence neuve – 27 logements à La Ciotat",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cap Mediterranee », 27 logements, règlement de copropriété du 2024-12-18, immatriculée le 2024-12-18. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cap Mediterranee », 27 logements, règlement de copropriété du 2024-12-18, immatriculée le 2024-12-18. Livrée récemment ou en cours de livraison. Ventes DVF : 11 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-05-28.",
   "commune": "La Ciotat",
   "lieu": "Avenue Fernand Gassion",
   "lat": 43.18492,
@@ -533,12 +1924,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 27,
   "rnic": "AI9813403",
-  "nom_residence": "Cap Mediterranee"
+  "nom_residence": "Cap Mediterranee",
+  "vefa": [
+   "13028000AW0023"
+  ],
+  "ventes_plan": 11,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ7429087",
@@ -573,7 +1973,7 @@
   "cible": "residence",
   "cible_nom": "Le Domaine des Violettes – 35 logements – Avenue des Combattants en AFN",
   "titre": "Résidence neuve – 35 logements à Hyères",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Domaine des Violettes », 35 logements, règlement de copropriété du 2024-11-05, immatriculée le 2026-10-19. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Le Domaine des Violettes », 35 logements, règlement de copropriété du 2024-11-05, immatriculée le 2026-10-19. Livrée récemment ou en cours de livraison. Ventes DVF : 10 ventes sur plan (VEFA) enregistrées entre le 2025-02-07 et le 2026-06-09.",
   "commune": "Hyères",
   "lieu": "Avenue des Combattants en AFN",
   "lat": 43.12372,
@@ -585,12 +1985,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 35,
   "rnic": "AJ9375247",
-  "nom_residence": "Le Domaine des Violettes"
+  "nom_residence": "Le Domaine des Violettes",
+  "vefa": [
+   "83069000AW0207"
+  ],
+  "ventes_plan": 10,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI8793879",
@@ -599,7 +2008,7 @@
   "cible": "residence",
   "cible_nom": "La Source Ii – 32 logements – Traverse de l’Eglise de Saint Pierre",
   "titre": "Résidence neuve – 32 logements à Aubagne",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Source Ii », 32 logements, règlement de copropriété du 2024-10-09, immatriculée le 2024-10-14. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Source Ii », 32 logements, règlement de copropriété du 2024-10-09, immatriculée le 2024-10-14. Livrée récemment ou en cours de livraison. Ventes DVF : 18 ventes sur plan (VEFA) enregistrées entre le 2025-02-03 et le 2026-05-21.",
   "commune": "Aubagne",
   "lieu": "Traverse de l’Eglise de Saint Pierre",
   "lat": 43.3165,
@@ -611,12 +2020,22 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 32,
   "rnic": "AI8793879",
-  "nom_residence": "La Source Ii"
+  "nom_residence": "La Source Ii",
+  "vefa": [
+   "13005000CP1360",
+   "13005000CP1368"
+  ],
+  "ventes_plan": 18,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ1644830",
@@ -651,7 +2070,7 @@
   "cible": "residence",
   "cible_nom": "Six City Six Fours les Plages – 45 logements – Avenue Maréchal Juin",
   "titre": "Résidence neuve – 45 logements à Six-Fours-les-Plages",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Six City Six Fours les Plages », 45 logements, règlement de copropriété du 2024-07-30, immatriculée le 2026-12-21. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Six City Six Fours les Plages », 45 logements, règlement de copropriété du 2024-07-30, immatriculée le 2026-12-21. Livrée récemment ou en cours de livraison. Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2026-03-20 et le 2026-06-26.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Avenue Maréchal Juin",
   "lat": 43.09484,
@@ -663,12 +2082,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 45,
   "rnic": "BA0207688",
-  "nom_residence": "Six City Six Fours les Plages"
+  "nom_residence": "Six City Six Fours les Plages",
+  "vefa": [
+   "83129000AE0211"
+  ],
+  "ventes_plan": 3,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ2100394",
@@ -703,7 +2131,7 @@
   "cible": "residence",
   "cible_nom": "Esprit Bastide – 92 logements – Chemin de Radasse",
   "titre": "Résidence neuve – 92 logements à Cogolin",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Esprit Bastide », 92 logements, règlement de copropriété du 2024-07-25, immatriculée le 2026-11-26. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Esprit Bastide », 92 logements, règlement de copropriété du 2024-07-25, immatriculée le 2026-11-26. Livrée récemment ou en cours de livraison. Ventes DVF : 27 ventes sur plan (VEFA) enregistrées entre le 2025-01-23 et le 2026-02-27.",
   "commune": "Cogolin",
   "lieu": "Chemin de Radasse",
   "lat": 43.25421,
@@ -715,12 +2143,22 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 92,
   "rnic": "AJ9881053",
-  "nom_residence": "Esprit Bastide"
+  "nom_residence": "Esprit Bastide",
+  "vefa": [
+   "83042000AE0416",
+   "83042000AL0418"
+  ],
+  "ventes_plan": 27,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI8653867",
@@ -780,7 +2218,7 @@
   "cible": "residence",
   "cible_nom": "Cosy Bay – 31 logements – Rue de la Baie",
   "titre": "Résidence neuve – 31 logements à Cavalaire-sur-Mer",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cosy Bay », 31 logements, règlement de copropriété du 2024-06-20, immatriculée le 2026-11-22. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Cosy Bay », 31 logements, règlement de copropriété du 2024-06-20, immatriculée le 2026-11-22. Livrée récemment ou en cours de livraison. Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-05-02 et le 2026-05-22.",
   "commune": "Cavalaire-sur-Mer",
   "lieu": "Rue de la Baie",
   "lat": 43.16789,
@@ -792,12 +2230,22 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 31,
   "rnic": "AJ9811340",
-  "nom_residence": "Cosy Bay"
+  "nom_residence": "Cosy Bay",
+  "vefa": [
+   "83036000BW0017",
+   "83036000BW0021"
+  ],
+  "ventes_plan": 7,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ3229820",
@@ -806,7 +2254,7 @@
   "cible": "residence",
   "cible_nom": "Arancia & Lilia – 21 logements – Avenue Louis Sorel",
   "titre": "Résidence neuve – 21 logements à Toulon",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Arancia & Lilia », 21 logements, règlement de copropriété du 2024-06-14, immatriculée le 2025-07-25. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Arancia & Lilia », 21 logements, règlement de copropriété du 2024-06-14, immatriculée le 2025-07-25. Livrée récemment ou en cours de livraison. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-31 et le 2025-11-14.",
   "commune": "Toulon",
   "lieu": "Avenue Louis Sorel",
   "lat": 43.11079,
@@ -818,12 +2266,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 21,
   "rnic": "AJ3229820",
-  "nom_residence": "Arancia & Lilia"
+  "nom_residence": "Arancia & Lilia",
+  "vefa": [
+   "83137000BS0718"
+  ],
+  "ventes_plan": 9,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ2635746",
@@ -858,7 +2315,7 @@
   "cible": "residence",
   "cible_nom": "Les Caudalies – 25 logements – Rue Bonaparte",
   "titre": "Résidence neuve – 25 logements à La Londe-les-Maures",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Caudalies », 25 logements, règlement de copropriété du 2024-05-22, immatriculée le 2025-10-09. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Caudalies », 25 logements, règlement de copropriété du 2024-05-22, immatriculée le 2025-10-09. Livrée récemment ou en cours de livraison. Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-01-17 et le 2025-09-16.",
   "commune": "La Londe-les-Maures",
   "lieu": "Rue Bonaparte",
   "lat": 43.14318,
@@ -870,12 +2327,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 25,
   "rnic": "AJ4274502",
-  "nom_residence": "Les Caudalies"
+  "nom_residence": "Les Caudalies",
+  "vefa": [
+   "83071000BR0090"
+  ],
+  "ventes_plan": 7,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ4688354",
@@ -884,7 +2350,7 @@
   "cible": "residence",
   "cible_nom": "So Beach – 49 logements – Avenue du President Wilson",
   "titre": "Résidence neuve – 49 logements à La Ciotat",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « So Beach », 49 logements, règlement de copropriété du 2024-05-02, immatriculée le 2025-11-05. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « So Beach », 49 logements, règlement de copropriété du 2024-05-02, immatriculée le 2025-11-05. Livrée récemment ou en cours de livraison. Ventes DVF : 23 ventes sur plan (VEFA) enregistrées entre le 2025-01-23 et le 2026-05-07.",
   "commune": "La Ciotat",
   "lieu": "Avenue du President Wilson",
   "lat": 43.18183,
@@ -896,12 +2362,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 49,
   "rnic": "AJ4688354",
-  "nom_residence": "So Beach"
+  "nom_residence": "So Beach",
+  "vefa": [
+   "13028000AS0059"
+  ],
+  "ventes_plan": 23,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI7132632",
@@ -962,7 +2437,7 @@
   "cible": "residence",
   "cible_nom": "Edeneo – 100 logements – Route de Puget-ville",
   "titre": "Résidence neuve – 100 logements à Pierrefeu-du-Var",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Edeneo », 62 logements, règlement de copropriété du 2024-04-09, immatriculée le 2024-06-06. Livrée récemment ou en cours de livraison. Registre des copropriétés : « copropriété neuve », 38 logements, règlement de copropriété du 2023-01-25.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Edeneo », 62 logements, règlement de copropriété du 2024-04-09, immatriculée le 2024-06-06. Livrée récemment ou en cours de livraison. Registre des copropriétés : « copropriété neuve », 38 logements, règlement de copropriété du 2023-01-25. Ventes DVF : 4 ventes sur plan (VEFA) enregistrées entre le 2025-01-06 et le 2025-07-02.",
   "commune": "Pierrefeu-du-Var",
   "lieu": "Route de Puget-ville",
   "lat": 43.23227,
@@ -974,13 +2449,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 100,
   "rnic": "AI1836246",
   "nom_residence": "Edeneo",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83091000AO0105"
+  ],
+  "ventes_plan": 4
  },
  {
   "id": "immo-copro-AI6215990",
@@ -1014,7 +2497,7 @@
   "cible": "residence",
   "cible_nom": "Les Écrins – 11 logements – Chemin des Marguerites",
   "titre": "Résidence neuve – 11 logements à Le Lavandou",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Écrins », 8 logements, règlement de copropriété du 2024-03-28, immatriculée le 2024-04-18. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Le Petit Pont », 3 logements, règlement de copropriété du 2023-02-08.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Les Écrins », 8 logements, règlement de copropriété du 2024-03-28, immatriculée le 2024-04-18. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Le Petit Pont », 3 logements, règlement de copropriété du 2023-02-08. Ventes DVF : 4 ventes sur plan (VEFA) enregistrées entre le 2025-05-15 et le 2026-03-05.",
   "commune": "Le Lavandou",
   "lieu": "Chemin des Marguerites",
   "lat": 43.14863,
@@ -1026,13 +2509,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 11,
   "rnic": "AI5522081",
   "nom_residence": "Les Écrins",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83070000BB0028"
+  ],
+  "ventes_plan": 4
  },
  {
   "id": "immo-copro-AI6151468",
@@ -1041,7 +2532,7 @@
   "cible": "residence",
   "cible_nom": "Résidence La Gardi – 20 logements – Rue Saint-joseph",
   "titre": "Résidence neuve – 20 logements à La Garde-Freinet",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Résidence La Gardi », 9 logements, règlement de copropriété du 2024-03-27, immatriculée le 2024-04-10. Livrée récemment ou en cours de livraison. Registre des copropriétés : « La Calade », 11 logements, règlement de copropriété du 2023-02-24.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Résidence La Gardi », 9 logements, règlement de copropriété du 2024-03-27, immatriculée le 2024-04-10. Livrée récemment ou en cours de livraison. Registre des copropriétés : « La Calade », 11 logements, règlement de copropriété du 2023-02-24. Ventes DVF : 4 ventes sur plan (VEFA) enregistrées entre le 2025-02-12 et le 2026-01-30.",
   "commune": "La Garde-Freinet",
   "lieu": "Rue Saint-joseph",
   "lat": 43.31898,
@@ -1053,13 +2544,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 20,
   "rnic": "AJ0228890",
   "nom_residence": "Résidence La Gardi",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83063000AO0943"
+  ],
+  "ventes_plan": 4
  },
  {
   "id": "immo-copro-AI6557201",
@@ -1145,7 +2644,7 @@
   "cible": "residence",
   "cible_nom": "Carre Victoria – 9 logements – Avenue des Iles d'Or",
   "titre": "Résidence neuve – 9 logements à Hyères",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Carre Victoria », 9 logements, règlement de copropriété du 2024-01-11, immatriculée le 2025-08-12. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Carre Victoria », 9 logements, règlement de copropriété du 2024-01-11, immatriculée le 2025-08-12. Livrée récemment ou en cours de livraison. Ventes DVF : 5 ventes sur plan (VEFA) enregistrées entre le 2025-01-30 et le 2025-03-24.",
   "commune": "Hyères",
   "lieu": "Avenue des Iles d'Or",
   "lat": 43.12018,
@@ -1157,12 +2656,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 9,
   "rnic": "AJ3436730",
-  "nom_residence": "Carre Victoria"
+  "nom_residence": "Carre Victoria",
+  "vefa": [
+   "83069000BB0300"
+  ],
+  "ventes_plan": 5,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ5035738",
@@ -1171,7 +2679,7 @@
   "cible": "residence",
   "cible_nom": "Residence le Jardin des Songes – 42 logements – Rue Joseph Lambot",
   "titre": "Résidence neuve – 42 logements à Brignoles",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence le Jardin des Songes », 42 logements, règlement de copropriété du 2023-12-18, immatriculée le 2025-11-28. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Residence le Jardin des Songes », 42 logements, règlement de copropriété du 2023-12-18, immatriculée le 2025-11-28. Livrée récemment ou en cours de livraison. Ventes DVF : 13 ventes sur plan (VEFA) enregistrées entre le 2025-02-12 et le 2025-11-21.",
   "commune": "Brignoles",
   "lieu": "Rue Joseph Lambot",
   "lat": 43.4051,
@@ -1183,12 +2691,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 42,
   "rnic": "AJ5035738",
-  "nom_residence": "Residence le Jardin des Songes"
+  "nom_residence": "Residence le Jardin des Songes",
+  "vefa": [
+   "83023000AS0043"
+  ],
+  "ventes_plan": 13,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI5149505",
@@ -1274,7 +2791,7 @@
   "cible": "residence",
   "cible_nom": "La Closerie des Oliviers – 32 logements – Chemin des Fourches",
   "titre": "Résidence neuve – 32 logements à Cogolin",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Closerie des Oliviers », 32 logements, règlement de copropriété du 2023-11-21, immatriculée le 2026-01-06. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « La Closerie des Oliviers », 32 logements, règlement de copropriété du 2023-11-21, immatriculée le 2026-01-06. Livrée récemment ou en cours de livraison. Ventes DVF : 15 ventes sur plan (VEFA) enregistrées entre le 2025-01-28 et le 2025-12-09.",
   "commune": "Cogolin",
   "lieu": "Chemin des Fourches",
   "lat": 43.2472,
@@ -1286,12 +2803,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 32,
   "rnic": "AJ5640057",
-  "nom_residence": "La Closerie des Oliviers"
+  "nom_residence": "La Closerie des Oliviers",
+  "vefa": [
+   "83042000AR0092"
+  ],
+  "ventes_plan": 15,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ9364431",
@@ -1300,7 +2826,7 @@
   "cible": "residence",
   "cible_nom": "Ensoleilla Domaine Prive – 116 logements – Chemin de Radasse",
   "titre": "Résidence neuve – 116 logements à Cogolin",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Ensoleilla Domaine Prive », 116 logements, règlement de copropriété du 2023-11-15, immatriculée le 2026-10-16. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Ensoleilla Domaine Prive », 116 logements, règlement de copropriété du 2023-11-15, immatriculée le 2026-10-16. Livrée récemment ou en cours de livraison. Ventes DVF : 36 ventes sur plan (VEFA) enregistrées entre le 2025-01-29 et le 2026-05-28.",
   "commune": "Cogolin",
   "lieu": "Chemin de Radasse",
   "lat": 43.25231,
@@ -1312,12 +2838,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 116,
   "rnic": "AJ9364431",
-  "nom_residence": "Ensoleilla Domaine Prive"
+  "nom_residence": "Ensoleilla Domaine Prive",
+  "vefa": [
+   "83042000AE0469"
+  ],
+  "ventes_plan": 36,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI5988704",
@@ -1352,7 +2887,7 @@
   "cible": "residence",
   "cible_nom": "Villa Helios – 19 logements – Avenue Charles Tournier",
   "titre": "Résidence neuve – 19 logements à La Seyne-sur-Mer",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Villa Helios », 19 logements, règlement de copropriété du 2023-10-18, immatriculée le 2023-12-18. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Villa Helios », 19 logements, règlement de copropriété du 2023-10-18, immatriculée le 2023-12-18. Livrée récemment ou en cours de livraison. Ventes DVF : 8 ventes sur plan (VEFA) enregistrées entre le 2025-02-03 et le 2026-01-22.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Avenue Charles Tournier",
   "lat": 43.10175,
@@ -1364,12 +2899,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 19,
   "rnic": "AI4413522",
-  "nom_residence": "Villa Helios"
+  "nom_residence": "Villa Helios",
+  "vefa": [
+   "83126000BV0310"
+  ],
+  "ventes_plan": 8,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ5243639",
@@ -1404,7 +2948,7 @@
   "cible": "residence",
   "cible_nom": "Stud'Avenue – 202 logements – Route départementale 98",
   "titre": "Résidence neuve – 202 logements à La Valette-du-Var",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Stud'Avenue », 202 logements, règlement de copropriété du 2023-09-25, immatriculée le 2023-11-28. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Stud'Avenue », 202 logements, règlement de copropriété du 2023-09-25, immatriculée le 2023-11-28. Livrée récemment ou en cours de livraison. Ventes DVF : 4 ventes sur plan (VEFA) enregistrées entre le 2025-01-10 et le 2025-09-08.",
   "commune": "La Valette-du-Var",
   "lieu": "Route départementale 98",
   "lat": 43.13898,
@@ -1416,12 +2960,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 202,
   "rnic": "AI4145322",
-  "nom_residence": "Stud'Avenue"
+  "nom_residence": "Stud'Avenue",
+  "vefa": [
+   "83144000AR0012"
+  ],
+  "ventes_plan": 4,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI3214970",
@@ -1430,7 +2983,7 @@
   "cible": "residence",
   "cible_nom": "Rive et Sens – 132 logements – Avenue leon gambetta",
   "titre": "Résidence neuve – 132 logements à Cavalaire-sur-Mer",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Rive et Sens », 132 logements, règlement de copropriété du 2023-09-08, immatriculée le 2023-09-22. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Rive et Sens », 132 logements, règlement de copropriété du 2023-09-08, immatriculée le 2023-09-22. Livrée récemment ou en cours de livraison. Ventes DVF : 46 ventes sur plan (VEFA) enregistrées entre le 2025-02-19 et le 2026-06-29.",
   "commune": "Cavalaire-sur-Mer",
   "lieu": "Avenue leon gambetta",
   "lat": 43.17359,
@@ -1442,12 +2995,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 132,
   "rnic": "AI3214970",
-  "nom_residence": "Rive et Sens"
+  "nom_residence": "Rive et Sens",
+  "vefa": [
+   "83036000BS0167"
+  ],
+  "ventes_plan": 46,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ4714259",
@@ -1456,7 +3018,7 @@
   "cible": "residence",
   "cible_nom": "Copropriété neuve – 43 logements – Allée des Pignons",
   "titre": "Résidence neuve – 43 logements à Six-Fours-les-Plages",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 43 logements, règlement de copropriété du 2023-08-08, immatriculée le 2025-11-06. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « sans nom », 43 logements, règlement de copropriété du 2023-08-08, immatriculée le 2025-11-06. Livrée récemment ou en cours de livraison. Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2025-02-26 et le 2025-11-10.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Allée des Pignons",
   "lat": 43.09181,
@@ -1468,11 +3030,20 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 43,
-  "rnic": "AJ4714259"
+  "rnic": "AJ4714259",
+  "vefa": [
+   "83129000AK1332"
+  ],
+  "ventes_plan": 3,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI3744547",
@@ -1481,7 +3052,7 @@
   "cible": "residence",
   "cible_nom": "Alba Flora – 55 logements – Av des plantades",
   "titre": "Résidence neuve – 55 logements à Solliès-Pont",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Alba Flora », 55 logements, règlement de copropriété du 2023-08-02, immatriculée le 2023-10-30. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Alba Flora », 55 logements, règlement de copropriété du 2023-08-02, immatriculée le 2023-10-30. Livrée récemment ou en cours de livraison. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-01-23 et le 2025-10-30.",
   "commune": "Solliès-Pont",
   "lieu": "Av des plantades",
   "lat": 43.20148,
@@ -1493,12 +3064,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 55,
   "rnic": "AI3744547",
-  "nom_residence": "Alba Flora"
+  "nom_residence": "Alba Flora",
+  "vefa": [
+   "83130000AH0486"
+  ],
+  "ventes_plan": 12,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI8787368",
@@ -1533,7 +3113,7 @@
   "cible": "residence",
   "cible_nom": "Résidence CANTO RIGAOU – 36 logements – Louis cauvin",
   "titre": "Résidence neuve – 36 logements à Garéoult",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Résidence CANTO RIGAOU », 36 logements, règlement de copropriété du 2023-07-25, immatriculée le 2023-07-26. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Résidence CANTO RIGAOU », 36 logements, règlement de copropriété du 2023-07-25, immatriculée le 2023-07-26. Livrée récemment ou en cours de livraison. Ventes DVF : 14 ventes sur plan (VEFA) enregistrées entre le 2025-01-21 et le 2026-03-17.",
   "commune": "Garéoult",
   "lieu": "Louis cauvin",
   "lat": 43.32923,
@@ -1545,12 +3125,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 36,
   "rnic": "AI2513893",
-  "nom_residence": "Résidence CANTO RIGAOU"
+  "nom_residence": "Résidence CANTO RIGAOU",
+  "vefa": [
+   "83064000AX0011"
+  ],
+  "ventes_plan": 14,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI2525772",
@@ -1584,7 +3173,7 @@
   "cible": "residence",
   "cible_nom": "villa Orane – 42 logements – Avenue Roger Salengro",
   "titre": "Résidence neuve – 42 logements à Aubagne",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « villa Orane », 42 logements, règlement de copropriété du 2023-06-21, immatriculée le 2024-12-11. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « villa Orane », 42 logements, règlement de copropriété du 2023-06-21, immatriculée le 2024-12-11. Livrée récemment ou en cours de livraison. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-08 et le 2026-06-12.",
   "commune": "Aubagne",
   "lieu": "Avenue Roger Salengro",
   "lat": 43.29727,
@@ -1596,12 +3185,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 42,
   "rnic": "AI9698572",
-  "nom_residence": "villa Orane"
+  "nom_residence": "villa Orane",
+  "vefa": [
+   "13005000AM0088"
+  ],
+  "ventes_plan": 9,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AI2169035",
@@ -1662,7 +3260,7 @@
   "cible": "residence",
   "cible_nom": "Bastide des Lices – 7 logements – Avenue de la Résistance",
   "titre": "Résidence neuve – 7 logements à Saint-Tropez",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Bastide des Lices », 7 logements, règlement de copropriété du 2023-06-02, immatriculée le 2025-10-28. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Bastide des Lices », 7 logements, règlement de copropriété du 2023-06-02, immatriculée le 2025-10-28. Livrée récemment ou en cours de livraison. Ventes DVF : 5 ventes sur plan (VEFA) enregistrées entre le 2025-09-09 et le 2026-06-03.",
   "commune": "Saint-Tropez",
   "lieu": "Avenue de la Résistance",
   "lat": 43.26852,
@@ -1674,12 +3272,22 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 7,
   "rnic": "AJ4551966",
-  "nom_residence": "Bastide des Lices"
+  "nom_residence": "Bastide des Lices",
+  "vefa": [
+   "83119000AK0101",
+   "83119000AK0555"
+  ],
+  "ventes_plan": 5,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ5308408",
@@ -1765,7 +3373,7 @@
   "cible": "residence",
   "cible_nom": "Eleganza – 44 logements – Rue de la Chapelle",
   "titre": "Résidence neuve – 44 logements à Le Lavandou",
-  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Eleganza », 44 logements, règlement de copropriété du 2023-05-11, immatriculée le 2023-05-12. Livrée récemment ou en cours de livraison.",
+  "resume": "Copropriété neuve (à compter de 2022) inscrite au registre national : « Eleganza », 44 logements, règlement de copropriété du 2023-05-11, immatriculée le 2023-05-12. Livrée récemment ou en cours de livraison. Ventes DVF : 6 ventes sur plan (VEFA) enregistrées entre le 2025-04-24 et le 2025-12-29.",
   "commune": "Le Lavandou",
   "lieu": "Rue de la Chapelle",
   "lat": 43.14125,
@@ -1777,12 +3385,21 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 44,
   "rnic": "AI1400126",
-  "nom_residence": "Eleganza"
+  "nom_residence": "Eleganza",
+  "vefa": [
+   "83070000BR0405"
+  ],
+  "ventes_plan": 6,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-copro-AJ4252235",
@@ -1973,7 +3590,7 @@
   "cible": "residence",
   "cible_nom": "Les Pins Parasols 1 – 34 logements",
   "titre": "Résidence neuve – 34 logements à Bormes-les-Mimosas",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Les Pins Parasols 1 », 21 logements, règlement de copropriété du 2023-02-28, immatriculée le 2023-03-09. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Les Pins Parasols 2 », 13 logements, règlement de copropriété du 2023-02-28.",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Les Pins Parasols 1 », 21 logements, règlement de copropriété du 2023-02-28, immatriculée le 2023-03-09. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Les Pins Parasols 2 », 13 logements, règlement de copropriété du 2023-02-28. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-02-28 et le 2026-06-23.",
   "commune": "Bormes-les-Mimosas",
   "lieu": "",
   "lat": 43.14408,
@@ -1985,13 +3602,23 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 34,
   "rnic": "AI0377549",
   "nom_residence": "Les Pins Parasols 1",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83019000AN0156",
+   "83019000AN0368",
+   "83019000AN0414"
+  ],
+  "ventes_plan": 9
  },
  {
   "id": "immo-copro-AI2677169",
@@ -2267,7 +3894,7 @@
   "cible": "residence",
   "cible_nom": "Les Residences du Parc – 96 logements – Rue des Anciens Combattant",
   "titre": "En construction – 96 logements à Six-Fours-les-Plages",
-  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Les Residences du Parc », 63 logements, règlement de copropriété du 2024-04-18. Registre des copropriétés : « Le Taurenton », 8 logements, règlement de copropriété du 2023-02-17.",
+  "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Les Residences du Parc », 63 logements, règlement de copropriété du 2024-04-18. Registre des copropriétés : « Le Taurenton », 8 logements, règlement de copropriété du 2023-02-17. Ventes DVF : 19 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-04-27.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Rue des Anciens Combattant",
   "lat": 43.08967,
@@ -2283,6 +3910,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -2292,7 +3923,19 @@
   "nb_sociaux": 32,
   "rnic": "AJ3712452",
   "nom_residence": "Les Residences du Parc",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83129000AK0840",
+   "83129000AK1282",
+   "83129000AK1288",
+   "83129000AK1289",
+   "83129000AK1290",
+   "83129000AK1291",
+   "83129000AK1295",
+   "83129000AK1298",
+   "83129000AK1299"
+  ],
+  "ventes_plan": 19
  },
  {
   "id": "immo-chantier-0831262500056",
@@ -3894,7 +5537,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 12/2025 – 46 appartements – Avenue de la Roseraie",
   "titre": "En construction – 46 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-12-22 : 46 appartements, dont 30 logements sociaux. Permis accordé le 2025-09-09 à Bouygues Immobilier. Adresse du terrain : Avenue de la Roseraie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-12-22 : 46 appartements, dont 30 logements sociaux. Permis accordé le 2025-09-09 à Bouygues Immobilier. Adresse du terrain : Avenue de la Roseraie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-12-23 et le 2026-03-09.",
   "commune": "Toulon",
   "lieu": "Avenue de la Roseraie",
   "lat": 43.12353,
@@ -3906,13 +5549,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 46,
   "nb_appartements": 46,
   "nb_maisons": 0,
-  "nb_sociaux": 30
+  "nb_sociaux": 30,
+  "vefa": [
+   "83137000BE0357"
+  ],
+  "ventes_plan": 7,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-08313724C0071",
@@ -3921,7 +5573,7 @@
   "cible": "residence",
   "cible_nom": "Clos Lily – 30 appartements – Rue Charles Lejeune",
   "titre": "En construction – 30 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19.",
+  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-12-19 et le 2026-03-24.",
   "commune": "Toulon",
   "lieu": "Rue Charles Lejeune",
   "lat": 43.11968,
@@ -3937,6 +5589,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -3946,7 +5602,11 @@
   "nb_sociaux": 0,
   "rnic": "AJ6871032",
   "nom_residence": "Clos Lily",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83137000BC0251"
+  ],
+  "ventes_plan": 12
  },
  {
   "id": "immo-chantier-08313724C0103",
@@ -3955,7 +5615,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 12/2025 – 51 logements – Avenue Gasquet",
   "titre": "En construction – 51 logements à Toulon",
-  "resume": "Chantier ouvert le 2025-12-17 : 41 appartements et 10 maisons, dont 16 logements sociaux. Permis accordé le 2025-04-03 à Sccv Campion. Adresse du terrain : Avenue Gasquet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-12-17 : 41 appartements et 10 maisons, dont 16 logements sociaux. Permis accordé le 2025-04-03 à Sccv Campion. Adresse du terrain : Avenue Gasquet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 8 ventes sur plan (VEFA) enregistrées entre le 2026-04-30 et le 2026-06-26.",
   "commune": "Toulon",
   "lieu": "Avenue Gasquet",
   "lat": 43.12349,
@@ -3967,13 +5627,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 51,
   "nb_appartements": 41,
   "nb_maisons": 10,
-  "nb_sociaux": 16
+  "nb_sociaux": 16,
+  "vefa": [
+   "83137000BD0702"
+  ],
+  "ventes_plan": 8,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-01302824B0067",
@@ -3982,7 +5651,7 @@
   "cible": "residence",
   "cible_nom": "Baïa Azur – 23 appartements – Avenue Guillaume Dulac",
   "titre": "En construction – 23 appartements à La Ciotat",
-  "resume": "Chantier ouvert le 2025-12-10 : 23 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-16 à Cogedim Provence. Adresse du terrain : Avenue Guillaume Dulac. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Baïa Azur », 23 logements, règlement de copropriété du 2025-12-22.",
+  "resume": "Chantier ouvert le 2025-12-10 : 23 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-16 à Cogedim Provence. Adresse du terrain : Avenue Guillaume Dulac. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Baïa Azur », 23 logements, règlement de copropriété du 2025-12-22. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-12-22 et le 2026-06-19.",
   "commune": "La Ciotat",
   "lieu": "Avenue Guillaume Dulac",
   "lat": 43.19419,
@@ -3998,6 +5667,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -4007,7 +5680,11 @@
   "nb_sociaux": 12,
   "rnic": "AJ6075493",
   "nom_residence": "Baïa Azur",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "13028000CL0173"
+  ],
+  "ventes_plan": 9
  },
  {
   "id": "immo-chantier-08309022OC040",
@@ -4043,7 +5720,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 12/2025 – 259 appartements – Avenue Anatole France",
   "titre": "En construction – 259 appartements à La Valette-du-Var",
-  "resume": "Chantier ouvert le 2025-12-08 : 259 appartements, dont 78 logements sociaux. Permis accordé le 2024-12-05 à Splm. Adresse du terrain : Avenue Anatole France. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-12-08 : 259 appartements, dont 78 logements sociaux. Permis accordé le 2024-12-05 à Splm. Adresse du terrain : Avenue Anatole France. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 15 ventes sur plan (VEFA) enregistrées entre le 2025-12-18 et le 2026-06-05.",
   "commune": "La Valette-du-Var",
   "lieu": "Avenue Anatole France",
   "lat": 43.13658,
@@ -4055,13 +5732,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 259,
   "nb_appartements": 259,
   "nb_maisons": 0,
-  "nb_sociaux": 78
+  "nb_sociaux": 78,
+  "vefa": [
+   "83144000BD0169"
+  ],
+  "ventes_plan": 15,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-08303223O0019",
@@ -4124,7 +5810,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 12/2025 – 4 appartements – Chemin de Veirane",
   "titre": "En construction – 4 appartements à Sainte-Maxime",
-  "resume": "Chantier ouvert le 2025-12-01 : 4 appartements. Permis accordé le 2024-09-05 à Sainte Maxime 4. Adresse du terrain : Chemin de Veirane. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-12-01 : 4 appartements. Permis accordé le 2024-09-05 à Sainte Maxime 4. Adresse du terrain : Chemin de Veirane. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2025-12-31 et le 2026-03-10.",
   "commune": "Sainte-Maxime",
   "lieu": "Chemin de Veirane",
   "lat": 43.30381,
@@ -4136,13 +5822,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 4,
   "nb_appartements": 4,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "831150000F0564"
+  ],
+  "ventes_plan": 3,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0830352300040",
@@ -4340,7 +6035,7 @@
   "cible": "residence",
   "cible_nom": "Villa Panisse – 6 appartements – Rue du Pensionnat",
   "titre": "En construction – 6 appartements à Le Pradet",
-  "resume": "Chantier ouvert le 2025-10-24 : 6 appartements, dont 6 logements sociaux. Permis accordé le 2025-01-03 à Erilia. Adresse du terrain : Rue du Pensionnat. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Villa Panisse », 20 logements, règlement de copropriété du 2024-12-17.",
+  "resume": "Chantier ouvert le 2025-10-24 : 6 appartements, dont 6 logements sociaux. Permis accordé le 2025-01-03 à Erilia. Adresse du terrain : Rue du Pensionnat. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Villa Panisse », 20 logements, règlement de copropriété du 2024-12-17. Ventes DVF : 6 ventes sur plan (VEFA) enregistrées entre le 2025-01-28 et le 2026-06-22.",
   "commune": "Le Pradet",
   "lieu": "Rue du Pensionnat",
   "lat": 43.10612,
@@ -4356,6 +6051,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -4365,7 +6064,11 @@
   "nb_sociaux": 6,
   "rnic": "AJ7695620",
   "nom_residence": "Villa Panisse",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83098000AP0662"
+  ],
+  "ventes_plan": 6
  },
  {
   "id": "immo-chantier-01311924A0012",
@@ -4455,7 +6158,7 @@
   "cible": "residence",
   "cible_nom": "L'Avant-Garde – 93 appartements – Rue Henri Vienne",
   "titre": "En construction – 93 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-09-29 : 93 appartements. Permis accordé le 2025-03-12 à Nove. Adresse du terrain : Rue Henri Vienne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « L'Avant-Garde », 42 logements, règlement de copropriété du 2023-03-08.",
+  "resume": "Chantier ouvert le 2025-09-29 : 93 appartements. Permis accordé le 2025-03-12 à Nove. Adresse du terrain : Rue Henri Vienne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « L'Avant-Garde », 42 logements, règlement de copropriété du 2023-03-08. Ventes DVF : 5 ventes sur plan (VEFA) enregistrées entre le 2025-05-28 et le 2025-12-30.",
   "commune": "Toulon",
   "lieu": "Rue Henri Vienne",
   "lat": 43.12938,
@@ -4471,6 +6174,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -4480,7 +6187,11 @@
   "nb_sociaux": 0,
   "rnic": "AI0415091",
   "nom_residence": "L'Avant-Garde",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83137000CY0258"
+  ],
+  "ventes_plan": 5
  },
  {
   "id": "immo-chantier-08313723C0057",
@@ -4630,7 +6341,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 09/2025 – 4 appartements – Avenue du General de Gaull",
   "titre": "En construction – 4 appartements à Carqueiranne",
-  "resume": "Chantier ouvert le 2025-09-02 : 4 appartements. Permis accordé le 2024-04-04 à Mbv Invest. Adresse du terrain : Avenue du General de Gaull. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-09-02 : 4 appartements. Permis accordé le 2024-04-04 à Mbv Invest. Adresse du terrain : Avenue du General de Gaull. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 5 ventes sur plan (VEFA) enregistrées entre le 2025-10-10 et le 2026-02-05.",
   "commune": "Carqueiranne",
   "lieu": "Avenue du General de Gaull",
   "lat": 43.08922,
@@ -4642,13 +6353,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 4,
   "nb_appartements": 4,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83034000CA0063"
+  ],
+  "ventes_plan": 5,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-08301921B0109",
@@ -4765,7 +6485,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 08/2025 – 25 appartements – Rue Alfonse Daudet",
   "titre": "En construction – 25 appartements à La Garde",
-  "resume": "Chantier ouvert le 2025-08-01 : 25 appartements. Permis accordé le 2023-01-27 à Edmp-Paca. Adresse du terrain : Rue Alfonse Daudet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-08-01 : 25 appartements. Permis accordé le 2023-01-27 à Edmp-Paca. Adresse du terrain : Rue Alfonse Daudet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-09-15 et le 2026-05-05.",
   "commune": "La Garde",
   "lieu": "Rue Alfonse Daudet",
   "lat": 43.12199,
@@ -4777,13 +6497,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 25,
   "nb_appartements": 25,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83062000AE0818"
+  ],
+  "ventes_plan": 12,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0830422400032",
@@ -4819,7 +6548,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 06/2025 – 32 logements – Avenue de la Resistance",
   "titre": "En construction – 32 logements à Toulon",
-  "resume": "Chantier ouvert le 2025-06-27 : 29 appartements et 3 maisons. Permis accordé le 2022-01-10 à Cerim. Adresse du terrain : Avenue de la Resistance. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-06-27 : 29 appartements et 3 maisons. Permis accordé le 2022-01-10 à Cerim. Adresse du terrain : Avenue de la Resistance. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 21 ventes sur plan (VEFA) enregistrées entre le 2025-06-30 et le 2026-06-29.",
   "commune": "Toulon",
   "lieu": "Avenue de la Resistance",
   "lat": 43.11059,
@@ -4831,13 +6560,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 32,
   "nb_appartements": 29,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83137000BK0207"
+  ],
+  "ventes_plan": 21,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-08313722C0158",
@@ -4873,7 +6611,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 06/2025 – 31 logements – Avenue Girard",
   "titre": "En construction – 31 logements à Sainte-Maxime",
-  "resume": "Chantier ouvert le 2025-06-23 : 18 appartements et 13 maisons, dont 13 logements sociaux. Permis accordé le 2022-08-01 à Grand Delta Habitat. Adresse du terrain : Avenue Girard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-06-23 : 18 appartements et 13 maisons, dont 13 logements sociaux. Permis accordé le 2022-08-01 à Grand Delta Habitat. Adresse du terrain : Avenue Girard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 6 ventes sur plan (VEFA) enregistrées entre le 2026-02-18 et le 2026-06-19.",
   "commune": "Sainte-Maxime",
   "lieu": "Avenue Girard",
   "lat": 43.34145,
@@ -4885,13 +6623,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 31,
   "nb_appartements": 18,
   "nb_maisons": 13,
-  "nb_sociaux": 13
+  "nb_sociaux": 13,
+  "vefa": [
+   "83115000AH0936"
+  ],
+  "ventes_plan": 6,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-08314424C0035",
@@ -4954,7 +6701,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 06/2025 – 17 appartements – Boulevard de la Plage",
   "titre": "En construction – 17 appartements à Bormes-les-Mimosas",
-  "resume": "Chantier ouvert le 2025-06-06 : 17 appartements. Permis accordé le 2023-07-25 à Bleu Evasion. Adresse du terrain : Boulevard de la Plage. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-06-06 : 17 appartements. Permis accordé le 2023-07-25 à Bleu Evasion. Adresse du terrain : Boulevard de la Plage. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 13 ventes sur plan (VEFA) enregistrées entre le 2025-06-23 et le 2026-06-19.",
   "commune": "Bormes-les-Mimosas",
   "lieu": "Boulevard de la Plage",
   "lat": 43.12588,
@@ -4966,13 +6713,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 17,
   "nb_appartements": 17,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83019000AV0080"
+  ],
+  "ventes_plan": 13,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0830682300096",
@@ -5092,7 +6848,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 05/2025 – 4 appartements – Boulevard des Ecoles",
   "titre": "En construction – 4 appartements à Six-Fours-les-Plages",
-  "resume": "Chantier ouvert le 2025-05-12 : 4 appartements. Permis accordé le 2025-01-14 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard des Ecoles. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-05-12 : 4 appartements. Permis accordé le 2025-01-14 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard des Ecoles. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 6 ventes sur plan (VEFA) enregistrées entre le 2025-11-03 et le 2026-06-29.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Boulevard des Ecoles",
   "lat": 43.1152,
@@ -5104,13 +6860,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 4,
   "nb_appartements": 4,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83129000CB0143"
+  ],
+  "ventes_plan": 6,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0130052300037",
@@ -5119,7 +6884,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 04/2025 – 47 logements – Chemin de Saint Michel",
   "titre": "En construction – 47 logements à Aubagne",
-  "resume": "Chantier ouvert le 2025-04-14 : 38 appartements et 9 maisons. Permis accordé le 2023-10-13 à Sci Mediterranee. Adresse du terrain : Chemin de Saint Michel. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-04-14 : 38 appartements et 9 maisons. Permis accordé le 2023-10-13 à Sci Mediterranee. Adresse du terrain : Chemin de Saint Michel. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 11 ventes sur plan (VEFA) enregistrées entre le 2025-10-31 et le 2026-05-12.",
   "commune": "Aubagne",
   "lieu": "Chemin de Saint Michel",
   "lat": 43.29095,
@@ -5131,13 +6896,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 47,
   "nb_appartements": 38,
   "nb_maisons": 9,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "13005000AR0082"
+  ],
+  "ventes_plan": 11,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0831152400113",
@@ -5146,7 +6920,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 04/2025 – 3 maisons – Avenue Ayrton Senna",
   "titre": "En construction – 3 maisons à Sainte-Maxime",
-  "resume": "Chantier ouvert le 2025-04-10 : 3 maisons. Permis accordé le 2025-02-07 à Horizon Bleu. Adresse du terrain : Avenue Ayrton Senna. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-04-10 : 3 maisons. Permis accordé le 2025-02-07 à Horizon Bleu. Adresse du terrain : Avenue Ayrton Senna. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 4 ventes sur plan (VEFA) enregistrées entre le 2025-07-02 et le 2026-04-02.",
   "commune": "Sainte-Maxime",
   "lieu": "Avenue Ayrton Senna",
   "lat": 43.32809,
@@ -5158,13 +6932,23 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "831150000B4026",
+   "831150000B4274"
+  ],
+  "ventes_plan": 4,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-01302823B0106",
@@ -5369,7 +7153,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 02/2025 – 117 appartements – Guibaude",
   "titre": "En construction – 117 appartements à La Farlède",
-  "resume": "Chantier ouvert le 2025-02-03 : 117 appartements, dont 42 logements sociaux. Permis accordé le 2023-10-31 à Jenzi. Adresse du terrain : Guibaude. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-02-03 : 117 appartements, dont 42 logements sociaux. Permis accordé le 2023-10-31 à Jenzi. Adresse du terrain : Guibaude. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 50 ventes sur plan (VEFA) enregistrées entre le 2025-07-23 et le 2026-06-16.",
   "commune": "La Farlède",
   "lieu": "Guibaude",
   "lat": 43.165,
@@ -5381,13 +7165,23 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 117,
   "nb_appartements": 117,
   "nb_maisons": 0,
-  "nb_sociaux": 42
+  "nb_sociaux": 42,
+  "vefa": [
+   "83054000AM0482",
+   "83054000AM0511"
+  ],
+  "ventes_plan": 50,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0830272000013",
@@ -5450,7 +7244,7 @@
   "cible": "residence",
   "cible_nom": "Chantier 01/2025 – 38 appartements – Avenue de la Premiere Dfl",
   "titre": "En construction – 38 appartements à Le Pradet",
-  "resume": "Chantier ouvert le 2025-01-10 : 38 appartements, dont 19 logements sociaux. Permis accordé le 2022-05-16 à La Maison Familiale De Provence. Adresse du terrain : Avenue de la Premiere Dfl. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "resume": "Chantier ouvert le 2025-01-10 : 38 appartements, dont 19 logements sociaux. Permis accordé le 2022-05-16 à La Maison Familiale De Provence. Adresse du terrain : Avenue de la Premiere Dfl. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 4 ventes sur plan (VEFA) enregistrées entre le 2025-05-15 et le 2026-04-10.",
   "commune": "Le Pradet",
   "lieu": "Avenue de la Premiere Dfl",
   "lat": 43.10683,
@@ -5462,13 +7256,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 38,
   "nb_appartements": 38,
   "nb_maisons": 0,
-  "nb_sociaux": 19
+  "nb_sociaux": 19,
+  "vefa": [
+   "83098000AD0456"
+  ],
+  "ventes_plan": 4,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-chantier-0830272100051",
@@ -5653,7 +7456,7 @@
   "cible": "residence",
   "cible_nom": "Le Jardin des Pourpres – 45 appartements – Rue Pepin",
   "titre": "Livré – 45 appartements à La Crau",
-  "resume": "Travaux terminés le 2026-10-15 : 45 appartements, dont 18 logements sociaux. Permis accordé le 2023-03-03 à Le Jardin Des Pourpres. Adresse du terrain : Rue Pepin. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin des Pourpres », 45 logements, règlement de copropriété du 2024-08-29.",
+  "resume": "Travaux terminés le 2026-10-15 : 45 appartements, dont 18 logements sociaux. Permis accordé le 2023-03-03 à Le Jardin Des Pourpres. Adresse du terrain : Rue Pepin. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin des Pourpres », 45 logements, règlement de copropriété du 2024-08-29. Ventes DVF : 21 ventes sur plan (VEFA) enregistrées entre le 2025-04-11 et le 2026-06-24.",
   "commune": "La Crau",
   "lieu": "Rue Pepin",
   "lat": 43.14864,
@@ -5669,6 +7472,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -5678,7 +7485,11 @@
   "nb_sociaux": 18,
   "rnic": "AJ8300915",
   "nom_residence": "Le Jardin des Pourpres",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83047000AA1004"
+  ],
+  "ventes_plan": 21
  },
  {
   "id": "immo-permis-0130052600027",
@@ -5990,7 +7801,7 @@
   "cible": "residence",
   "cible_nom": "Livré 10/2026 – 19 appartements – Rue Paul Blanc",
   "titre": "Livré – 19 appartements à Brignoles",
-  "resume": "Travaux terminés le 2026-10-15 : 19 appartements. Permis accordé le 2023-01-24 à Blanc Prestige. Adresse du terrain : Rue Paul Blanc. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-10-15 : 19 appartements. Permis accordé le 2023-01-24 à Blanc Prestige. Adresse du terrain : Rue Paul Blanc. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 10 ventes sur plan (VEFA) enregistrées entre le 2025-08-02 et le 2025-12-23.",
   "commune": "Brignoles",
   "lieu": "Rue Paul Blanc",
   "lat": 43.4039,
@@ -6002,13 +7813,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 19,
   "nb_appartements": 19,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83023000AS0012"
+  ],
+  "ventes_plan": 10,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-livre-08307121O0037",
@@ -6312,7 +8132,7 @@
   "cible": "residence",
   "cible_nom": "Coeur Village – 79 appartements – Place General de Gaulle",
   "titre": "Livré – 79 appartements à Solliès-Pont",
-  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Coeur Village », 79 logements, règlement de copropriété du 2023-10-06.",
+  "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Coeur Village », 79 logements, règlement de copropriété du 2023-10-06. Ventes DVF : 24 ventes sur plan (VEFA) enregistrées entre le 2025-02-13 et le 2026-06-29.",
   "commune": "Solliès-Pont",
   "lieu": "Place General de Gaulle",
   "lat": 43.19069,
@@ -6328,6 +8148,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -6337,7 +8161,11 @@
   "nb_sociaux": 0,
   "rnic": "AI3556024",
   "nom_residence": "Coeur Village",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83130000AT0041"
+  ],
+  "ventes_plan": 24
  },
  {
   "id": "immo-livre-08313723C0042",
@@ -6583,7 +8411,7 @@
   "cible": "residence",
   "cible_nom": "Livré 05/2026 – 36 appartements – Rue du Peyron",
   "titre": "Livré – 36 appartements à Cogolin",
-  "resume": "Travaux terminés le 2026-05-06 : 36 appartements, dont 4 logements sociaux. Permis accordé le 2022-10-21 à Cogolin Peyron 2. Adresse du terrain : Rue du Peyron. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-05-06 : 36 appartements, dont 4 logements sociaux. Permis accordé le 2022-10-21 à Cogolin Peyron 2. Adresse du terrain : Rue du Peyron. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-04-18 et le 2026-02-19.",
   "commune": "Cogolin",
   "lieu": "Rue du Peyron",
   "lat": 43.25336,
@@ -6595,13 +8423,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 36,
   "nb_appartements": 36,
   "nb_maisons": 0,
-  "nb_sociaux": 4
+  "nb_sociaux": 4,
+  "vefa": [
+   "83042000AS0004"
+  ],
+  "ventes_plan": 7,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-livre-01308522A0004",
@@ -6745,7 +8582,7 @@
   "cible": "residence",
   "cible_nom": "Livré 04/2026 – 31 appartements – Chemin Saint Roch",
   "titre": "Livré – 31 appartements à Sanary-sur-Mer",
-  "resume": "Travaux terminés le 2026-04-21 : 31 appartements, dont 16 logements sociaux. Permis accordé le 2022-06-28 à Bouygues Immobilier. Adresse du terrain : Chemin Saint Roch. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-04-21 : 31 appartements, dont 16 logements sociaux. Permis accordé le 2022-06-28 à Bouygues Immobilier. Adresse du terrain : Chemin Saint Roch. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-10-30 et le 2026-03-04.",
   "commune": "Sanary-sur-Mer",
   "lieu": "Chemin Saint Roch",
   "lat": 43.12319,
@@ -6757,13 +8594,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 31,
   "nb_appartements": 31,
   "nb_maisons": 0,
-  "nb_sociaux": 16
+  "nb_sociaux": 16,
+  "vefa": [
+   "83123000AO0470"
+  ],
+  "ventes_plan": 7,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-livre-08306921Y0188",
@@ -6894,7 +8740,7 @@
   "cible": "residence",
   "cible_nom": "Latitude 83 – 95 appartements – Boulevard Jean Rostand",
   "titre": "Livré – 95 appartements à La Seyne-sur-Mer",
-  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Latitude 83 », 96 logements, règlement de copropriété du 2023-11-30.",
+  "resume": "Travaux terminés le 2026-04-08 : 95 appartements. Permis accordé le 2022-09-30 à Sccv La Seyne Pierre Cot. Adresse du terrain : Boulevard Jean Rostand. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Latitude 83 », 96 logements, règlement de copropriété du 2023-11-30. Ventes DVF : 21 ventes sur plan (VEFA) enregistrées entre le 2025-02-04 et le 2026-06-15.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Boulevard Jean Rostand",
   "lat": 43.10965,
@@ -6910,6 +8756,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -6919,7 +8769,11 @@
   "nb_sociaux": 0,
   "rnic": "AI4905402",
   "nom_residence": "Latitude 83",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83126000AH0516"
+  ],
+  "ventes_plan": 21
  },
  {
   "id": "immo-livre-01302823B0074",
@@ -6928,7 +8782,7 @@
   "cible": "residence",
   "cible_nom": "Les Arcades Cote Sud – 14 appartements – Chemin du Puits de Brunet",
   "titre": "Livré – 14 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14.",
+  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11.",
   "commune": "La Ciotat",
   "lieu": "Chemin du Puits de Brunet",
   "lat": 43.18642,
@@ -6944,6 +8798,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -6953,7 +8811,12 @@
   "nb_sociaux": 8,
   "rnic": "AJ6906028",
   "nom_residence": "Les Arcades Cote Sud",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "13028000CM1289",
+   "13028000CM1290"
+  ],
+  "ventes_plan": 12
  },
  {
   "id": "immo-livre-08302321O0179",
@@ -7198,7 +9061,7 @@
   "cible": "residence",
   "cible_nom": "Le Jardin d'Augusta – 36 appartements – Avenue Boiteux",
   "titre": "Livré – 36 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin d'Augusta », 36 logements, règlement de copropriété du 2023-12-15.",
+  "resume": "Travaux terminés le 2026-01-28 : 36 appartements. Permis accordé le 2022-09-12 à Sccv La Ciotat Garoutier 9. Adresse du terrain : Avenue Boiteux. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Jardin d'Augusta », 36 logements, règlement de copropriété du 2023-12-15. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-01-31 et le 2026-06-16.",
   "commune": "La Ciotat",
   "lieu": "Avenue Boiteux",
   "lat": 43.20379,
@@ -7214,6 +9077,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -7223,7 +9090,11 @@
   "nb_sociaux": 0,
   "rnic": "AJ4209847",
   "nom_residence": "Le Jardin d'Augusta",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "13028000CD3339"
+  ],
+  "ventes_plan": 9
  },
  {
   "id": "immo-livre-0831292100085",
@@ -7259,7 +9130,7 @@
   "cible": "residence",
   "cible_nom": "Rambla Liberte – 32 appartements – Avenue du Souvenir Francai",
   "titre": "Livré – 32 appartements à Brignoles",
-  "resume": "Travaux terminés le 2026-01-20 : 32 appartements. Permis accordé le 2021-11-17 à Sccv Rambla Liberte 3. Adresse du terrain : Avenue du Souvenir Francai. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Rambla Liberte », 64 logements, règlement de copropriété du 2023-12-22.",
+  "resume": "Travaux terminés le 2026-01-20 : 32 appartements. Permis accordé le 2021-11-17 à Sccv Rambla Liberte 3. Adresse du terrain : Avenue du Souvenir Francai. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Rambla Liberte », 64 logements, règlement de copropriété du 2023-12-22. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-02-28 et le 2025-03-20.",
   "commune": "Brignoles",
   "lieu": "Avenue du Souvenir Francai",
   "lat": 43.40332,
@@ -7275,6 +9146,10 @@
    {
     "nom": "Registre national d'immatriculation des copropriétés (Anah)",
     "url": "https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
@@ -7284,7 +9159,11 @@
   "nb_sociaux": 0,
   "rnic": "AJ5536933",
   "nom_residence": "Rambla Liberte",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2026-12-31T22:00:21+00:00",
+  "vefa": [
+   "83023000AS0683"
+  ],
+  "ventes_plan": 9
  },
  {
   "id": "immo-livre-08301920B0096",
@@ -7320,7 +9199,7 @@
   "cible": "residence",
   "cible_nom": "Livré 01/2026 – 6 appartements – Avenue de la Gare",
   "titre": "Livré – 6 appartements à La Crau",
-  "resume": "Travaux terminés le 2026-01-12 : 6 appartements. Permis accordé le 2023-07-07 à Villa Maddy. Adresse du terrain : Avenue de la Gare. Source : Sitadel (déclaration d'achèvement des travaux).",
+  "resume": "Travaux terminés le 2026-01-12 : 6 appartements. Permis accordé le 2023-07-07 à Villa Maddy. Adresse du terrain : Avenue de la Gare. Source : Sitadel (déclaration d'achèvement des travaux). Ventes DVF : 8 ventes sur plan (VEFA) enregistrées entre le 2025-01-14 et le 2025-12-12.",
   "commune": "La Crau",
   "lieu": "Avenue de la Gare",
   "lat": 43.14693,
@@ -7332,13 +9211,22 @@
    {
     "nom": "Sitadel – SDES (ministère de la Transition écologique)",
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
+   },
+   {
+    "nom": "Ventes immobilières DVF (DGFiP, data.gouv.fr)",
+    "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
    }
   ],
   "fiabilite": "confirmé",
   "nb_logements": 6,
   "nb_appartements": 6,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "vefa": [
+   "83047000AK0409"
+  ],
+  "ventes_plan": 8,
+  "maj": "2026-12-31T22:00:21+00:00"
  },
  {
   "id": "immo-hyeres-helio-marin",
