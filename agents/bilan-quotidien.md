@@ -47,7 +47,7 @@ Ajoute à chaque bilan une dernière section `{ "titre": "Fiabilité de la veill
 1. `appli/data/journal.json` : nombre de passages de l'agent sécurité sur les dernières 24 h (6 attendus : 6 h, 9 h, 12 h, 15 h, 18 h, 21 h) et de l'agent immobilier (1 attendu, vers 5 h). Signale tout passage manquant. Pour l'agent immobilier, vérifie aussi dans le journal que ses scripts de sources ont tourné (livraisons.py, dpe_neufs.py, coproprietes.py, et ventes_plan.py le lundi) : cite toute source en échec.
 2. Sources en échec plusieurs passages de suite (champ `sources_echec` du journal) : cite chaque source en échec sur 2 passages ou plus, même si la veille est par ailleurs complète.
 3. `python3 scripts/verifier.py` : nombre d'erreurs (doit être 0) et principaux points d'attention (alertes encore « probable », positions à la mairie).
-4. Rubrique « Sites à faire autoriser » de `agents/memoire-securite.md` et `agents/memoire-immobilier.md` : liste-les pour que le propriétaire les ajoute.
+4. Rubrique « Sites qui refusent » de `agents/memoire-securite.md` et `agents/memoire-immobilier.md` : cite les nouveaux (pour information ; le réseau est ouvert à tout internet, plus rien à faire autoriser).
 Si tout va bien, un seul point suffit : « Veille complète : 6 passages sécurité, 1 passage immobilier, aucune erreur de données. »
 Ajoute aussi ta ligne au journal : `python3 scripts/journal.py --agent bilan --note "<résumé en une phrase>"`.
 

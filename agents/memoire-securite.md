@@ -30,8 +30,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - Hors critères vus souvent : manifestations, tirs policiers après refus d'obtempérer (La Garde), trafics de stupéfiants, accidents de la route, conseils de prévention (vols de colis) → pas d'alerte.
 - Un même incendie peut être décrit avec deux adresses (Hyères : « traverse du Béal » et « rue de Limans ») : comparer date, heure et nombre d'évacués avant de créer une alerte → ajouter la source, pas de doublon.
 
-## Sites à faire autoriser
-- (aucun pour l'instant)
+## Sites qui refusent (robots interdits ou abonnement : ne pas contourner)
+- (réseau ouvert à tout internet depuis le 01/01/2027 : plus aucun site à faire autoriser)
 
 ## Règle d'écriture de cette mémoire
 - Le compte rendu de chaque passage va dans le journal (`scripts/journal.py --note`), PAS ici.

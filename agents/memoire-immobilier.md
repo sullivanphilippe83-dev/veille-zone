@@ -35,8 +35,8 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Rattrapage (dernière recherche complète par commune)
 - 2027-01-01 : Sitadel relancé sur fenêtres glissantes (livraisons 400 j, chantiers 3 ans, permis 3+ logements) : +1 livraison, +31 chantiers, +3 permis.
 
-## Sites à faire autoriser
-- (aucun pour l'instant)
+## Sites qui refusent (robots interdits ou abonnement : ne pas contourner)
+- (réseau ouvert à tout internet depuis le 01/01/2027 : plus aucun site à faire autoriser)
 
 ## Règle d'écriture de cette mémoire
 - Le compte rendu de chaque passage va dans le journal (`scripts/journal.py --note`), PAS ici.

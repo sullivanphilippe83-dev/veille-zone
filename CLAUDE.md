@@ -7,7 +7,7 @@ sans demander l'autorisation**, après les avoir testées. Il informe ensuite le
 en français simple, de ce qu'il a fait.
 
 Restent du ressort du propriétaire (lui demander ou lui expliquer quoi faire) :
-1. autoriser de nouveaux sites dans le réseau de l'environnement (fenêtre de validation) ;
+1. réglages de l'environnement (fenêtre de validation). Depuis le 01/01/2027 le réseau est ouvert à tout internet (choix du propriétaire) : plus de site à faire autoriser ;
 2. modifier le prompt des routines (sécurité, immobilier, bilan) : passer plutôt par les consignes `agents/*.md`, qui priment ;
 3. décisions sensibles : supprimer des alertes vérifiées, changer la visibilité du site ou du dépôt.
 
