@@ -1,5 +1,74 @@
 [
  {
+  "date": "2027-01-01",
+  "periode": "Du 31 décembre 7 h au 1er janvier 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage ou incident de sécurité"
+   },
+   {
+    "valeur": "41",
+    "label": "nouveautés ou mises à jour immobilières"
+   },
+   {
+    "valeur": "164",
+    "label": "résidences livrées (total)"
+   },
+   {
+    "valeur": "195",
+    "label": "chantiers en cours (total)"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident de sécurité (cambriolage, incendie, braquage) détecté sur la période.",
+     "Deux résidences passent ou arrivent en « livré » : Cœur Village à Solliès-Pont (79 logements) et Le Clos Saint Roch à Sanary-sur-Mer (29 logements, Bouygues Immobilier) ; 32 chantiers Sitadel ajoutés, surtout à Saint-Tropez, Six-Fours, Cogolin et La Ciotat."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Cogolin – Chemin de Radasse (résidentiel) : « Esprit Bastide » (92 logements, livré le 26/11/2026) et « Ensoleilla Domaine Privé » (116 logements, livré le 16/10/2026), plus chantiers voisins → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "La Ciotat – Avenue Fernand Gassion (résidentiel) : « Livré 11/2026 – 26 appartements » livrée le 03/11/2026, programme « Cap Méditerranée » (livraison 31/12/2026) et nouveau chantier de 27 appartements → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Toulon – Avenue Joseph Gasquet (résidentiel) : « Campus Gasquet » (93 logements étudiants) livré le 23/07/2026, plus d'autres livraisons dans le secteur → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Passés en « livré » : Solliès-Pont – résidence « Cœur Village », 79 logements (Promogim, rue de la Serre), livrée en mars 2026 ; Sanary-sur-Mer – « Le Clos Saint Roch », 29 logements (chemin Saint-Roch), livraison annoncée juin 2026 (source : communiqués des promoteurs/bailleurs).",
+     "Livraisons Sitadel : La Seyne-sur-Mer – 352 logements livrés (« La Presqu'Île Bât. E », corniche Philippe Giovanni, travaux terminés le 16/02/2026) ; La Ciotat – 14 appartements livrés (« Les Arcades Côté Sud », chemin du Puits de Brunet, 31/03/2026) ; Rougiers – 3 maisons livrées (travaux terminés le 15/12/2025).",
+     "Registre des copropriétés : Grimaud – résidence neuve « Vaubelette », route de Vaubelette (mise à jour).",
+     "En construction (Sitadel) : 33 dossiers ajoutés ou mis à jour, dont Saint-Tropez 114 + 46 + 4 logements, Cogolin 92 + 49 + 27, La Seyne-sur-Mer 93, Six-Fours-les-Plages 90 + 45 + 22, Hyères 86 + 38, Brignoles 72 + 6, Toulon 62 + 30.",
+     "Permis : 3 à Sanary-sur-Mer et Carnoules (3 logements avenue des Lavandières, 4 avenue des Pins, 3 chemin des Cigales)."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "La Garde : agression par arme à feu du 25/12, cité Romain-Rolland (signalée le 29/12) ; aucun fait nouveau depuis.",
+     "Hyères et La Crau : incendies d'immeubles d'habitation en décembre (16/12 et 12/12) ; livraisons récentes dans les mêmes communes.",
+     "Six-Fours-les-Plages, Cogolin, La Ciotat : nouveaux chantiers et livraisons cumulés cette semaine."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h), 1 passage immobilier (5 h 10), aucune source en échec (Var-Matin retiré des flux le 31/12 après 7 échecs de suite), 0 erreur de données (21 points d'attention : positions à la mairie et alertes « probables » à confirmer). Aucun nouveau site qui refuse."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "periode": "Du 30 décembre 7 h au 31 décembre 7 h",
   "chiffres": [
