@@ -32,6 +32,9 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 ## Tour des sources (date de dernière visite, la plus ancienne en premier)
 - (aucune visitée pour l'instant : commencer par Var Habitat, Toulon Habitat Méditerranée, Nexity, Bouygues Immobilier)
 
+## Rattrapage (dernière recherche complète par commune)
+- 2027-01-01 : Sitadel relancé sur fenêtres glissantes (livraisons 400 j, chantiers 3 ans, permis 3+ logements) : +1 livraison, +31 chantiers, +3 permis.
+
 ## Sites à faire autoriser
 - (aucun pour l'instant)
 

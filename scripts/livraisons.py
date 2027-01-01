@@ -3,7 +3,7 @@
 (date réelle d'achèvement des travaux, DAACT). Ajoute ou met à jour les éléments `livraison` dans
 appli/data/evenements.json.
 Ajoute aussi les résidences EN CONSTRUCTION : chantier ouvert (date réelle d'ouverture, DOC) depuis
---chantiers-depuis (défaut : 1er janvier de l'année précédente) et pas encore achevé → type `construction`.
+--chantiers-depuis (défaut : 3 ans glissants) et pas encore achevé → type `construction`.
 
 Usage : python3 scripts/livraisons.py [--depuis 2026-01-01] [--min 3] [--essai]
 
@@ -12,7 +12,7 @@ particulier) ; le nom du demandeur n'est cité que pour les sociétés commercia
 publics et sociétés de construction-vente (pas les SCI, souvent au nom d'une famille).
 """
 import csv, io, json, subprocess, sys, time, urllib.parse
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 RID = "8b35affb-55fc-4c1f-915b-7750f974446a"
 BASE = "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/" + RID
@@ -72,7 +72,7 @@ def geocode(q, citycode):
 
 
 def main():
-    depuis, mini, essai = arg("--depuis", f"{date.today().year}-01-01"), int(arg("--min", "3")), "--essai" in sys.argv
+    depuis, mini, essai = arg("--depuis", (date.today() - timedelta(days=400)).isoformat()), int(arg("--min", "3")), "--essai" in sys.argv
     cp = json.load(open(D + "codes-postaux.json", encoding="utf-8"))
     insee = {v["insee"]: c for c, v in cp.items()}
     mairies = {c[0]: c for c in json.load(open(D + "communes.json", encoding="utf-8"))}
@@ -142,7 +142,7 @@ def main():
         ev.append(e); par_id[eid] = e; nouveaux += 1
         print(f"+ {x['DATE_REELLE_DAACT']} {commune} – {detail} – {voie} ({prec})")
     # --- Chantiers ouverts, pas encore achevés : résidences en construction ---
-    dep_ch = arg("--chantiers-depuis", f"{date.today().year - 1}-01-01")
+    dep_ch = arg("--chantiers-depuis", (date.today() - timedelta(days=3 * 365)).isoformat())
     chantiers = []
     for dep in sorted({i[:2] for i in insee}):
         txt = curl(f"{BASE}/csv?millesime={millesime}&withColumnName=true&withColumnDescription=false&withColumnUnit=false"

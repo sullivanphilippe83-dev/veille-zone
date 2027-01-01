@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Permis de construire officiels (base Sitadel du ministère, mise à jour chaque mois)
 créant au moins 5 logements dans les communes de la zone.
-Usage : python3 scripts/permis.py [--jours 120] [--min 5]
+Usage : python3 scripts/permis.py [--jours 120] [--min 3]
 Seuls les demandeurs « personnes morales » (promoteurs, bailleurs, SCI…) sont listés :
 jamais de particulier."""
 import csv, io, json, subprocess, sys
@@ -17,7 +17,7 @@ def curl(url):
     r = subprocess.run(["curl", "-s", "-m", "120", "--retry", "3", "--retry-delay", "3", "--retry-all-errors", url], capture_output=True)
     return r.stdout.decode("utf-8", "replace") if r.returncode == 0 else ""
 
-jours, mini = arg("--jours", 120), arg("--min", 5)
+jours, mini = arg("--jours", 120), arg("--min", 3)
 depuis = (date.today() - timedelta(days=jours)).isoformat()
 cp = json.load(open("appli/data/codes-postaux.json"))
 insee = {v["insee"]: c for c, v in cp.items()}
