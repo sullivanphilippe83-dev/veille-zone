@@ -1,6 +1,35 @@
 [
  {
   "agent": "securite",
+  "date": "2027-01-01T12:05:27+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [
+   "ici Provence (à la une)",
+   "ici Provence (infos)",
+   "ici Provence (vie quotidienne)",
+   "ici Azur (infos)",
+   "France 3 Var",
+   "France 3 Provence-Alpes",
+   "France 3 Toulon",
+   "France 3 Hyères",
+   "France 3 La Seyne",
+   "France 3 La Garde",
+   "France 3 Six-Fours",
+   "France 3 Brignoles",
+   "France 3 Saint-Tropez",
+   "France 3 Sainte-Maxime",
+   "France 3 La Ciotat",
+   "France 3 Aubagne",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr Provence-Alpes-Côte d'Azur"
+  ],
+  "sources_echec": [],
+  "note": "Aucun incident nouveau dans les 48 h (flux : accident, disparition, vandalisme hors critères ; recherches Toulon, La Seyne, braquages : archives seulement)."
+ },
+ {
+  "agent": "securite",
   "date": "2027-01-01T09:05:32+01:00",
   "nouveaux": 0,
   "mises_a_jour": 0,
