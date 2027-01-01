@@ -1,5 +1,30 @@
 [
  {
+  "id": "immo-sanary-clos-saint-roch",
+  "agent": "immobilier",
+  "type": "livraison",
+  "cible": "residence",
+  "cible_nom": "Le Clos Saint Roch",
+  "titre": "Résidence « Le Clos Saint Roch » livrée – 29 logements",
+  "resume": "29 logements locatifs dont 14 logements locatifs sociaux (avec la commune et le bailleur 1001 Vies Habitat), promoteur Bouygues Immobilier (agence Var Ouest). Livraison annoncée en juin 2026. Position approximative sur le chemin Saint-Roch (adresse exacte à préciser).",
+  "commune": "Sanary-sur-Mer",
+  "lieu": "Chemin Saint-Roch",
+  "lat": 43.123889,
+  "lng": 5.810033,
+  "precision": "rue",
+  "date_evenement": "2026-06-17",
+  "date_detection": "2027-01-01T05:20:00+01:00",
+  "nb_logements": 29,
+  "nb_sociaux": 14,
+  "sources": [
+   {
+    "nom": "Bouygues Immobilier – communiqué de presse (juin 2026)",
+    "url": "https://www.bouygues-immobilier-corporate.com/sites/default/files/press-release/2026-06/CP%20Livraison%20Clos%20Saint-Roch%20%C3%A0%20Sanary-sur-Mer%20VDEF.pdf"
+   }
+  ],
+  "fiabilite": "confirmé"
+ },
+ {
   "id": "immo-livre-08311024B0002",
   "agent": "immobilier",
   "type": "livraison",
@@ -5003,9 +5028,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Vaubelette – 28 logements – Rte de vaubelette",
-  "titre": "Résidence neuve – 28 logements à Grimaud",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01, immatriculée le 2023-08-28. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01.",
+  "cible_nom": "Vaubelette – 35 logements – Rte de vaubelette",
+  "titre": "Résidence neuve – 35 logements à Grimaud",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01, immatriculée le 2023-08-28. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01.",
   "commune": "Grimaud",
   "lieu": "Rte de vaubelette",
   "lat": 43.28022,
@@ -5020,10 +5045,10 @@
    }
   ],
   "fiabilite": "confirmé",
-  "nb_logements": 28,
-  "rnic": "AI5220371",
+  "nb_logements": 35,
+  "rnic": "AI5221106",
   "nom_residence": "Vaubelette",
-  "maj": "2027-01-01T00:25:41+00:00"
+  "maj": "2027-01-01T04:08:35+00:00"
  },
  {
   "id": "immo-copro-AJ2136869",
@@ -7109,7 +7134,7 @@
   "cible": "residence",
   "cible_nom": "Clos Lily – 30 appartements – Rue Charles Lejeune",
   "titre": "En construction – 30 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-12-19 et le 2026-03-24. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18.",
+  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-12-19 et le 2026-03-24. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19.",
   "commune": "Toulon",
   "lieu": "Rue Charles Lejeune",
   "lat": 43.11968,
@@ -7136,9 +7161,9 @@
   "nb_appartements": 30,
   "nb_maisons": 0,
   "nb_sociaux": 0,
-  "rnic": "AJ6544183",
+  "rnic": "AJ6871032",
   "nom_residence": "Clos Lily",
-  "maj": "2027-01-01T00:25:41+00:00",
+  "maj": "2027-01-01T04:08:35+00:00",
   "vefa": [
    "83137000BC0251"
   ],
@@ -10422,7 +10447,7 @@
   "cible": "residence",
   "cible_nom": "Les Arcades Cote Sud – 14 appartements – Chemin du Puits de Brunet",
   "titre": "Livré – 14 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11. Diagnostics énergie : 15 DPE de appartements neufs établis entre le 2026-04-01 et le 2026-04-29. Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17.",
+  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11. Diagnostics énergie : 15 DPE de appartements neufs établis entre le 2026-04-01 et le 2026-04-29. Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14.",
   "commune": "La Ciotat",
   "lieu": "Chemin du Puits de Brunet",
   "lat": 43.18642,
@@ -10453,9 +10478,9 @@
   "nb_appartements": 14,
   "nb_maisons": 0,
   "nb_sociaux": 8,
-  "rnic": "AJ7198492",
+  "rnic": "AJ6906028",
   "nom_residence": "Les Arcades Cote Sud",
-  "maj": "2027-01-01T00:25:41+00:00",
+  "maj": "2027-01-01T04:08:35+00:00",
   "vefa": [
    "13028000CM1289",
    "13028000CM1290"
@@ -10632,7 +10657,7 @@
   "cible": "residence",
   "cible_nom": "La Presqu'Ile Bat. E – 352 logements – Corniche Philippe Giovanni",
   "titre": "Livré – 352 logements à La Seyne-sur-Mer",
-  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13.",
+  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Corniche Philippe Giovanni",
   "lat": 43.10233,
@@ -10655,9 +10680,9 @@
   "nb_appartements": 344,
   "nb_maisons": 8,
   "nb_sociaux": 87,
-  "rnic": "AJ0790956",
+  "rnic": "AJ6544001",
   "nom_residence": "La Presqu'Ile Bat. E",
-  "maj": "2027-01-01T00:25:41+00:00"
+  "maj": "2027-01-01T04:08:35+00:00"
  },
  {
   "id": "immo-livre-0831292300091",
@@ -11617,24 +11642,34 @@
  {
   "id": "immo-sollies-pont-coeur-village",
   "agent": "immobilier",
-  "type": "programme-neuf",
+  "type": "livraison",
   "cible": "residence",
   "cible_nom": "Cœur Village",
-  "titre": "Programme « Cœur Village »",
-  "resume": "Programme neuf au cœur de Solliès-Pont ; livraison annoncée au 4e trimestre 2026 selon un site (2e trimestre selon un autre) : livraison imminente ou récente, à vérifier.",
+  "titre": "Résidence « Cœur Village » livrée – 79 logements",
+  "resume": "79 logements (49 appartements en accession libre du T2 au T4 et 30 logements sociaux gérés par 1001 Vies Habitat), promoteur Promogim, 14 rue de la Serre. Résidence livrée (communiqué du 24 mars 2026), quelques biens encore à la vente.",
   "commune": "Solliès-Pont",
-  "lat": 43.1929,
-  "lng": 6.0422,
-  "precision": "commune",
-  "date_evenement": "2026-12-31",
+  "lat": 43.19026,
+  "lng": 6.039318,
+  "precision": "adresse",
+  "date_evenement": "2026-03-24",
   "date_detection": "2026-12-15",
   "sources": [
    {
     "nom": "Programmes neufs Var (agrégateur)",
     "url": "https://www.plan-immobilier.fr/immobilier-neuf/paca/var"
+   },
+   {
+    "nom": "Promogim – communiqué de presse (24/03/2026)",
+    "url": "https://www.galivel.com/media/files/vdef_cp_promogim_livraisons_var-1.pdf"
    }
   ],
-  "fiabilite": "probable"
+  "fiabilite": "confirmé",
+  "lieu": "Rue de la Serre",
+  "nb_logements": 79,
+  "nb_appartements": 79,
+  "nb_maisons": 0,
+  "nb_sociaux": 30,
+  "maj": "2027-01-01T05:20:00+01:00"
  },
  {
   "id": "immo-la-seyne-sanha",

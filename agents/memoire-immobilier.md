@@ -30,9 +30,11 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - Carqueiranne La Trélette (Cogedim, ~134 logts dont 35 sociaux) : ajouté 24/12 en mairie, adresse/chemin à trouver (géocodage « chemin de la Trélette » sans résultat). 26/12 : sources discordantes (info.fr parle de « La Trenette », 171 logts, permis préfet juin 2026 ; Cogedim a une page « chemin de la Grillonne » 76 logts, autre programme ?) : non tranché, ne pas modifier sans source officielle. 27/12 : 2 sources (Var-Matin + Var Actu) = 134 logts/35 sociaux, permis modificatif signé par le préfet (SRU) → passé « confirmé » ; adresse toujours à trouver.
 
 ## Tour des sources (date de dernière visite, la plus ancienne en premier)
+- 2027-01-01 : découvert bouygues-immobilier-corporate.com/press-release (communiqués de livraison, PDF) et galivel.com (communiqués Promogim) : utiles ; WebFetch ne lit pas les PDF, les télécharger puis `pdftotext`. Bouygues corporate a renvoyé 503 (réessayer).
 - (aucune visitée pour l'instant : commencer par Var Habitat, Toulon Habitat Méditerranée, Nexity, Bouygues Immobilier)
 
 ## Rattrapage (dernière recherche complète par commune)
+- 2027-01-01 : Solliès-Pont, Sanary-sur-Mer.
 - 2027-01-01 : Sitadel relancé sur fenêtres glissantes (livraisons 400 j, chantiers 3 ans, permis 3+ logements) : +1 livraison, +31 chantiers, +3 permis.
 
 ## Sites qui refusent (robots interdits ou abonnement : ne pas contourner)

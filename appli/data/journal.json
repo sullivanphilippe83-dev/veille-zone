@@ -1,5 +1,25 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2027-01-01T05:10:51+01:00",
+  "nouveaux": 1,
+  "mises_a_jour": 1,
+  "sources_lues": [
+   "ici Provence",
+   "France 3 (flux)",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr",
+   "Sitadel (permis officiels)",
+   "DPE Ademe",
+   "RNIC copropriétés",
+   "communiqué Promogim",
+   "communiqué Bouygues Immobilier"
+  ],
+  "sources_echec": [],
+  "note": "Cœur Village (Solliès-Pont) passé livré 79 logts ; Clos Saint-Roch Sanary ajouté (29 logts, Bouygues). Source découverte : communiqués presse Galivel/Bouygues corporate. Rattrapage : Solliès-Pont, Sanary."
+ },
+ {
   "agent": "securite",
   "date": "2026-12-31T21:05:27+01:00",
   "nouveaux": 0,

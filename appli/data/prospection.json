@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01T01:25:57+01:00",
+ "genere": "2027-01-01T05:10:51+01:00",
  "secteurs": [
   {
    "commune": "Cogolin",
@@ -466,6 +466,38 @@
    "priorite": "moyenne"
   },
   {
+   "commune": "Solliès-Pont",
+   "lieu": "Place General de Gaulle",
+   "precis": true,
+   "lat": 43.19103,
+   "lng": 6.04508,
+   "segment": "résidentiel",
+   "score": 60.2,
+   "raisons": [
+    "« Coeur Village – 79 appartements – Place General de Gaulle » – livrée, 79 logements, livraison 06/07/2026",
+    "« Livré 03/2026 – 89 appartements – rue Marguerite Yourcenar » – livrée, 89 logements, livraison 27/03/2026",
+    "« Livré 02/2026 – 90 appartements – Chemin des Laugiers » – livrée, 90 logements, livraison 24/02/2026",
+    "« Cœur Village » – livrée, 79 logements, livraison 24/03/2026",
+    "« Copropriété neuve – 8 logements – Place de la Libération » – livrée, 8 logements, livraison 02/04/2026",
+    "« Chantier 01/2024 – 12 appartements – Traverse des Freres » – construction, 12 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-livre-0831302100055",
+    "immo-dpe-83130_0264_00043",
+    "immo-dpe-83130_0327",
+    "immo-sollies-pont-coeur-village",
+    "immo-copro-AJ6958094",
+    "immo-chantier-0831302100014"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 7,
+   "priorite": "moyenne"
+  },
+  {
    "commune": "Aubagne",
    "lieu": "Chemin des Passons",
    "precis": true,
@@ -496,7 +528,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 7,
+   "rang": 8,
    "priorite": "moyenne"
   },
   {
@@ -530,7 +562,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 8,
+   "rang": 9,
    "priorite": "moyenne"
   },
   {
@@ -557,36 +589,6 @@
     "immo-chantier-08314424C0035",
     "immo-chantier-08314424C0025",
     "immo-dpe-83144_0860"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 9,
-   "priorite": "moyenne"
-  },
-  {
-   "commune": "Solliès-Pont",
-   "lieu": "Place General de Gaulle",
-   "precis": true,
-   "lat": 43.19122,
-   "lng": 6.0465,
-   "segment": "résidentiel",
-   "score": 48.2,
-   "raisons": [
-    "« Coeur Village – 79 appartements – Place General de Gaulle » – livrée, 79 logements, livraison 06/07/2026",
-    "« Livré 03/2026 – 89 appartements – rue Marguerite Yourcenar » – livrée, 89 logements, livraison 27/03/2026",
-    "« Livré 02/2026 – 90 appartements – Chemin des Laugiers » – livrée, 90 logements, livraison 24/02/2026",
-    "« Copropriété neuve – 8 logements – Place de la Libération » – livrée, 8 logements, livraison 02/04/2026",
-    "« Chantier 01/2024 – 12 appartements – Traverse des Freres » – construction, 12 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-0831302100055",
-    "immo-dpe-83130_0264_00043",
-    "immo-dpe-83130_0327",
-    "immo-copro-AJ6958094",
-    "immo-chantier-0831302100014"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -688,6 +690,42 @@
    "priorite": "moyenne"
   },
   {
+   "commune": "Sanary-sur-Mer",
+   "lieu": "Chemin Saint-Roch",
+   "precis": true,
+   "lat": 43.12266,
+   "lng": 5.80989,
+   "segment": "résidentiel",
+   "score": 42.0,
+   "raisons": [
+    "« Le Clos Saint Roch » – livrée, 29 logements, livraison 17/06/2026",
+    "« Livré 04/2026 – 31 appartements – Chemin Saint Roch » – livrée, 31 logements, livraison 21/04/2026",
+    "« Residence Bugaty – 5 logements – Avenue Joseph Lautier » – livrée, 5 logements, livraison 16/05/2025",
+    "« Villa M – 5 logements – Avenue Joseph Lautier » – livrée, 5 logements, livraison 22/04/2024",
+    "« Villa Lou Manescau – 5 logements – Av des poilus » – livrée, 5 logements, livraison 03/07/2023",
+    "« Copropriété neuve – 3 logements – Che de saint-roch » – livrée, 3 logements, livraison 28/02/2023",
+    "« Permis 3 logements – Avenue des Lavandières » – permis accordé, 3 logements",
+    "« Vendu sur plan – 3 logements – Pierredon » – construction, 3 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-sanary-clos-saint-roch",
+    "immo-livre-08312321O0103",
+    "immo-copro-AJ2100394",
+    "immo-copro-AI6305338",
+    "immo-copro-AI2169035",
+    "immo-copro-AI0193722",
+    "immo-permis-0831232600034",
+    "immo-vefa-83123000AI0887"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 14,
+   "priorite": "basse"
+  },
+  {
    "commune": "Bormes-les-Mimosas",
    "lieu": "Route de Bénat",
    "precis": true,
@@ -714,7 +752,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 14,
+   "rang": 15,
    "priorite": "basse"
   },
   {
@@ -748,7 +786,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 15,
+   "rang": 16,
    "priorite": "basse"
   },
   {
@@ -780,7 +818,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 16,
+   "rang": 17,
    "priorite": "basse"
   },
   {
@@ -814,7 +852,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 17,
+   "rang": 18,
    "priorite": "basse"
   },
   {
@@ -844,7 +882,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 18,
+   "rang": 19,
    "priorite": "basse"
   },
   {
@@ -874,7 +912,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 19,
+   "rang": 20,
    "priorite": "basse"
   },
   {
@@ -905,40 +943,6 @@
     "immo-vefa-83054000AH0119",
     "immo-vefa-83054000AN0219",
     "immo-vefa-83054000AA0366"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 20,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Sanary-sur-Mer",
-   "lieu": "Chemin Saint Roch",
-   "precis": true,
-   "lat": 43.12122,
-   "lng": 5.80782,
-   "segment": "résidentiel",
-   "score": 33.4,
-   "raisons": [
-    "« Livré 04/2026 – 31 appartements – Chemin Saint Roch » – livrée, 31 logements, livraison 21/04/2026",
-    "« Residence Bugaty – 5 logements – Avenue Joseph Lautier » – livrée, 5 logements, livraison 16/05/2025",
-    "« Villa M – 5 logements – Avenue Joseph Lautier » – livrée, 5 logements, livraison 22/04/2024",
-    "« Villa Lou Manescau – 5 logements – Av des poilus » – livrée, 5 logements, livraison 03/07/2023",
-    "« Chantier 09/2026 – 3 appartements – Rue Lauzet Aine » – construction, 3 logements",
-    "« Copropriété neuve – 3 logements – Che de saint-roch » – livrée, 3 logements, livraison 28/02/2023",
-    "« Permis 3 logements – Avenue des Lavandières » – permis accordé, 3 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-livre-08312321O0103",
-    "immo-copro-AJ2100394",
-    "immo-copro-AI6305338",
-    "immo-copro-AI2169035",
-    "immo-chantier-0831232500003",
-    "immo-copro-AI0193722",
-    "immo-permis-0831232600034"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -2972,6 +2976,52 @@
    "priorite": "basse"
   },
   {
+   "commune": "Grimaud",
+   "lieu": "Rte de vaubelette",
+   "precis": true,
+   "lat": 43.28022,
+   "lng": 6.49535,
+   "segment": "résidentiel",
+   "score": 7.8,
+   "raisons": [
+    "« Vaubelette – 35 logements – Rte de vaubelette » – livrée, 35 logements, livraison 28/08/2023"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-copro-AI2855443"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 91,
+   "priorite": "basse"
+  },
+  {
+   "commune": "Sanary-sur-Mer",
+   "lieu": "Rue Lauzet Aine",
+   "precis": true,
+   "lat": 43.11634,
+   "lng": 5.7995,
+   "segment": "résidentiel",
+   "score": 7.8,
+   "raisons": [
+    "« Chantier 09/2026 – 3 appartements – Rue Lauzet Aine » – construction, 3 logements",
+    "« Chantier 04/2026 – 5 appartements – Quai Wilson » – construction, 5 logements"
+   ],
+   "conseils": [
+    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+   ],
+   "evenements": [
+    "immo-chantier-0831232500003",
+    "immo-chantier-08312323O0074"
+   ],
+   "commerces": [],
+   "nb_commerces": 0,
+   "rang": 92,
+   "priorite": "basse"
+  },
+  {
    "commune": "Hyères",
    "lieu": "Route de Toulon",
    "precis": true,
@@ -2990,7 +3040,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 91,
+   "rang": 93,
    "priorite": "basse"
   },
   {
@@ -3014,29 +3064,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 92,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Grimaud",
-   "lieu": "Rte de vaubelette",
-   "precis": true,
-   "lat": 43.28022,
-   "lng": 6.49535,
-   "segment": "résidentiel",
-   "score": 7.3,
-   "raisons": [
-    "« Vaubelette – 28 logements – Rte de vaubelette » – livrée, 28 logements, livraison 28/08/2023"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-copro-AI2855443"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 93,
+   "rang": 94,
    "priorite": "basse"
   },
   {
@@ -3060,7 +3088,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 94,
+   "rang": 95,
    "priorite": "basse"
   },
   {
@@ -3082,7 +3110,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 95,
+   "rang": 96,
    "priorite": "basse"
   },
   {
@@ -3104,7 +3132,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 96,
+   "rang": 97,
    "priorite": "basse"
   },
   {
@@ -3126,7 +3154,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 97,
+   "rang": 98,
    "priorite": "basse"
   },
   {
@@ -3148,7 +3176,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 98,
+   "rang": 99,
    "priorite": "basse"
   },
   {
@@ -3172,7 +3200,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 99,
+   "rang": 100,
    "priorite": "basse"
   },
   {
@@ -3196,7 +3224,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 100,
+   "rang": 101,
    "priorite": "basse"
   },
   {
@@ -3220,7 +3248,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 101,
+   "rang": 102,
    "priorite": "basse"
   },
   {
@@ -3242,7 +3270,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 102,
+   "rang": 103,
    "priorite": "basse"
   },
   {
@@ -3264,7 +3292,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 103,
+   "rang": 104,
    "priorite": "basse"
   },
   {
@@ -3286,7 +3314,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 104,
+   "rang": 105,
    "priorite": "basse"
   },
   {
@@ -3308,7 +3336,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 105,
+   "rang": 106,
    "priorite": "basse"
   },
   {
@@ -3332,7 +3360,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 106,
+   "rang": 107,
    "priorite": "basse"
   },
   {
@@ -3354,7 +3382,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 107,
+   "rang": 108,
    "priorite": "basse"
   },
   {
@@ -3376,7 +3404,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 108,
+   "rang": 109,
    "priorite": "basse"
   },
   {
@@ -3398,7 +3426,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 109,
+   "rang": 110,
    "priorite": "basse"
   },
   {
@@ -3422,7 +3450,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 110,
+   "rang": 111,
    "priorite": "basse"
   },
   {
@@ -3446,7 +3474,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 111,
+   "rang": 112,
    "priorite": "basse"
   },
   {
@@ -3468,7 +3496,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 112,
+   "rang": 113,
    "priorite": "basse"
   },
   {
@@ -3490,7 +3518,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 113,
+   "rang": 114,
    "priorite": "basse"
   },
   {
@@ -3512,7 +3540,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 114,
+   "rang": 115,
    "priorite": "basse"
   },
   {
@@ -3534,7 +3562,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 115,
+   "rang": 116,
    "priorite": "basse"
   },
   {
@@ -3556,7 +3584,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 116,
+   "rang": 117,
    "priorite": "basse"
   },
   {
@@ -3578,7 +3606,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 117,
+   "rang": 118,
    "priorite": "basse"
   },
   {
@@ -3602,7 +3630,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 118,
+   "rang": 119,
    "priorite": "basse"
   },
   {
@@ -3624,7 +3652,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 119,
+   "rang": 120,
    "priorite": "basse"
   },
   {
@@ -3646,7 +3674,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 120,
+   "rang": 121,
    "priorite": "basse"
   },
   {
@@ -3668,7 +3696,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 121,
+   "rang": 122,
    "priorite": "basse"
   },
   {
@@ -3690,7 +3718,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 122,
+   "rang": 123,
    "priorite": "basse"
   },
   {
@@ -3712,7 +3740,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 123,
+   "rang": 124,
    "priorite": "basse"
   },
   {
@@ -3734,7 +3762,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 124,
+   "rang": 125,
    "priorite": "basse"
   },
   {
@@ -3756,7 +3784,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 125,
+   "rang": 126,
    "priorite": "basse"
   },
   {
@@ -3778,7 +3806,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 126,
+   "rang": 127,
    "priorite": "basse"
   },
   {
@@ -3800,7 +3828,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 127,
+   "rang": 128,
    "priorite": "basse"
   },
   {
@@ -3822,7 +3850,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 128,
+   "rang": 129,
    "priorite": "basse"
   },
   {
@@ -3844,7 +3872,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 129,
+   "rang": 130,
    "priorite": "basse"
   },
   {
@@ -3866,7 +3894,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 130,
+   "rang": 131,
    "priorite": "basse"
   },
   {
@@ -3888,7 +3916,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 131,
+   "rang": 132,
    "priorite": "basse"
   },
   {
@@ -3910,7 +3938,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 132,
+   "rang": 133,
    "priorite": "basse"
   },
   {
@@ -3932,7 +3960,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 133,
+   "rang": 134,
    "priorite": "basse"
   },
   {
@@ -3954,7 +3982,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 134,
+   "rang": 135,
    "priorite": "basse"
   },
   {
@@ -3973,28 +4001,6 @@
    ],
    "evenements": [
     "immo-livre-0830572300024"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 135,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Solliès-Pont",
-   "lieu": "",
-   "precis": false,
-   "lat": 43.1929,
-   "lng": 6.0422,
-   "segment": "résidentiel",
-   "score": 3.7,
-   "raisons": [
-    "« Cœur Village » – programme neuf, livraison 31/12/2026"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-sollies-pont-coeur-village"
    ],
    "commerces": [],
    "nb_commerces": 0,
@@ -4046,28 +4052,6 @@
    "priorite": "basse"
   },
   {
-   "commune": "Sanary-sur-Mer",
-   "lieu": "Quai Wilson",
-   "precis": true,
-   "lat": 43.11538,
-   "lng": 5.79894,
-   "segment": "résidentiel",
-   "score": 3.6,
-   "raisons": [
-    "« Chantier 04/2026 – 5 appartements – Quai Wilson » – construction, 5 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-chantier-08312323O0074"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 139,
-   "priorite": "basse"
-  },
-  {
    "commune": "Grimaud",
    "lieu": "Route du Littoral",
    "precis": true,
@@ -4086,7 +4070,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 140,
+   "rang": 139,
    "priorite": "basse"
   },
   {
@@ -4108,7 +4092,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 141,
+   "rang": 140,
    "priorite": "basse"
   },
   {
@@ -4130,7 +4114,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 142,
+   "rang": 141,
    "priorite": "basse"
   },
   {
@@ -4152,7 +4136,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 143,
+   "rang": 142,
    "priorite": "basse"
   },
   {
@@ -4174,7 +4158,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 144,
+   "rang": 143,
    "priorite": "basse"
   },
   {
@@ -4196,7 +4180,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 145,
+   "rang": 144,
    "priorite": "basse"
   },
   {
@@ -4218,7 +4202,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 146,
+   "rang": 145,
    "priorite": "basse"
   },
   {
@@ -4240,7 +4224,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 147,
+   "rang": 146,
    "priorite": "basse"
   },
   {
@@ -4262,7 +4246,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 148,
+   "rang": 147,
    "priorite": "basse"
   },
   {
@@ -4284,7 +4268,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 149,
+   "rang": 148,
    "priorite": "basse"
   },
   {
@@ -4306,7 +4290,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 150,
+   "rang": 149,
    "priorite": "basse"
   },
   {
@@ -4328,7 +4312,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 151,
+   "rang": 150,
    "priorite": "basse"
   },
   {
@@ -4350,7 +4334,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 152,
+   "rang": 151,
    "priorite": "basse"
   },
   {
@@ -4372,7 +4356,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 153,
+   "rang": 152,
    "priorite": "basse"
   },
   {
@@ -4394,7 +4378,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 154,
+   "rang": 153,
    "priorite": "basse"
   },
   {
@@ -4416,7 +4400,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 155,
+   "rang": 154,
    "priorite": "basse"
   },
   {
@@ -4438,7 +4422,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 156,
+   "rang": 155,
    "priorite": "basse"
   },
   {
@@ -4460,29 +4444,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 157,
-   "priorite": "basse"
-  },
-  {
-   "commune": "Sanary-sur-Mer",
-   "lieu": "Pierredon",
-   "precis": true,
-   "lat": 43.12769,
-   "lng": 5.82031,
-   "segment": "résidentiel",
-   "score": 2.5,
-   "raisons": [
-    "« Vendu sur plan – 3 logements – Pierredon » – construction, 3 logements"
-   ],
-   "conseils": [
-    "Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
-   ],
-   "evenements": [
-    "immo-vefa-83123000AI0887"
-   ],
-   "commerces": [],
-   "nb_commerces": 0,
-   "rang": 158,
+   "rang": 156,
    "priorite": "basse"
   },
   {
@@ -4504,7 +4466,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 159,
+   "rang": 157,
    "priorite": "basse"
   },
   {
@@ -4526,7 +4488,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 160,
+   "rang": 158,
    "priorite": "basse"
   },
   {
@@ -4548,7 +4510,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 161,
+   "rang": 159,
    "priorite": "basse"
   },
   {
@@ -4570,7 +4532,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 162,
+   "rang": 160,
    "priorite": "basse"
   },
   {
@@ -4592,7 +4554,7 @@
    ],
    "commerces": [],
    "nb_commerces": 0,
-   "rang": 163,
+   "rang": 161,
    "priorite": "basse"
   }
  ]
