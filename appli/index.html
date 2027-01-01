@@ -534,7 +534,8 @@ const voir=(ll,z=15.5)=>map.flyTo({center:ll,zoom:Math.max(map.getZoom(),z),padd
 const recentrer=(dur=700)=>map.fitBounds(B,{padding:marges(),duration:dur});
 
 // ---------- Contenu de la feuille ----------
-const lienItin=(lat,lng)=>estIOS?'https://maps.apple.com/?daddr='+lat+','+lng:'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng;
+// Itinéraire : Waze (ouvre l'appli si elle est installée, sinon le site waze.com)
+const lienItin=(lat,lng)=>'https://waze.com/ul?ll='+(+lat).toFixed(6)+','+(+lng).toFixed(6)+'&navigate=yes';
 const prochCommune=(lat,lng)=>{let b=null,d=1e9;COM.forEach(([n,la,ln])=>{const x=(la-lat)**2+((ln-lng)*.73)**2;if(x<d){d=x;b=n}});return b};
 let JOURNAL=[],PROS={secteurs:[]},pFiltre=store.get('pFiltre','tout');
 // ---------- Prospection : secteurs classés par scripts/prospection.py ----------
