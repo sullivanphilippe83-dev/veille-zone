@@ -823,7 +823,7 @@ async function couches(){
   // Masque hors zone + contour rouge
   const rings=ZONE.rings.map(r=>r.map(([la,ln])=>[ln,la]));
   map.addSource('masque',{type:'geojson',data:{type:'Feature',geometry:{type:'Polygon',coordinates:[[[-179,-85],[179,-85],[179,85],[-179,85],[-179,-85]],...rings]}}});
-  map.addLayer({id:'masque',type:'fill',source:'masque',paint:{'fill-color':sombreOn?'#000':'#f2f2f7','fill-opacity':.9}});
+  map.addLayer({id:'masque',type:'fill',source:'masque',paint:{'fill-color':sombreOn?'#000':'#f2f2f7','fill-opacity':1,'fill-antialias':false}});
   map.addSource('zone',{type:'geojson',data:{type:'MultiLineString',coordinates:rings}});
   map.addLayer({id:'zone',type:'line',source:'zone',layout:{'line-join':'round'},paint:{'line-color':'#ff3b30','line-width':['interpolate',['linear'],['zoom'],8,2,14,4]}});
   // Quartiers : noms en petites capitales grises, à partir du zoom 12.5
