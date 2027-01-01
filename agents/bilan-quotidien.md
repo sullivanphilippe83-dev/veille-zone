@@ -50,3 +50,6 @@ Ajoute à chaque bilan une dernière section `{ "titre": "Fiabilité de la veill
 4. Rubrique « Sites à faire autoriser » de `agents/memoire-securite.md` et `agents/memoire-immobilier.md` : liste-les pour que le propriétaire les ajoute.
 Si tout va bien, un seul point suffit : « Veille complète : 6 passages sécurité, 1 passage immobilier, aucune erreur de données. »
 Ajoute aussi ta ligne au journal : `python3 scripts/journal.py --agent bilan --note "<résumé en une phrase>"`.
+
+## Délinquance officielle (repère, pas d'alerte)
+`appli/data/delinquance.json` contient les chiffres officiels annuels par commune (ministère de l'Intérieur, SSMSI) : pour chaque commune et indicateur (`camb` = cambriolages de logement, `armes`, `violents`, `degrad`…), la liste `[année, nombre, taux ‰, diffusé]`. Dans « Secteurs à surveiller », quand tu cites une commune, tu peux ajouter son taux de cambriolages de la dernière année (ex. « 8,7 ‰ logements cambriolés en 2025, parmi les plus élevés de la zone »). Ne présente jamais ces chiffres comme des faits récents.

@@ -76,3 +76,4 @@ Même format que l'agent sécurité, avec `"agent": "immobilier"`, un `id` comme
 
 ## Notification
 Titre : `<Type> – <Commune>` ; texte : nom du programme et nombre de logements.
+**Résidences livrées** : dès qu'un élément devient une livraison (nouvelle résidence livrée, ou chantier / permis / programme neuf passé en `livraison`), mets son `type` à `livraison` et sa `date_evenement` à la date de livraison : l'agent sécurité envoie automatiquement la notification « Résidence livrée » au passage suivant (`scripts/livres_notif.py`). Ne modifie pas `appli/data/livraisons-notifiees.json`.

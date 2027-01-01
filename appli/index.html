@@ -136,6 +136,17 @@ nav svg{width:25px;height:25px}
 .acts{display:flex;gap:8px;margin:4px 0 12px}
 .acts a,.acts button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;background:var(--matb);border-radius:11px;padding:9px 4px;font-size:12px;font-weight:600;color:var(--acc);text-decoration:none}
 .acts a:first-child{background:var(--acc);color:#fff}
+.acts button.vis-on{background:#34c759;color:#fff}
+.vu{color:#34c759;font-weight:700}
+.mlist{display:flex;flex-direction:column;gap:2px}
+.mlist button{display:flex;justify-content:space-between;align-items:center;padding:7px 8px;border-radius:9px;font-size:14px;font-weight:500;color:var(--ink);text-align:left}
+.mlist button.on{background:var(--fill);font-weight:700}.mlist button.on::after{content:'✓';color:var(--acc)}
+#legDl{position:absolute;z-index:5;left:calc(10px + var(--l,0px));top:calc(10px + var(--top));max-width:230px;border-radius:12px;padding:8px 10px;font-size:12px;box-shadow:var(--shadow);color:var(--ink)}
+#legDl[hidden]{display:none}#legDl b{display:block;font-size:12.5px;margin-bottom:5px}
+#legDl .bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:4px 0 3px}#legDl .bar i{flex:1}
+#legDl .ends{display:flex;justify-content:space-between;color:var(--mute)}
+.dlt{width:100%;border-collapse:collapse;font-size:14px}.dlt td{padding:7px 4px;border-bottom:1px solid var(--line)}.dlt td:nth-child(n+2){text-align:right;white-space:nowrap}
+.up{color:#ff3b30}.down{color:#34c759}
 .acts svg{width:21px;height:21px}
 .place p{font-size:15px;color:var(--ink2);margin:8px 2px}
 .tag{border-radius:6px;padding:2px 7px;font-weight:700;font-size:11px;color:#111;display:inline-block}
@@ -235,7 +246,10 @@ h1{font-size:32px;line-height:1.1;margin:8px 0 4px;font-weight:700;letter-spacin
     <div class="mrow"><button data-f="plan"><span class="mi mplan"></span>Plan</button><button data-f="sat"><span class="mi msat"></span>Satellite</button></div>
     <div class="mt">Apparence</div>
     <div class="seg mseg"><button data-ap="auto">Auto</button><button data-ap="clair">Clair</button><button data-ap="sombre">Sombre</button></div>
+    <div class="mt" style="margin-top:12px">Délinquance par commune</div>
+    <div class="mlist"><button data-dl="">Aucune</button><button data-dl="camb">Cambriolages de logement</button><button data-dl="armes">Vols avec armes</button><button data-dl="violents">Vols violents sans arme</button><button data-dl="degrad">Dégradations</button></div>
   </div>
+  <div id="legDl" class="blur" hidden></div>
   <div id="sheet" class="blur">
     <div id="sheetHead">
       <div class="grab"></div>
@@ -335,6 +349,7 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.
 
 // ---------- Pictogrammes (dessinés pour l'appli, style trait, grille 24×24) ----------
 const G={
+  check:'M5 12.5l4.5 4.5L19 7.5',
   fourchette:'M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.5 4-3.5 7.5H17',
   burger:'M4 11c0-4 3.6-6 8-6s8 2 8 6zM3 14.5h18M5 18h14v2H5z',
   tasse:'M5 8h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 10h1.5a2 2 0 0 1 0 4H16M8 3.5v2M11.5 3.5v2',
@@ -448,6 +463,28 @@ const cache=new Set(store.get('comCaches',[]));
 let COM=[],SHOPS=[],JOUR=[],B=null,shopsFC=null,typN=new Map(),grpT=[],counts=[];
 const IMG={};let imgPret=null;
 let listeTout=false;
+// Visites (gardées sur le téléphone) : clé → date
+let VIS=store.get('visites',{});
+const cleShop=(p,ll)=>'c:'+(p.sk||((p.n||'')+'@'+(+ll[1]).toFixed(5)+','+(+ll[0]).toFixed(5)));
+const cleEv=e=>'e:'+e.id;
+const vu=k=>!!VIS[k];
+function basculerVisite(k){if(VIS[k])delete VIS[k];else VIS[k]=new Date().toISOString().slice(0,10);store.set('visites',VIS);majVisites();const y=body.scrollTop;renderSheet();body.scrollTop=y}
+function majVisites(){
+  if(!map||!map.getLayer('shops-dot'))return;
+  const L=Object.keys(VIS).filter(k=>k.startsWith('c:')).map(k=>k.slice(2)),v=['in',['get','sk'],['literal',L]];
+  map.setPaintProperty('shops-dot','circle-color',['case',v,'#34c759',['get','c']]);
+  map.setLayoutProperty('shops-ico','icon-image',['case',v,'vis-check',['get','ic']]);
+  map.setPaintProperty('shops-ico','text-color',['case',v,'#34c759',['get','c']]);
+  majMarqueurs();
+}
+// Carte de chaleur des alertes (onglet Alertes) : 0 = non, sinon nombre de mois
+let chaleur=store.get('chaleur',0);
+// Calque délinquance par commune (données officielles SSMSI)
+let calqueDl=store.get('calqueDl',''),DL=null;
+const DLNOM={camb:'Cambriolages de logement',armes:'Vols avec armes',violents:'Vols violents sans arme',degrad:'Dégradations volontaires',veh:'Vols de véhicule',dansveh:'Vols dans les véhicules',sansviol:'Vols sans violence'};
+const DLUNITE={camb:'pour 1 000 logements'};
+const DLCOL=['#ffe08a','#ffc24d','#ff9500','#ff5e3a','#d70015'];
+function dlDernier(c,k){const a=(c.ind[k]||[]);return a[a.length-1]||null}
 let moi=null;
 
 // ---------- Feuille en bas (portrait) / panneau flottant (paysage) ----------
@@ -548,7 +585,7 @@ function renderSheet(){
   else if(mode==='res'){body.innerHTML=resHTML();lierRes()}
   else{body.innerHTML=aleHTML();lierAle()}
 }
-const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),1.7)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+(tInfo(e.type)[2]==='immobilier'&&e.date_evenement?' · '+esc(new Date(e.date_evenement.slice(0,10)+'T12:00:00').toLocaleDateString('fr-FR',{month:'short',year:'numeric'})):'')+'</span></span><span class="chev">›</span></button>'};
+const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),1.7)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(vu(cleEv(e))?'<span class="vu">✓ Visité</span> · ':'')+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+(tInfo(e.type)[2]==='immobilier'&&e.date_evenement?' · '+esc(new Date(e.date_evenement.slice(0,10)+'T12:00:00').toLocaleDateString('fr-FR',{month:'short',year:'numeric'})):'')+'</span></span><span class="chev">›</span></button>'};
 const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
 
 function cbilHTML(){
@@ -700,12 +737,15 @@ function lienVeille(e){
 function aleHTML(){
   return veilleHTML('securite')+(JOUR.length?'<div class="sec-t">Dernières 24 h · '+JOUR.length+' alerte'+(JOUR.length>1?'s':'')+'</div><div class="group">'+JOUR.map(ligneEv).join('')+'</div>'
     :'<div class="empty">Aucune alerte ces dernières 24 h.</div>')
-    +'<p class="note">Seules les communes concernées gardent leur point rouge. <a href="#" id="toutes">Voir toutes les alertes</a></p>';
+    +'<p class="note">Seules les communes concernées gardent leur point rouge. <a href="#" id="toutes">Voir toutes les alertes</a></p>'
+    +'<div class="sec-t">Carte de chaleur des alertes</div><div class="seg" style="margin:0 0 8px">'+[[0,'Non'],[3,'3 mois'],[6,'6 mois'],[12,'12 mois']].map(([v,l])=>'<button data-ch="'+v+'"'+(chaleur===v?' class="on"':'')+'>'+l+'</button>').join('')+'</div>'
+    +(chaleur?'<p class="note">'+EV.filter(e=>e.lat!=null&&tInfo(e.type)[2]==='securite'&&new Date((e.date_evenement||e.date_detection||'').slice(0,10)+'T12:00:00')>=Date.now()-chaleur*30.44*864e5).length+' alertes (cambriolages, braquages, incendies…) sur '+chaleur+' mois. Plus c’est rouge, plus elles sont concentrées.</p>':'');
 }
-function lierAle(){lierLignes();$('#toutes').onclick=e=>{e.preventDefault();show('alertes')}}
+function lierAle(){lierLignes();body.querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>{chaleur=+b.dataset.ch;store.set('chaleur',chaleur);majChaleur();renderSheet()});$('#toutes').onclick=e=>{e.preventDefault();show('alertes')}}
 
 function ficheHTML(){
   if(fiche.kind==='form')return formHTML();
+  if(fiche.kind==='dl')return dlFicheHTML();
   const x='<button class="close" aria-label="Fermer">✕</button>';
   if(fiche.kind==='sect'){const s=fiche.s;
     return '<div class="place">'+x+'<h2>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+icoTypes(s)+'</h2><div class="st"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span> n° '+s.rang+' · '+esc(NOMSEG[s.segment]||s.segment)+'</div>'
@@ -718,13 +758,13 @@ function ficheHTML(){
   }
   if(fiche.kind==='shop'){const p=fiche.p,[lng,lat]=fiche.ll;
     return '<div class="place">'+x+'<h2>'+esc(p.n||'Commerce sans nom')+'</h2><div class="st">'+esc(typeFR(p.t))+' · près de '+esc(prochCommune(lat,lng))+'</div>'
-      +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button></div>'
+      +'<div class="acts"><a href="'+lienItin(lat,lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+btnVis(cleShop(p,fiche.ll))+'</div>'
       +'<div class="group"><div class="rowi"><span class="ico" style="background:'+CATS[p.g][1]+'">'+svgG(glyphOf(p.g,p.t),1.7)+'</span><span class="tx"><b>'+esc(CATS[p.g][0])+'</b><span>'+(p.s?'Source : répertoire officiel des entreprises (SIRENE)'+(p.cr?' · créé le '+esc(new Date(p.cr+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'})):''):'Source : OpenStreetMap')+'</span></span></div></div>'+(fiche.retour?'<p><a href="#" data-retour>← Retour au secteur '+esc(fiche.retour.commune)+'</a></p>':'')+'</div>';
   }
   const e=fiche.e,[nom]=tInfo(e.type),col=colEv(e),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi',per=immo&&periode(e);
   return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(immo?fmtDA(e.date_evenement):fmtD(e.date_evenement))+'</div>'
     +(per?'<div class="perio" style="--c:'+per.col+'"><i></i>'+esc(per.txt)+' · '+esc(fmtDA(e.date_evenement))+'</div>':'')
-    +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+(immo?'<button data-modif>'+svgG('crayon')+'Modifier</button>':'')+'</div>'
+    +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+(immo?btnVis(cleEv(e))+'<button data-modif>'+svgG('crayon')+'Modifier</button>':'')+'</div>'
     +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':immo?glyphEv(e):'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
     +(immo?compoHTML(e):'')
     +(moi?(e.resume?'<div class="sec-t">Mes notes</div><p>'+esc(e.resume)+'</p>':'')
@@ -732,8 +772,22 @@ function ficheHTML(){
       +'<a class="btnp" style="text-decoration:none" href="'+lienVeille(e)+'" target="_blank" rel="noopener">Envoyer à la veille</a><p class="note">Ouvre GitHub (connecté à votre compte) avec la fiche pré-remplie : l’agent immobilier l’intègre à son prochain passage, sur tous vos appareils, dans la prospection et le bilan. Les notes ne sont pas envoyées (le dépôt est public).</p>'
      :'<p>'+esc(e.resume)+'</p>'+srcHTML(e))+'</div>';
 }
+const btnVis=k=>'<button data-vis="'+esc(k)+'"'+(vu(k)?' class="vis-on"':'')+'>'+svgG('check',vu(k)?2.2:1.7)+(vu(k)?'Visité':'Pas visité')+'</button>';
+function dlFicheHTML(){
+  const n=fiche.n,c=DL&&DL.communes[n];if(!c)return '';
+  const rang=k=>{const v=Object.values(DL.communes).map(x=>dlDernier(x,k)).filter(x=>x&&x[2]!=null).map(x=>x[2]).sort((a,b)=>b-a),m=dlDernier(c,k);return m&&m[2]!=null?v.indexOf(m[2])+1+'/'+v.length:'–'};
+  const ligne=k=>{const a=c.ind[k]||[],m=a[a.length-1],p=a[a.length-2];if(!m)return '';
+    const ev=m[1]!=null&&p&&p[1]!=null&&p[1]>0?Math.round((m[1]-p[1])/p[1]*100):null;
+    return '<tr><td>'+esc(DLNOM[k])+'</td><td><b>'+(m[3]?m[1]:'< 5')+'</b></td><td>'+(m[2]!=null?String(m[2]).replace('.',',')+' ‰':'')+'</td><td>'+(ev==null?'':'<span class="'+(ev>0?'up':'down')+'">'+(ev>0?'+':'')+ev+' %</span>')+'</td><td>'+rang(k)+'</td></tr>'};
+  return '<div class="place"><button class="close" aria-label="Fermer">✕</button><h2>'+esc(n)+'</h2><div class="st">Délinquance enregistrée en '+DL.annee+' · '+(c.logements||0).toLocaleString('fr-FR')+' logements, '+(c.population||0).toLocaleString('fr-FR')+' habitants</div>'
+    +'<div class="group" style="padding:4px 10px"><table class="dlt"><tr style="color:var(--mute);font-size:12px"><td></td><td>faits</td><td>taux</td><td>sur 1 an</td><td>rang</td></tr>'+['camb','armes','violents','degrad','veh','dansveh','sansviol'].map(ligne).join('')+'</table></div>'
+    +'<p class="note">Taux pour 1 000 logements (cambriolages) ou 1 000 habitants (autres). Rang : position parmi les '+Object.keys(DL.communes).length+' communes de la zone (1 = la plus touchée). « < 5 » : chiffre non publié (secret statistique).</p>'
+    +'<div class="src"><a href="'+esc(DL.source.url)+'" target="_blank" rel="noopener">'+esc(DL.source.nom)+'</a></div></div>';
+}
 function lierFiche(){
   body.querySelector('.close').onclick=fermerFiche;
+  const bv=body.querySelector('[data-vis]');if(bv)bv.onclick=()=>basculerVisite(bv.dataset.vis);
+  if(fiche.kind==='dl')return;
   if(fiche.kind==='form'){lierForm();return}
   const bm=body.querySelector('[data-modif]');if(bm)bm.onclick=()=>ouvrirForm(fiche.e);
   if(fiche.kind==='sect'){const s=fiche.s;
@@ -787,7 +841,28 @@ function appliquerMode(){
   map.setFilter('com-dot',f);map.setFilter('com-lbl',f);
   // Résidentiel : noms affichés comme une carte native, la carte écarte ceux qui se chevauchent (grandes villes d'abord)
   map.setLayerZoomRange('com-lbl',com?11:0,24);
-  majMarqueurs();
+  majMarqueurs();majChaleur();appliquerDl();
+}
+function majChaleur(){
+  if(!map||!map.getLayer('chaleur'))return;
+  const on=mode==='ale'&&chaleur>0;map.setLayoutProperty('chaleur','visibility',on?'visible':'none');if(!on)return;
+  const lim=Date.now()-chaleur*30.44*864e5;
+  map.getSource('chaleur').setData({type:'FeatureCollection',features:EV.filter(e=>e.lat!=null&&tInfo(e.type)[2]==='securite'&&new Date((e.date_evenement||e.date_detection||'').slice(0,10)+'T12:00:00')>=lim)
+    .map(e=>({type:'Feature',properties:{},geometry:{type:'Point',coordinates:[e.lng,e.lat]}}))});
+}
+function appliquerDl(){
+  const lg=$('#legDl');
+  if(!map||!map.getLayer('delq')){lg.hidden=true;return}
+  const on=!!(calqueDl&&DL);['delq','delq-l'].forEach(l=>map.setLayoutProperty(l,'visibility',on?'visible':'none'));
+  if(!on){lg.hidden=true;return}
+  const vals=[];const m=['match',['get','n']];
+  Object.entries(DL.communes).forEach(([n,c])=>{const d=dlDernier(c,calqueDl);if(d&&d[2]!=null)vals.push(d[2])});
+  vals.sort((a,b)=>a-b);const q=[.2,.4,.6,.8].map(f=>vals[Math.floor(f*(vals.length-1))]);
+  Object.entries(DL.communes).forEach(([n,c])=>{const d=dlDernier(c,calqueDl);m.push(n,d&&d[2]!=null?DLCOL[q.filter(x=>d[2]>x).length]:'#8e8e93')});
+  m.push('#8e8e93');
+  map.setPaintProperty('delq','fill-color',m);
+  lg.innerHTML='<b>'+esc(DLNOM[calqueDl])+' '+DL.annee+'</b>'+(DLUNITE[calqueDl]||'pour 1 000 habitants')+'<div class="bar">'+DLCOL.map(c=>'<i style="background:'+c+'"></i>').join('')+'</div><div class="ends"><span>moins</span><span>plus</span></div><div style="margin-top:4px;color:var(--mute)">Touchez une commune pour ses chiffres</div>';
+  lg.hidden=false;
 }
 // Résidences et alertes dessinées directement par la carte (WebGL) : fluide même avec des centaines de points
 let evSeq=0;
@@ -800,9 +875,9 @@ async function majMarqueurs(){
     const onA=mode==='ale'&&sec&&(JOUR.includes(e)||extra===e);
     const onR=mode==='res'&&!sec&&immoVis(e.type);
     if(!onA&&!onR)return;
-    const col=colEv(e),gl=glyphEv(e),moi=e.agent==='moi',ic='e'+col+'-'+gl+(moi?'-m':'');
+    const v=vu(cleEv(e)),col=v?'#34c759':colEv(e),gl=v?'check':glyphEv(e),moi=e.agent==='moi',ic='e'+col+'-'+gl+(moi?'-m':'');
     if(!map.hasImage(ic)&&!besoin.has(ic))besoin.set(ic,icone(col,gl,moi));
-    feats.push({type:'Feature',properties:{id:e.id,ic,l:onA?cibleTxt(e):'',z:moi?0:1},geometry:{type:'Point',coordinates:[e.lng,e.lat]}});
+    feats.push({type:'Feature',properties:{id:e.id,ic,l:onA?cibleTxt(e):'',z:moi?0:1,v:vu(cleEv(e))?1:0},geometry:{type:'Point',coordinates:[e.lng,e.lat]}});
   });
   if(besoin.size){const r=await Promise.all([...besoin].map(async([k,p])=>[k,await p]));if(seq!==evSeq||!map.getSource('ev'))return;
     r.forEach(([k,im])=>{if(im&&!map.hasImage(k))map.addImage(k,im,{pixelRatio:2})})}
@@ -816,6 +891,7 @@ async function couches(){
   const baseIds=st.layers.filter(l=>l.type!=='symbol').map(l=>l.id);
   const sym=st.layers.find(l=>l.type==='symbol');
   map.__baseIds=baseIds;
+  if(!IMG['vis-check'])IMG['vis-check']=await icone('#34c759','check');
   for(const [id,im] of Object.entries(IMG))if(im&&!map.hasImage(id))map.addImage(id,im,{pixelRatio:2});
   map.addSource('sat',{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19,attribution:'Imagerie © Esri'});
   map.addLayer({id:'sat',type:'raster',source:'sat',layout:{visibility:'none'},
@@ -847,6 +923,9 @@ async function couches(){
     paint:{'text-color':['get','c'],'text-halo-color':sombreOn?'#000':'#fff','text-halo-width':1.4,'icon-opacity':['interpolate',['linear'],['zoom'],13,0,13.5,1],'text-opacity':['interpolate',['linear'],['zoom'],15.4,0,15.8,1]}});
   // Communes : point façon Plans sur la mairie, nom en zoomant (la couche des résidences/alertes est ajoutée après)
   map.addSource('communes',{type:'geojson',data:{type:'FeatureCollection',features:COM.map(([n,la,ln])=>({type:'Feature',properties:{n,big:GRANDES.has(n)},geometry:{type:'Point',coordinates:[ln,la]}}))}});
+  map.addSource('delq',{type:'geojson',data:DL?DL.contours:{type:'FeatureCollection',features:[]}});
+  map.addLayer({id:'delq',type:'fill',source:'delq',layout:{visibility:'none'},paint:{'fill-color':'#ccc','fill-opacity':.5,'fill-outline-color':sombreOn?'rgba(255,255,255,.5)':'rgba(0,0,0,.35)'}},'masque');
+  map.addLayer({id:'delq-l',type:'line',source:'delq',layout:{visibility:'none'},paint:{'line-color':sombreOn?'rgba(255,255,255,.45)':'rgba(60,60,67,.45)','line-width':.8}},'masque');
   map.addLayer({id:'com-dot',type:'circle',source:'communes',paint:{'circle-color':'#ffffff','circle-radius':3,'circle-stroke-color':'#6e6e73','circle-stroke-width':1.2,'circle-pitch-alignment':'map'}});
   map.addLayer({id:'com-lbl',type:'symbol',source:'communes',minzoom:11,layout:{'text-field':['get','n'],'text-font':['literal',['Noto Sans Regular']],
     'text-size':['interpolate',['linear'],['zoom'],8,11,12,12],
@@ -858,7 +937,12 @@ async function couches(){
     'icon-allow-overlap':true,'icon-ignore-placement':true,'symbol-sort-key':['get','z'],
     'text-field':['get','l'],'text-font':['Noto Sans Bold'],'text-size':12,'text-anchor':'top','text-offset':[0,1.25],'text-optional':true,'text-max-width':10},
     paint:{'text-color':sombreOn?'#fff':'#1c1c1e','text-halo-color':sombreOn?'rgba(0,0,0,.85)':'rgba(255,255,255,.95)','text-halo-width':1.6}});
-  appliquerFond();appliquerFiltre();appliquerMode();
+  // Carte de chaleur des alertes, sous les icônes
+  map.addSource('chaleur',{type:'geojson',data:{type:'FeatureCollection',features:[]}});
+  map.addLayer({id:'chaleur',type:'heatmap',source:'chaleur',layout:{visibility:'none'},paint:{
+    'heatmap-radius':['interpolate',['linear'],['zoom'],8,22,12,40,15,60],'heatmap-intensity':['interpolate',['linear'],['zoom'],8,.9,14,1.6],'heatmap-opacity':.75,
+    'heatmap-color':['interpolate',['linear'],['heatmap-density'],0,'rgba(255,214,10,0)',.2,'rgba(255,214,10,.55)',.45,'#ff9500',.7,'#ff3b30',1,'#b00020']}},'ev-ico');
+  appliquerFond();appliquerFiltre();appliquerMode();majVisites();
   if(fiche&&fiche.kind==='shop')selection(fiche.ll);
 }
 function appliquerFond(){
@@ -875,14 +959,14 @@ let ZONE=null;
 
 // ---------- Démarrage ----------
 (async()=>{
-  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]}),getJSON('data/commerces-bilan.json',null).then(c=>{CBIL=c&&c.date?c:null}),getJSON('data/prospection.json',{secteurs:[]}).then(p=>{PROS=p&&Array.isArray(p.secteurs)?p:{secteurs:[]};renderProspect()})]);
+  const [Z,C,S,EVS,BIL]=await Promise.all([getJSON('data/zone.json',{rings:[],communes:[]}),getJSON('data/communes.json',[]),getJSON('data/commerces.json',[]),getJSON('data/evenements.json',[]),getJSON('data/bilans.json',[]),getJSON('data/journal.json',[]).then(j=>{JOURNAL=Array.isArray(j)?j:[]}),getJSON('data/commerces-bilan.json',null).then(c=>{CBIL=c&&c.date?c:null}),getJSON('data/delinquance.json',null).then(d=>{DL=d&&d.communes?d:null;if(DL&&map&&map.getSource('delq')){map.getSource('delq').setData(DL.contours);appliquerDl()}}),getJSON('data/prospection.json',{secteurs:[]}).then(p=>{PROS=p&&Array.isArray(p.secteurs)?p:{secteurs:[]};renderProspect()})]);
   ZONE=Z;COM=C;SHOPS=S;
   // Données des commerces
   grpT=CATS.map(()=>[]);const imgs=new Set();
   shopsFC={type:'FeatureCollection',features:SHOPS.map(([la,ln,g,n,t,sir,cr])=>{
     const k=g+'|'+t;if(!typN.has(k)){typN.set(k,0);grpT[g].push(k)}typN.set(k,typN.get(k)+1);
     const ic='c'+g+'-'+glyphOf(g,t);imgs.add(ic);
-    return {type:'Feature',properties:{k,g,t,n:n||'',c:CATS[g][1],ic,r:PRIO[g],s:sir?1:0,cr:cr||''},geometry:{type:'Point',coordinates:[ln,la]}};
+    return {type:'Feature',properties:{k,g,t,n:n||'',c:CATS[g][1],ic,r:PRIO[g],s:sir?1:0,cr:cr||'',sk:sir||((n||'')+'@'+(+la).toFixed(5)+','+(+ln).toFixed(5))},geometry:{type:'Point',coordinates:[ln,la]}};
   })};
   grpT.forEach(a=>a.sort((x,y)=>typN.get(y)-typN.get(x)||typeFR(x.split('|')[1]).localeCompare(typeFR(y.split('|')[1]),'fr')));
   counts=grpT.map(ks=>ks.reduce((s,k)=>s+typN.get(k),0));
@@ -923,6 +1007,9 @@ let ZONE=null;
   // Toucher un commerce → sa fiche
   const tap=e=>{const f=e.features&&e.features[0];if(f)ouvrirShop(f)};
   map.on('click','shops-ico',tap);
+  map.on('click','delq',ev=>{if(!calqueDl||fiche&&fiche.kind==='form')return;
+    if(map.queryRenderedFeatures(ev.point,{layers:['ev-ico','shops-ico']}).length)return;
+    const f=ev.features&&ev.features[0];if(!f)return;fiche={kind:'dl',n:f.properties.n};selection(null);renderSheet();ouvrirFeuille()});
   map.on('click','ev-ico',ev=>{const f=ev.features&&ev.features[0];if(f)ouvrirEv(EV.find(x=>x.id===f.properties.id))});
   map.on('mouseenter','ev-ico',()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave','ev-ico',()=>map.getCanvas().style.cursor='');
   map.on('click',e=>{if(mode!=='com'||map.getZoom()<12)return;const r=12,fs=map.queryRenderedFeatures([[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],{layers:['shops-dot']});if(fs.length&&!map.queryRenderedFeatures(e.point,{layers:['shops-ico']}).length)ouvrirShop(fs[0])});
@@ -935,7 +1022,9 @@ let ZONE=null;
   $('#bFit').onclick=()=>recentrer();
   // Menu « carte » façon Plans : type de carte + apparence
   const menu=$('#menuCarte');
-  const majMenu=()=>menu.querySelectorAll('[data-f],[data-ap]').forEach(b=>b.classList.toggle('on',b.dataset.f?b.dataset.f===fond:b.dataset.ap===apparence));
+  const majMenu=()=>{menu.querySelectorAll('[data-f],[data-ap]').forEach(b=>b.classList.toggle('on',b.dataset.f?b.dataset.f===fond:b.dataset.ap===apparence));
+    menu.querySelectorAll('[data-dl]').forEach(b=>b.classList.toggle('on',b.dataset.dl===calqueDl))};
+  menu.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>{calqueDl=b.dataset.dl;store.set('calqueDl',calqueDl);appliquerDl();majMenu()});
   $('#bFond').onclick=e=>{e.stopPropagation();majMenu();menu.hidden=!menu.hidden};
   addEventListener('pointerdown',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!e.target.closest('#bFond'))menu.hidden=true});
   menu.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fond=b.dataset.f;store.set('fond2',fond);appliquerFond();majMenu()});
