@@ -1,5 +1,14 @@
 [
  {
+  "agent": "bilan",
+  "date": "2027-01-02T07:07:23+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 0,
+  "sources_lues": [],
+  "sources_echec": [],
+  "note": "Bilan du 02/01 : aucun incident, 4 mises à jour immobilières (Grimaud, La Seyne, La Ciotat, Toulon)"
+ },
+ {
   "agent": "securite",
   "date": "2027-01-02T06:05:30+01:00",
   "nouveaux": 0,
