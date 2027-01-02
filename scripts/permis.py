@@ -4,7 +4,7 @@ créant au moins 5 logements dans les communes de la zone.
 Usage : python3 scripts/permis.py [--jours 120] [--min 3]
 Seuls les demandeurs « personnes morales » (promoteurs, bailleurs, SCI…) sont listés :
 jamais de particulier."""
-import csv, io, json, subprocess, sys
+import csv, io, json, os, subprocess, sys
 from datetime import date, timedelta
 
 RID = "8b35affb-55fc-4c1f-915b-7750f974446a"  # Liste des autorisations d'urbanisme créant des logements
@@ -12,6 +12,10 @@ BASE = "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/data
 
 def arg(nom, defaut):
     return int(sys.argv[sys.argv.index(nom) + 1]) if nom in sys.argv else defaut
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cadastre import centre_parcelles  # noqa: E402
+
 
 def curl(url):
     r = subprocess.run(["curl", "-s", "-m", "120", "--retry", "3", "--retry-delay", "3", "--retry-all-errors", url], capture_output=True)
@@ -54,7 +58,9 @@ for d, commune, n, x in res:
     soc = int(float(x.get("NB_LGT_PRET_LOC_SOCIAL") or 0))
     if soc:
         detail += f", dont {soc} logements sociaux"
+    c = centre_parcelles(x)
+    pos = f"\n  Position du terrain (cadastre, à utiliser avec precision « parcelle ») : lat {c[0]}, lng {c[1]}" if c else ""
     print(f"\n- {d} — {commune} — {n} logements ({detail}) — {x.get('TYPE_DAU')} n° {x.get('NUM_DAU')} — {etats.get(x.get('ETAT_DAU'), x.get('ETAT_DAU'))}"
-          f"\n  Demandeur : {(x.get('DENOM_DEM') or '?').title()} — Adresse du terrain : {adr or '?'}, {x.get('ADR_CODPOST_TER') or ''} {commune}")
+          f"\n  Demandeur : {(x.get('DENOM_DEM') or '?').title()} — Adresse du terrain : {adr or '?'}, {x.get('ADR_CODPOST_TER') or ''} {commune}{pos}")
 print("\nSource à citer : « Sitadel – SDES (ministère de la Transition écologique) », "
       "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=" + RID)

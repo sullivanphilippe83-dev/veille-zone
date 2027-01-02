@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 F = sys.argv[1] if len(sys.argv) > 1 else "appli/data/evenements.json"
 TYPES = {"securite": {"cambriolage", "tentative", "home-jacking", "agression", "incendie", "squat"},
          "immobilier": {"programme-neuf", "lotissement", "livraison", "mise-en-vente", "permis", "construction", "residence"}}
-PRECISIONS = {"adresse", "rue", "quartier", "commune"}
+PRECISIONS = {"adresse", "parcelle", "rue", "quartier", "commune"}
 FIAB = {"confirmé", "probable"}
 # Sources officielles : une seule suffit pour « confirmé »
 OFFICIEL = re.compile(r"(\.gouv\.fr$|sdis\d*\.fr$|gendarmerie|police|marinspompiers|"

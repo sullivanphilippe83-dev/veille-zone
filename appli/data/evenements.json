@@ -34,9 +34,9 @@
   "resume": "Travaux terminés le 2025-12-15 : 3 maisons. Permis accordé le 2024-03-12 à Cg2L. Adresse du terrain : Cr Dit du Pays Haut. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Rougiers",
   "lieu": "Cr Dit du Pays Haut",
-  "lat": 43.38918,
-  "lng": 5.8538,
-  "precision": "rue",
+  "lat": 43.39158,
+  "lng": 5.8533,
+  "precision": "parcelle",
   "date_evenement": "2025-12-15",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -49,7 +49,8 @@
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312323O0005",
@@ -169,9 +170,9 @@
   "resume": "Chantier ouvert le 2024-11-28 : 22 appartements, dont 9 logements sociaux. Permis accordé le 2022-08-02 à Erilia. Adresse du terrain : Avenue de la Mer. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Avenue de la Mer",
-  "lat": 43.10061,
-  "lng": 5.8244,
-  "precision": "rue",
+  "lat": 43.10256,
+  "lng": 5.82204,
+  "precision": "parcelle",
   "date_evenement": "2024-11-28",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -184,7 +185,8 @@
   "nb_logements": 22,
   "nb_appartements": 22,
   "nb_maisons": 0,
-  "nb_sociaux": 9
+  "nb_sociaux": 9,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0130222300030",
@@ -272,14 +274,14 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 11/2024 – 49 appartements – Le Carry",
-  "titre": "En construction – 49 appartements à Cogolin",
-  "resume": "Chantier ouvert le 2024-11-05 : 49 appartements. Permis accordé le 2021-03-19 à Villa Floria Ii. Adresse du terrain : Le Carry. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
+  "cible_nom": "Chantier 11/2024 – 76 appartements – Le Carry",
+  "titre": "En construction – 76 appartements à Cogolin",
+  "resume": "Chantier ouvert le 2024-11-05 : 49 appartements. Permis accordé le 2021-03-19 à Villa Floria Ii. Adresse du terrain : Le Carry. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Fusionné avec le permis voisin 08304220C0049 (même terrain, même date) : 76 logements au total.",
   "commune": "Cogolin",
   "lieu": "Le Carry",
-  "lat": 43.24474,
-  "lng": 6.52454,
-  "precision": "rue",
+  "lat": 43.24766,
+  "lng": 6.52155,
+  "precision": "parcelle",
   "date_evenement": "2024-11-05",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -289,37 +291,14 @@
    }
   ],
   "fiabilite": "confirmé",
-  "nb_logements": 49,
-  "nb_appartements": 49,
+  "nb_logements": 76,
+  "nb_appartements": 76,
   "nb_maisons": 0,
-  "nb_sociaux": 0
- },
- {
-  "id": "immo-chantier-08304220C0049",
-  "agent": "immobilier",
-  "type": "construction",
-  "cible": "residence",
-  "cible_nom": "Chantier 11/2024 – 27 appartements – Chem des Coustelines",
-  "titre": "En construction – 27 appartements à Cogolin",
-  "resume": "Chantier ouvert le 2024-11-05 : 27 appartements. Permis accordé le 2021-04-08 à Les Hauts De Coustelines. Adresse du terrain : Chem des Coustelines. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
-  "commune": "Cogolin",
-  "lieu": "Chem des Coustelines",
-  "lat": 43.24831,
-  "lng": 6.5225,
-  "precision": "rue",
-  "date_evenement": "2024-11-05",
-  "date_detection": "2027-01-01T00:23:47+00:00",
-  "sources": [
-   {
-    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
-    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
-   }
-  ],
-  "fiabilite": "confirmé",
-  "nb_logements": 27,
-  "nb_appartements": 27,
-  "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02",
+  "fusionne": [
+   "immo-chantier-08304220C0049"
+  ]
  },
  {
   "id": "immo-chantier-0831152200057",
@@ -331,9 +310,9 @@
   "resume": "Chantier ouvert le 2024-10-07 : 4 maisons. Permis accordé le 2024-06-18. Adresse du terrain : La Beaumette. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Sainte-Maxime",
   "lieu": "La Beaumette",
-  "lat": 43.32855,
-  "lng": 6.61991,
-  "precision": "rue",
+  "lat": 43.32802,
+  "lng": 6.62051,
+  "precision": "parcelle",
   "date_evenement": "2024-10-07",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -346,7 +325,8 @@
   "nb_logements": 4,
   "nb_appartements": 0,
   "nb_maisons": 4,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08313724C0010",
@@ -385,9 +365,9 @@
   "resume": "Chantier ouvert le 2024-08-02 : 30 appartements, dont 15 logements sociaux. Permis accordé le 2021-08-30 à La Farlede La Centralite. Adresse du terrain : Le Village. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "La Farlède",
   "lieu": "Le Village",
-  "lat": 43.16688,
-  "lng": 6.03948,
-  "precision": "rue",
+  "lat": 43.16671,
+  "lng": 6.04256,
+  "precision": "parcelle",
   "date_evenement": "2024-08-02",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -400,7 +380,8 @@
   "nb_logements": 30,
   "nb_appartements": 30,
   "nb_maisons": 0,
-  "nb_sociaux": 15
+  "nb_sociaux": 15,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08302323O0045",
@@ -439,9 +420,9 @@
   "resume": "Chantier ouvert le 2024-07-08 : 4 appartements. Permis accordé le 2023-03-14 à Grand Delta Habitat. Adresse du terrain : Chemin de la Mistralade. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Ollioules",
   "lieu": "Chemin de la Mistralade",
-  "lat": 43.12598,
-  "lng": 5.84933,
-  "precision": "rue",
+  "lat": 43.12599,
+  "lng": 5.84883,
+  "precision": "parcelle",
   "date_evenement": "2024-07-08",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -454,7 +435,8 @@
   "nb_logements": 4,
   "nb_appartements": 4,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830422200042",
@@ -743,9 +725,9 @@
   "resume": "Chantier ouvert le 2024-03-14 : 4 maisons. Permis accordé le 2023-01-17. Adresse du terrain : Real Vieux. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Saint-Maximin-la-Sainte-Baume",
   "lieu": "Real Vieux",
-  "lat": 43.45182,
-  "lng": 5.85839,
-  "precision": "rue",
+  "lat": 43.45115,
+  "lng": 5.8598,
+  "precision": "parcelle",
   "date_evenement": "2024-03-14",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -758,7 +740,8 @@
   "nb_logements": 4,
   "nb_appartements": 0,
   "nb_maisons": 4,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08314023O0022",
@@ -770,9 +753,9 @@
   "resume": "Chantier ouvert le 2024-03-04 : 3 maisons. Permis accordé le 2023-11-16 à Day Immobilier. Adresse du terrain : Quartier Notre Dame. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Tourves",
   "lieu": "Quartier Notre Dame",
-  "lat": 43.40428,
-  "lng": 5.92254,
-  "precision": "rue",
+  "lat": 43.40588,
+  "lng": 5.91987,
+  "precision": "parcelle",
   "date_evenement": "2024-03-04",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -785,7 +768,8 @@
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0130052100012",
@@ -824,9 +808,9 @@
   "resume": "Chantier ouvert le 2024-02-04 : 38 appartements, dont 17 logements sociaux. Permis accordé le 2023-06-07 à Bouygues Immobilier. Adresse du terrain : Avenue des Combattants En. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Hyères",
   "lieu": "Avenue des Combattants En",
-  "lat": 43.12397,
-  "lng": 6.11013,
-  "precision": "rue",
+  "lat": 43.12374,
+  "lng": 6.10978,
+  "precision": "parcelle",
   "date_evenement": "2024-02-04",
   "date_detection": "2027-01-01T00:23:47+00:00",
   "sources": [
@@ -839,7 +823,8 @@
   "nb_logements": 38,
   "nb_appartements": 38,
   "nb_maisons": 0,
-  "nb_sociaux": 17
+  "nb_sociaux": 17,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831192300095",
@@ -905,9 +890,9 @@
   "resume": "Permis de construire accordé le 2026-10-20 pour 3 logements (0 collectifs, 3 individuels). Demandeur : Roy'Home Immo. Adresse du terrain : Avenue des Lavandières. Étape : permis accordé (source Sitadel).",
   "commune": "Sanary-sur-Mer",
   "lieu": "Avenue des Lavandières",
-  "lat": 43.123606,
-  "lng": 5.818802,
-  "precision": "rue",
+  "lat": 43.12335,
+  "lng": 5.81745,
+  "precision": "parcelle",
   "date_evenement": "2026-10-20",
   "date_detection": "2027-01-01",
   "nb_logements": 3,
@@ -919,7 +904,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0830332600021",
@@ -931,9 +917,9 @@
   "resume": "Permis de construire accordé le 2026-10-08 pour 3 logements (0 collectifs, 3 individuels). Demandeur : Leji. Adresse du terrain : Chemin des Cigales. Étape : permis accordé (source Sitadel).",
   "commune": "Carnoules",
   "lieu": "Chemin des Cigales",
-  "lat": 43.304278,
-  "lng": 6.187968,
-  "precision": "rue",
+  "lat": 43.30442,
+  "lng": 6.18856,
+  "precision": "parcelle",
   "date_evenement": "2026-10-08",
   "date_detection": "2027-01-01",
   "nb_logements": 3,
@@ -945,7 +931,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0831232600033",
@@ -957,9 +944,9 @@
   "resume": "Permis de construire accordé le 2026-09-14 pour 4 logements (4 collectifs, 0 individuels). Adresse du terrain : Avenue des Pins. Étape : permis accordé (source Sitadel).",
   "commune": "Sanary-sur-Mer",
   "lieu": "Avenue des Pins",
-  "lat": 43.118924,
-  "lng": 5.782816,
-  "precision": "rue",
+  "lat": 43.11899,
+  "lng": 5.78164,
+  "precision": "parcelle",
   "date_evenement": "2026-09-14",
   "date_detection": "2027-01-01",
   "nb_logements": 4,
@@ -971,7 +958,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-dpe-83042_0060_00067",
@@ -5252,9 +5240,9 @@
   "resume": "Chantier ouvert le 2026-11-26 : 22 appartements, dont 10 logements sociaux. Permis accordé le 2026-03-09 à Latitude 43. Adresse du terrain : Avenue Aristide Briand. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Toulon",
   "lieu": "Avenue Aristide Briand",
-  "lat": 43.1204,
-  "lng": 5.9325,
-  "precision": "commune",
+  "lat": 43.12754,
+  "lng": 5.90429,
+  "precision": "parcelle",
   "date_evenement": "2026-11-26",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5267,7 +5255,8 @@
   "nb_logements": 22,
   "nb_appartements": 22,
   "nb_maisons": 0,
-  "nb_sociaux": 10
+  "nb_sociaux": 10,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08301924B0054",
@@ -5279,9 +5268,9 @@
   "resume": "Chantier ouvert le 2026-11-19 : 40 appartements et 2 maisons. Permis accordé le 2025-04-28 à Le Parc Du Content. Adresse du terrain : Chemin du Content. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Bormes-les-Mimosas",
   "lieu": "Chemin du Content",
-  "lat": 43.1383,
-  "lng": 6.33216,
-  "precision": "rue",
+  "lat": 43.13493,
+  "lng": 6.33338,
+  "precision": "parcelle",
   "date_evenement": "2026-11-19",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5294,7 +5283,8 @@
   "nb_logements": 42,
   "nb_appartements": 40,
   "nb_maisons": 2,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830622410029",
@@ -5441,9 +5431,9 @@
   "resume": "Chantier ouvert le 2026-11-02 : 91 appartements et 5 maisons, dont 32 logements sociaux. Permis accordé le 2023-09-05 à Sccv Six Sens. Adresse du terrain : Rue des Anciens Combattant. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Les Residences du Parc », 63 logements, règlement de copropriété du 2024-04-18. Registre des copropriétés : « Le Taurenton », 8 logements, règlement de copropriété du 2023-02-17. Ventes DVF : 19 ventes sur plan (VEFA) enregistrées entre le 2025-01-09 et le 2026-04-27. Diagnostics énergie : 93 DPE de appartements neufs établis entre le 2026-06-03 et le 2026-06-03.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Rue des Anciens Combattant",
-  "lat": 43.08967,
-  "lng": 5.83528,
-  "precision": "rue",
+  "lat": 43.08987,
+  "lng": 5.8341,
+  "precision": "parcelle",
   "date_evenement": "2026-06-03",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5471,7 +5461,7 @@
   "nb_sociaux": 32,
   "rnic": "AJ3712452",
   "nom_residence": "Les Residences du Parc",
-  "maj": "2026-12-31T22:03:18+00:00",
+  "maj": "2027-01-02",
   "vefa": [
    "83129000AK0840",
    "83129000AK1282",
@@ -5499,9 +5489,9 @@
   "resume": "Chantier ouvert le 2026-10-28 : 25 appartements, dont 25 logements sociaux. Permis accordé le 2026-02-05 à Erilia. Adresse du terrain : Avenue Jean-baptiste Ivaldi (rd 18). Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Avenue Jean-baptiste Ivaldi (rd 18)",
-  "lat": 43.09195,
-  "lng": 5.88072,
-  "precision": "rue",
+  "lat": 43.09226,
+  "lng": 5.88151,
+  "precision": "parcelle",
   "date_evenement": "2026-10-28",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5514,7 +5504,8 @@
   "nb_logements": 25,
   "nb_appartements": 25,
   "nb_maisons": 0,
-  "nb_sociaux": 25
+  "nb_sociaux": 25,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0130852600010",
@@ -5580,9 +5571,9 @@
   "resume": "Chantier ouvert le 2026-10-12 : 10 appartements, dont 10 logements sociaux. Permis accordé le 2026-04-09 à France Immo. Adresse du terrain : Avenue du 8 Mai 1945. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Saint-Zacharie",
   "lieu": "Avenue du 8 Mai 1945",
-  "lat": 43.38508,
-  "lng": 5.70497,
-  "precision": "rue",
+  "lat": 43.38474,
+  "lng": 5.70294,
+  "precision": "parcelle",
   "date_evenement": "2026-10-12",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5595,7 +5586,8 @@
   "nb_logements": 10,
   "nb_appartements": 10,
   "nb_maisons": 0,
-  "nb_sociaux": 10
+  "nb_sociaux": 10,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830532500004",
@@ -5715,9 +5707,9 @@
   "resume": "Chantier ouvert le 2026-09-16 : 18 appartements. Permis accordé le 2022-11-22 à Grand Delta Habitat. Adresse du terrain : Chemin du Pont. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Bormes-les-Mimosas",
   "lieu": "Chemin du Pont",
-  "lat": 43.14063,
-  "lng": 6.3433,
-  "precision": "rue",
+  "lat": 43.14137,
+  "lng": 6.3426,
+  "precision": "parcelle",
   "date_evenement": "2026-09-16",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5730,7 +5722,8 @@
   "nb_logements": 18,
   "nb_appartements": 18,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831232500003",
@@ -5796,9 +5789,9 @@
   "resume": "Chantier ouvert le 2026-09-07 : 35 appartements, dont 35 logements sociaux. Permis accordé le 2026-03-10. Adresse du terrain : Boulevard Daniel Toscan. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Le Val",
   "lieu": "Boulevard Daniel Toscan",
-  "lat": 43.43931,
-  "lng": 6.07149,
-  "precision": "rue",
+  "lat": 43.43887,
+  "lng": 6.07131,
+  "precision": "parcelle",
   "date_evenement": "2026-09-07",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5811,7 +5804,8 @@
   "nb_logements": 35,
   "nb_appartements": 35,
   "nb_maisons": 0,
-  "nb_sociaux": 35
+  "nb_sociaux": 35,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08311223O0056",
@@ -5823,9 +5817,9 @@
   "resume": "Chantier ouvert le 2026-09-01 : 119 appartements. Permis accordé le 2024-02-02 à Terres D'Azur. Adresse du terrain : Chemin des Bastidons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Saint-Cyr-sur-Mer",
   "lieu": "Chemin des Bastidons",
-  "lat": 43.18693,
-  "lng": 5.70952,
-  "precision": "rue",
+  "lat": 43.18786,
+  "lng": 5.70909,
+  "precision": "parcelle",
   "date_evenement": "2026-09-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -5838,7 +5832,8 @@
   "nb_logements": 119,
   "nb_appartements": 119,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08310023T0018",
@@ -5992,9 +5987,9 @@
   "resume": "Chantier ouvert le 2026-07-17 : 107 appartements, dont 30 logements sociaux. Permis accordé le 2025-09-11 à Sainte Maxime Les Moulins. Adresse du terrain : Route de Charlie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Sainte-Maxime",
   "lieu": "Route de Charlie",
-  "lat": 43.32828,
-  "lng": 6.60777,
-  "precision": "rue",
+  "lat": 43.32987,
+  "lng": 6.61119,
+  "precision": "parcelle",
   "date_evenement": "2026-07-17",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6007,7 +6002,8 @@
   "nb_logements": 107,
   "nb_appartements": 107,
   "nb_maisons": 0,
-  "nb_sociaux": 30
+  "nb_sociaux": 30,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312623C0054",
@@ -6046,9 +6042,9 @@
   "resume": "Chantier ouvert le 2026-07-13 : 32 appartements, dont 10 logements sociaux. Permis accordé le 2024-06-24 à Snc Ip1R. Adresse du terrain : Impasse Mathieu. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Toulon",
   "lieu": "Impasse Mathieu",
-  "lat": 43.12922,
-  "lng": 5.90348,
-  "precision": "rue",
+  "lat": 43.12906,
+  "lng": 5.90372,
+  "precision": "parcelle",
   "date_evenement": "2026-07-13",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6061,7 +6057,8 @@
   "nb_logements": 32,
   "nb_appartements": 32,
   "nb_maisons": 0,
-  "nb_sociaux": 10
+  "nb_sociaux": 10,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08305424O0015",
@@ -6073,9 +6070,9 @@
   "resume": "Chantier ouvert le 2026-07-06 : 57 appartements, dont 29 logements sociaux. Permis accordé le 2025-01-27 à Sci Mediterranee. Adresse du terrain : Impasse du Vivaldi. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « La Farlede - Carnot », 57 logements, règlement de copropriété du 2026-03-06.",
   "commune": "La Farlède",
   "lieu": "Impasse du Vivaldi",
-  "lat": 43.16566,
-  "lng": 6.04452,
-  "precision": "rue",
+  "lat": 43.16655,
+  "lng": 6.04332,
+  "precision": "parcelle",
   "date_evenement": "2026-07-06",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6095,7 +6092,7 @@
   "nb_sociaux": 29,
   "rnic": "AJ6725279",
   "nom_residence": "La Farlede - Carnot",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830692500108",
@@ -6107,9 +6104,9 @@
   "resume": "Chantier ouvert le 2026-07-01 : 57 appartements, dont 18 logements sociaux. Permis accordé le 2025-10-21 à Sci Mediterranee. Adresse du terrain : Avenue Jean Moulin. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Le Clos des Palmiers », 57 logements, règlement de copropriété du 2026-11-20.",
   "commune": "Hyères",
   "lieu": "Avenue Jean Moulin",
-  "lat": 43.1121,
-  "lng": 6.13032,
-  "precision": "rue",
+  "lat": 43.10874,
+  "lng": 6.13003,
+  "precision": "parcelle",
   "date_evenement": "2026-07-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6129,7 +6126,7 @@
   "nb_sociaux": 18,
   "rnic": "BA0208918",
   "nom_residence": "Le Clos des Palmiers",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831292300093",
@@ -6195,9 +6192,9 @@
   "resume": "Chantier ouvert le 2026-06-29 : 43 appartements. Permis accordé le 2025-06-04 à Marignan Provence. Adresse du terrain : Rue Lice de Signon. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Brignoles",
   "lieu": "Rue Lice de Signon",
-  "lat": 43.40773,
-  "lng": 6.062,
-  "precision": "rue",
+  "lat": 43.40797,
+  "lng": 6.06136,
+  "precision": "parcelle",
   "date_evenement": "2026-06-29",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6210,7 +6207,8 @@
   "nb_logements": 43,
   "nb_appartements": 43,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08307121O0042",
@@ -6303,9 +6301,9 @@
   "resume": "Chantier ouvert le 2026-06-16 : 33 appartements, dont 33 logements sociaux. Permis accordé le 2025-07-29 à 3F Residences. Adresse du terrain : Rd 244. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Grimaud",
   "lieu": "Rd 244",
-  "lat": 43.28228,
-  "lng": 6.54503,
-  "precision": "rue",
+  "lat": 43.28237,
+  "lng": 6.57783,
+  "precision": "parcelle",
   "date_evenement": "2026-06-16",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6318,7 +6316,8 @@
   "nb_logements": 33,
   "nb_appartements": 33,
   "nb_maisons": 0,
-  "nb_sociaux": 33
+  "nb_sociaux": 33,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08302323O0015",
@@ -6357,9 +6356,9 @@
   "resume": "Chantier ouvert le 2026-06-15 : 20 appartements. Permis accordé le 2026-06-12 à Shmc Holding. Adresse du terrain : Moulin d'eau. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Gassin",
   "lieu": "Moulin d'eau",
-  "lat": 43.22268,
-  "lng": 6.57046,
-  "precision": "rue",
+  "lat": 43.22224,
+  "lng": 6.57042,
+  "precision": "parcelle",
   "date_evenement": "2026-06-15",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6372,7 +6371,8 @@
   "nb_logements": 20,
   "nb_appartements": 20,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831162500054",
@@ -6451,9 +6451,9 @@
   "resume": "Chantier ouvert le 2026-06-08 : 69 appartements. Permis accordé le 2023-06-12 à Clemenceau. Adresse du terrain : Le Village. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Gonfaron",
   "lieu": "Le Village",
-  "lat": 43.32081,
-  "lng": 6.28758,
-  "precision": "rue",
+  "lat": 43.31966,
+  "lng": 6.28438,
+  "precision": "parcelle",
   "date_evenement": "2026-06-08",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6466,7 +6466,8 @@
   "nb_logements": 69,
   "nb_appartements": 69,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831202500008",
@@ -6478,9 +6479,9 @@
   "resume": "Chantier ouvert le 2026-06-08 : 5 appartements, dont 5 logements sociaux. Permis accordé le 2025-09-15 à Dorik Investissement. Adresse du terrain : Rd 560. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Saint-Zacharie",
   "lieu": "Rd 560",
-  "lat": 43.37763,
-  "lng": 5.6942,
-  "precision": "rue",
+  "lat": 43.38649,
+  "lng": 5.71656,
+  "precision": "parcelle",
   "date_evenement": "2026-06-08",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6493,7 +6494,8 @@
   "nb_logements": 5,
   "nb_appartements": 5,
   "nb_maisons": 0,
-  "nb_sociaux": 5
+  "nb_sociaux": 5,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830492500038",
@@ -6640,9 +6642,9 @@
   "resume": "Chantier ouvert le 2026-04-30 : 48 appartements, dont 15 logements sociaux. Permis accordé le 2024-08-07 à Nexity Ir Programmes Region Sud. Adresse du terrain : Rue Lamartine. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Residence Amigas », 18 logements, règlement de copropriété du 2023-07-17.",
   "commune": "Toulon",
   "lieu": "Rue Lamartine",
-  "lat": 43.12279,
-  "lng": 5.94418,
-  "precision": "rue",
+  "lat": 43.12305,
+  "lng": 5.94398,
+  "precision": "parcelle",
   "date_evenement": "2026-04-30",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6662,7 +6664,7 @@
   "nb_sociaux": 15,
   "rnic": "AI3153251",
   "nom_residence": "Residence Amigas",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312323O0074",
@@ -6728,9 +6730,9 @@
   "resume": "Chantier ouvert le 2026-04-20 : 10 appartements. Permis accordé le 2025-03-18 à Ca De La Provence Verte. Adresse du terrain : Avenue de Lattre de Tassig. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Brignoles",
   "lieu": "Avenue de Lattre de Tassig",
-  "lat": 43.40369,
-  "lng": 6.07402,
-  "precision": "rue",
+  "lat": 43.40407,
+  "lng": 6.06652,
+  "precision": "parcelle",
   "date_evenement": "2026-04-20",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6743,7 +6745,8 @@
   "nb_logements": 10,
   "nb_appartements": 10,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08301924B0055",
@@ -6755,9 +6758,9 @@
   "resume": "Chantier ouvert le 2026-04-08 : 10 appartements. Permis accordé le 2025-04-29 à Le Parc Du Content. Adresse du terrain : Chemin des Vignerons. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Le Parc du Content », 39 logements, règlement de copropriété du 2026-12-17.",
   "commune": "Bormes-les-Mimosas",
   "lieu": "Chemin des Vignerons",
-  "lat": 43.13642,
-  "lng": 6.3361,
-  "precision": "rue",
+  "lat": 43.13632,
+  "lng": 6.33326,
+  "precision": "parcelle",
   "date_evenement": "2026-04-08",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6777,7 +6780,7 @@
   "nb_sociaux": 0,
   "rnic": "BA0204123",
   "nom_residence": "Le Parc du Content",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830422400018",
@@ -6789,9 +6792,9 @@
   "resume": "Chantier ouvert le 2026-04-03 : 39 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-04 à Sccv Giscles Promotion. Adresse du terrain : Avenue de la Giscle. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Diagnostics énergie : 51 DPE de appartements neufs établis entre le 2026-06-30 et le 2026-06-30.",
   "commune": "Cogolin",
   "lieu": "Avenue de la Giscle",
-  "lat": 43.25304,
-  "lng": 6.53909,
-  "precision": "rue",
+  "lat": 43.25378,
+  "lng": 6.53916,
+  "precision": "parcelle",
   "date_evenement": "2026-06-30",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6813,7 +6816,7 @@
    "83042_0170"
   ],
   "dpe_neufs": 51,
-  "maj": "2026-12-31T22:03:18+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830272400012",
@@ -6825,9 +6828,9 @@
   "resume": "Chantier ouvert le 2026-03-30 : 6 maisons, dont 6 logements sociaux. Permis accordé le 2024-11-15 à Icf Sud-Est Mediterranee Sa D'Hlm. Adresse du terrain : Chemin du Pas d'antuni. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "La Cadière-d'Azur",
   "lieu": "Chemin du Pas d'antuni",
-  "lat": 43.19069,
-  "lng": 5.74355,
-  "precision": "rue",
+  "lat": 43.18987,
+  "lng": 5.74689,
+  "precision": "parcelle",
   "date_evenement": "2026-03-30",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6840,7 +6843,8 @@
   "nb_logements": 6,
   "nb_appartements": 0,
   "nb_maisons": 6,
-  "nb_sociaux": 6
+  "nb_sociaux": 6,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831292200043",
@@ -6912,9 +6916,9 @@
   "resume": "Chantier ouvert le 2026-03-09 : 3 maisons. Permis accordé le 2025-10-17 à Bmg Patrimoine. Adresse du terrain : Chemin de la Vicairie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Grimaud",
   "lieu": "Chemin de la Vicairie",
-  "lat": 43.26972,
-  "lng": 6.52006,
-  "precision": "rue",
+  "lat": 43.27475,
+  "lng": 6.51542,
+  "precision": "parcelle",
   "date_evenement": "2026-03-09",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6927,7 +6931,8 @@
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830422200035",
@@ -6966,9 +6971,9 @@
   "resume": "Chantier ouvert le 2026-01-22 : 3 appartements. Permis accordé le 2025-09-30 à Commune De Cotignac. Adresse du terrain : Place de la Mairie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Cotignac",
   "lieu": "Place de la Mairie",
-  "lat": 43.52904,
-  "lng": 6.14904,
-  "precision": "rue",
+  "lat": 43.52811,
+  "lng": 6.15096,
+  "precision": "parcelle",
   "date_evenement": "2026-01-22",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -6981,7 +6986,8 @@
   "nb_logements": 3,
   "nb_appartements": 3,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312624C0067",
@@ -7101,9 +7107,9 @@
   "resume": "Chantier ouvert le 2025-12-22 : 46 appartements, dont 30 logements sociaux. Permis accordé le 2025-09-09 à Bouygues Immobilier. Adresse du terrain : Avenue de la Roseraie. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 7 ventes sur plan (VEFA) enregistrées entre le 2025-12-23 et le 2026-03-09.",
   "commune": "Toulon",
   "lieu": "Avenue de la Roseraie",
-  "lat": 43.12353,
-  "lng": 5.95629,
-  "precision": "rue",
+  "lat": 43.12363,
+  "lng": 5.95518,
+  "precision": "parcelle",
   "date_evenement": "2025-12-22",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7125,7 +7131,7 @@
    "83137000BE0357"
   ],
   "ventes_plan": 7,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08313724C0071",
@@ -7137,9 +7143,9 @@
   "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-12-19 et le 2026-03-24. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18.",
   "commune": "Toulon",
   "lieu": "Rue Charles Lejeune",
-  "lat": 43.11968,
-  "lng": 5.98047,
-  "precision": "rue",
+  "lat": 43.11965,
+  "lng": 5.98062,
+  "precision": "parcelle",
   "date_evenement": "2025-12-18",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7163,7 +7169,7 @@
   "nb_sociaux": 0,
   "rnic": "AJ6544183",
   "nom_residence": "Clos Lily",
-  "maj": "2027-01-02T04:08:50+00:00",
+  "maj": "2027-01-02",
   "vefa": [
    "83137000BC0251"
   ],
@@ -7320,9 +7326,9 @@
   "resume": "Chantier ouvert le 2025-12-01 : 11 appartements. Permis accordé le 2023-12-04 à Les Bastides Ensoleillees. Adresse du terrain : .. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Carcès",
   "lieu": ".",
-  "lat": 43.4764,
-  "lng": 6.182,
-  "precision": "commune",
+  "lat": 43.47803,
+  "lng": 6.19089,
+  "precision": "parcelle",
   "date_evenement": "2025-12-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7335,7 +7341,8 @@
   "nb_logements": 11,
   "nb_appartements": 11,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830692500084",
@@ -7347,9 +7354,9 @@
   "resume": "Chantier ouvert le 2025-12-01 : 3 maisons. Permis accordé le 2025-06-12 à Pavoise. Adresse du terrain : Rue de la Rascasse. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Hyères",
   "lieu": "Rue de la Rascasse",
-  "lat": 43.11741,
-  "lng": 6.20104,
-  "precision": "rue",
+  "lat": 43.1176,
+  "lng": 6.20049,
+  "precision": "parcelle",
   "date_evenement": "2025-12-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7362,7 +7369,8 @@
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831152400071",
@@ -7374,9 +7382,9 @@
   "resume": "Chantier ouvert le 2025-12-01 : 4 appartements. Permis accordé le 2024-09-05 à Sainte Maxime 4. Adresse du terrain : Chemin de Veirane. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 3 ventes sur plan (VEFA) enregistrées entre le 2025-12-31 et le 2026-03-10.",
   "commune": "Sainte-Maxime",
   "lieu": "Chemin de Veirane",
-  "lat": 43.30381,
-  "lng": 6.6241,
-  "precision": "rue",
+  "lat": 43.30382,
+  "lng": 6.62437,
+  "precision": "parcelle",
   "date_evenement": "2025-12-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7398,7 +7406,7 @@
    "831150000F0564"
   ],
   "ventes_plan": 3,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830352300040",
@@ -7464,9 +7472,9 @@
   "resume": "Chantier ouvert le 2025-11-24 : 3 appartements, dont 3 logements sociaux. Permis accordé le 2025-03-28 à La Pouresse. Adresse du terrain : Lotissement les Restanques. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Rougiers",
   "lieu": "Lotissement les Restanques",
-  "lat": 43.38914,
-  "lng": 5.85066,
-  "precision": "rue",
+  "lat": 43.38888,
+  "lng": 5.85015,
+  "precision": "parcelle",
   "date_evenement": "2025-11-24",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7479,7 +7487,8 @@
   "nb_logements": 3,
   "nb_appartements": 3,
   "nb_maisons": 0,
-  "nb_sociaux": 3
+  "nb_sociaux": 3,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831232500006",
@@ -7518,9 +7527,9 @@
   "resume": "Chantier ouvert le 2025-11-17 : 25 appartements, dont 25 logements sociaux. Permis accordé le 2024-06-19 à Cdc Habitat Social Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Rue Republique. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Rue Republique",
-  "lat": 43.09311,
-  "lng": 5.83902,
-  "precision": "rue",
+  "lat": 43.09402,
+  "lng": 5.83675,
+  "precision": "parcelle",
   "date_evenement": "2025-11-17",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7533,7 +7542,8 @@
   "nb_logements": 25,
   "nb_appartements": 25,
   "nb_maisons": 0,
-  "nb_sociaux": 25
+  "nb_sociaux": 25,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312623C0116",
@@ -7545,9 +7555,9 @@
   "resume": "Chantier ouvert le 2025-11-15 : 70 appartements, dont 21 logements sociaux. Permis accordé le 2024-10-17 à Societe D'Etude Et De Gestion De Programmes Immobiliers. Adresse du terrain : Voie du Lotissement \"\"rozzi. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Voie du Lotissement \"\"rozzi",
-  "lat": 43.09927,
-  "lng": 5.90315,
-  "precision": "rue",
+  "lat": 43.08265,
+  "lng": 5.88297,
+  "precision": "parcelle",
   "date_evenement": "2025-11-15",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7560,7 +7570,8 @@
   "nb_logements": 70,
   "nb_appartements": 70,
   "nb_maisons": 0,
-  "nb_sociaux": 21
+  "nb_sociaux": 21,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831292400064",
@@ -7599,9 +7610,9 @@
   "resume": "Chantier ouvert le 2025-10-24 : 6 appartements, dont 6 logements sociaux. Permis accordé le 2025-01-03 à Erilia. Adresse du terrain : Rue du Pensionnat. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Villa Panisse », 20 logements, règlement de copropriété du 2024-12-17. Ventes DVF : 6 ventes sur plan (VEFA) enregistrées entre le 2025-01-28 et le 2026-06-22.",
   "commune": "Le Pradet",
   "lieu": "Rue du Pensionnat",
-  "lat": 43.10612,
-  "lng": 6.02116,
-  "precision": "rue",
+  "lat": 43.10616,
+  "lng": 6.02125,
+  "precision": "parcelle",
   "date_evenement": "2025-10-24",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7625,7 +7636,7 @@
   "nb_sociaux": 6,
   "rnic": "AJ7695620",
   "nom_residence": "Villa Panisse",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2027-01-02",
   "vefa": [
    "83098000AP0662"
   ],
@@ -7722,9 +7733,9 @@
   "resume": "Chantier ouvert le 2025-09-29 : 93 appartements. Permis accordé le 2025-03-12 à Nove. Adresse du terrain : Rue Henri Vienne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « L'Avant-Garde », 42 logements, règlement de copropriété du 2023-03-08. Ventes DVF : 5 ventes sur plan (VEFA) enregistrées entre le 2025-05-28 et le 2025-12-30.",
   "commune": "Toulon",
   "lieu": "Rue Henri Vienne",
-  "lat": 43.12938,
-  "lng": 5.92216,
-  "precision": "rue",
+  "lat": 43.12981,
+  "lng": 5.92252,
+  "precision": "parcelle",
   "date_evenement": "2025-09-29",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7748,7 +7759,7 @@
   "nb_sociaux": 0,
   "rnic": "AI0415091",
   "nom_residence": "L'Avant-Garde",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2027-01-02",
   "vefa": [
    "83137000CY0258"
   ],
@@ -7759,14 +7770,14 @@
   "agent": "immobilier",
   "type": "construction",
   "cible": "residence",
-  "cible_nom": "Chantier 09/2025 – 51 appartements – Rue Roger Giraud - Avenue",
-  "titre": "En construction – 51 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-09-10 : 51 appartements, dont 16 logements sociaux. Permis accordé le 2023-08-17 à Sci Mediterranee. Adresse du terrain : Rue Roger Giraud - Avenue. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « copropriété neuve », 51 logements, règlement de copropriété du 2025-11-19.",
+  "cible_nom": "Chantier 09/2025 – 88 appartements – Rue Roger Giraud - Avenue",
+  "titre": "En construction – 88 appartements à Toulon",
+  "resume": "Chantier ouvert le 2025-09-10 : 51 appartements, dont 16 logements sociaux. Permis accordé le 2023-08-17 à Sci Mediterranee. Adresse du terrain : Rue Roger Giraud - Avenue. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « copropriété neuve », 51 logements, règlement de copropriété du 2025-11-19. Fusionné avec le permis voisin 08313724C0088 (même terrain, même date) : 88 logements au total.",
   "commune": "Toulon",
   "lieu": "Rue Roger Giraud - Avenue",
-  "lat": 43.12676,
-  "lng": 5.96204,
-  "precision": "rue",
+  "lat": 43.12657,
+  "lng": 5.9624,
+  "precision": "parcelle",
   "date_evenement": "2025-09-10",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7780,39 +7791,15 @@
    }
   ],
   "fiabilite": "confirmé",
-  "nb_logements": 51,
-  "nb_appartements": 51,
+  "nb_logements": 88,
+  "nb_appartements": 88,
   "nb_maisons": 0,
-  "nb_sociaux": 16,
+  "nb_sociaux": 28,
   "rnic": "AJ4877858",
-  "maj": "2026-12-31T21:58:32+00:00"
- },
- {
-  "id": "immo-chantier-08313724C0088",
-  "agent": "immobilier",
-  "type": "construction",
-  "cible": "residence",
-  "cible_nom": "Chantier 09/2025 – 37 appartements – Avenue Colonel Picot",
-  "titre": "En construction – 37 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-09-10 : 37 appartements, dont 12 logements sociaux. Permis accordé le 2024-12-02 à Cogedim Provence. Adresse du terrain : Avenue Colonel Picot. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
-  "commune": "Toulon",
-  "lieu": "Avenue Colonel Picot",
-  "lat": 43.12935,
-  "lng": 5.96765,
-  "precision": "rue",
-  "date_evenement": "2025-09-10",
-  "date_detection": "2026-12-31T21:52:17+00:00",
-  "sources": [
-   {
-    "nom": "Sitadel – SDES (ministère de la Transition écologique)",
-    "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
-   }
-  ],
-  "fiabilite": "confirmé",
-  "nb_logements": 37,
-  "nb_appartements": 37,
-  "nb_maisons": 0,
-  "nb_sociaux": 12
+  "maj": "2027-01-02",
+  "fusionne": [
+   "immo-chantier-08313724C0088"
+  ]
  },
  {
   "id": "immo-chantier-08309024OC014",
@@ -7824,9 +7811,9 @@
   "resume": "Chantier ouvert le 2025-09-08 : 18 maisons, dont 6 logements sociaux. Permis accordé le 2024-05-23 à Jenzi. Adresse du terrain : Chemin de la Bouyere. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Ollioules",
   "lieu": "Chemin de la Bouyere",
-  "lat": 43.12263,
-  "lng": 5.87352,
-  "precision": "rue",
+  "lat": 43.12009,
+  "lng": 5.87483,
+  "precision": "parcelle",
   "date_evenement": "2025-09-08",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7839,7 +7826,8 @@
   "nb_logements": 18,
   "nb_appartements": 0,
   "nb_maisons": 18,
-  "nb_sociaux": 6
+  "nb_sociaux": 6,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08313723C0070",
@@ -7851,9 +7839,9 @@
   "resume": "Chantier ouvert le 2025-09-08 : 30 appartements, dont 16 logements sociaux. Permis accordé le 2023-10-16 à Snc Ip1R. Adresse du terrain : Rue des Freres Bonifay. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Toulon",
   "lieu": "Rue des Freres Bonifay",
-  "lat": 43.12166,
-  "lng": 5.93332,
-  "precision": "rue",
+  "lat": 43.14159,
+  "lng": 5.89408,
+  "precision": "parcelle",
   "date_evenement": "2025-09-08",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7866,7 +7854,8 @@
   "nb_logements": 30,
   "nb_appartements": 30,
   "nb_maisons": 0,
-  "nb_sociaux": 16
+  "nb_sociaux": 16,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08302323O0122",
@@ -7941,9 +7930,9 @@
   "resume": "Chantier ouvert le 2025-09-01 : 44 appartements, dont 9 logements sociaux. Permis accordé le 2022-03-15 à Soleiade. Adresse du terrain : Avenue Lou Mistraou. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Bormes-les-Mimosas",
   "lieu": "Avenue Lou Mistraou",
-  "lat": 43.14453,
-  "lng": 6.33351,
-  "precision": "rue",
+  "lat": 43.14267,
+  "lng": 6.34144,
+  "precision": "parcelle",
   "date_evenement": "2025-09-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -7956,7 +7945,8 @@
   "nb_logements": 44,
   "nb_appartements": 44,
   "nb_maisons": 0,
-  "nb_sociaux": 9
+  "nb_sociaux": 9,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08309024C0048",
@@ -7995,9 +7985,9 @@
   "resume": "Chantier ouvert le 2025-08-28 : 11 maisons. Permis accordé le 2025-06-19. Adresse du terrain : Les Houerts. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Gonfaron",
   "lieu": "Les Houerts",
-  "lat": 43.31623,
-  "lng": 6.28285,
-  "precision": "rue",
+  "lat": 43.31711,
+  "lng": 6.28569,
+  "precision": "parcelle",
   "date_evenement": "2025-08-28",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8010,7 +8000,8 @@
   "nb_logements": 11,
   "nb_appartements": 0,
   "nb_maisons": 11,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08313724C0082",
@@ -8049,9 +8040,9 @@
   "resume": "Chantier ouvert le 2025-08-01 : 25 appartements. Permis accordé le 2023-01-27 à Edmp-Paca. Adresse du terrain : Rue Alfonse Daudet. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-09-15 et le 2026-05-05.",
   "commune": "La Garde",
   "lieu": "Rue Alfonse Daudet",
-  "lat": 43.12199,
-  "lng": 6.00394,
-  "precision": "rue",
+  "lat": 43.12135,
+  "lng": 6.0035,
+  "precision": "parcelle",
   "date_evenement": "2025-08-01",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8073,7 +8064,7 @@
    "83062000AE0818"
   ],
   "ventes_plan": 12,
-  "maj": "2026-12-31T22:00:21+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830422400032",
@@ -8220,9 +8211,9 @@
   "resume": "Chantier ouvert le 2025-06-23 : 19 appartements, dont 19 logements sociaux. Permis accordé le 2024-12-16. Adresse du terrain : Avenue du Docteur Schweitz. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Diagnostics énergie : 20 DPE de appartements neufs établis entre le 2026-09-21 et le 2026-09-22.",
   "commune": "La Valette-du-Var",
   "lieu": "Avenue du Docteur Schweitz",
-  "lat": 43.13698,
-  "lng": 5.98991,
-  "precision": "rue",
+  "lat": 43.13618,
+  "lng": 5.98791,
+  "precision": "parcelle",
   "date_evenement": "2026-09-22",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8244,7 +8235,7 @@
    "83144_0249"
   ],
   "dpe_neufs": 20,
-  "maj": "2026-12-31T22:03:18+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08302322O0048",
@@ -8319,9 +8310,9 @@
   "resume": "Chantier ouvert le 2025-06-06 : 4 maisons. Permis accordé le 2023-08-10 à Beci. Adresse du terrain : Boulevard de Manoir Clare. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Grimaud",
   "lieu": "Boulevard de Manoir Clare",
-  "lat": 43.29853,
-  "lng": 6.60859,
-  "precision": "rue",
+  "lat": 43.29855,
+  "lng": 6.60948,
+  "precision": "parcelle",
   "date_evenement": "2025-06-06",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8334,7 +8325,8 @@
   "nb_logements": 4,
   "nb_appartements": 0,
   "nb_maisons": 4,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312323O0014",
@@ -8373,9 +8365,9 @@
   "resume": "Chantier ouvert le 2025-05-28 : 3 maisons. Permis accordé le 2023-05-12 à Societe De Promotion Et D' Investissement Du Domaine D'Eoures. Adresse du terrain : Chemin de la Perrussonne. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Aubagne",
   "lieu": "Chemin de la Perrussonne",
-  "lat": 43.28066,
-  "lng": 5.5435,
-  "precision": "rue",
+  "lat": 43.27824,
+  "lng": 5.54328,
+  "precision": "parcelle",
   "date_evenement": "2025-05-28",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8388,7 +8380,8 @@
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08303421C0049",
@@ -8620,9 +8613,9 @@
   "resume": "Chantier ouvert le 2025-03-17 : 7 appartements. Permis accordé le 2023-05-03 à Sccv Terrasses D'Azur. Adresse du terrain : Rue Jean Natte. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Hyères",
   "lieu": "Rue Jean Natte",
-  "lat": 43.11789,
-  "lng": 6.11893,
-  "precision": "rue",
+  "lat": 43.11787,
+  "lng": 6.11935,
+  "precision": "parcelle",
   "date_evenement": "2025-03-17",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8635,7 +8628,8 @@
   "nb_logements": 7,
   "nb_appartements": 7,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0831012100092",
@@ -8647,9 +8641,9 @@
   "resume": "Chantier ouvert le 2025-03-10 : 10 appartements. Permis accordé le 2022-04-04 à Gestim. Adresse du terrain : Route des Marres. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Ramatuelle",
   "lieu": "Route des Marres",
-  "lat": 43.24221,
-  "lng": 6.63907,
-  "precision": "rue",
+  "lat": 43.25366,
+  "lng": 6.63686,
+  "precision": "parcelle",
   "date_evenement": "2025-03-10",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8662,7 +8656,8 @@
   "nb_logements": 10,
   "nb_appartements": 10,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08314424C0025",
@@ -8674,9 +8669,9 @@
   "resume": "Chantier ouvert le 2025-03-06 : 78 appartements, dont 26 logements sociaux. Permis accordé le 2024-08-07 à Splm. Adresse du terrain : Rue Paul Eluard. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Paul Eluard la Valette », 79 logements, règlement de copropriété du 2025-05-19.",
   "commune": "La Valette-du-Var",
   "lieu": "Rue Paul Eluard",
-  "lat": 43.13486,
-  "lng": 5.99001,
-  "precision": "rue",
+  "lat": 43.1343,
+  "lng": 5.99097,
+  "precision": "parcelle",
   "date_evenement": "2025-03-06",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8696,7 +8691,7 @@
   "nb_sociaux": 26,
   "rnic": "AJ3443587",
   "nom_residence": "Paul Eluard la Valette",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08312321O0086",
@@ -8772,9 +8767,9 @@
   "resume": "Chantier ouvert le 2025-01-30 : 49 appartements et 1 maison, dont 25 logements sociaux. Permis accordé le 2020-06-11. Adresse du terrain : Chemin Saint Marc Bas. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "La Cadière-d'Azur",
   "lieu": "Chemin Saint Marc Bas",
-  "lat": 43.19103,
-  "lng": 5.74112,
-  "precision": "rue",
+  "lat": 43.18951,
+  "lng": 5.74013,
+  "precision": "parcelle",
   "date_evenement": "2025-01-30",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8787,7 +8782,8 @@
   "nb_logements": 50,
   "nb_appartements": 49,
   "nb_maisons": 1,
-  "nb_sociaux": 25
+  "nb_sociaux": 25,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-08302324O0025",
@@ -8799,9 +8795,9 @@
   "resume": "Chantier ouvert le 2025-01-27 : 4 maisons. Permis accordé le 2024-08-26. Adresse du terrain : Chemin du Luc. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Brignoles",
   "lieu": "Chemin du Luc",
-  "lat": 43.4065,
-  "lng": 6.0614,
-  "precision": "commune",
+  "lat": 43.40387,
+  "lng": 6.09607,
+  "precision": "parcelle",
   "date_evenement": "2025-01-27",
   "date_detection": "2026-12-31T21:52:17+00:00",
   "sources": [
@@ -8814,7 +8810,8 @@
   "nb_logements": 4,
   "nb_appartements": 0,
   "nb_maisons": 4,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-chantier-0830982110037",
@@ -8950,9 +8947,9 @@
   "resume": "Travaux terminés le 2026-11-03 : 33 appartements. Permis accordé le 2021-05-29 à Societe Francaise Des Habitations Economiques - Societe Anonyme D'Habitations A Loyer Modere. Adresse du terrain : Avenue de la Couronne des Pins. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Aubagne",
   "lieu": "Avenue de la Couronne des Pins",
-  "lat": 43.27692,
-  "lng": 5.55539,
-  "precision": "rue",
+  "lat": 43.27721,
+  "lng": 5.55369,
+  "precision": "parcelle",
   "date_evenement": "2026-11-03",
   "date_detection": "2026-12-31T04:08:18+00:00",
   "sources": [
@@ -8965,7 +8962,8 @@
   "nb_logements": 33,
   "nb_appartements": 33,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-01302821B0011",
@@ -8977,9 +8975,9 @@
   "resume": "Travaux terminés le 2026-11-03 : 26 appartements. Permis accordé le 2021-07-06 à Bouygues Immobilier. Adresse du terrain : Avenue Fernand Gassion. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "La Ciotat",
   "lieu": "Avenue Fernand Gassion",
-  "lat": 43.17981,
-  "lng": 5.60578,
-  "precision": "rue",
+  "lat": 43.1849,
+  "lng": 5.60675,
+  "precision": "parcelle",
   "date_evenement": "2026-11-03",
   "date_detection": "2026-12-31T04:08:18+00:00",
   "sources": [
@@ -8992,7 +8990,8 @@
   "nb_logements": 26,
   "nb_appartements": 26,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08306921Y0196",
@@ -9004,9 +9003,9 @@
   "resume": "Travaux terminés le 2026-10-30 : 41 appartements. Permis accordé le 2022-01-27 à Societe Civile Immobiliere Verts Villages. Adresse du terrain : Impas des Pivoines. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Clos Harmony », 42 logements, règlement de copropriété du 2023-12-19.",
   "commune": "Hyères",
   "lieu": "Impas des Pivoines",
-  "lat": 43.11921,
-  "lng": 6.11538,
-  "precision": "rue",
+  "lat": 43.11925,
+  "lng": 6.11503,
+  "precision": "parcelle",
   "date_evenement": "2026-10-30",
   "date_detection": "2026-12-31T04:08:18+00:00",
   "sources": [
@@ -9026,7 +9025,7 @@
   "nb_sociaux": 0,
   "rnic": "AI4605432",
   "nom_residence": "Clos Harmony",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08304722H0041",
@@ -9080,9 +9079,9 @@
   "resume": "Permis de construire accordé le 2026-11-27 pour 47 logements (47 collectifs, 0 individuels). Demandeur : Snc Lnc Berenice. Adresse du terrain : Avenue De Verdun. Étape : permis accordé (source Sitadel).",
   "commune": "Aubagne",
   "lieu": "Avenue De Verdun",
-  "lat": 43.287891,
-  "lng": 5.579958,
-  "precision": "rue",
+  "lat": 43.28829,
+  "lng": 5.57989,
+  "precision": "parcelle",
   "date_evenement": "2026-11-27",
   "date_detection": "2026-12-31",
   "nb_logements": 47,
@@ -9094,7 +9093,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0130072600028",
@@ -9106,9 +9106,9 @@
   "resume": "Permis de construire accordé le 2026-11-24 pour 9 logements (9 collectifs, 0 individuels). Demandeur : Sendai. Adresse du terrain : Place Charles Adrien. Étape : permis accordé (source Sitadel).",
   "commune": "Auriol",
   "lieu": "Place Charles Adrien",
-  "lat": 43.370792,
-  "lng": 5.634336,
-  "precision": "rue",
+  "lat": 43.37088,
+  "lng": 5.63433,
+  "precision": "parcelle",
   "date_evenement": "2026-11-24",
   "date_detection": "2026-12-31",
   "nb_logements": 9,
@@ -9120,7 +9120,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0830392600001",
@@ -9132,9 +9133,9 @@
   "resume": "Permis de construire accordé le 2026-11-23 pour 9 logements (9 collectifs, 0 individuels). Demandeur : Le Mas De Bagatelle. Adresse du terrain : Route De Barjols. Étape : permis accordé (source Sitadel).",
   "commune": "Châteauvert",
   "lieu": "Route De Barjols",
-  "lat": 43.502871,
-  "lng": 6.026945,
-  "precision": "rue",
+  "lat": 43.50313,
+  "lng": 6.02591,
+  "precision": "parcelle",
   "date_evenement": "2026-11-23",
   "date_detection": "2026-12-31",
   "nb_logements": 9,
@@ -9146,7 +9147,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0830232600015",
@@ -9158,9 +9160,9 @@
   "resume": "Permis de construire accordé le 2026-11-16 pour 11 logements (11 collectifs, 0 individuels). Demandeur : Sccv Ecocity 2. Adresse du terrain : Rue De La République. Étape : permis accordé (source Sitadel).",
   "commune": "Brignoles",
   "lieu": "Rue De La République",
-  "lat": 43.406947,
-  "lng": 6.057658,
-  "precision": "rue",
+  "lat": 43.40684,
+  "lng": 6.05754,
+  "precision": "parcelle",
   "date_evenement": "2026-11-16",
   "date_detection": "2026-12-31",
   "nb_logements": 11,
@@ -9172,7 +9174,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0130282600042",
@@ -9184,9 +9187,9 @@
   "resume": "Permis de construire accordé le 2026-11-06 pour 12 logements (12 collectifs, 0 individuels). Adresse du terrain : Avenue De La Pétanque. Étape : permis accordé (source Sitadel).",
   "commune": "La Ciotat",
   "lieu": "Avenue De La Pétanque",
-  "lat": 43.175543,
-  "lng": 5.599989,
-  "precision": "rue",
+  "lat": 43.17516,
+  "lng": 5.60031,
+  "precision": "parcelle",
   "date_evenement": "2026-11-06",
   "date_detection": "2026-12-31",
   "nb_logements": 12,
@@ -9198,7 +9201,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "sec-2026-12-25-la-garde-agression-1",
@@ -9427,9 +9431,9 @@
   "resume": "Travaux terminés le 2026-10-14 : 25 appartements. Permis accordé le 2022-05-04 à Soc Gardeenne D Economie Mixte. Adresse du terrain : La Cheilane. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "La Londe-les-Maures",
   "lieu": "La Cheilane",
-  "lat": 43.1456,
-  "lng": 6.25013,
-  "precision": "rue",
+  "lat": 43.14324,
+  "lng": 6.24425,
+  "precision": "parcelle",
   "date_evenement": "2026-10-14",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9442,7 +9446,8 @@
   "nb_logements": 25,
   "nb_appartements": 25,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-0130051900176",
@@ -9481,9 +9486,9 @@
   "resume": "Travaux terminés le 2026-10-06 : 19 appartements. Permis accordé le 2023-06-14 à Soc Gardeenne D Economie Mixte. Adresse du terrain : Vieux Chemin de Sainte Mus. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "La Garde",
   "lieu": "Vieux Chemin de Sainte Mus",
-  "lat": 43.13513,
-  "lng": 6.03968,
-  "precision": "rue",
+  "lat": 43.12306,
+  "lng": 5.98506,
+  "precision": "parcelle",
   "date_evenement": "2026-10-06",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9496,7 +9501,8 @@
   "nb_logements": 19,
   "nb_appartements": 19,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08304924C0029",
@@ -9535,9 +9541,9 @@
   "resume": "Travaux terminés le 2026-08-27 : 3 maisons. Permis accordé le 2026-01-15. Adresse du terrain : Allee des Lauriers Tins. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Saint-Maximin-la-Sainte-Baume",
   "lieu": "Allee des Lauriers Tins",
-  "lat": 43.45116,
-  "lng": 5.85584,
-  "precision": "rue",
+  "lat": 43.45148,
+  "lng": 5.856,
+  "precision": "parcelle",
   "date_evenement": "2026-08-27",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9550,7 +9556,8 @@
   "nb_logements": 3,
   "nb_appartements": 0,
   "nb_maisons": 3,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-0831292300152",
@@ -9562,9 +9569,9 @@
   "resume": "Travaux terminés le 2026-08-05 : 6 maisons. Permis accordé le 2024-03-22 à Moderny. Adresse du terrain : Impasse des Lilas. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Le Clos des Oliviers », 6 logements, règlement de copropriété du 2025-11-07.",
   "commune": "Six-Fours-les-Plages",
   "lieu": "Impasse des Lilas",
-  "lat": 43.08962,
-  "lng": 5.84264,
-  "precision": "rue",
+  "lat": 43.08903,
+  "lng": 5.84156,
+  "precision": "parcelle",
   "date_evenement": "2026-08-05",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9584,7 +9591,7 @@
   "nb_sociaux": 0,
   "rnic": "AJ5228218",
   "nom_residence": "Le Clos des Oliviers",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-0831152400059",
@@ -9701,9 +9708,9 @@
   "resume": "Travaux terminés le 2026-07-23 : 93 appartements. Permis accordé le 2023-08-21 à Deux Cents Groupe Ggl. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux). Résidence « Campus Gasquet » pour étudiants et jeunes actifs, inaugurée fin septembre 2026. Registre des copropriétés : « Green Lodge », 40 logements, règlement de copropriété du 2023-12-28. Diagnostics énergie : 94 DPE de appartements neufs établis entre le 2026-07-01 et le 2026-07-01.",
   "commune": "Toulon",
   "lieu": "Avenue Joseph Gasquet",
-  "lat": 43.12205,
-  "lng": 5.9706,
-  "precision": "rue",
+  "lat": 43.1249,
+  "lng": 5.96482,
+  "precision": "parcelle",
   "date_evenement": "2026-07-23",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9729,7 +9736,7 @@
   "nb_appartements": 93,
   "nb_maisons": 0,
   "nb_sociaux": 0,
-  "maj": "2026-12-31T22:03:18+00:00",
+  "maj": "2027-01-02",
   "rnic": "AI5871132",
   "nom_residence": "Green Lodge",
   "dpe": [
@@ -9747,9 +9754,9 @@
   "resume": "Travaux terminés le 2026-07-06 : 79 appartements. Permis accordé le 2022-06-16 à Sci Mediterranee. Adresse du terrain : Place General de Gaulle. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Coeur Village », 79 logements, règlement de copropriété du 2023-10-06. Ventes DVF : 24 ventes sur plan (VEFA) enregistrées entre le 2025-02-13 et le 2026-06-29. Diagnostics énergie : 59 DPE de appartements neufs établis entre le 2026-01-14 et le 2026-01-14. Diagnostics énergie : 20 DPE de appartements neufs établis entre le 2026-01-14 et le 2026-01-14.",
   "commune": "Solliès-Pont",
   "lieu": "Place General de Gaulle",
-  "lat": 43.19069,
-  "lng": 6.04075,
-  "precision": "rue",
+  "lat": 43.19049,
+  "lng": 6.03927,
+  "precision": "parcelle",
   "date_evenement": "2026-07-06",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9777,7 +9784,7 @@
   "nb_sociaux": 0,
   "rnic": "AI3556024",
   "nom_residence": "Coeur Village",
-  "maj": "2026-12-31T22:03:18+00:00",
+  "maj": "2027-01-02",
   "vefa": [
    "83130000AT0041"
   ],
@@ -9800,9 +9807,9 @@
   "resume": "Travaux terminés le 2026-06-17 : 40 appartements. Permis accordé le 2023-07-26 à Sci Mediterranee. Adresse du terrain : Rue Charles Lejeune. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Toulon",
   "lieu": "Rue Charles Lejeune",
-  "lat": 43.11968,
-  "lng": 5.98047,
-  "precision": "rue",
+  "lat": 43.11962,
+  "lng": 5.98002,
+  "precision": "parcelle",
   "date_evenement": "2026-06-17",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9815,7 +9822,8 @@
   "nb_logements": 40,
   "nb_appartements": 40,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-0130221700055",
@@ -9827,9 +9835,9 @@
   "resume": "Travaux terminés le 2026-06-12 : 30 appartements, dont 30 logements sociaux. Permis accordé le 2019-01-18 à Sa Hlm Le Nouveau Logis Provencal. Adresse du terrain : Avenue Alphonse Daudet. Source : Sitadel (déclaration d'achèvement des travaux). Diagnostics énergie : 3 DPE de appartements neufs établis entre le 2026-04-15 et le 2026-04-15.",
   "commune": "Cassis",
   "lieu": "Avenue Alphonse Daudet",
-  "lat": 43.21828,
-  "lng": 5.53618,
-  "precision": "rue",
+  "lat": 43.21859,
+  "lng": 5.53581,
+  "precision": "parcelle",
   "date_evenement": "2026-06-12",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9851,7 +9859,7 @@
    "13022_0052_00007_bis"
   ],
   "dpe_neufs": 3,
-  "maj": "2026-12-31T22:03:18+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-0830192500050",
@@ -9924,9 +9932,9 @@
   "resume": "Travaux terminés le 2026-06-08 : 6 appartements. Permis accordé le 2023-11-06. Adresse du terrain : non précisée. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Flassans-sur-Issole",
   "lieu": "",
-  "lat": 43.3694,
-  "lng": 6.2224,
-  "precision": "commune",
+  "lat": 43.36921,
+  "lng": 6.2181,
+  "precision": "parcelle",
   "date_evenement": "2026-06-08",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9939,7 +9947,8 @@
   "nb_logements": 6,
   "nb_appartements": 6,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08313722C0077",
@@ -9951,9 +9960,9 @@
   "resume": "Travaux terminés le 2026-06-05 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-11-07 à Sci Mediterranee. Adresse du terrain : Boulevard Picon. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Jolidon », 40 logements, règlement de copropriété du 2024-10-31. Diagnostics énergie : 40 DPE de appartements neufs établis entre le 2026-02-23 et le 2026-02-23.",
   "commune": "Toulon",
   "lieu": "Boulevard Picon",
-  "lat": 43.13333,
-  "lng": 5.91285,
-  "precision": "rue",
+  "lat": 43.13224,
+  "lng": 5.91324,
+  "precision": "parcelle",
   "date_evenement": "2026-06-05",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -9977,7 +9986,7 @@
   "nb_sociaux": 12,
   "rnic": "AJ7379407",
   "nom_residence": "Jolidon",
-  "maj": "2026-12-31T22:03:18+00:00",
+  "maj": "2027-01-02",
   "dpe": [
    "83137_4665_00338"
   ],
@@ -9993,9 +10002,9 @@
   "resume": "Travaux terminés le 2026-05-29 : 12 appartements. Permis accordé le 2024-03-11 à Compagnie Immobiliere Et Fonciere De Provence. Adresse du terrain : Boulevard de l'esplanade. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « l'INTEMPORELLE », 12 logements, règlement de copropriété du 2026-06-26. Diagnostics énergie : 13 DPE de appartements neufs établis entre le 2026-06-09 et le 2026-06-09.",
   "commune": "La Garde-Freinet",
   "lieu": "Boulevard de l'esplanade",
-  "lat": 43.31604,
-  "lng": 6.47072,
-  "precision": "rue",
+  "lat": 43.31755,
+  "lng": 6.47084,
+  "precision": "parcelle",
   "date_evenement": "2026-05-29",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10019,7 +10028,7 @@
   "nb_sociaux": 0,
   "rnic": "AJ8545881",
   "nom_residence": "l'INTEMPORELLE",
-  "maj": "2026-12-31T22:03:18+00:00",
+  "maj": "2027-01-02",
   "dpe": [
    "83063_0309"
   ],
@@ -10160,9 +10169,9 @@
   "resume": "Travaux terminés le 2026-04-30 : 40 appartements, dont 12 logements sociaux. Permis accordé le 2022-06-16 à Cite Des Arenas Vitrolles. Adresse du terrain : Avenue Joseph Gasquet. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Toulon",
   "lieu": "Avenue Joseph Gasquet",
-  "lat": 43.12205,
-  "lng": 5.9706,
-  "precision": "rue",
+  "lat": 43.12529,
+  "lng": 5.96303,
+  "precision": "parcelle",
   "date_evenement": "2026-04-30",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10175,7 +10184,8 @@
   "nb_logements": 40,
   "nb_appartements": 40,
   "nb_maisons": 0,
-  "nb_sociaux": 12
+  "nb_sociaux": 12,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08303421C0062",
@@ -10214,9 +10224,9 @@
   "resume": "Travaux terminés le 2026-04-27 : 20 appartements, dont 20 logements sociaux. Permis accordé le 2022-05-03. Adresse du terrain : Lotissement le Hameau du P. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Le Castellet",
   "lieu": "Lotissement le Hameau du P",
-  "lat": 43.22941,
-  "lng": 5.7637,
-  "precision": "rue",
+  "lat": 43.17675,
+  "lng": 5.77139,
+  "precision": "parcelle",
   "date_evenement": "2026-04-27",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10229,7 +10239,8 @@
   "nb_logements": 20,
   "nb_appartements": 20,
   "nb_maisons": 0,
-  "nb_sociaux": 20
+  "nb_sociaux": 20,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08312321O0103",
@@ -10338,9 +10349,9 @@
   "resume": "Travaux terminés le 2026-04-10 : 31 appartements, dont 31 logements sociaux. Permis accordé le 2022-03-15 à Icade Promotion. Adresse du terrain : Rue de l'enclos. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Lorgues",
   "lieu": "Rue de l'enclos",
-  "lat": 43.49421,
-  "lng": 6.36466,
-  "precision": "rue",
+  "lat": 43.49558,
+  "lng": 6.36381,
+  "precision": "parcelle",
   "date_evenement": "2026-04-10",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10353,7 +10364,8 @@
   "nb_logements": 31,
   "nb_appartements": 31,
   "nb_maisons": 0,
-  "nb_sociaux": 31
+  "nb_sociaux": 31,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-0831152300013",
@@ -10365,9 +10377,9 @@
   "resume": "Travaux terminés le 2026-04-09 : 4 maisons. Permis accordé le 2023-02-21 à Giordanengo Promotion. Adresse du terrain : Chemin du Soleil. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Villa Maima », 4 logements, règlement de copropriété du 2023-12-08.",
   "commune": "Sainte-Maxime",
   "lieu": "Chemin du Soleil",
-  "lat": 43.3063,
-  "lng": 6.6292,
-  "precision": "rue",
+  "lat": 43.30643,
+  "lng": 6.62951,
+  "precision": "parcelle",
   "date_evenement": "2026-04-09",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10387,7 +10399,7 @@
   "nb_sociaux": 0,
   "rnic": "AJ8330615",
   "nom_residence": "Villa Maima",
-  "maj": "2026-12-31T21:58:32+00:00"
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08312621C0143",
@@ -10529,9 +10541,9 @@
   "resume": "Travaux terminés le 2026-03-27 : 35 appartements. Permis accordé le 2020-10-28 à Societe Civile Immobiliere Le 256. Adresse du terrain : Notre Dame des Anges. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Cogolin",
   "lieu": "Notre Dame des Anges",
-  "lat": 43.25423,
-  "lng": 6.52271,
-  "precision": "rue",
+  "lat": 43.25481,
+  "lng": 6.52761,
+  "precision": "parcelle",
   "date_evenement": "2026-03-27",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10544,7 +10556,8 @@
   "nb_logements": 35,
   "nb_appartements": 35,
   "nb_maisons": 0,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-01300718A0036",
@@ -10592,9 +10605,9 @@
   "resume": "Travaux terminés le 2026-03-11 : 55 maisons. Permis accordé le 2023-01-24 à Cogedim Provence. Adresse du terrain : Avenue du 21 Aout 1944. Source : Sitadel (déclaration d'achèvement des travaux).",
   "commune": "Aubagne",
   "lieu": "Avenue du 21 Aout 1944",
-  "lat": 43.28737,
-  "lng": 5.56203,
-  "precision": "rue",
+  "lat": 43.28569,
+  "lng": 5.55629,
+  "precision": "parcelle",
   "date_evenement": "2026-03-11",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10607,7 +10620,8 @@
   "nb_logements": 55,
   "nb_appartements": 0,
   "nb_maisons": 55,
-  "nb_sociaux": 0
+  "nb_sociaux": 0,
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-livre-08300919T0058",
@@ -10841,9 +10855,9 @@
   "resume": "Travaux terminés le 2026-01-20 : 32 appartements. Permis accordé le 2021-11-17 à Sccv Rambla Liberte 3. Adresse du terrain : Avenue du Souvenir Francai. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Rambla Liberte », 64 logements, règlement de copropriété du 2023-12-22. Ventes DVF : 9 ventes sur plan (VEFA) enregistrées entre le 2025-02-28 et le 2025-03-20.",
   "commune": "Brignoles",
   "lieu": "Avenue du Souvenir Francai",
-  "lat": 43.40332,
-  "lng": 6.06489,
-  "precision": "rue",
+  "lat": 43.40386,
+  "lng": 6.0651,
+  "precision": "parcelle",
   "date_evenement": "2026-01-20",
   "date_detection": "2026-12-21T21:54:21+00:00",
   "sources": [
@@ -10867,7 +10881,7 @@
   "nb_sociaux": 0,
   "rnic": "AJ5536933",
   "nom_residence": "Rambla Liberte",
-  "maj": "2026-12-31T22:00:21+00:00",
+  "maj": "2027-01-02",
   "vefa": [
    "83023000AS0683"
   ],
@@ -11046,9 +11060,9 @@
   "resume": "Chantier ouvert le 2026-11-02 : 29 appartements. Permis accordé le 2026-10-21. Adresse du terrain : Boulevard de la Marine. Pas encore déclaré achevé. Même site qu'un 2e permis (18 appartements, chantier ouvert le même jour) : 47 logements au total, programme Hélio Marin. Source : Sitadel (déclaration d'ouverture de chantier).",
   "commune": "Hyères",
   "lieu": "Boulevard De La Marine",
-  "lat": 43.08747,
-  "lng": 6.15688,
-  "precision": "rue",
+  "lat": 43.08607,
+  "lng": 6.15661,
+  "precision": "parcelle",
   "date_evenement": "2026-11-02",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11058,7 +11072,7 @@
    }
   ],
   "fiabilite": "confirmé",
-  "maj": "2026-12-31T21:52:17+00:00",
+  "maj": "2027-01-02",
   "nb_logements": 47,
   "nb_appartements": 47,
   "nb_maisons": 0,
@@ -11077,9 +11091,9 @@
   "resume": "Permis de construire accordé le 2026-10-13 pour 21 logements (21 collectifs, 0 individuels). Demandeur : Nove. Adresse du terrain : Rue Tessala Caserne Vienot. Étape : permis accordé (source Sitadel).",
   "commune": "Aubagne",
   "lieu": "Rue Tessala Caserne Vienot",
-  "lat": 43.29549,
-  "lng": 5.55662,
-  "precision": "rue",
+  "lat": 43.29483,
+  "lng": 5.55527,
+  "precision": "parcelle",
   "date_evenement": "2026-10-13",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11088,7 +11102,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0831312500015",
@@ -11100,9 +11115,9 @@
   "resume": "Permis de construire accordé le 2026-10-09 pour 135 logements (135 collectifs, 0 individuels, dont 102 logements sociaux). Demandeur : Omnium Constructions Develop Locations. Adresse du terrain : Route Rd 554. Étape : permis accordé (source Sitadel).",
   "commune": "Solliès-Toucas",
   "lieu": "Route Rd 554",
-  "lat": 43.21454,
-  "lng": 6.02484,
-  "precision": "rue",
+  "lat": 43.22672,
+  "lng": 6.01495,
+  "precision": "parcelle",
   "date_evenement": "2026-10-09",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11111,7 +11126,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0830342600016",
@@ -11169,9 +11185,9 @@
   "resume": "Permis de construire accordé le 2026-10-06 pour 18 logements (18 collectifs, 0 individuels). Demandeur : Azur Realisation. Adresse du terrain : Avenue Des Martyrs De La Resistance. Étape : permis accordé (source Sitadel).",
   "commune": "Brignoles",
   "lieu": "Avenue Des Martyrs De La Resistance",
-  "lat": 43.41265,
-  "lng": 6.06853,
-  "precision": "rue",
+  "lat": 43.41055,
+  "lng": 6.06513,
+  "precision": "parcelle",
   "date_evenement": "2026-10-06",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11180,7 +11196,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0831292600047",
@@ -11238,9 +11255,9 @@
   "resume": "Permis de construire accordé le 2026-09-28 pour 43 logements (43 collectifs, 0 individuels). Demandeur : Immobilier Developpement Aix-Marseille-Provence. Adresse du terrain : D8N Zac Des Vigneaux. Étape : permis accordé (source Sitadel).",
   "commune": "Cuges-les-Pins",
   "lieu": "D8N Zac Des Vigneaux",
-  "lat": 43.27325,
-  "lng": 5.69275,
-  "precision": "rue",
+  "lat": 43.27431,
+  "lng": 5.69511,
+  "precision": "parcelle",
   "date_evenement": "2026-09-28",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11249,7 +11266,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0831292600039",
@@ -11284,9 +11302,9 @@
   "resume": "Permis de construire accordé le 2026-09-24 pour 24 logements (24 collectifs, 0 individuels). Demandeur : Terres Et Provence. Adresse du terrain : 55 Route Du Plan De La Tour Figuière. Étape : permis accordé (source Sitadel).",
   "commune": "Sainte-Maxime",
   "lieu": "Route Du Plan De La Tour Figuière",
-  "lat": 43.3101,
-  "lng": 6.6406,
-  "precision": "commune",
+  "lat": 43.31897,
+  "lng": 6.63021,
+  "precision": "parcelle",
   "date_evenement": "2026-09-24",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11295,7 +11313,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0831262600023",
@@ -11353,9 +11372,9 @@
   "resume": "Permis de construire accordé le 2026-09-07 pour 6 logements (0 collectifs, 6 individuels). Demandeur : Saint Germain. Adresse du terrain : Chemin De Carriere. Étape : permis accordé (source Sitadel).",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Chemin De Carriere",
-  "lat": 43.09025,
-  "lng": 5.85909,
-  "precision": "rue",
+  "lat": 43.08996,
+  "lng": 5.85878,
+  "precision": "parcelle",
   "date_evenement": "2026-09-07",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11364,7 +11383,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-08301626T0022",
@@ -11376,9 +11396,9 @@
   "resume": "Permis de construire accordé le 2026-09-03 pour 14 logements (14 collectifs, 0 individuels). Demandeur : Office Public De L'Habitat Du Var. Adresse du terrain : Rue Alphonse Daudet. Étape : permis accordé (source Sitadel).",
   "commune": "Le Beausset",
   "lieu": "Rue Alphonse Daudet",
-  "lat": 43.19782,
-  "lng": 5.79862,
-  "precision": "rue",
+  "lat": 43.1979,
+  "lng": 5.79972,
+  "precision": "parcelle",
   "date_evenement": "2026-09-03",
   "date_detection": "2026-12-17",
   "sources": [
@@ -11387,7 +11407,8 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=8b35affb-55fc-4c1f-915b-7750f974446a"
    }
   ],
-  "fiabilite": "confirmé"
+  "fiabilite": "confirmé",
+  "maj": "2027-01-02"
  },
  {
   "id": "immo-permis-0831262500090",

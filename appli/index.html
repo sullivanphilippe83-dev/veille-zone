@@ -760,12 +760,15 @@ function vvFicheHTML(e){
     +'<div class="src"><b>Relevé sur Voisins Vigilants</b> · ajouté le '+esc(fmtD(e.date_detection))+' · <span class="vvage">'+(vvCarte(e)?'sur la carte encore '+r+' jour'+(r>1?'s':''):'archivée, effacée dans '+r+' jour'+(r>1?'s':''))+'</span></div>'
     +'<p class="note">Gardée sur ce téléphone uniquement, jamais publiée.</p></div>';
 }
+const libDate=t=>({livraison:'Livrée vers (mois, année)',construction:'Chantier ouvert vers (mois, année)','programme-neuf':'Livraison prévue vers (mois, année)',permis:'Permis accordé vers (mois, année)','mise-en-vente':'Mise en vente vers (mois, année)',lotissement:'Lotissement commencé vers (mois, année)'}[t]||'Date (mois, année)');
 function formHTML(){
   const e=fiche.e,moi=!e||e.agent==='moi',v=(k,d='')=>e&&e[k]!=null?e[k]:d;
   const types=TYPES_IMMO().filter(t=>t!=='permis'||(e&&e.type==='permis'));
   return '<div class="place"><button class="close" aria-label="Fermer">✕</button><h2>'+(e?(moi?'Modifier mon ajout':'Corriger la fiche'):'Ajouter un lieu')+'</h2><div class="form">'
     +'<label>Type<select id="fType">'+types.map(t=>'<option value="'+t+'"'+(v('type','lotissement')===t?' selected':'')+'>'+esc(TYPES[t][0])+'</option>').join('')+'</select></label>'
     +'<label>Nom<input id="fNom" maxlength="80" placeholder="Ex. Lotissement Les Oliviers" value="'+esc(v('cible_nom'))+'"></label>'
+    +'<label><span id="fDateL">'+esc(libDate(v('type','lotissement')))+'</span><input id="fDate" type="month" value="'+esc(String(v('date_evenement',new Date().toISOString())).slice(0,7))+'"></label>'
+    +'<div class="perio" id="fPer" style="margin-top:-4px"></div>'
     +'<div class="row2"><label>Maisons<input id="fMai" type="number" inputmode="numeric" min="0" value="'+esc(v('nb_maisons'))+'"></label><label>Appartements<input id="fApp" type="number" inputmode="numeric" min="0" value="'+esc(v('nb_appartements'))+'"></label></div>'
     +(moi?'':'<label>Total de logements (si différent)<input id="fTot" type="number" inputmode="numeric" min="0" value="'+esc(v('nb_logements'))+'"></label>')
     +'<label>Notes'+(moi?'':' (les vôtres, gardées sur ce téléphone)')+'<textarea id="fNote" rows="3" maxlength="600" placeholder="Accès, état du chantier, syndic, gardien… (pas de nom de particulier)">'+esc(moi?v('resume'):v('note'))+'</textarea></label>'
@@ -777,8 +780,11 @@ function formHTML(){
 }
 function lierForm(){
   const e=fiche.e,moi=!e||e.agent==='moi',num=id=>{const x=$(id);if(!x||x.value==='')return null;const n=Math.max(0,parseInt(x.value,10));return isNaN(n)?null:n};
-  const lire=()=>{fiche.brouillon={type:$('#fType').value,cible_nom:$('#fNom').value.trim(),nb_maisons:num('#fMai'),nb_appartements:num('#fApp'),nb_logements:num('#fTot'),note:$('#fNote').value.trim()}};
-  const remettre=()=>{const b=fiche.brouillon;if(!b)return;$('#fType').value=b.type;$('#fNom').value=b.cible_nom;$('#fMai').value=b.nb_maisons??'';$('#fApp').value=b.nb_appartements??'';if($('#fTot'))$('#fTot').value=b.nb_logements??'';$('#fNote').value=b.note};
+  const majPer=()=>{const t=$('#fType').value,d=$('#fDate').value;$('#fDateL').textContent=libDate(t);const p=d?periode({type:t,date_evenement:d+'-15'}):null;const el=$('#fPer');
+    el.style.setProperty('--c',p?p.col:PLUS12);el.innerHTML=p?'<i></i>Couleur : '+esc(p.txt):'<i></i>Sans date : point foncé'};
+  $('#fType').addEventListener('change',majPer);$('#fDate').addEventListener('input',majPer);
+  const lire=()=>{fiche.brouillon={date_evenement:$('#fDate').value?$('#fDate').value+'-15':null,type:$('#fType').value,cible_nom:$('#fNom').value.trim(),nb_maisons:num('#fMai'),nb_appartements:num('#fApp'),nb_logements:num('#fTot'),note:$('#fNote').value.trim()}};
+  const remettre=()=>{const b=fiche.brouillon;if(!b){majPer();return}$('#fDate').value=b.date_evenement?b.date_evenement.slice(0,7):'';$('#fType').value=b.type;majPer();$('#fNom').value=b.cible_nom;$('#fMai').value=b.nb_maisons??'';$('#fApp').value=b.nb_appartements??'';if($('#fTot'))$('#fTot').value=b.nb_logements??'';$('#fNote').value=b.note};
   remettre();
   if(moi){
     $('#fGps').onclick=()=>{lire();if(!navigator.geolocation){alert('Position indisponible sur cet appareil.');return}$('#fPos').textContent='Recherche de votre position…';
@@ -792,11 +798,12 @@ function lierForm(){
       if(!fiche.pos){alert('Choisissez d’abord l’emplacement (« Ma position » ou « Choisir sur la carte »).');return}
       const [lng,lat]=fiche.pos,nom=b.cible_nom||TYPES[b.type][0],maintenant=new Date().toISOString();
       const x=Object.assign(e?MES.find(m=>m.id===e.id):{id:'moi-'+Date.now(),agent:'moi',cible:'residence',precision:'adresse',sources:[],fiabilite:'relevé terrain',date_detection:maintenant,date_evenement:maintenant.slice(0,10)},
-        {type:b.type,cible_nom:nom,titre:nom,resume:b.note,commune:prochCommune(lat,lng),lieu:'',lat:+lat.toFixed(6),lng:+lng.toFixed(6),nb_maisons:b.nb_maisons,nb_appartements:b.nb_appartements,nb_logements:tot,maj:e?maintenant:undefined});
+        {type:b.type,date_evenement:b.date_evenement||maintenant.slice(0,10),cible_nom:nom,titre:nom,resume:b.note,commune:prochCommune(lat,lng),lieu:'',lat:+lat.toFixed(6),lng:+lng.toFixed(6),nb_maisons:b.nb_maisons,nb_appartements:b.nb_appartements,nb_logements:tot,maj:e?maintenant:undefined});
       if(!e)MES.push(x);immoCache.delete(b.type);store.set('immoCaches',[...immoCache]);sauverMes();resTab='moi';store.set('resTab',resTab);ouvrirEv(EV.find(y=>y.id===x.id));
     }else{
       const o=EV0.find(y=>y.id===e.id)||{},m={};
       ['type','cible_nom','nb_maisons','nb_appartements','nb_logements'].forEach(k=>{if(b[k]!=null&&b[k]!==''&&b[k]!==o[k])m[k]=b[k]});
+      if(b.date_evenement&&b.date_evenement.slice(0,7)!==String(o.date_evenement||'').slice(0,7))m.date_evenement=b.date_evenement;
       if(b.note)m.note=b.note;
       if(Object.keys(m).length)MODIFS[e.id]=m;else delete MODIFS[e.id];
       sauverMes();ouvrirEv(EV.find(y=>y.id===e.id));
@@ -846,9 +853,9 @@ function ficheHTML(){
   }
   const e=fiche.e,[nom]=tInfo(e.type),col=colEv(e),immo=tInfo(e.type)[2]==='immobilier',moi=e.agent==='moi',per=immo&&periode(e);
   return '<div class="place">'+x+'<h2>'+esc(moi?e.cible_nom:e.titre)+'</h2><div class="st"><span class="tag" style="background:'+col+'">'+esc(nom)+'</span> '+esc(e.commune)+' · '+esc(immo?fmtDA(e.date_evenement):fmtD(e.date_evenement))+'</div>'
-    +(per?'<div class="perio" style="--c:'+per.col+'"><i></i>'+esc(per.txt)+' · '+esc(fmtDA(e.date_evenement))+'</div>':'')
+    +(per?'<div class="perio" style="--c:'+per.col+'"><i></i>'+esc(per.txt)+' · '+esc(fmtDA(e.date_evenement))+(MODIFS[e.id]&&MODIFS[e.id].date_evenement?' · date corrigée par vous':'')+'</div>':'')
     +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button>'+(immo?btnVis(cleEv(e))+'<button data-modif>'+svgG('crayon')+'Modifier</button>':'')+'</div>'
-    +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':immo?glyphEv(e):'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc(e.precision):'')+'</span></span></div></div>':'')
+    +(e.cible?'<div class="group"><div class="rowi"><span class="ico" style="background:'+col+'">'+svgG(e.cible==='commerce'?'sac':immo?glyphEv(e):'maison',2.2)+'</span><span class="tx"><b>'+esc(cibleTxt(e))+'</b><span>'+(e.cible==='commerce'?'Commerce':'Résidence')+(e.precision?' · position : '+esc({parcelle:'terrain exact (cadastre)',adresse:'adresse exacte',rue:'milieu de la rue (approximative)',quartier:'quartier (approximative)',commune:'mairie (très approximative)'}[e.precision]||e.precision):'')+'</span></span></div></div>':'')
     +(immo?compoHTML(e):'')
     +(moi?(e.resume?'<div class="sec-t">Mes notes</div><p>'+esc(e.resume)+'</p>':'')
       +'<div class="src"><b>Mon relevé terrain</b> · ajouté le '+esc(fmtD(e.date_detection))+(e.maj?' · modifié le '+esc(fmtD(e.maj)):'')+'</div>'

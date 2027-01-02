@@ -11,8 +11,11 @@ Protection des données : seuls les projets portés par une personne morale sont
 particulier) ; le nom du demandeur n'est cité que pour les sociétés commerciales, bailleurs, organismes
 publics et sociétés de construction-vente (pas les SCI, souvent au nom d'une famille).
 """
-import csv, io, json, subprocess, sys, time, urllib.parse
+import csv, io, json, os, subprocess, sys, time, urllib.parse
 from datetime import date, datetime, timedelta
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cadastre import centre_parcelles  # noqa: E402
 
 RID = "8b35affb-55fc-4c1f-915b-7750f974446a"
 BASE = "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/" + RID
@@ -108,7 +111,10 @@ def main():
         col, ind, soc = entier(x.get("NB_LGT_COL_CREES")), entier(x.get("NB_LGT_IND_CREES")), entier(x.get("NB_LGT_PRET_LOC_SOCIAL"))
         voie = titre(x.get("ADR_LIBVOIE_TER")) or titre(x.get("ADR_LIEUDIT_TER"))
         g = None
-        if voie:
+        c = centre_parcelles(x)  # position exacte du terrain (cadastre), bien meilleure que le milieu de la rue
+        if c:
+            g = (c[0], c[1], "parcelle")
+        elif voie:
             g = geocode(" ".join(filter(None, [x.get("ADR_NUM_TER"), voie, x.get("ADR_CODPOST_TER"), commune])), x["COMM"]) \
                 or geocode(" ".join(filter(None, [voie, x.get("ADR_CODPOST_TER"), commune])), x["COMM"])
         if g:
@@ -179,7 +185,10 @@ def main():
             maj_ch += 1
             continue
         g = None
-        if voie:
+        c = centre_parcelles(x)  # position exacte du terrain (cadastre), bien meilleure que le milieu de la rue
+        if c:
+            g = (c[0], c[1], "parcelle")
+        elif voie:
             g = geocode(" ".join(filter(None, [x.get("ADR_NUM_TER"), voie, x.get("ADR_CODPOST_TER"), commune])), x["COMM"]) \
                 or geocode(" ".join(filter(None, [voie, x.get("ADR_CODPOST_TER"), commune])), x["COMM"])
         if g:
