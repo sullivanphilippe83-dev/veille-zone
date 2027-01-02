@@ -34,7 +34,7 @@ Leçons apprises au fil des passages. Lue au début de chaque passage, mise à j
 - (aucune visitée pour l'instant : commencer par Var Habitat, Toulon Habitat Méditerranée, Nexity, Bouygues Immobilier)
 
 ## Rattrapage (dernière recherche complète par commune)
-- 2027-01-01 : Solliès-Pont, Sanary-sur-Mer.
+- 2027-01-01 : Solliès-Pont, Sanary-sur-Mer. 2027-01-02 : Toulon, Brignoles, Saint-Maximin, Cuers (rien de nouveau ; WebSearch ne renvoie que des agrégateurs).
 - 2027-01-01 : Sitadel relancé sur fenêtres glissantes (livraisons 400 j, chantiers 3 ans, permis 3+ logements) : +1 livraison, +31 chantiers, +3 permis.
 
 ## Sites qui refusent (robots interdits ou abonnement : ne pas contourner)

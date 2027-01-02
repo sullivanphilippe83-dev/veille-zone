@@ -1,5 +1,26 @@
 [
  {
+  "agent": "immobilier",
+  "date": "2027-01-02T05:10:25+01:00",
+  "nouveaux": 0,
+  "mises_a_jour": 5,
+  "sources_lues": [
+   "ici Provence",
+   "France 3 (zone)",
+   "Var Actu",
+   "Presse Agence",
+   "actu.fr",
+   "Sitadel (permis officiels)",
+   "DPE Ademe",
+   "RNIC",
+   "Erilia",
+   "Cogedim presse",
+   "Var Habitat"
+  ],
+  "sources_echec": [],
+  "note": "Aucune nouveauté : 5 résidences nommées via le registre des copropriétés ; rattrapage Toulon, Brignoles, Saint-Maximin, Cuers ; source découverte : communiqués presse Cogedim/Erilia (déjà connus)."
+ },
+ {
   "agent": "securite",
   "date": "2027-01-01T21:05:35+01:00",
   "nouveaux": 0,

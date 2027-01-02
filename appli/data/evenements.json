@@ -5028,9 +5028,9 @@
   "agent": "immobilier",
   "type": "livraison",
   "cible": "residence",
-  "cible_nom": "Vaubelette – 35 logements – Rte de vaubelette",
-  "titre": "Résidence neuve – 35 logements à Grimaud",
-  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01, immatriculée le 2023-08-28. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01.",
+  "cible_nom": "Vaubelette – 42 logements – Rte de vaubelette",
+  "titre": "Résidence neuve – 42 logements à Grimaud",
+  "resume": "Copropriété neuve (apres 2010) inscrite au registre national : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01, immatriculée le 2023-08-28. Livrée récemment ou en cours de livraison. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01. Registre des copropriétés : « Vaubelette », 7 logements, règlement de copropriété du 2023-04-01.",
   "commune": "Grimaud",
   "lieu": "Rte de vaubelette",
   "lat": 43.28022,
@@ -5045,10 +5045,10 @@
    }
   ],
   "fiabilite": "confirmé",
-  "nb_logements": 35,
-  "rnic": "AI5221106",
+  "nb_logements": 42,
+  "rnic": "AI5220371",
   "nom_residence": "Vaubelette",
-  "maj": "2027-01-01T04:08:35+00:00"
+  "maj": "2027-01-02T04:08:50+00:00"
  },
  {
   "id": "immo-copro-AJ2136869",
@@ -7134,7 +7134,7 @@
   "cible": "residence",
   "cible_nom": "Clos Lily – 30 appartements – Rue Charles Lejeune",
   "titre": "En construction – 30 appartements à Toulon",
-  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-12-19 et le 2026-03-24. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19.",
+  "resume": "Chantier ouvert le 2025-12-18 : 30 appartements. Permis accordé le 2024-11-12 à Vinci Immobilier Mediterranee. Adresse du terrain : Rue Charles Lejeune. Pas encore déclaré achevé. Source : Sitadel (déclaration d'ouverture de chantier). Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-12-19 et le 2026-03-24. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18. Registre des copropriétés : « Le Flore », 40 logements, règlement de copropriété du 2024-12-19. Registre des copropriétés : « Clos Lily », 30 logements, règlement de copropriété du 2025-12-18.",
   "commune": "Toulon",
   "lieu": "Rue Charles Lejeune",
   "lat": 43.11968,
@@ -7161,9 +7161,9 @@
   "nb_appartements": 30,
   "nb_maisons": 0,
   "nb_sociaux": 0,
-  "rnic": "AJ6871032",
+  "rnic": "AJ6544183",
   "nom_residence": "Clos Lily",
-  "maj": "2027-01-01T04:08:35+00:00",
+  "maj": "2027-01-02T04:08:50+00:00",
   "vefa": [
    "83137000BC0251"
   ],
@@ -10447,7 +10447,7 @@
   "cible": "residence",
   "cible_nom": "Les Arcades Cote Sud – 14 appartements – Chemin du Puits de Brunet",
   "titre": "Livré – 14 appartements à La Ciotat",
-  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11. Diagnostics énergie : 15 DPE de appartements neufs établis entre le 2026-04-01 et le 2026-04-29. Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14.",
+  "resume": "Travaux terminés le 2026-03-31 : 14 appartements, dont 8 logements sociaux. Permis accordé le 2024-02-20 à La Ciotat - Beluges. Adresse du terrain : Chemin du Puits de Brunet. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Ventes DVF : 12 ventes sur plan (VEFA) enregistrées entre le 2025-04-14 et le 2025-12-11. Diagnostics énergie : 15 DPE de appartements neufs établis entre le 2026-04-01 et le 2026-04-29. Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17. Registre des copropriétés : « Le Clos Allegre », 11 logements, règlement de copropriété du 2025-04-14. Registre des copropriétés : « Les Arcades Cote Sud », 4 logements, règlement de copropriété du 2025-04-17.",
   "commune": "La Ciotat",
   "lieu": "Chemin du Puits de Brunet",
   "lat": 43.18642,
@@ -10478,9 +10478,9 @@
   "nb_appartements": 14,
   "nb_maisons": 0,
   "nb_sociaux": 8,
-  "rnic": "AJ6906028",
+  "rnic": "AJ7198492",
   "nom_residence": "Les Arcades Cote Sud",
-  "maj": "2027-01-01T04:08:35+00:00",
+  "maj": "2027-01-02T04:08:50+00:00",
   "vefa": [
    "13028000CM1289",
    "13028000CM1290"
@@ -10657,7 +10657,7 @@
   "cible": "residence",
   "cible_nom": "La Presqu'Ile Bat. E – 352 logements – Corniche Philippe Giovanni",
   "titre": "Livré – 352 logements à La Seyne-sur-Mer",
-  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09.",
+  "resume": "Travaux terminés le 2026-02-16 : 344 appartements et 8 maisons, dont 87 logements sociaux. Permis accordé le 2015-03-18 à Corniche Du Bois Sacre. Adresse du terrain : Corniche Philippe Giovanni. Source : Sitadel (déclaration d'achèvement des travaux). Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat A », 45 logements, règlement de copropriété du 2023-11-09. Registre des copropriétés : « La Presqu'Ile Bat. E », 25 logements, règlement de copropriété du 2024-12-13. Registre des copropriétés : « La Presqu'Ile Bat. F », 19 logements, règlement de copropriété du 2024-12-13.",
   "commune": "La Seyne-sur-Mer",
   "lieu": "Corniche Philippe Giovanni",
   "lat": 43.10233,
@@ -10680,9 +10680,9 @@
   "nb_appartements": 344,
   "nb_maisons": 8,
   "nb_sociaux": 87,
-  "rnic": "AJ6544001",
+  "rnic": "AJ0790956",
   "nom_residence": "La Presqu'Ile Bat. E",
-  "maj": "2027-01-01T04:08:35+00:00"
+  "maj": "2027-01-02T04:08:50+00:00"
  },
  {
   "id": "immo-livre-0831292300091",
