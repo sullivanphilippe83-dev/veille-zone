@@ -1,5 +1,71 @@
 [
  {
+  "date": "2027-01-02",
+  "periode": "Du 1er janvier 7 h au 2 janvier 7 h",
+  "chiffres": [
+   {
+    "valeur": "0",
+    "label": "cambriolage ou incident de sécurité"
+   },
+   {
+    "valeur": "4",
+    "label": "nouveautés ou mises à jour immobilières"
+   },
+   {
+    "valeur": "164",
+    "label": "résidences livrées (total)"
+   },
+   {
+    "valeur": "195",
+    "label": "chantiers en cours (total)"
+   }
+  ],
+  "sections": [
+   {
+    "titre": "À retenir",
+    "points": [
+     "Aucun nouvel incident de sécurité (cambriolage, incendie, braquage) détecté sur la période.",
+     "Immobilier calme : 4 mises à jour, dont une résidence neuve de 42 logements à Grimaud (route de Vaubelette, registre des copropriétés) et 352 logements livrés à La Seyne-sur-Mer (Corniche Philippe Giovanni)."
+    ]
+   },
+   {
+    "titre": "Tournée conseillée",
+    "points": [
+     "Cogolin – Chemin de Radasse (résidentiel) : « Esprit Bastide » (92 logements, livré le 26/11/2026) et « Ensoleilla Domaine Privé » (116 logements, livré le 16/10/2026), plus chantiers voisins → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "La Ciotat – Avenue Fernand Gassion (résidentiel) : 26 appartements livrés le 03/11/2026 et programme « Cap Méditerranée » voisin → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente).",
+     "Toulon – Avenue Joseph Gasquet (résidentiel) : « Campus Gasquet » (93 logements étudiants) livré le 23/07/2026, plus 40 appartements livrés rue Charles Lejeune → Nouveaux occupants : se présenter au moment de l'emménagement (syndic, gardien, bureau de vente)."
+    ]
+   },
+   {
+    "titre": "Incidents",
+    "points": [
+     "Rien de nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Immobilier",
+    "points": [
+     "Résidences livrées – La Seyne-sur-Mer : 352 logements, Corniche Philippe Giovanni (Sitadel, mis à jour) ; La Ciotat : 14 appartements, chemin du Puits de Brunet (Sitadel, mis à jour) ; Grimaud : « Résidence neuve » de 42 logements, route de Vaubelette (registre des copropriétés, mis à jour le 02/01).",
+     "En construction – Toulon : 30 appartements, rue Charles Lejeune (Sitadel, mis à jour).",
+     "Aucun élément passé en « livré », aucun programme, lotissement ni relevé terrain nouveau sur la période."
+    ]
+   },
+   {
+    "titre": "Secteurs à surveiller",
+    "points": [
+     "La Garde : agression signalée le 29/12 (suivi, pas d'autre incident depuis).",
+     "Aucune autre commune ne cumule plusieurs incidents sur 7 jours."
+    ]
+   },
+   {
+    "titre": "Fiabilité de la veille",
+    "points": [
+     "Veille complète : 6 passages sécurité (9 h, 12 h, 15 h, 18 h, 21 h, 6 h), 1 passage immobilier (5 h 10), aucune source en échec, 0 erreur de données (21 points d'attention : positions à la mairie et alertes « probables » à confirmer). Aucun nouveau site qui refuse."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "periode": "Du 31 décembre 7 h au 1er janvier 7 h",
   "chiffres": [
