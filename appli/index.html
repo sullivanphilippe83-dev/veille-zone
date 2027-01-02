@@ -164,7 +164,9 @@ nav svg{width:25px;height:25px}
 .perio{display:inline-flex;align-items:center;gap:8px;margin:8px 0 2px;padding:6px 12px;border-radius:999px;font-weight:700;font-size:14px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink)}
 .perio i{width:12px;height:12px;border-radius:50%;background:var(--c)}
 .legp{display:flex;flex-wrap:wrap;gap:6px 14px;padding:4px 2px 2px;font-size:13px;color:var(--ink2,#8e8e93)}
-.legp span{display:inline-flex;align-items:center;gap:6px}.legp i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.legp span,.legp button{display:inline-flex;align-items:center;gap:6px}
+.legp button{font-size:13px;color:var(--ink);background:var(--fill);border-radius:14px;padding:5px 10px}.legp button b{color:var(--mute);font-weight:600}
+.legp button.off{opacity:.38;text-decoration:line-through}.legp i{width:12px;height:12px;border-radius:50%;display:inline-block}
 .me{width:18px;height:18px;border-radius:50%;background:#0a84ff;border:3px solid #fff;box-shadow:0 0 0 7px rgba(10,132,255,.22),0 2px 6px rgba(0,0,0,.3)}
 .maplibregl-ctrl-attrib{font-size:10px}
 .maplibregl-ctrl-bottom-right{bottom:var(--attr,0px)}
@@ -342,6 +344,10 @@ function periode(e){
   const verbe={livraison:'Livrée',construction:'Chantier ouvert',permis:'Permis accordé','mise-en-vente':'Mise en vente',lotissement:'Lotissement signalé',residence:'Signalée','programme-neuf':j>0?'Livraison prévue':'Livraison prévue'}[e.type]||'Date';
   return {col:p?p[1]:PLUS12,txt:verbe+(j>0?' dans '+q:' il y a '+q),futur:j>0};
 }
+// Filtre par couleur : clé = groupe (r = dates classiques, c = chantiers en construction) + couleur
+const cleCoul=e=>{const p=periode(e),ch=e.type==='construction'&&p&&!p.futur;return (ch?'c':'r')+(p?p.col:PLUS12)};
+const colCache=new Set(store.get('colCaches',[]));
+const coulVis=e=>tInfo(e.type)[2]!=='immobilier'||!colCache.has(cleCoul(e));
 const colEv=e=>{const t=tInfo(e.type);if(t[2]!=='immobilier')return t[1];const p=periode(e);return p?p.col:PLUS12};
 const fmtDA=d=>{if(!d)return'';const x=new Date(d.slice(0,10)+'T12:00:00');return isNaN(x)?d:x.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})};
 const fmtD=d=>{if(!d)return'';const x=new Date(d.length===10?d+'T12:00:00':d);return isNaN(x)?d:x.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})+(d.length>10?' '+x.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):'')};
@@ -667,11 +673,13 @@ function resHTML(){
       +'<div class="sec-t">Sauvegarde</div><div class="pills"><button class="pill" id="bExport">Exporter</button><button class="pill" id="bImport">Importer</button></div>'
       +'<p class="note">Vos ajouts et vos corrections sont gardés sur ce téléphone. « Exporter » crée un fichier de sauvegarde, à réimporter sur un autre appareil. Pour qu’un ajout entre dans la veille (prospection, bilan), ouvrez-le et touchez « Envoyer à la veille ».</p>';
   }
-  const n=t=>IM.filter(e=>e.type===t).length,V=IM.filter(e=>immoVis(e.type));
+  const n=t=>IM.filter(e=>e.type===t).length,V=IM.filter(e=>immoVis(e.type)&&coulVis(e)),nc=k=>IM.filter(e=>immoVis(e.type)&&cleCoul(e)===k).length;
+  const bc=(k,col,l)=>'<button data-cl="'+k+'"'+(colCache.has(k)?' class="off"':'')+'><i style="background:'+col+'"></i>'+l+' <b>'+nc(k)+'</b></button>';
   return sub+veilleHTML('immobilier')
     +'<div class="pills"><button class="pill" data-ia="tout">Tout afficher</button><button class="pill" data-ia="rien">Tout masquer</button></div>'
-    +'<div class="sec-t">Couleur des points : date de l’info</div><div class="legp">'+PERIODES.map(p=>'<span><i style="background:'+p[1]+'"></i>'+p[2]+'</span>').join('')+'<span><i style="background:'+PLUS12+'"></i>plus d’un an</span></div>'
-    +'<div class="sec-t">En construction : ancienneté du chantier</div><div class="legp">'+PERIODES_CH.map(p=>'<span><i style="background:'+p[1]+'"></i>'+p[2]+'</span>').join('')+'</div>'
+    +'<div class="sec-t">Couleur des points : date de l’info · touchez pour afficher ou masquer</div><div class="legp">'+PERIODES.map(p=>bc('r'+p[1],p[1],p[2])).join('')+bc('r'+PLUS12,PLUS12,'plus d’un an')+'</div>'
+    +'<div class="sec-t">En construction : ancienneté du chantier</div><div class="legp">'+PERIODES_CH.map(p=>bc('c'+p[1],p[1],p[2])).join('')+'</div>'
+    +(colCache.size?'<div class="pills" style="margin-top:8px"><button class="pill" id="bCoulTout">Réafficher toutes les couleurs</button></div>':'')
     +'<p class="note">Résidence livrée : date de livraison (rouge = livrée il y a moins de 3 mois). En construction : ouverture du chantier ou premières ventes sur plan (rouge = chantier ancien, livraison proche). Programme neuf : livraison prévue. Permis : date d’accord.</p>'
     +'<div class="sec-t">'+V.length+' sur '+IM.length+' affiché'+(V.length>1?'s':'')+' sur la carte</div><div class="group">'
     +TYPES_IMMO().map(t=>{const [nom]=TYPES[t],k=n(t);return '<label class="rowi"><span class="ico" style="background:#636366">'+svgG(glyphEv({type:t}),1.7)+'</span><span class="tx"><b>'+esc(nom)+'</b><span>'+k+' élément'+(k>1?'s':'')+(immoVis(t)?'':' · masqué'+(k>1?'s':''))+'</span></span><input type="checkbox" class="sw" data-it="'+t+'" aria-label="Afficher '+esc(nom)+'"'+(immoVis(t)?' checked':'')+'></label>'}).join('')+'</div>'
@@ -692,6 +700,8 @@ function lierRes(){
   const maj=()=>{store.set('immoCaches',[...immoCache]);majMarqueurs();const y=body.scrollTop;renderSheet();body.scrollTop=y};
   const bt=$('#bTout');if(bt)bt.onclick=()=>{listeTout=true;const y=body.scrollTop;renderSheet();body.scrollTop=y};
   body.querySelectorAll('[data-ia]').forEach(b=>b.onclick=()=>{if(b.dataset.ia==='tout')immoCache.clear();else TYPES_IMMO().forEach(t=>immoCache.add(t));maj()});
+  body.querySelectorAll('[data-cl]').forEach(b=>b.onclick=()=>{const k=b.dataset.cl;colCache.has(k)?colCache.delete(k):colCache.add(k);store.set('colCaches',[...colCache]);listeTout=false;maj()});
+  const ct=$('#bCoulTout');if(ct)ct.onclick=()=>{colCache.clear();store.set('colCaches',[]);maj()};
   body.querySelectorAll('input[data-it]').forEach(cb=>cb.onchange=()=>{cb.checked?immoCache.delete(cb.dataset.it):immoCache.add(cb.dataset.it);maj()});
   lierLignes();
 }
@@ -886,6 +896,7 @@ function ouvrirEv(e){
   if(sec&&mode!=='ale')setMode('ale',true);
   if(!sec&&mode!=='res')setMode('res',true);
   if(sec&&!JOUR.includes(e))extra=e;
+  if(!sec&&e.type!=='vv'&&!coulVis(e)){colCache.delete(cleCoul(e));store.set('colCaches',[...colCache])}
   if(!sec&&e.type!=='vv'&&immoCache.has(e.type)){immoCache.delete(e.type);store.set('immoCaches',[...immoCache])}
   majMarqueurs();
   fiche={kind:'ev',e};selection(e.lat!=null?[e.lng,e.lat]:null);
@@ -947,7 +958,7 @@ async function majMarqueurs(){
     if(e.lat==null)return;
     const sec=tInfo(e.type)[2]==='securite';
     const onA=mode==='ale'&&sec&&(JOUR.includes(e)||extra===e);
-    const onR=mode==='res'&&!sec&&immoVis(e.type);
+    const onR=mode==='res'&&!sec&&immoVis(e.type)&&coulVis(e);
     if(!onA&&!onR)return;
     const v=vu(cleEv(e)),col=v?'#34c759':colEv(e),gl=v?'check':glyphEv(e),moi=e.agent==='moi',ic='e'+col+'-'+gl+(moi?'-m':'');
     if(!map.hasImage(ic)&&!besoin.has(ic))besoin.set(ic,icone(col,gl,moi));
