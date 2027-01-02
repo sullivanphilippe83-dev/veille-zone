@@ -111,6 +111,9 @@ nav svg{width:25px;height:25px}
 .pill{flex:1;background:var(--fill);border-radius:10px;padding:9px 6px;font-size:14px;font-weight:600;color:var(--acc)}
 .note{font-size:13px;color:var(--mute);margin:10px 4px 0}
 .seg.sub{margin:0 0 12px}
+.seg.sub button{font-size:13px;padding-left:2px;padding-right:2px}
+.vvbtn{background:#7b3fe4!important}
+.vvage{color:#7b3fe4;font-weight:600}
 .cbil{margin-bottom:10px}.cbil summary{cursor:pointer;list-style:none}.cbil summary::-webkit-details-marker{display:none}.cbil summary::after{content:' ›'}.cbil[open] summary::after{content:' ⌄'}
 .btnp{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--acc);color:#fff;border-radius:12px;padding:12px;font-size:16px;font-weight:600;margin:4px 0 12px}
 .btnp svg{width:20px;height:20px}
@@ -314,7 +317,8 @@ const TYPES={
   'programme-neuf':['Programme neuf','#0a84ff','immobilier'],
   'mise-en-vente':['Mise en vente','#af52de','immobilier'],
   'residence':['Résidence existante','#8e8e93','immobilier'],
-  'permis':['Permis de construire','#5e5ce6','immobilier']
+  'permis':['Permis de construire','#5e5ce6','immobilier'],
+  'vv':['Voisins Vigilants','#7b3fe4','vv']
 };
 // Libellés français des types de commerces (données OpenStreetMap)
 const TFR={bakery:'Boulangerie',convenience:'Supérette',supermarket:'Supermarché',butcher:'Boucherie',greengrocer:'Primeur',alcohol:'Cave, alcools',wine:'Caviste',marketplace:'Marché',pastry:'Pâtisserie',deli:'Traiteur, épicerie fine',seafood:'Poissonnerie',farm:'Vente à la ferme',frozen_food:'Surgelés',chocolate:'Chocolatier',confectionery:'Confiserie',cheese:'Fromagerie',coffee:'Café (torréfacteur)',beverages:'Boissons',health_food:'Produits bio, diététique',tea:'Thé',spices:'Épices',restaurant:'Restaurant',fast_food:'Restauration rapide',bar:'Bar',cafe:'Café',ice_cream:'Glacier',pub:'Pub',tobacco:'Tabac',newsagent:'Presse',lottery:'Loterie',pharmacy:'Pharmacie',optician:'Opticien',medical_supply:'Matériel médical',hearing_aids:'Audioprothésiste',chemist:'Droguerie, parapharmacie',florist:'Fleuriste',clothes:'Vêtements',hairdresser:'Coiffeur',beauty:'Institut de beauté',shoes:'Chaussures',jewelry:'Bijouterie',cosmetics:'Cosmétiques',fashion_accessories:'Accessoires de mode',tattoo:'Tatoueur',perfumery:'Parfumerie',bag:'Maroquinerie',massage:'Massage',boutique:'Boutique',leather:'Cuir',watches:'Horlogerie',car_repair:'Garage, réparation auto',bank:'Banque',car:'Concession auto',laundry:'Laverie',bicycle:'Vélos',funeral_directors:'Pompes funèbres',travel_agency:'Agence de voyages',car_parts:'Pièces auto',electronics:'Électronique',motorcycle:'Motos',mobile_phone:'Téléphonie',computer:'Informatique',pet_grooming:'Toilettage',dry_cleaning:'Pressing',rental:'Location',copyshop:'Reprographie',tyres:'Pneus',storage_rental:'Garde-meubles',estate_agent:'Agence immobilière',insurance:'Assurance',pawnbroker:'Prêteur sur gages',gift:'Cadeaux',doityourself:'Bricolage',gas:'Station-service',furniture:'Meubles',yes:'Commerce (non précisé)',no:'Commerce (non précisé)',general:'Commerce général',retail:'Commerce',books:'Librairie',kitchen:'Cuisines',interior_decoration:'Décoration',garden_centre:'Jardinerie',boat:'Bateaux',sports:'Sport',swimming_pool:'Piscines',variety_store:'Bazar',"e-cigarette":'Cigarette électronique',trade:'Négoce pro',mall:'Centre commercial',toys:'Jouets',hardware:'Quincaillerie',pet:'Animalerie',stationery:'Papeterie',tiles:'Carrelage',second_hand:'Dépôt-vente, occasion',electrical:'Matériel électrique',wholesale:'Grossiste',paint:'Peinture',kiosk:'Kiosque',bed:'Literie',baby_goods:'Puériculture',scuba_diving:'Plongée',ticket:'Billetterie',tool_hire:'Location d\'outils',cannabis:'CBD',antiques:'Antiquités',grocery:'Épicerie',telecommunication:'Télécoms',locksmith:'Serrurier',fabric:'Tissus',motorcycle_repair:'Réparation motos',window_blind:'Stores',pottery:'Poterie',art:'Galerie d\'art',craft:'Loisirs créatifs',pasta:'Pâtes fraîches',shoe_repair:'Cordonnerie',appliance:'Électroménager',photo:'Photographe',gold_buyer:'Rachat d\'or',games:'Jeux',musical_instrument:'Instruments de musique',erotic:'Érotique',agrarian:'Fournitures agricoles',frame:'Encadrement',department_store:'Grand magasin',tailor:'Retouches, tailleur',fireplace:'Cheminées',hairdresser_supply:'Fournitures coiffure',glaziery:'Vitrerie',charity:'Boutique solidaire',houseware:'Arts de la table',party:'Fêtes',honey:'Miel',hifi:'Hi-fi',bathroom_furnishing:'Salles de bain',nutrition_supplements:'Compléments alimentaires',music:'Disques',water_sports:'Sports nautiques',caravan:'Caravanes',video_games:'Jeux vidéo',ship_chandler:'Accastillage',soap:'Savonnerie',outdoor:'Plein air',fishing:'Pêche',surf:'Surf',sewing:'Mercerie',household_linen:'Linge de maison',repair:'Réparation',camera:'Photo',haberdashery:'Mercerie',doors:'Portes',security:'Sécurité',building_materials:'Matériaux',fruit:'Fruits',dairy:'Crémerie',wool:'Laine',weapons:'Armurerie',fitness:'Fitness',lighting:'Luminaires',herbalist:'Herboristerie',delicatessen:'Épicerie fine',vacant:'Local vacant'};
@@ -349,6 +353,7 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.
 
 // ---------- Pictogrammes (dessinés pour l'appli, style trait, grille 24×24) ----------
 const G={
+  oeil:'M2.5 12s3.6-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.6 6.5-9.5 6.5S2.5 12 2.5 12zM12 9.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 1 0 0-5.6',
   check:'M5 12.5l4.5 4.5L19 7.5',
   fourchette:'M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.5 4-3.5 7.5H17',
   burger:'M4 11c0-4 3.6-6 8-6s8 2 8 6zM3 14.5h18M5 18h14v2H5z',
@@ -395,7 +400,7 @@ const TG={restaurant:'fourchette',fast_food:'burger',cafe:'tasse',coffee:'tasse'
 const CATS=[['Alimentation','#2fb350','panier'],['Restaurants, cafés, bars','#ff8a00','fourchette'],['Santé, pharmacies','#0a84ff','croix'],['Mode, beauté, coiffure','#d14fd6','tshirt'],['Services, auto, banques','#5e5ce6','cle'],['Autres commerces','#8a8f98','sac']];
 const PRIO=[1,2,0,3,4,5]; // ordre d'affichage quand les pastilles se chevauchent (santé d'abord)
 const glyphOf=(g,t)=>TG[String(t).split(';')[0]]||CATS[g][2];
-const glyphEv=e=>({incendie:'flamme',cambriolage:'cadenas',tentative:'cadenas',agression:'personne','home-jacking':'voiture',squat:'maison',livraison:'maison',construction:'grue',lotissement:'cone','programme-neuf':'etoile','mise-en-vente':'euro',residence:'immeuble',permis:'document'})[e.type]||(tInfo(e.type)[2]==='immobilier'?'maison':'alerte');
+const glyphEv=e=>({incendie:'flamme',cambriolage:'cadenas',tentative:'cadenas',agression:'personne','home-jacking':'voiture',squat:'maison',livraison:'maison',construction:'grue',lotissement:'cone','programme-neuf':'etoile','mise-en-vente':'euro',residence:'immeuble',permis:'document',vv:'oeil'})[e.type]||(tInfo(e.type)[2]==='immobilier'?'maison':'alerte');
 
 // Pastille ronde colorée + pictogramme blanc, dessinée en image pour la carte
 const icone=(col,glyph,anneau)=>new Promise(res=>{
@@ -463,6 +468,15 @@ const cache=new Set(store.get('comCaches',[]));
 let COM=[],SHOPS=[],JOUR=[],B=null,shopsFC=null,typN=new Map(),grpT=[],counts=[];
 const IMG={};let imgPret=null;
 let listeTout=false;
+// ---------- Alertes Voisins Vigilants (relevées à la main par le propriétaire, gardées sur ce téléphone uniquement) ----------
+// 7 jours sur la carte après l'ajout, puis 30 jours dans les archives de l'onglet, puis effacées.
+const VV_CARTE=7,VV_ARCH=30;
+const VVT={cambriolage:'Cambriolage',tentative:'Tentative de cambriolage',vol:'Vol',suspect:'Individu ou démarchage suspect',vehicule:'Véhicule suspect',degradation:'Dégradation',autre:'Autre alerte'};
+const vvAge=e=>(Date.now()-new Date(e.date_detection).getTime())/864e5;
+const vvCarte=e=>vvAge(e)<VV_CARTE;
+let VV=store.get('vvAlertes',[]).filter(e=>vvAge(e)<VV_CARTE+VV_ARCH);store.set('vvAlertes',VV);
+function sauverVV(){store.set('vvAlertes',VV);majMarqueurs()}
+const trouver=id=>EV.find(x=>x.id===id)||VV.find(x=>x.id===id);
 // Visites (gardées sur le téléphone) : clé → date
 let VIS=store.get('visites',{});
 const cleShop=(p,ll)=>'c:'+(p.sk||((p.n||'')+'@'+(+ll[1]).toFixed(5)+','+(+ll[0]).toFixed(5)));
@@ -587,7 +601,7 @@ function renderSheet(){
   else{body.innerHTML=aleHTML();lierAle()}
 }
 const ligneEv=e=>{const [nom]=tInfo(e.type),col=colEv(e);return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:'+col+'">'+svgG(glyphEv(e),1.7)+'</span><span class="tx"><b>'+esc(e.agent==='immobilier'?(e.cible_nom||e.titre):cibleTxt(e))+'</b><span>'+(vu(cleEv(e))?'<span class="vu">✓ Visité</span> · ':'')+(e.agent==='moi'?'Mon ajout · ':'')+esc(nom)+' · '+esc(e.commune)+(tInfo(e.type)[2]==='immobilier'&&e.date_evenement?' · '+esc(new Date(e.date_evenement.slice(0,10)+'T12:00:00').toLocaleDateString('fr-FR',{month:'short',year:'numeric'})):'')+'</span></span><span class="chev">›</span></button>'};
-const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(EV.find(x=>x.id===b.dataset.e)));
+const lierLignes=()=>body.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>ouvrirEv(trouver(b.dataset.e)));
 
 function cbilHTML(){
   if(!CBIL)return '';const N=(CBIL.nouveaux_ouverts||[]).slice(0,30),d=new Date(CBIL.date+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
@@ -634,7 +648,17 @@ function lierCom(){
 }
 function resHTML(){
   const IM=EV.filter(e=>tInfo(e.type)[2]==='immobilier'&&e.lat!=null);
-  const sub='<div class="seg sub"><button data-rt="veille"'+(resTab==='veille'?' class="on"':'')+'>Veille</button><button data-rt="moi"'+(resTab==='moi'?' class="on"':'')+'>Mes ajouts'+(MES.length?' ('+MES.length+')':'')+'</button></div>';
+  const nvv=VV.filter(vvCarte).length;
+  const sub='<div class="seg sub"><button data-rt="veille"'+(resTab==='veille'?' class="on"':'')+'>Veille</button><button data-rt="moi"'+(resTab==='moi'?' class="on"':'')+'>Mes ajouts'+(MES.length?' ('+MES.length+')':'')+'</button><button data-rt="vv"'+(resTab==='vv'?' class="on"':'')+'>Voisins Vigilants'+(nvv?' ('+nvv+')':'')+'</button></div>';
+  if(resTab==='vv'){
+    const L=VV.slice().sort(triEV),C=L.filter(vvCarte),A=L.filter(e=>!vvCarte(e));
+    const ligne=e=>{const a=Math.floor(vvAge(e)),r=vvCarte(e)?VV_CARTE-a:VV_CARTE+VV_ARCH-a;
+      return '<button class="rowi" data-e="'+esc(e.id)+'"><span class="ico" style="background:#7b3fe4">'+svgG('oeil',1.7)+'</span><span class="tx"><b>'+esc(VVT[e.vv_type]||'Alerte')+(e.lieu?' · '+esc(e.lieu):'')+'</b><span>'+esc(e.commune)+' · '+esc(fmtDA(e.date_evenement))+' · <span class="vvage">'+(vvCarte(e)?'sur la carte encore '+r+' j':'archivée, effacée dans '+r+' j')+'</span></span></span><span class="chev">›</span></button>'};
+    return sub+'<button class="btnp vvbtn" id="bVV">'+svgG('oeil',2.2)+'Ajouter une alerte Voisins Vigilants</button>'
+      +'<div class="sec-t">Sur la carte · '+C.length+'</div>'+(C.length?'<div class="group">'+C.map(ligne).join('')+'</div>':'<div class="empty">Aucune alerte Voisins Vigilants ces 7 derniers jours.</div>')
+      +'<div class="sec-t">Archives (30 jours) · '+A.length+'</div>'+(A.length?'<div class="group">'+A.map(ligne).join('')+'</div>':'<div class="empty">Rien dans les archives.</div>')
+      +'<p class="note">Vos alertes Voisins Vigilants restent '+VV_CARTE+' jours sur la carte (icône violette avec un œil), puis '+VV_ARCH+' jours ici, avant d’être effacées. Elles sont gardées sur ce téléphone uniquement et ne sont jamais publiées. Pas de nom de personne ni de numéro de rue. Astuce : dans cet onglet, un appui long sur la carte ajoute une alerte à cet endroit.</p>';
+  }
   if(resTab==='moi'){
     const L=MES.slice().sort(triEV);
     return sub+'<button class="btnp" id="bAjout">'+svgG('croix',2.6)+'Ajouter un lotissement, une résidence…</button>'
@@ -657,12 +681,13 @@ function resHTML(){
 }
 function lierRes(){
   body.querySelectorAll('[data-rt]').forEach(b=>b.onclick=()=>{resTab=b.dataset.rt;store.set('resTab',resTab);renderSheet()});
+  if(resTab==='vv'){$('#bVV').onclick=()=>ouvrirVvForm(null);lierLignes();return}
   if(resTab==='moi'){
     $('#bAjout').onclick=()=>ouvrirForm(null);
-    $('#bExport').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,date:new Date().toISOString(),ajouts:MES,modifs:MODIFS},null,1)],{type:'application/json'});
+    $('#bExport').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,date:new Date().toISOString(),ajouts:MES,modifs:MODIFS,vv:VV},null,1)],{type:'application/json'});
       const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='veille-zone-mes-ajouts-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove()};
     $('#bImport').onclick=()=>{const f=document.createElement('input');f.type='file';f.accept='.json,application/json';f.onchange=async()=>{try{const d=JSON.parse(await f.files[0].text());
-      const ids=new Set(MES.map(e=>e.id));(d.ajouts||[]).forEach(e=>{if(e&&e.id&&!ids.has(e.id))MES.push(e)});Object.assign(MODIFS,d.modifs||{});sauverMes();renderSheet();alert('Import terminé.')}catch(e){alert('Fichier illisible.')}};f.click()};
+      const ids=new Set(MES.map(e=>e.id));(d.ajouts||[]).forEach(e=>{if(e&&e.id&&!ids.has(e.id))MES.push(e)});Object.assign(MODIFS,d.modifs||{});const iv=new Set(VV.map(e=>e.id));(d.vv||[]).forEach(e=>{if(e&&e.id&&!iv.has(e.id)&&vvAge(e)<VV_CARTE+VV_ARCH)VV.push(e)});store.set('vvAlertes',VV);sauverMes();renderSheet();alert('Import terminé.')}catch(e){alert('Fichier illisible.')}};f.click()};
     lierLignes();return}
   const maj=()=>{store.set('immoCaches',[...immoCache]);majMarqueurs();const y=body.scrollTop;renderSheet();body.scrollTop=y};
   const bt=$('#bTout');if(bt)bt.onclick=()=>{listeTout=true;const y=body.scrollTop;renderSheet();body.scrollTop=y};
@@ -679,6 +704,51 @@ function ouvrirForm(e,pos){
   if(pos){$('#viseur').hidden=true;selection(pos);renderSheet();ouvrirFeuille();if(!paysage())placer('max');return}
   if(!e){const c=map.getCenter();fiche.pos=null;fiche.centre=[c.lng,c.lat]}
   selection(null);renderSheet();ouvrirFeuille();if(!paysage())placer('max');
+}
+function ouvrirVvForm(e,pos){
+  if(mode!=='res')setMode('res',true);
+  resTab='vv';store.set('resTab','vv');
+  fiche={kind:'vvform',e,pos:e?[e.lng,e.lat]:(pos||null)};
+  $('#viseur').hidden=true;selection(fiche.pos);renderSheet();ouvrirFeuille();if(!paysage())placer('max');
+}
+function vvFormHTML(){
+  const e=fiche.e,b=fiche.brouillon||{},v=(k,d='')=>b[k]!=null?b[k]:e&&e[k]!=null?e[k]:d;
+  return '<div class="place"><button class="close" aria-label="Fermer">✕</button><h2>'+(e?'Modifier l’alerte':'Alerte Voisins Vigilants')+'</h2><div class="form">'
+    +'<label>Type d’alerte<select id="vType">'+Object.entries(VVT).map(([k,l])=>'<option value="'+k+'"'+(v('vv_type','cambriolage')===k?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>'
+    +'<label>Date des faits<input id="vDate" type="date" value="'+esc(v('date_evenement',new Date().toISOString().slice(0,10)).slice(0,10))+'"></label>'
+    +'<label>Rue ou quartier<input id="vLieu" maxlength="60" placeholder="Ex. quartier des Moulins (sans numéro)" value="'+esc(v('lieu'))+'"></label>'
+    +'<label>Notes<textarea id="vNote" rows="3" maxlength="600" placeholder="Ce que dit l’alerte : mode opératoire, heure, véhicule… (pas de nom de personne)">'+esc(v('resume'))+'</textarea></label>'
+    +'<div class="sec-t">Emplacement</div><div class="pills"><button class="pill" id="fGps">Ma position</button><button class="pill" id="fCarte">Choisir sur la carte</button></div><p class="note" id="fPos">'+(fiche.pos?'Emplacement choisi ✓ ('+esc(prochCommune(fiche.pos[1],fiche.pos[0]))+')':'Aucun emplacement : touchez « Choisir sur la carte » (ou faites un appui long sur la carte).')+'</p>'
+    +'</div><button class="btnp vvbtn" id="vOk">Enregistrer</button>'+(e?'<button class="btnd" id="vDel">Supprimer cette alerte</button>':'')+'</div>';
+}
+function lierVvForm(){
+  const e=fiche.e;
+  const lire=()=>{fiche.brouillon={vv_type:$('#vType').value,date_evenement:$('#vDate').value,lieu:$('#vLieu').value.trim(),resume:$('#vNote').value.trim()}};
+  lierPosition(lire);
+  $('#vOk').onclick=()=>{lire();const b=fiche.brouillon;
+    if(!fiche.pos){alert('Choisissez d’abord l’emplacement (« Choisir sur la carte »).');return}
+    const [lng,lat]=fiche.pos,nom=VVT[b.vv_type];
+    const x=Object.assign(e?VV.find(m=>m.id===e.id):{id:'vv-'+Date.now(),agent:'vv',type:'vv',cible:'residence',date_detection:new Date().toISOString(),sources:[]},
+      {vv_type:b.vv_type,cible_nom:nom+(b.lieu?' · '+b.lieu:''),titre:'Voisins Vigilants – '+nom,resume:b.resume,lieu:b.lieu,date_evenement:b.date_evenement||new Date().toISOString().slice(0,10),
+       commune:prochCommune(lat,lng),lat:+lat.toFixed(6),lng:+lng.toFixed(6)});
+    if(!e)VV.push(x);sauverVV();ouvrirEv(x)};
+  const d=$('#vDel');if(d)d.onclick=()=>{if(!confirm('Supprimer cette alerte ?'))return;VV=VV.filter(m=>m.id!==e.id);sauverVV();fermerFiche()};
+}
+function lierPosition(lire){
+  $('#fGps').onclick=()=>{lire();if(!navigator.geolocation){alert('Position indisponible sur cet appareil.');return}$('#fPos').textContent='Recherche de votre position…';
+    navigator.geolocation.getCurrentPosition(p=>{fiche.pos=[p.coords.longitude,p.coords.latitude];renderSheet();voir(fiche.pos,16)},()=>{$('#fPos').textContent='Position refusée ou introuvable : utilisez « Choisir sur la carte ».'},{enableHighAccuracy:true,timeout:15000})};
+  $('#fCarte').onclick=()=>{lire();const vz=$('#viseur');vz.innerHTML=svgG('viseur',2.4)+'<button>Valider cet emplacement</button>';vz.hidden=false;
+    if(fiche.pos)voir(fiche.pos,17);else if(map.getZoom()<15)voir([map.getCenter().lng,map.getCenter().lat],15);placer('min');
+    vz.querySelector('button').onclick=()=>{const c=map.getCenter();fiche.pos=[c.lng,c.lat];vz.hidden=true;renderSheet();placer('max')}};
+}
+function vvFicheHTML(e){
+  const a=Math.floor(vvAge(e)),r=vvCarte(e)?VV_CARTE-a:VV_CARTE+VV_ARCH-a;
+  return '<div class="place"><button class="close" aria-label="Fermer">✕</button><h2>'+esc(VVT[e.vv_type]||'Alerte')+'</h2><div class="st"><span class="tag" style="background:#7b3fe4">Voisins Vigilants</span> '+esc(e.commune)+' · '+esc(fmtDA(e.date_evenement))+'</div>'
+    +'<div class="acts"><a href="'+lienItin(e.lat,e.lng)+'" target="_blank" rel="noopener">'+svgG('itin')+'Itinéraire</a><button data-zoom>'+svgG('loupe')+'Zoomer</button><button data-modif>'+svgG('crayon')+'Modifier</button></div>'
+    +(e.lieu?'<div class="group"><div class="rowi"><span class="ico" style="background:#7b3fe4">'+svgG('oeil',2)+'</span><span class="tx"><b>'+esc(e.lieu)+'</b><span>Rue ou quartier</span></span></div></div>':'')
+    +(e.resume?'<div class="sec-t">Notes</div><p>'+esc(e.resume)+'</p>':'')
+    +'<div class="src"><b>Relevé sur Voisins Vigilants</b> · ajouté le '+esc(fmtD(e.date_detection))+' · <span class="vvage">'+(vvCarte(e)?'sur la carte encore '+r+' jour'+(r>1?'s':''):'archivée, effacée dans '+r+' jour'+(r>1?'s':''))+'</span></div>'
+    +'<p class="note">Gardée sur ce téléphone uniquement, jamais publiée.</p></div>';
 }
 function formHTML(){
   const e=fiche.e,moi=!e||e.agent==='moi',v=(k,d='')=>e&&e[k]!=null?e[k]:d;
@@ -746,7 +816,9 @@ function lierAle(){lierLignes();body.querySelectorAll('[data-ch]').forEach(b=>b.
 
 function ficheHTML(){
   if(fiche.kind==='form')return formHTML();
+  if(fiche.kind==='vvform')return vvFormHTML();
   if(fiche.kind==='dl')return dlFicheHTML();
+  if(fiche.kind==='ev'&&fiche.e.type==='vv')return vvFicheHTML(fiche.e);
   const x='<button class="close" aria-label="Fermer">✕</button>';
   if(fiche.kind==='sect'){const s=fiche.s;
     return '<div class="place">'+x+'<h2>'+esc(s.commune)+(s.lieu?' – '+esc(s.lieu):'')+icoTypes(s)+'</h2><div class="st"><span class="ptag '+esc(s.priorite)+'">Priorité '+esc(s.priorite)+'</span> n° '+s.rang+' · '+esc(NOMSEG[s.segment]||s.segment)+'</div>'
@@ -790,7 +862,8 @@ function lierFiche(){
   const bv=body.querySelector('[data-vis]');if(bv)bv.onclick=()=>basculerVisite(bv.dataset.vis);
   if(fiche.kind==='dl')return;
   if(fiche.kind==='form'){lierForm();return}
-  const bm=body.querySelector('[data-modif]');if(bm)bm.onclick=()=>ouvrirForm(fiche.e);
+  if(fiche.kind==='vvform'){lierVvForm();return}
+  const bm=body.querySelector('[data-modif]');if(bm)bm.onclick=()=>fiche.e.type==='vv'?ouvrirVvForm(fiche.e):ouvrirForm(fiche.e);
   if(fiche.kind==='sect'){const s=fiche.s;
     body.querySelector('[data-zoom]').onclick=()=>voir([s.lng,s.lat],16.5);
     body.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const c=s.commerces[+b.dataset.c];if(mode!=='com')setMode('com',true);
@@ -813,7 +886,7 @@ function ouvrirEv(e){
   if(sec&&mode!=='ale')setMode('ale',true);
   if(!sec&&mode!=='res')setMode('res',true);
   if(sec&&!JOUR.includes(e))extra=e;
-  if(!sec&&immoCache.has(e.type)){immoCache.delete(e.type);store.set('immoCaches',[...immoCache])}
+  if(!sec&&e.type!=='vv'&&immoCache.has(e.type)){immoCache.delete(e.type);store.set('immoCaches',[...immoCache])}
   majMarqueurs();
   fiche={kind:'ev',e};selection(e.lat!=null?[e.lng,e.lat]:null);
   renderSheet();ouvrirFeuille();
@@ -880,6 +953,9 @@ async function majMarqueurs(){
     if(!map.hasImage(ic)&&!besoin.has(ic))besoin.set(ic,icone(col,gl,moi));
     feats.push({type:'Feature',properties:{id:e.id,ic,l:onA?cibleTxt(e):'',z:moi?0:1,v:vu(cleEv(e))?1:0},geometry:{type:'Point',coordinates:[e.lng,e.lat]}});
   });
+  if(mode==='res')VV.filter(e=>vvCarte(e)&&e.lat!=null).forEach(e=>{
+    const ic='evv-oeil';if(!map.hasImage(ic)&&!besoin.has(ic))besoin.set(ic,icone('#7b3fe4','oeil',false));
+    feats.push({type:'Feature',properties:{id:e.id,ic,l:'',z:2,v:0},geometry:{type:'Point',coordinates:[e.lng,e.lat]}})});
   if(besoin.size){const r=await Promise.all([...besoin].map(async([k,p])=>[k,await p]));if(seq!==evSeq||!map.getSource('ev'))return;
     r.forEach(([k,im])=>{if(im&&!map.hasImage(k))map.addImage(k,im,{pixelRatio:2})})}
   map.getSource('ev').setData({type:'FeatureCollection',features:feats});
@@ -1000,7 +1076,7 @@ let ZONE=null;
   map.once('load',majMin);
   // Appui long sur la carte (Résidentiel) : ajouter un lieu à cet endroit
   {let t=null,p0=null;const stop=()=>{clearTimeout(t);t=null};
-   const go=ll=>{if(mode!=='res')return;if(navigator.vibrate)navigator.vibrate(30);ouvrirForm(null,[ll.lng,ll.lat])};
+   const go=ll=>{if(mode!=='res')return;if(navigator.vibrate)navigator.vibrate(30);(resTab==='vv'?ouvrirVvForm:ouvrirForm)(null,[ll.lng,ll.lat])};
    map.on('touchstart',e=>{stop();if(mode!=='res'||!e.originalEvent||e.originalEvent.touches.length>1)return;p0=e.point;const ll=e.lngLat;t=setTimeout(()=>{t=null;go(ll)},650)});
    map.on('touchmove',e=>{if(t&&p0&&Math.hypot(e.point.x-p0.x,e.point.y-p0.y)>10)stop()});
    map.on('touchend',stop);map.on('touchcancel',stop);map.on('movestart',e=>{if(e.originalEvent&&e.originalEvent.touches&&e.originalEvent.touches.length>1)stop()});
@@ -1011,7 +1087,7 @@ let ZONE=null;
   map.on('click','delq',ev=>{if(!calqueDl||fiche&&fiche.kind==='form')return;
     if(map.queryRenderedFeatures(ev.point,{layers:['ev-ico','shops-ico']}).length)return;
     const f=ev.features&&ev.features[0];if(!f)return;fiche={kind:'dl',n:f.properties.n};selection(null);renderSheet();ouvrirFeuille()});
-  map.on('click','ev-ico',ev=>{const f=ev.features&&ev.features[0];if(f)ouvrirEv(EV.find(x=>x.id===f.properties.id))});
+  map.on('click','ev-ico',ev=>{const f=ev.features&&ev.features[0];if(f)ouvrirEv(trouver(f.properties.id))});
   map.on('mouseenter','ev-ico',()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave','ev-ico',()=>map.getCanvas().style.cursor='');
   map.on('click',e=>{if(mode!=='com'||map.getZoom()<12)return;const r=12,fs=map.queryRenderedFeatures([[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]],{layers:['shops-dot']});if(fs.length&&!map.queryRenderedFeatures(e.point,{layers:['shops-ico']}).length)ouvrirShop(fs[0])});
   ['shops-ico'].forEach(l=>{map.on('mouseenter',l,()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave',l,()=>map.getCanvas().style.cursor='')});
