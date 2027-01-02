@@ -49,7 +49,7 @@ create or replace function prive.definir_membre(p_nom text, p_mdp text) returns 
 language plpgsql set search_path = '' as $$
 declare v_id bigint;
 begin
-  if length(p_mdp) < 8 then raise exception 'Mot de passe trop court : 8 caractères minimum'; end if;
+  if length(p_mdp) < 4 then raise exception 'Mot de passe trop court : 4 caractères minimum'; end if;
   if exists (select 1 from prive.membres where nom <> p_nom and mdp = extensions.crypt(p_mdp, mdp)) then
     raise exception 'Ce mot de passe est déjà utilisé par quelqu''un d''autre';
   end if;
@@ -92,10 +92,10 @@ begin
   v_ip := coalesce(v_h->>'cf-connecting-ip', v_h->>'x-forwarded-for', '?');
   delete from prive.essais where quand < now() - interval '15 minutes';
   if (select count(*) from prive.essais where ip = v_ip) >= 10
-     or (select count(*) from prive.essais) >= 300 then
+     or (select count(*) from prive.essais) >= 100 then
     return json_build_object('erreur', 'TROP');
   end if;
-  if length(coalesce(p_mdp, '')) between 8 and 72 then
+  if length(coalesce(p_mdp, '')) between 4 and 72 then
     select id into v_id from prive.membres where actif and mdp = extensions.crypt(p_mdp, mdp) limit 1;
   end if;
   if v_id is null then
