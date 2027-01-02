@@ -1,4 +1,4 @@
--- Base du site « Résidences » (à exécuter une fois dans Supabase).
+-- Base du site « Bilan Rési » (à exécuter une fois dans Supabase).
 -- Les tables sont dans un schéma non exposé : le site ne peut passer que par les fonctions
 -- publiques ci-dessous, qui exigent toutes une connexion valide.
 create schema if not exists extensions;

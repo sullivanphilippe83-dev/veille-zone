@@ -1,4 +1,4 @@
-# Site « Résidences » (deuxième site, indépendant de Veille Zone)
+# Site « Bilan Rési » (deuxième site, indépendant de Veille Zone)
 
 Suivi d'équipe des résidences visitées : bâtiment, appartement, intéressé / pas intéressé / rendez-vous pris / absent.
 
